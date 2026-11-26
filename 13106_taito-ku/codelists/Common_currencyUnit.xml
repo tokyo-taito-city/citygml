@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- remove duplication on 2022-04-21 -->
 <gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="Common_currencyUnit">
-<!-- remove duplication on 2022-04-28 -->
 	<gml:name>Common_currencyUnit</gml:name>
 <gml:dictionaryEntry><gml:Definition gml:id="id1"><gml:description>Lek</gml:description><gml:name>ALL</gml:name></gml:Definition></gml:dictionaryEntry>
 <gml:dictionaryEntry><gml:Definition gml:id="id2"><gml:description>Algerian Dinar</gml:description><gml:name>DZD</gml:name></gml:Definition></gml:dictionaryEntry>
