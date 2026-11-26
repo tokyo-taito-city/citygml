@@ -21802,7 +21802,7 @@
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
 			<bldg:measuredHeight uom="m">36</bldg:measuredHeight>
 			<bldg:storeysAboveGround>8</bldg:storeysAboveGround>
-			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
+			<bldg:storeysBelowGround>1</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
