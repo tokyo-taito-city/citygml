@@ -122848,9 +122848,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b9585bab-0157-40a1-9e2c-50e87fca7c82">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="説明注記">
 				<gen:value>倉庫</gen:value>
 			</gen:stringAttribute>

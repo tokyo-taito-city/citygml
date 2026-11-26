@@ -133156,9 +133156,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_56fecc0f-d794-4609-9ec2-dee97d0dd4c7">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>

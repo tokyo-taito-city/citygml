@@ -443768,9 +443768,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9563feb5-4bcd-4c2c-a695-41a76228716a">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>4</gen:value>
 			</gen:stringAttribute>

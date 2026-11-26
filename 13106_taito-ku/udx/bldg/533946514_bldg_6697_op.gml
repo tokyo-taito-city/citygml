@@ -136583,9 +136583,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_313a7c84-bb06-4145-8c80-6c470418d335">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="説明注記">
 				<gen:value>門</gen:value>
 			</gen:stringAttribute>

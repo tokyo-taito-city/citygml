@@ -444416,9 +444416,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_88a92935-d767-4015-868e-6f54907c193b">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="説明注記">
 				<gen:value>トイレ</gen:value>
 			</gen:stringAttribute>
