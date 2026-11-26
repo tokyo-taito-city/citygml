@@ -72435,7 +72435,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_18949f9e-d6ef-4d91-a18e-c9c6e366357c">
+		<bldg:Building gml:id="bldg_8eb98b34-8339-408e-a046-8734e4298b0f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -73510,7 +73510,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6115a74b-d59a-4d8e-bd85-1b3b1be4e7e3">
+		<bldg:Building gml:id="bldg_3caacec1-b162-4f13-8023-633bf93d2419">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">10.6</bldg:measuredHeight>
@@ -73639,7 +73639,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a2d177f3-a170-4589-90cc-d178bac0062c">
+		<bldg:Building gml:id="bldg_adade481-6952-4f90-a9e6-ca880192b9f3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -74570,7 +74570,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e85564a5-027c-45b6-b178-10dbc74b1d9a">
+		<bldg:Building gml:id="bldg_6eabab39-9b98-4a8e-a898-7d61112684ce">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -75144,7 +75144,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_bfe778ba-5c6e-428c-a918-bb997176d3cb">
+		<bldg:Building gml:id="bldg_fd01b7ff-b2e5-4098-9f94-600b38b3ee30">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.2</bldg:measuredHeight>
@@ -75266,7 +75266,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9071ec50-9f8e-4159-905a-5ca7b8a9e3b0">
+		<bldg:Building gml:id="bldg_0b517a67-e37a-4d60-828f-4cedee8cd2e0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -78097,7 +78097,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_08b5f735-5580-4a55-be07-d74bc41059e8">
+		<bldg:Building gml:id="bldg_deec0df5-153e-4603-92f8-8810758bab27">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -78289,7 +78289,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_db50048b-47c0-4078-b7c5-ba2bd21a70fa">
+		<bldg:Building gml:id="bldg_4c35c7a7-c74f-4ecb-acb5-f9c2c64a8185">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.45</gen:value>
@@ -81690,7 +81690,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c54a841a-0cdf-4d07-b707-ae7c53803522">
+		<bldg:Building gml:id="bldg_788e4bba-5759-4e36-834b-402f342d910e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">20.7</bldg:measuredHeight>
@@ -81819,7 +81819,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_462bbffc-25dc-4eba-a455-04c0bad3f48a">
+		<bldg:Building gml:id="bldg_9888d186-ec97-4458-b2ee-057415003659">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -83773,7 +83773,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c028136a-2cd8-475d-96e1-ed17fbd16b4d">
+		<bldg:Building gml:id="bldg_45d248e8-8fbb-4373-a7ac-10f6a101dd52">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -83983,7 +83983,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1c95dc05-db4a-4db5-a88e-69b304271d50">
+		<bldg:Building gml:id="bldg_28884ba4-902c-4276-8b93-0e5d625738db">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -84800,7 +84800,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_29627333-6900-4635-a8ad-3b91dffd93b4">
+		<bldg:Building gml:id="bldg_ec424a6d-25b3-41de-9e4e-e645ffe26571">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -86638,7 +86638,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0079389c-49bb-4ed8-ada4-8419e3664807">
+		<bldg:Building gml:id="bldg_be358f68-3582-462e-a924-a0152a5e6d9f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -88533,7 +88533,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6709dd87-2bd1-47ea-abfd-dda6469f66bf">
+		<bldg:Building gml:id="bldg_493d113c-3452-4c45-9626-35d2f6142dfb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -89265,7 +89265,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_354b0d60-8188-4703-adba-12fa7991d612">
+		<bldg:Building gml:id="bldg_19fd2034-4f28-4654-bd89-0d5c3a1d3c1b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -89733,7 +89733,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_51fb2a1d-ae3f-49d3-9bbe-14fbdce71d02">
+		<bldg:Building gml:id="bldg_036ff52a-ada5-44e2-b585-6afc9b2b60c8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.8</bldg:measuredHeight>
@@ -90219,7 +90219,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d7180c50-016b-423e-a928-fb7047e01dc4">
+		<bldg:Building gml:id="bldg_0bbc7908-dc84-45e3-832e-37c763e442d9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -92515,7 +92515,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5ae3d078-c8b0-405c-9553-94b0644262bb">
+		<bldg:Building gml:id="bldg_fb5ba1c9-c17a-4b37-ba9c-418cf36bc450">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -92707,7 +92707,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_29fe3e9a-84a4-43a7-ba2b-1d15dd053acf">
+		<bldg:Building gml:id="bldg_1bc6f89f-742a-4cc0-a497-8139ef91ac36">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">11.6</bldg:measuredHeight>
@@ -93751,7 +93751,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_23024abd-becd-4b5a-bc9f-02c1da6787b3">
+		<bldg:Building gml:id="bldg_ccd12fd1-c7ad-40a4-9af3-b3251cf74241">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -94298,7 +94298,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_dc6bc74e-e0c8-4059-9c40-41b16c587fd9">
+		<bldg:Building gml:id="bldg_17429759-47ce-48b7-ac11-3436d638a777">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -96723,7 +96723,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_38e91a26-688a-4019-9930-76108f934619">
+		<bldg:Building gml:id="bldg_1227fc5a-6b60-4736-948c-f0a27458942d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -96933,7 +96933,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_282708da-5167-4b7b-a9ab-63a45911e1cd">
+		<bldg:Building gml:id="bldg_48495f07-d564-4235-8164-59e3055f8f5a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">16.7</bldg:measuredHeight>
@@ -97055,7 +97055,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d610a8b9-f905-4048-8058-2ac8b353aa06">
+		<bldg:Building gml:id="bldg_c4e3ee9e-140b-4215-b71f-0fd8c4eb2e08">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">11.1</bldg:measuredHeight>
@@ -102326,7 +102326,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_72616151-9acd-4c6f-88ad-4a686a6e7a96">
+		<bldg:Building gml:id="bldg_5dff1a07-6ab1-4696-b550-a4385e43e268">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -102536,7 +102536,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c944e4d0-32c2-4a32-9695-104060ff4cfb">
+		<bldg:Building gml:id="bldg_4a0ec31d-e605-4f8d-b49a-408af8a6323b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -104692,7 +104692,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6e6ada10-f6ea-4bf3-a191-16a336983308">
+		<bldg:Building gml:id="bldg_b991c069-e612-4e90-8490-5f678d963f72">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -108826,7 +108826,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_19a87dc7-664c-4590-947c-0d9def9bf6d3">
+		<bldg:Building gml:id="bldg_e911b287-02c2-497a-92a8-e3b4b9821c4a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">13</bldg:measuredHeight>
@@ -108991,7 +108991,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_74c9b560-be5d-4207-b000-ad88cd1b206d">
+		<bldg:Building gml:id="bldg_19b0493c-f679-477e-a1f2-9e80e2d4af75">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -109655,7 +109655,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_669111bb-de25-4d0a-80a4-2a54c17f2fea">
+		<bldg:Building gml:id="bldg_7a7ae136-5ee7-48bc-9681-5e0111ed0962">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8</bldg:measuredHeight>
@@ -110148,7 +110148,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1345fbaf-fe21-4269-8f8f-61dd67f15cb8">
+		<bldg:Building gml:id="bldg_065180ee-6558-4965-a2ad-3255bb93d847">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -112111,7 +112111,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e8fa40af-7573-481c-95db-1dd8f3681782">
+		<bldg:Building gml:id="bldg_b4e12903-e50e-46bd-8bba-0c037f7320c1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.7</bldg:measuredHeight>
@@ -113921,7 +113921,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_95382076-11a7-47e9-8b00-e7dbde5b8137">
+		<bldg:Building gml:id="bldg_c5a628b6-505e-4583-8aae-de430f551b7b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -115313,7 +115313,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ba014d07-67ce-4fc0-a27e-f10a02d797f6">
+		<bldg:Building gml:id="bldg_975b19fb-00f2-43d8-bfd1-c3a776a4cbe7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -116310,7 +116310,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_09c6dc9e-db1d-4a68-b909-df9ad7cdaaeb">
+		<bldg:Building gml:id="bldg_6ea9d4de-dc99-4ff5-b71e-e9102b8bed28">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -116520,7 +116520,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7a677af2-dba6-4d00-931f-2a7bc6acd52f">
+		<bldg:Building gml:id="bldg_2c581df4-6ca6-49c7-a66f-cdf8c2b8e3a6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -118204,7 +118204,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0992d00b-67fd-41ee-99bd-f63a88689811">
+		<bldg:Building gml:id="bldg_9472b0d5-60a6-4881-afb3-4276bcecc3c9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -121845,7 +121845,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_bef97910-fbcb-4622-a19b-11ebc37eabf0">
+		<bldg:Building gml:id="bldg_7c0eebc5-df58-4d94-b78b-fed217a3ab2a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -124186,7 +124186,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1ee29cae-67d4-44cd-b4c3-b28f8f4fcb44">
+		<bldg:Building gml:id="bldg_de65e02a-221b-402d-a652-26dbd5ff0a51">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -125003,7 +125003,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_88a0786d-775b-4180-aab3-9ae412052725">
+		<bldg:Building gml:id="bldg_6b97891e-c1b6-47a6-93bd-7ab6be5778f0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -128377,7 +128377,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_312d4563-3948-4d67-bdce-a22e80927046">
+		<bldg:Building gml:id="bldg_b63f43de-a39a-4b44-b1b5-61b257fcdb31">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -129203,7 +129203,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6fbe58e0-e691-428c-829d-ac18c460ca91">
+		<bldg:Building gml:id="bldg_89dc4bc6-90dd-43ea-a1f2-b22cb188956a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -129822,7 +129822,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0855e9fe-53ef-45aa-bb7b-7d66bece3e1d">
+		<bldg:Building gml:id="bldg_8e870086-be29-459e-b15a-a068c225d055">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -132760,7 +132760,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f61ea716-f89b-4e98-a419-476710253153">
+		<bldg:Building gml:id="bldg_d8a98535-13fa-4792-b3d7-1f5e06d7f83a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -135546,7 +135546,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c24667fe-b906-4e63-ab04-a3fe9255b161">
+		<bldg:Building gml:id="bldg_9081f14e-6276-4733-95e1-dee8c31d7916">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -136807,7 +136807,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2bebf4cd-d3ad-4c62-9087-c749629fc1b9">
+		<bldg:Building gml:id="bldg_d03eb49b-0b99-4e1e-9bc4-5d7afb024927">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -138797,7 +138797,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_bdbf70a4-c0d5-4563-90e9-1de5ed45fc5e">
+		<bldg:Building gml:id="bldg_4f7c5857-abec-406d-a8b3-69831a501924">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -144745,7 +144745,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_03d9e28f-ac9b-4344-a637-06f10bce02c3">
+		<bldg:Building gml:id="bldg_abfecd95-37a5-458f-807f-85e03c457025">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -145719,7 +145719,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5ad1b97b-f020-4170-90f5-d87fa3fe1805">
+		<bldg:Building gml:id="bldg_39d7e227-6df5-4204-b525-91cf169f1e0e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7.7</bldg:measuredHeight>
@@ -145848,7 +145848,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6fcc3ef5-8292-4803-886f-5a27197ad3a1">
+		<bldg:Building gml:id="bldg_19712c3f-01dd-42ce-b43c-154da74f2f75">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -146994,7 +146994,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ca9607ff-045d-455c-ad5a-4dbb99d68b23">
+		<bldg:Building gml:id="bldg_173c7e2a-d97d-4ab9-9ea0-c278425f66cf">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -148040,7 +148040,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_234b92db-6dea-46da-8cbd-12c76eaaaacc">
+		<bldg:Building gml:id="bldg_ce3d32f8-750f-4a89-80f3-4fa737f8a99a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -148232,7 +148232,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d7184423-7516-4ebd-9044-0ec76542dc46">
+		<bldg:Building gml:id="bldg_7ec10984-1a00-4ced-9b36-60c3c9a4d790">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -154759,7 +154759,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_29d5ac0b-a435-4553-9235-8d47e54a8cd5">
+		<bldg:Building gml:id="bldg_42ff8602-23ee-4de0-a538-e71c45916e61">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">21</bldg:measuredHeight>
@@ -155414,7 +155414,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_17952965-02c8-4a18-9f86-2079f804ef5e">
+		<bldg:Building gml:id="bldg_03475462-51ef-43d8-a379-9de3f3aff447">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
 			<bldg:lod0RoofEdge>
@@ -155535,7 +155535,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2260b15d-5245-4dad-a02b-8e8f7fc7b765">
+		<bldg:Building gml:id="bldg_5da90050-46e9-4265-b71c-0948b2ee1ec4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -158782,7 +158782,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1e2e5ce2-ef60-46c8-b850-acfa59a16766">
+		<bldg:Building gml:id="bldg_2b971694-5697-4b76-9c71-2eebe16e2a84">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -159837,7 +159837,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_26229bcb-cb94-4ad4-8de7-a5c09460c402">
+		<bldg:Building gml:id="bldg_f6375b0e-d59e-4dc2-ae4b-ad4e123a825e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -160047,7 +160047,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e6698c32-cdb6-4fb3-bc03-f6bbd790eb80">
+		<bldg:Building gml:id="bldg_2d1f8ead-6c63-4f48-a819-aadc2d9d30f1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -161803,7 +161803,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6b55b45d-0134-4b47-a36c-90c99a2563c2">
+		<bldg:Building gml:id="bldg_3ee46790-c075-4543-b490-e932ed13e248">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -162842,7 +162842,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_95a2950f-6f41-43ef-8b78-24a68a4f1420">
+		<bldg:Building gml:id="bldg_7f8979f5-e6d8-4381-b722-103acbfcc7ed">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -163586,7 +163586,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e3155c22-8410-42f0-9bb6-68c8ba8d7323">
+		<bldg:Building gml:id="bldg_8d54820e-519d-470b-bc7e-0968164aa1f3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7</bldg:measuredHeight>
@@ -166070,7 +166070,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6643e2d8-9d5f-48cd-994f-77c979afa5bb">
+		<bldg:Building gml:id="bldg_dc8a5143-74ed-44f0-8bad-56a78348b90f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -167419,7 +167419,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_13bcc6c1-bb2a-4a64-b4d3-8dacd53f9246">
+		<bldg:Building gml:id="bldg_25f054ad-5117-4e79-a67a-0cabd130db67">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -167611,7 +167611,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_bf138909-f8e8-492e-ac48-d7ad067458e5">
+		<bldg:Building gml:id="bldg_5f381aff-8236-4274-8a46-f7d738e2e03d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">15</bldg:measuredHeight>
@@ -169385,7 +169385,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1baa6d1e-0318-4583-bcbb-9c72629760bc">
+		<bldg:Building gml:id="bldg_a6df564a-981c-48f8-a2f3-2c786ffb1915">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -169817,7 +169817,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6638827c-21ae-4b6d-bb10-8d496568f2f7">
+		<bldg:Building gml:id="bldg_3037d35e-ee27-491f-89ca-46b5bf28de8b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -171227,7 +171227,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_65ff9b37-6384-46f6-ba45-c88cd5b40062">
+		<bldg:Building gml:id="bldg_42a26e07-d500-429b-9da5-d1c268b733e8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7.5</bldg:measuredHeight>
@@ -171785,7 +171785,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_754cc512-4cb8-4f82-9c7d-375c1cda1893">
+		<bldg:Building gml:id="bldg_8dfe6b6e-2306-44c7-85a4-adab9c62ae33">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -172700,7 +172700,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2360c1c8-02cb-4720-9e96-9b709cfb9509">
+		<bldg:Building gml:id="bldg_bbadcb8a-1f26-4a96-bc30-ad40db43c818">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -178993,7 +178993,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_79ba4b94-f708-4048-b890-44413a5b942c">
+		<bldg:Building gml:id="bldg_4e66463a-5b0d-4d18-881c-31825e554109">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">19.1</bldg:measuredHeight>
@@ -182512,7 +182512,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0da5a339-162d-4bf7-b3a6-acde8db0c429">
+		<bldg:Building gml:id="bldg_a2f6b4d5-0746-458f-8fdb-65c58762aaf9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.1</bldg:measuredHeight>
@@ -184835,7 +184835,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6b52f219-d490-436b-bc83-2ddf7e0cfeb6">
+		<bldg:Building gml:id="bldg_4d35d1d4-9b04-45ff-9ca2-981e96af7e9c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -187864,7 +187864,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_efa09316-e14c-44bd-8085-a91830583cff">
+		<bldg:Building gml:id="bldg_5d007d71-75fb-4ac6-b942-748048f5150e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">14.4</bldg:measuredHeight>
@@ -190348,7 +190348,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c3f1d5b8-d21d-4f66-9eef-bde8403138c4">
+		<bldg:Building gml:id="bldg_b874b969-ba1d-4eb0-b3e0-39edc83c7e43">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">27.3</bldg:measuredHeight>
@@ -191291,7 +191291,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_071b4e4f-ee12-47e2-91c4-8f4720931d1f">
+		<bldg:Building gml:id="bldg_a0579ab6-eeaf-43a4-bbad-09a13ee06bcd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">13.8</bldg:measuredHeight>
@@ -192337,7 +192337,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7d5b5443-cce0-4206-b60f-f0f9dc93df39">
+		<bldg:Building gml:id="bldg_e19a7230-1b2f-48b5-8577-961896dd5b4a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -192522,7 +192522,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ef76cee4-6d22-41f9-b667-c50619ab3136">
+		<bldg:Building gml:id="bldg_df40d274-33f6-476b-99dc-c3bde1956f81">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -194216,7 +194216,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7ff97247-f746-477f-95be-c7bc1d2c3eae">
+		<bldg:Building gml:id="bldg_f2329235-cc05-41f4-9e83-1e71c64eff85">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -195636,7 +195636,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a31648ce-def9-4ba9-a212-8f413fc931d8">
+		<bldg:Building gml:id="bldg_38017148-3d8a-47a4-836b-071b8f5ff524">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">12</bldg:measuredHeight>
@@ -197109,7 +197109,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ae2edd07-fd67-460f-a2d3-539bb6992e51">
+		<bldg:Building gml:id="bldg_8529de30-6685-4fbf-8f96-f8d7248745e4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.2</bldg:measuredHeight>
@@ -197328,7 +197328,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_02525943-c1a7-4ce4-9713-c8d913cc9bd3">
+		<bldg:Building gml:id="bldg_c5ed540d-cae1-47f1-9838-724b37d3ac3b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8</bldg:measuredHeight>
@@ -198265,7 +198265,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_07193558-de19-456d-89cd-5fc6a4ddc540">
+		<bldg:Building gml:id="bldg_6fa785bf-9622-4e4f-8bdb-f92de560d6aa">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.2</bldg:measuredHeight>
@@ -203168,7 +203168,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_08798c4f-f0e2-4166-9318-61bcb71da3ba">
+		<bldg:Building gml:id="bldg_7196955a-05ff-4230-824b-76939ad3eb3a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -203378,7 +203378,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6cb4dba3-60aa-4c09-89b6-feb78336c667">
+		<bldg:Building gml:id="bldg_73e32638-58d3-41a2-921c-e4d7e4c51063">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -206744,7 +206744,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a522b1cc-99c5-4726-87b3-58a688704e6a">
+		<bldg:Building gml:id="bldg_2b530caa-ddbd-4576-8002-145f924ec8dd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
 			<bldg:lod0RoofEdge>
@@ -206872,7 +206872,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4a959f18-6411-474a-af10-4de9bfa852d3">
+		<bldg:Building gml:id="bldg_88e41139-887e-4b6e-91a2-5a71a6d1b208">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -208833,7 +208833,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b07ebce9-dda0-421b-98d9-9c0da8067e6b">
+		<bldg:Building gml:id="bldg_7fb0a015-8251-4791-871e-f6fefc58e26b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -210810,7 +210810,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d6b04eae-2be9-493e-99f9-8cfe2554cb2a">
+		<bldg:Building gml:id="bldg_f267539d-ab2a-4c37-ab53-d2d2f378c6a7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -211002,7 +211002,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5fd30932-1d9e-4bd8-a76d-329881b2929c">
+		<bldg:Building gml:id="bldg_90274b81-097d-4ad3-baad-750b360c2f90">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -211594,7 +211594,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2f80e6db-36eb-4e70-a4d4-ce9512f777ac">
+		<bldg:Building gml:id="bldg_9c3f9e89-903e-4c84-9217-152a79a8d684">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -212096,7 +212096,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8d95df4c-03c2-455a-a2ac-b708f30bff20">
+		<bldg:Building gml:id="bldg_91d7aad1-6a3f-4232-af35-1dcc6e0c2aa0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -213024,7 +213024,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_19f870e5-137b-4afd-bdf2-9124ef9990aa">
+		<bldg:Building gml:id="bldg_5797feda-e2d3-491d-b5d2-db57da115076">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -213544,7 +213544,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_734135c6-e0ca-4a9e-8da2-5054ffdf09d4">
+		<bldg:Building gml:id="bldg_feedeb32-e9d0-464a-bc88-719be7674fe4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -214500,7 +214500,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3aa432ac-d675-4dea-bd3d-19f5ab2bd45a">
+		<bldg:Building gml:id="bldg_692edee3-0564-4e10-a089-3479e8d16630">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">12.1</bldg:measuredHeight>
@@ -217117,7 +217117,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a4b8f94a-4847-4306-8827-0f4a5b8d32f2">
+		<bldg:Building gml:id="bldg_ad59f14d-6d31-4422-b7d5-79199f854bcb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -217592,7 +217592,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_41e75e9a-aba5-464e-9384-030664d0b013">
+		<bldg:Building gml:id="bldg_dc8015a3-0a17-419b-af45-ffb50e2ef1d2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -221485,7 +221485,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8e6b2861-a8e9-421d-9dc6-033e9bec5828">
+		<bldg:Building gml:id="bldg_dab2e71b-df9d-4fb1-8018-a2ae47a146c4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -228114,7 +228114,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4920fd35-5575-4acf-973c-c3397ca372c3">
+		<bldg:Building gml:id="bldg_b096ee97-b76d-46b2-b77f-bb58d4d99ca0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -228306,7 +228306,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e666a485-609b-42fb-bbb2-1f0a72d89494">
+		<bldg:Building gml:id="bldg_d74d22b4-4c34-4aa0-b0bc-fc16f893185a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">9</bldg:measuredHeight>
@@ -229884,7 +229884,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_65fe00a2-90a5-42b7-ad01-38d900b69ce4">
+		<bldg:Building gml:id="bldg_f616fcf9-6c52-4a74-9041-f9d8427265f6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -230476,7 +230476,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_728412dd-277f-463f-b16b-bd6cd4e9ed8c">
+		<bldg:Building gml:id="bldg_253d346e-71bb-4fc0-8dfb-b819870a14b8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -232640,7 +232640,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8a1a1882-0f26-45fa-836e-22a7b019388c">
+		<bldg:Building gml:id="bldg_bef760e6-2e29-4481-b7bf-7acae0e6a48a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -232850,7 +232850,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_efa6e002-58c4-4942-9a8b-f8ff96382ba3">
+		<bldg:Building gml:id="bldg_10baaceb-2fb7-4ad6-8c2d-69598b9e2cf3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -235504,7 +235504,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2e7c594f-a808-4612-919f-c4ab1182489e">
+		<bldg:Building gml:id="bldg_09b65bd7-cb5d-4745-997d-aeb0959ee778">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">10.9</bldg:measuredHeight>
@@ -237141,7 +237141,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f8832b8d-10cd-4fde-959f-9e176fd87f93">
+		<bldg:Building gml:id="bldg_5cc7b5a4-4610-44e6-9d83-e52c623ffe2b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7.9</bldg:measuredHeight>
@@ -240055,7 +240055,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0b05128d-2122-4350-996b-b00397da1108">
+		<bldg:Building gml:id="bldg_f9ecfd85-7246-4d8d-94f9-edfdaf7513a7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">3.6</bldg:measuredHeight>
@@ -241215,7 +241215,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8668aba9-08e1-4787-adce-84e82e6193c1">
+		<bldg:Building gml:id="bldg_b58976aa-5ae6-43eb-97f2-490d49605743">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -242555,7 +242555,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2fed3405-1cca-40f3-a031-9052e3ae93bf">
+		<bldg:Building gml:id="bldg_ec5abc3b-9599-482c-869f-17e65273644f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">11.6</bldg:measuredHeight>
@@ -244562,7 +244562,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_16070f4d-dee3-4544-88bc-d4422efe0eaf">
+		<bldg:Building gml:id="bldg_e8bc2571-175d-47cd-9903-b99910539b7d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -244754,7 +244754,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8c42741f-65bf-4161-9340-d2f17ad1df75">
+		<bldg:Building gml:id="bldg_8036577f-4c74-4664-8e84-65fa90cb8da7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -244964,7 +244964,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e9ae1e16-894e-4c90-87c1-94ff1c29f517">
+		<bldg:Building gml:id="bldg_b6aa8c0d-dd6b-440c-b4dd-0dc3caa7e7a2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -247014,7 +247014,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f67b5262-f208-4cbb-98ae-fde71b370777">
+		<bldg:Building gml:id="bldg_11671c6f-480b-4686-adf3-bc7ef8df4054">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -247552,7 +247552,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_60076835-aa9b-4f8f-8832-00a68391f991">
+		<bldg:Building gml:id="bldg_a55c48d6-2bd3-4517-90c5-c502f6331b19">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -248055,7 +248055,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d5d90f4b-630a-4954-be53-f600c8f4184f">
+		<bldg:Building gml:id="bldg_1a1a51cf-d7c5-4c26-8fd3-e26eed528bfd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -250134,7 +250134,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4cda05b6-122b-40e0-af66-08f8b0e0607c">
+		<bldg:Building gml:id="bldg_9602eedf-3808-4921-8167-1bfc2bc02695">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -250326,7 +250326,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_65402b31-4f2f-49de-ad27-aa18e140344a">
+		<bldg:Building gml:id="bldg_04dfec17-bb87-46ea-be99-fe48ca8913bc">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -252451,7 +252451,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1982c504-514f-406d-9215-aa315f541c3f">
+		<bldg:Building gml:id="bldg_36826167-00da-4234-9468-0028f9612114">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -255019,7 +255019,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3a7879e5-5a23-48b1-ae3b-60ef688e956e">
+		<bldg:Building gml:id="bldg_35b1c12b-98fd-4d8f-a352-b8d6595c7693">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -258940,7 +258940,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0fb9092c-68f5-4f0e-9b7a-68a0eab5a142">
+		<bldg:Building gml:id="bldg_e6c77c3d-f4cb-4b2b-842a-2fcefadbdefd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -263290,7 +263290,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_07ce88b2-acf5-41b5-a607-d97b208208a0">
+		<bldg:Building gml:id="bldg_99cd06ab-49cf-483d-ae28-a62877884f11">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -263482,7 +263482,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b999b988-9fe2-4b6e-bb65-4900dde4f25e">
+		<bldg:Building gml:id="bldg_b35127a5-ec02-48ee-8724-c6f4acb67ccf">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -263728,7 +263728,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_61c0cb83-b374-4d12-ba9e-d3767163fe5a">
+		<bldg:Building gml:id="bldg_1e6dd060-e7e1-4262-9e80-0a63b4fa3423">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -264686,7 +264686,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_60aad892-093e-43a6-a3c3-abacaf3a1968">
+		<bldg:Building gml:id="bldg_6b21b4be-a486-4c74-a30d-b63da6e814d6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -265271,7 +265271,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0cfba609-a3b8-4fed-88a7-52c21dccca39">
+		<bldg:Building gml:id="bldg_6b008967-9cec-4753-b98f-ea4c7d09885a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">10.5</bldg:measuredHeight>
@@ -265646,7 +265646,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_12d5f57d-510a-4a33-b324-ca258d6c3e17">
+		<bldg:Building gml:id="bldg_ac9e2758-2fd9-45f7-90d4-a65ee99926ef">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -266247,7 +266247,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_86998d56-1b68-4c96-924d-362b16a2040f">
+		<bldg:Building gml:id="bldg_88736c63-9cde-4ae9-9ad6-e300360f4722">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -266840,7 +266840,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_679363dc-8983-4b5b-813c-062d1dc59d64">
+		<bldg:Building gml:id="bldg_9f7ac93b-8924-49e0-9d3c-63d2d12678ca">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -268432,7 +268432,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_88981ffd-c557-4304-9637-f7dc8c35fe63">
+		<bldg:Building gml:id="bldg_40a954be-2339-4c4d-8c58-f053dfcb249e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -270206,7 +270206,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d8fcb078-5596-4a78-bfef-ca65053b52ca">
+		<bldg:Building gml:id="bldg_8119235d-04dc-4ea8-b9f4-46fe9e032b1f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -270825,7 +270825,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_20067c95-4a71-4898-be31-6832a0eddf35">
+		<bldg:Building gml:id="bldg_67b36bb2-a62e-40ce-b0d2-03db61b47f54">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">31.6</bldg:measuredHeight>
@@ -270954,7 +270954,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_09d48123-8bb0-4e94-8967-b7d61200f39d">
+		<bldg:Building gml:id="bldg_21da26b9-e0a2-4687-a119-7395326af241">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -278749,7 +278749,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_750f63b0-f999-4d1d-a778-1fe37f2a5a31">
+		<bldg:Building gml:id="bldg_1060926b-f472-4321-9bd4-5d5265a35a94">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -280649,7 +280649,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ac2bc949-1913-42eb-9d5a-e3c7eec8e9f4">
+		<bldg:Building gml:id="bldg_ae17f77e-18c7-4b74-933d-069592354229">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -280859,7 +280859,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_17d80be5-6588-40f4-9d02-b710b4edf250">
+		<bldg:Building gml:id="bldg_9e748a9f-062f-41bc-a7c4-927d70c548ca">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -282298,7 +282298,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7c300d7f-e2fd-4e2c-b62f-a808f756ef3d">
+		<bldg:Building gml:id="bldg_3f53d8ce-6774-437a-947d-704a4cb10977">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -289277,7 +289277,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9c04c0f6-2732-405a-bfbf-0596c2127ab6">
+		<bldg:Building gml:id="bldg_6fb0a66d-935d-4bcc-bae0-c89e95f97de1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -291771,7 +291771,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f97845a7-ec5f-4a2c-856a-2e9fd6e5eb13">
+		<bldg:Building gml:id="bldg_224f6a4f-0ff9-425d-ba6a-b03c1bc6ef89">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -291963,7 +291963,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_83cac7af-e287-485a-ac46-99c3ba11cfaf">
+		<bldg:Building gml:id="bldg_54de0d41-7480-4c01-b247-eff7920cd4d4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -292173,7 +292173,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5d10214c-546f-44d9-96b6-be1376b7bafa">
+		<bldg:Building gml:id="bldg_a88d5497-016b-4d13-9866-e312d75e4b40">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.5</bldg:measuredHeight>
@@ -292946,7 +292946,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8e73dc85-4637-422b-be5a-bf88b1efb02b">
+		<bldg:Building gml:id="bldg_349e7e8e-a3bf-4372-8923-6ad2929b08bd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">6.9</bldg:measuredHeight>
@@ -294695,7 +294695,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0f045302-9f13-41c6-ba16-9c9c87002dca">
+		<bldg:Building gml:id="bldg_858a07ab-de5c-4356-a557-8291d58b171b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -298528,7 +298528,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1bdf08f1-8493-4141-afa4-0368c3a4cf4f">
+		<bldg:Building gml:id="bldg_274c64c9-9cc4-4516-85bd-8cd2cb7eb4bb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -299122,7 +299122,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7e09b967-2342-47ab-b1cf-ffe051a104ac">
+		<bldg:Building gml:id="bldg_090f64d4-df61-434c-9ccb-058abefeaf20">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -299314,7 +299314,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_63ae4f00-85a2-4dcd-8e67-12ac93ea407f">
+		<bldg:Building gml:id="bldg_bcc47d8b-6ea6-4a34-91d5-d36d8d536967">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -299524,7 +299524,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8725b02a-a104-48d8-b1f5-25e83f8e94b9">
+		<bldg:Building gml:id="bldg_8c3ec29c-f9cd-4342-914c-553dee472428">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -299716,7 +299716,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8f3a5685-d150-43d4-acca-2c39bfea7f53">
+		<bldg:Building gml:id="bldg_bab92e6d-f041-4de1-871b-6f2f018b7e6e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -304945,7 +304945,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b82da104-0bc0-4a9c-9733-c932cee57da5">
+		<bldg:Building gml:id="bldg_d3df2712-56d1-4553-9713-1ecda490d7eb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">12.3</bldg:measuredHeight>
@@ -305092,7 +305092,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8ec76881-0c9d-48da-8bf3-7a9a546ce45c">
+		<bldg:Building gml:id="bldg_108cf74f-a9da-4190-8f72-03d9dc35f88e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -305284,7 +305284,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_46de6f71-dc12-4d28-9c74-4debe16436b8">
+		<bldg:Building gml:id="bldg_2070ea63-7767-4608-9c75-3c19ce1bf2d4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -306426,7 +306426,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_06372be3-8787-49ba-9339-ed61f3db849b">
+		<bldg:Building gml:id="bldg_8456b3ff-614e-4cb3-8df8-082712caf46a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -306611,7 +306611,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_90d44037-3d48-49c0-94d2-f09826652401">
+		<bldg:Building gml:id="bldg_3c00ee1e-5a24-4426-b319-36f881f36c36">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">10.1</bldg:measuredHeight>
@@ -307131,7 +307131,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_73768161-2f19-4b60-97e9-e0bd547135c9">
+		<bldg:Building gml:id="bldg_09ffbc5a-3f42-48f4-8d1a-feb42168d8fc">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">9</bldg:measuredHeight>
@@ -313394,7 +313394,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_42e1c29d-80b0-4fe2-8b04-76689bbd18ea">
+		<bldg:Building gml:id="bldg_e77115ed-4042-41fb-910a-7149bb5663fd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -314791,7 +314791,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d72d0219-0770-4211-8b6c-bdc443b26d0f">
+		<bldg:Building gml:id="bldg_82391e78-1029-415c-9d2d-8b4d55e89743">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -315437,7 +315437,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5244a406-d652-4abb-bfee-2d575d806880">
+		<bldg:Building gml:id="bldg_2af13ff6-7032-4e10-b867-c3779d85b49e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -318176,7 +318176,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_98cdccd1-360f-48a0-96fa-72b74e70c4cd">
+		<bldg:Building gml:id="bldg_53157bbc-2380-4af1-af8f-102d1f5713ef">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">5.5</bldg:measuredHeight>
@@ -318298,7 +318298,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_866c1284-c46c-4a54-9d06-e89cee48f62f">
+		<bldg:Building gml:id="bldg_b49cfb6b-2c0f-44ad-98a9-43101224eef4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -322283,7 +322283,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_520e89a8-bb1c-49dc-8411-af3f1a4baa77">
+		<bldg:Building gml:id="bldg_502d7504-86a1-42f0-82d4-ea3aa0b78fd7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">13.3</bldg:measuredHeight>
@@ -322412,7 +322412,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2b52b180-2eb0-4188-89b7-9216402a7fdb">
+		<bldg:Building gml:id="bldg_8084b8d1-9850-4f94-8659-0142140821e7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -323878,7 +323878,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f396a6b9-069f-40ae-89e7-9849785abfa7">
+		<bldg:Building gml:id="bldg_b22e4461-510f-45f8-ba61-7409c5be0dc1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">6.6</bldg:measuredHeight>
@@ -324007,7 +324007,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_51321edc-3ed4-4525-b9a0-b97e47dfe270">
+		<bldg:Building gml:id="bldg_585c8a6c-8f68-4060-999e-fae0053e4fa6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -327593,7 +327593,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b7c1137f-47c0-4ec4-9b99-519ae0b7cc34">
+		<bldg:Building gml:id="bldg_9c05d143-bd9e-4911-b4bc-452f921d84ce">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -330595,7 +330595,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_44b5a50d-923d-43cd-88c1-6cfd8fef576d">
+		<bldg:Building gml:id="bldg_1056764c-e970-491c-82d5-84c02726fbb1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -330787,7 +330787,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9cf11c07-76cf-48b2-a695-311a52edbd49">
+		<bldg:Building gml:id="bldg_a5536a5d-847c-46db-910a-fcef98f72bb6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -330979,7 +330979,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e075bc4f-b779-413f-92e2-6497e12f31ec">
+		<bldg:Building gml:id="bldg_1d89ec4c-4ae7-4d1f-8ec1-460ee21384bb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -334156,7 +334156,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_86e1e1f8-6cb4-499b-9a45-47b1bba90ed9">
+		<bldg:Building gml:id="bldg_79e1e08f-5678-4e15-b8b9-192180b83357">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -336407,7 +336407,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_49b4d789-b4c3-47fd-8581-e4cb6bd40092">
+		<bldg:Building gml:id="bldg_a951fddb-19f2-43e0-9cb3-68723b6e887d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -336599,7 +336599,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_69a9a677-7a6b-41e8-804e-ff0f9b034c35">
+		<bldg:Building gml:id="bldg_434e1476-5949-4947-b436-b8ace4126a53">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -337353,7 +337353,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8a0ef13e-0539-4adb-a5f4-218cf7e635cf">
+		<bldg:Building gml:id="bldg_fd4b9473-2fc9-4d62-8b1c-2104291eae2f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -337545,7 +337545,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6161a4de-e7d5-4b19-abd4-8e11d7d7e602">
+		<bldg:Building gml:id="bldg_0507da50-9d99-40a8-8dd5-f91a516e277b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -338885,7 +338885,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_28d9b37f-67d0-43bb-8a95-ba8c25654a22">
+		<bldg:Building gml:id="bldg_914c258b-77af-491c-9bbc-991b5886aaf4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -346482,7 +346482,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_49edc692-4cff-42b4-b7cc-4b5ea3f9b167">
+		<bldg:Building gml:id="bldg_0d12b230-bd8e-4240-96b5-0b1fdc64bdd6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.1</bldg:measuredHeight>
@@ -347398,7 +347398,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_39226ed5-5b8a-441f-8eb1-573ef36a7172">
+		<bldg:Building gml:id="bldg_4c19f8f8-3a01-4b77-bbd5-5918749edfc9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -351282,7 +351282,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_48aa85d3-752f-4ff0-a59b-5ff1600d46fe">
+		<bldg:Building gml:id="bldg_41179f5b-3d5a-4d63-963a-c2665f6e0b87">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -352712,7 +352712,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_aeb17020-121f-4306-9722-957edb863049">
+		<bldg:Building gml:id="bldg_33a9adb6-a731-40f7-8ca1-177950bce3e0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -354444,7 +354444,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b1780b9d-f88d-4414-8827-cd478f97e0e7">
+		<bldg:Building gml:id="bldg_78890a5e-c5a7-4df0-8dbb-574c688a20f0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -355562,7 +355562,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_13008469-ccea-470a-a74e-323b2445a7a7">
+		<bldg:Building gml:id="bldg_296c0fb1-8bb5-4583-8ff6-c213040dd85e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -357710,7 +357710,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_edd73b89-f6ea-42af-8ee5-50b25d703524">
+		<bldg:Building gml:id="bldg_a33c21ff-8994-4dae-b053-8569ff77ddb4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7.1</bldg:measuredHeight>
@@ -359421,7 +359421,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3f439dc5-9075-4b07-a0b1-6368cafdda24">
+		<bldg:Building gml:id="bldg_c9c1e671-44cc-420b-8b3f-424bc527bf5c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8</bldg:measuredHeight>
@@ -359550,7 +359550,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f19b2fb9-d6e1-4584-b2c7-7fba34e3b483">
+		<bldg:Building gml:id="bldg_30635255-7b1b-409d-a2af-66634fb86558">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">12.5</bldg:measuredHeight>
@@ -359679,7 +359679,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1f723cfe-169d-47a1-83c4-33d6fb5e121a">
+		<bldg:Building gml:id="bldg_1d4a2189-0f97-47de-be18-4710813c9707">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -359871,7 +359871,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0425776c-0997-40fc-9de5-41db56991af5">
+		<bldg:Building gml:id="bldg_2138d2ae-7850-4e61-abd5-87e764748f2a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">4.1</bldg:measuredHeight>
@@ -365941,7 +365941,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6028cf5a-2c0a-42cf-a816-8decb8b526bc">
+		<bldg:Building gml:id="bldg_a3dff35a-8481-432a-82f4-e0a20a5745e4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -366187,7 +366187,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_25a54c90-b128-4d4a-9af4-663683d39341">
+		<bldg:Building gml:id="bldg_0d0d72ac-4ffb-441f-bcee-d0f8a61950e8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -367443,7 +367443,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_398b80ad-6aa7-4754-b19b-32dc865a6eb8">
+		<bldg:Building gml:id="bldg_a7df6982-385b-468b-9853-fb243c90bf0a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -369415,7 +369415,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_59c26e72-b8fa-4021-8697-b7e4ccc42d53">
+		<bldg:Building gml:id="bldg_44ed1bbb-0a09-4013-999d-51f2e3fa3772">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">10.1</bldg:measuredHeight>
@@ -370353,7 +370353,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_23e40be2-28e6-4d63-9977-7e52f9abcae0">
+		<bldg:Building gml:id="bldg_ddccaf17-ea54-4a9d-80f6-b478255f4ceb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -371107,7 +371107,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_25c3cb58-25de-4a45-8b9d-e92d7fb3116a">
+		<bldg:Building gml:id="bldg_84be4398-0c93-4d2b-a161-ae7f252e8e76">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -371672,7 +371672,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e9d6736d-3a3e-4086-89ed-21ed43b59f70">
+		<bldg:Building gml:id="bldg_b2319a8b-74f5-4f5c-befb-afddb9c9b520">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -371864,7 +371864,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_eadbf850-d20a-492c-bf21-3bc2afbf261b">
+		<bldg:Building gml:id="bldg_91ff5e71-1568-4215-8fcd-aa076055589b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -373203,7 +373203,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_29b5e268-75d5-484d-a94f-db203ca3d474">
+		<bldg:Building gml:id="bldg_973f2a00-4e07-439c-8075-9b0f1b0bfa6c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -377595,7 +377595,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_31d2ccae-c4b5-4879-80b0-1dc1efaa82eb">
+		<bldg:Building gml:id="bldg_64ae1717-7040-454c-b185-21c32f229621">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -382649,7 +382649,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d4810e30-d7ef-412f-b529-db0335e3d98c">
+		<bldg:Building gml:id="bldg_c2669876-c210-41a8-a697-e7edc30349bf">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -391264,7 +391264,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_819ea961-5ed4-4975-8c9a-2cecf9841b1a">
+		<bldg:Building gml:id="bldg_53788ae9-53a9-47a3-8e08-7025f4879efd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -397270,7 +397270,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b364517c-4b37-446e-91a4-d931f58b48a2">
+		<bldg:Building gml:id="bldg_9b4c39f8-5896-4eab-b650-32a66145434c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -397480,7 +397480,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_493cea5f-849a-4537-89f5-fc18eaee9a03">
+		<bldg:Building gml:id="bldg_da7a9f79-1b80-4e3e-916b-e6019f9d5584">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -400514,7 +400514,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_bbe47d18-7986-4adc-ad93-f8441e81a168">
+		<bldg:Building gml:id="bldg_9dc14cf6-752d-4a36-85f3-a6f0f6bc9a7b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -401739,7 +401739,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ce5c0c55-756a-41e0-82fd-9b00a629e77c">
+		<bldg:Building gml:id="bldg_7bdd4458-8971-4c5b-bfc3-59146ccb8809">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -402588,7 +402588,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9c621618-1d69-4772-bca0-581191007ab8">
+		<bldg:Building gml:id="bldg_6a97248a-a982-491f-87e3-570f0f9cb5e6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7.1</bldg:measuredHeight>
@@ -404063,7 +404063,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_df3ecac6-c82c-4c43-b9f8-896fc5b70c71">
+		<bldg:Building gml:id="bldg_40eb9405-97e0-4231-beb9-2186af8e85e3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -404291,7 +404291,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3f445ea9-10a4-45e9-bc3d-1f3510e5a287">
+		<bldg:Building gml:id="bldg_a0867722-daf4-48e1-816f-d72f74831b8a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -409332,7 +409332,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5ceddfda-364f-4c4c-b763-f0512a7be0b4">
+		<bldg:Building gml:id="bldg_05c44560-2d4e-437c-8a4f-65cbb40cc61b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -410827,7 +410827,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_472d98e2-43a3-4b5c-b97f-df8421b44925">
+		<bldg:Building gml:id="bldg_3f6851c4-40e0-4fca-830d-f8e072383638">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -416051,7 +416051,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d676e0f8-e0c8-4288-a6f2-743cc80e4b69">
+		<bldg:Building gml:id="bldg_50c434f9-b807-4a69-8887-7dab3d6b0634">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -416261,7 +416261,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_32ea95e2-d36b-40a4-8d7b-54706cba9b64">
+		<bldg:Building gml:id="bldg_18dcdab8-b454-4ba4-9fc7-bc41df68fbb5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -416453,7 +416453,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_58f5d8b1-ff85-4bfd-8cf8-c87f57012d18">
+		<bldg:Building gml:id="bldg_0816b915-02c1-4bba-a6e2-a0f578de8bbc">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -418885,7 +418885,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_705b5707-587d-43c6-aad7-bb31b80670b8">
+		<bldg:Building gml:id="bldg_e9cff061-a5b9-4ceb-bd7c-69b9f5ae98df">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -420300,7 +420300,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_cea4c252-4f07-424e-ad85-efafa912a889">
+		<bldg:Building gml:id="bldg_db691027-8c60-4e98-9bd9-d504a81b39ea">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -420982,7 +420982,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_cb4c840c-8d35-45d1-9394-3a73dea2ced0">
+		<bldg:Building gml:id="bldg_1013b167-8ebd-46aa-930a-66e66c08675b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">15.3</bldg:measuredHeight>
@@ -421104,7 +421104,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0952a7b5-edb8-4710-8e4e-6e0d903be36c">
+		<bldg:Building gml:id="bldg_9114e2dc-cf04-431a-abfd-dcc7952e4a54">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -421332,7 +421332,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_717a3058-eafa-4e1a-9237-20fcb439957d">
+		<bldg:Building gml:id="bldg_8c1817c5-31d4-4215-9e23-13ca0aa36aaa">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -421542,7 +421542,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c9cfe75d-5c4c-4e4a-82c9-09a5e5efc10b">
+		<bldg:Building gml:id="bldg_16bfffe6-3fcd-4e81-aa30-e848aeb24000">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -427201,7 +427201,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1a20eed8-f2af-4fbd-af0f-1d00f53a4f4c">
+		<bldg:Building gml:id="bldg_f84c678c-78b2-4b98-9b28-31150dcb58bd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -427957,7 +427957,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f73695cc-1042-48e7-b4b6-c12f9a85138d">
+		<bldg:Building gml:id="bldg_063a2b84-314d-4aab-a7a8-4cc76c31d32a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -430184,7 +430184,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f79d4a8f-08f4-44bd-965d-51ba2a6f758e">
+		<bldg:Building gml:id="bldg_28cb0c30-cbb0-4753-a33d-f11b55781f62">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -430970,7 +430970,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9a753fc0-dc84-4572-9d84-bd8c245f21b2">
+		<bldg:Building gml:id="bldg_c3e2dff2-f19b-4876-b995-863dc40b221f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -431162,7 +431162,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_62b82673-ce6d-4512-8a60-9eb9f36375c4">
+		<bldg:Building gml:id="bldg_06b943d1-1526-4134-9c0a-83f98865cd74">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -434307,7 +434307,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_46e31bfe-fda7-4725-acde-b4c84b7b49ec">
+		<bldg:Building gml:id="bldg_b3bab057-ab63-4909-b9f4-b63039d83a0b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">12.3</bldg:measuredHeight>
@@ -437001,7 +437001,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_cffb814c-cbc2-4e0e-b8ec-4b0d7ae2df57">
+		<bldg:Building gml:id="bldg_367d2743-37d6-4266-a562-b76cdc80f87e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">12.1</bldg:measuredHeight>
@@ -437595,7 +437595,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_737b0de4-b7aa-45ec-8e79-bde16ec96191">
+		<bldg:Building gml:id="bldg_d09a5ce8-a334-4872-9ea9-804aa056dcff">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -438394,7 +438394,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_dc0b9543-c11d-4bb8-97f6-d5548c3d2d56">
+		<bldg:Building gml:id="bldg_f5dba033-cd58-4b5d-990a-cd705dd3022c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -438606,7 +438606,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1a1dc881-c2b1-4e21-a957-0924d1b22bca">
+		<bldg:Building gml:id="bldg_491f6420-365c-45a1-935e-ccb19819cb3f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -438845,7 +438845,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5f0497e7-da37-457c-845d-e4370a6359cc">
+		<bldg:Building gml:id="bldg_3f6e1e5c-6c91-4d23-b394-dbc31aa259ff">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -439037,7 +439037,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f1a2f49c-74ff-487c-8aff-b57a0f4b7340">
+		<bldg:Building gml:id="bldg_6cea7b15-7eae-4e75-9c25-049b588659e5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -441429,7 +441429,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_33aa0819-53fd-48fb-aba3-822f67b9188d">
+		<bldg:Building gml:id="bldg_9871ae6d-df8b-4937-b462-963cff28a7da">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -443181,7 +443181,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e2c23e50-155f-40d2-b5f0-d7a0a959b0de">
+		<bldg:Building gml:id="bldg_20d26c69-91a3-43e5-9ede-43fae765d2c9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -448260,7 +448260,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9aa4bb1a-742f-4629-a8c2-61ad334c2866">
+		<bldg:Building gml:id="bldg_9c167832-e7af-4fd5-bd7d-2551c09ae4ae">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -448774,7 +448774,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b4ab21a3-3e35-4cf2-89b0-1c6ca6a0092d">
+		<bldg:Building gml:id="bldg_2cd35976-09f2-4dda-acdd-66459b38a406">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -449231,7 +449231,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1afaea4e-aad1-4fde-ac94-a72b19658d13">
+		<bldg:Building gml:id="bldg_1a65f375-366a-4c7b-9e34-b66e4a4c9790">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -452606,7 +452606,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_dcc3eb8b-3db9-4da7-b78f-1948eb97af15">
+		<bldg:Building gml:id="bldg_5d4e7c40-a81c-4a3f-b822-39c354d9474a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -452791,7 +452791,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_03c2d759-bd09-4349-bb9d-2a80d7d1e6f0">
+		<bldg:Building gml:id="bldg_fc57d5ba-21c1-4de0-ac3a-f8f4fa0b6e57">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -453761,7 +453761,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_da8fbd7a-0299-4a5d-afc1-bcdedc90dd93">
+		<bldg:Building gml:id="bldg_b5dac959-d52e-467e-ab49-e9959eaeee73">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -458513,7 +458513,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6ab1405d-1cf3-4504-942f-af3dd79ae02e">
+		<bldg:Building gml:id="bldg_1cbbeba2-3705-4c06-a1c5-bb33d5e9e81e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -461093,7 +461093,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_62cfaac8-4a4d-4593-9792-0775377bc087">
+		<bldg:Building gml:id="bldg_ea9331f2-ad5b-4cfd-8ca8-a6582da8ecd4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">11.3</bldg:measuredHeight>
@@ -466132,7 +466132,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_11bab258-af52-4037-b2ea-304a8e897564">
+		<bldg:Building gml:id="bldg_efd5ae1b-d8ac-4ca7-aeb6-dd4ec5f55429">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -466324,7 +466324,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ba1644ac-2822-432f-9dec-141450b74859">
+		<bldg:Building gml:id="bldg_33090aaa-f98e-4b5e-8965-3424f1874d60">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -466889,7 +466889,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e0555106-f9a5-4a33-bc70-ace365ba6481">
+		<bldg:Building gml:id="bldg_79582a14-d987-4a42-b151-04cbb472ea30">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -467092,7 +467092,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0ac84e12-dad3-45e0-8957-e8f189339dbc">
+		<bldg:Building gml:id="bldg_f9c2f4a4-c795-44a7-aa9e-cbdf8cbeec5b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">9.5</bldg:measuredHeight>
@@ -468224,7 +468224,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1181ce96-cb3e-4131-b5f7-d9644bc677d4">
+		<bldg:Building gml:id="bldg_3cc8df62-219a-4a73-85af-fb64ce81e4ae">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -468861,7 +468861,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_de570a56-35d1-44eb-884f-ddc5ac4ce5fe">
+		<bldg:Building gml:id="bldg_3baf251e-0afc-4661-a22b-11f081364c21">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -470040,7 +470040,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_eec6da1c-c7d7-4f66-9695-6034a0f1b313">
+		<bldg:Building gml:id="bldg_b6822e08-d47b-484e-8c26-6c5c1057367e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -471635,7 +471635,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d0b98545-96dd-4931-bedb-983f984a85c9">
+		<bldg:Building gml:id="bldg_088798c9-ddf8-4735-b529-974364ad8faf">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">13</bldg:measuredHeight>
@@ -472283,7 +472283,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_55a5d8af-039b-49c1-ae5b-5bfb8a32fb10">
+		<bldg:Building gml:id="bldg_8dc678f0-185c-414f-be12-15e460171948">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -472475,7 +472475,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_56dec5dd-ff48-446c-88bc-5e60cf0b3740">
+		<bldg:Building gml:id="bldg_0cb1657b-9d23-4382-959a-d805fefe186a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -472694,7 +472694,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d7f4f329-54ac-4bed-a55a-013c089ae7cf">
+		<bldg:Building gml:id="bldg_a5b5703e-071f-4e46-90c1-432a1e20235a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -483571,7 +483571,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_60202eda-68f4-4758-92f0-374a8f1e260c">
+		<bldg:Building gml:id="bldg_1ca2aa7b-e936-4c43-8583-431f02706ff0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">30.6</bldg:measuredHeight>
@@ -485837,7 +485837,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_10994cdb-34d3-4fe0-839c-4aca74417990">
+		<bldg:Building gml:id="bldg_9abfaaf7-83d3-4928-84ae-86b4fe7e85e2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -497806,7 +497806,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7ffb5514-286d-4100-875c-bb0c19124d23">
+		<bldg:Building gml:id="bldg_64123a57-2655-419f-b3a8-095434cc7659">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -500578,7 +500578,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_91389226-8bf5-4301-ae59-63e59762e4f6">
+		<bldg:Building gml:id="bldg_83a40af4-e038-4844-ad27-8558d168605e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">12.5</bldg:measuredHeight>
@@ -500743,7 +500743,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6fd490c0-74a7-4c50-a9eb-1922320b312b">
+		<bldg:Building gml:id="bldg_a2e2763f-f8af-40a5-a698-d427e84bf970">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -501825,7 +501825,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e86adb08-85f9-428b-985f-5e5dafaf2e17">
+		<bldg:Building gml:id="bldg_a48ad0c9-ab30-49f2-a670-3633acc13d3c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -502017,7 +502017,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_db5e6161-7001-4c1a-aa39-265b4e36f695">
+		<bldg:Building gml:id="bldg_72707ead-74e5-428d-818b-7aa7daed38b0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -502263,7 +502263,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_db05bf73-0594-4a4c-86b9-7eb08bb31474">
+		<bldg:Building gml:id="bldg_1dc371a4-db1d-40c5-a627-098151ce08cf">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7.5</bldg:measuredHeight>
@@ -504971,7 +504971,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b25ca06a-a7ad-4219-963b-87b210dd079e">
+		<bldg:Building gml:id="bldg_ffc31d26-12e9-487c-bb3b-914b4b5cb65a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -505181,7 +505181,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d16ee08f-7e51-40b8-9931-58fa0f1b9806">
+		<bldg:Building gml:id="bldg_c25b4426-77c6-4105-b9d8-fb72a1876235">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -505418,7 +505418,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a427fd1e-e7f3-4a02-bd30-082e9d7738ca">
+		<bldg:Building gml:id="bldg_24c2e547-ade4-49ea-bcae-353381c2a115">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -509774,7 +509774,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ce95dee2-ab50-499f-ae4c-28a6e37c89e6">
+		<bldg:Building gml:id="bldg_9302c639-d01b-4b9f-a5ea-d1aaf2c695c9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -511069,7 +511069,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4bbb883c-d850-442f-a76e-6d4559999052">
+		<bldg:Building gml:id="bldg_1a6dae65-ed1e-43c5-b945-420f4c397d4c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -512088,7 +512088,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ad5239a7-0776-4a64-93de-43afd6d2b9bd">
+		<bldg:Building gml:id="bldg_9d4436ad-d02e-4e69-984c-17f850730644">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -516030,7 +516030,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f868ae1d-96e4-4e0c-aace-31d03dd788df">
+		<bldg:Building gml:id="bldg_20c0f486-59c1-4c7e-a180-219e63b57105">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -516231,7 +516231,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7958b76a-fb1f-4997-a748-ad09a290142a">
+		<bldg:Building gml:id="bldg_012d8a63-84cc-4d76-a63d-96a4d122a2a9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -521130,7 +521130,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_61f34b3e-d9dd-4799-8122-84ab48c630a2">
+		<bldg:Building gml:id="bldg_64b5ccdc-22c8-4649-98ff-588a07696c9d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -521322,7 +521322,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_45339942-e7cf-4643-8d51-905dedf078a7">
+		<bldg:Building gml:id="bldg_e6487f75-863b-48ea-b5ec-47cc6a9a7882">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">29</bldg:measuredHeight>
@@ -522661,7 +522661,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_baa2a9ec-8502-4136-b555-a162ce8add44">
+		<bldg:Building gml:id="bldg_79600e17-3329-4ef0-bb36-205b57dcea05">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">25.2</bldg:measuredHeight>
@@ -524162,7 +524162,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_87f2ffa2-87df-4a8b-97ec-f8b6ce19d50c">
+		<bldg:Building gml:id="bldg_a09a1a9b-cf9d-45ff-9a7f-58ea520f976c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -524619,7 +524619,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_41c53b69-4072-4663-94dc-d6f3e0477b41">
+		<bldg:Building gml:id="bldg_68c76a2e-b199-45b3-b312-584538555a7e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -524820,7 +524820,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_379dec74-ca56-48d1-bd98-4a9b1715bcce">
+		<bldg:Building gml:id="bldg_d84c697a-3c7a-4e21-8303-e14cfba2d9e7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -525012,7 +525012,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_84c8d5a4-93ab-4929-833f-2a0b26e3fce6">
+		<bldg:Building gml:id="bldg_128853d9-9ee8-4548-ac4f-91dcac45dc7c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7</bldg:measuredHeight>
@@ -525177,7 +525177,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_92aeaa73-0623-472a-b7eb-7709eed801fa">
+		<bldg:Building gml:id="bldg_b5e014a4-b8df-447c-a6bb-8d1ebc5a24bd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -525762,7 +525762,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ce344035-f3d4-4f58-9132-babc00202319">
+		<bldg:Building gml:id="bldg_91154fd7-1a9d-4c0c-8c42-19c96ed53be7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -528133,7 +528133,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_93546474-fb81-491d-922f-53c37e14143b">
+		<bldg:Building gml:id="bldg_0ca2c66c-326c-4e71-82ce-33d30983f368">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">13.4</bldg:measuredHeight>
@@ -528262,7 +528262,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8df0569d-86c6-4259-a58e-3f6c233bf756">
+		<bldg:Building gml:id="bldg_dfb7275f-620e-445b-89b4-6b80bbc2cbcd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -528454,7 +528454,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9b158ce0-25e9-496a-bf3e-1b188e648bcb">
+		<bldg:Building gml:id="bldg_e8f9c853-2aaf-4a69-a7bc-edddb1e60051">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -531807,7 +531807,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_20846b2b-283b-4512-a9b9-5470c553023d">
+		<bldg:Building gml:id="bldg_6f7e68ea-e91c-4e3c-908b-d413f5f94e78">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -536213,7 +536213,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_78ad20cf-8bd1-48ba-8f17-4e74052462ca">
+		<bldg:Building gml:id="bldg_f5af01dc-d436-499a-9b6d-8e74210ef8c2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -537895,7 +537895,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_11d713e7-ef21-4443-8c27-1a382f8bd464">
+		<bldg:Building gml:id="bldg_9fc3ef42-c087-4ab6-a3f0-8b092a850690">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.55</gen:value>
@@ -538406,7 +538406,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b90a9e59-5caf-44f2-b421-33479a3d1e8a">
+		<bldg:Building gml:id="bldg_b39ba646-41df-4851-94dc-5f7e72eb2a69">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">9.1</bldg:measuredHeight>
@@ -538882,7 +538882,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_184f6622-6a2e-4230-8d1f-0aafedcb2547">
+		<bldg:Building gml:id="bldg_2ed7b3cc-59b2-4f00-b180-3e839e9270d6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -539546,7 +539546,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e61d2d67-c93d-4f7d-922f-b76c39252ba2">
+		<bldg:Building gml:id="bldg_9ec0016f-f10f-4679-bd5d-7eaefc73ab23">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -539738,7 +539738,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_dc7b11f2-2078-4b8b-ae6e-b4aa4d73d765">
+		<bldg:Building gml:id="bldg_b26958ce-9f47-4a7d-80bb-63b055fe2d2d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -540294,7 +540294,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_40fd27bc-56f8-4f79-913b-0e652c2dc8a0">
+		<bldg:Building gml:id="bldg_9db8b4d1-4977-4186-a69b-79642cfe6608">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -540486,7 +540486,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c6ad64c2-b5cb-4db0-bf18-4681c2abe3f0">
+		<bldg:Building gml:id="bldg_0425cdc5-1e87-430a-9fd9-7257c6207564">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -540696,7 +540696,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3bf0e031-160e-4e20-bf96-4208c86d61a3">
+		<bldg:Building gml:id="bldg_c5f501fe-734e-4fde-84e8-2f62638adf0e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -542956,7 +542956,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_dab16ed6-fe8a-4e45-b01c-1bff501a4e37">
+		<bldg:Building gml:id="bldg_a4005fa8-a2f3-408f-9356-3f89fa14b20f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">12.9</bldg:measuredHeight>
@@ -543103,7 +543103,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_144c624b-da1e-443f-9c16-1898bc3c700a">
+		<bldg:Building gml:id="bldg_d271b827-bc33-415b-928f-9e18e00c8126">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -545300,7 +545300,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_73f86365-7525-4a60-bbfc-a89cdb55caec">
+		<bldg:Building gml:id="bldg_250bcc44-37cc-4916-8a6d-a0acdd8aee8f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -545492,7 +545492,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_27a0c09b-314a-4b9d-9f7c-0208c57f88e8">
+		<bldg:Building gml:id="bldg_614f27d0-d134-4dd4-8015-d37ca9763ca0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -547495,7 +547495,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7e715274-017c-48ee-b88b-e2b677d48528">
+		<bldg:Building gml:id="bldg_58c8df5f-f5df-4630-a6a0-35d766aa3e57">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -553653,7 +553653,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_148b5808-7378-4880-ac78-4041dcfb3a18">
+		<bldg:Building gml:id="bldg_9dae72de-550e-4fa0-a4cf-7140c4a675ec">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.5</bldg:measuredHeight>
@@ -554148,7 +554148,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a3736bfe-eb54-44d9-aabc-dc5ad695a57e">
+		<bldg:Building gml:id="bldg_c43aa922-c6aa-4f0a-b4dd-2afdd2e80f8b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">5.4</bldg:measuredHeight>
@@ -554911,7 +554911,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a64c6ebb-a7d0-45ea-8b6c-32d2fa837638">
+		<bldg:Building gml:id="bldg_a533168d-c6fe-43f9-9ba6-ab35389c8669">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.8</bldg:measuredHeight>
@@ -555305,7 +555305,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_14aef2ab-95d2-407f-83d2-f520fdebc6fc">
+		<bldg:Building gml:id="bldg_1730dda7-db2a-4c3b-989c-64f6edb37dfd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -561384,7 +561384,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_cce74536-d568-4e06-87fc-46cc9aa60e33">
+		<bldg:Building gml:id="bldg_2bcf88d8-a484-470a-bd16-bf979814b9a6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">13.6</bldg:measuredHeight>
@@ -562659,7 +562659,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f1ba728d-a89c-42ee-b002-343a02f73e81">
+		<bldg:Building gml:id="bldg_1e10609b-d8b5-4f17-b299-16d6bdf8e8e0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -563215,7 +563215,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f17efe20-da89-419d-83c5-03aca17f4a40">
+		<bldg:Building gml:id="bldg_5fd5f0ad-2d25-46d0-af61-fc7052936df0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">16.1</bldg:measuredHeight>
@@ -564081,7 +564081,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f473afed-e44b-41a5-ad81-ea1a217e234e">
+		<bldg:Building gml:id="bldg_8a1e4338-b53e-44ef-bb0c-cbe9fb3d5703">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">11.4</bldg:measuredHeight>
@@ -564842,7 +564842,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_205abe48-503a-40af-b0d0-3c00ee6f5eb8">
+		<bldg:Building gml:id="bldg_de590f7c-5d9c-4cad-a2a7-df0b4e7e15fb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.3</bldg:measuredHeight>
@@ -571396,7 +571396,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_16fdb62c-6841-4b44-9cf1-790dacf6fbc1">
+		<bldg:Building gml:id="bldg_a544b5e5-0beb-4941-8efe-472aae5e004d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">12.5</bldg:measuredHeight>
@@ -571579,7 +571579,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_dcda4515-e210-45e6-9c58-25458a126f23">
+		<bldg:Building gml:id="bldg_cf8c3b44-a47f-44f8-8d0c-cb2aecd401db">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -571771,7 +571771,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_26699760-f0a0-49bb-9e2a-d1b7c65192c9">
+		<bldg:Building gml:id="bldg_78a61207-7306-4ec1-a482-5ee9e55355e2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -572246,7 +572246,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_31bb3a44-a8a1-46ba-91e3-f17f80a0a72a">
+		<bldg:Building gml:id="bldg_2bb903aa-3583-4c53-a629-bac3f9b8ddd8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -578053,7 +578053,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_71e9387f-fb61-4b85-9359-6bf75d65cd9a">
+		<bldg:Building gml:id="bldg_3bc7007e-48df-4502-938a-e291839abf18">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -584559,7 +584559,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ef720b26-4bab-4980-bd5a-2e7419c6617a">
+		<bldg:Building gml:id="bldg_ed51f565-9293-4335-b9bb-52b5d4e0f5e2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
