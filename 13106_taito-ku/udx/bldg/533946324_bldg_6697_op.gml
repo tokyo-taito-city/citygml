@@ -39167,92 +39167,6 @@
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tiaf2176.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TIAF2176_p177_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p177_3">0.1939987 0.2787921 0 0.2725769 0 0.0029586 0.1939987 0.0029586 0.1939987 0.2787921</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p188_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p188_1">0.9952991 0.7620771 0.9991799 0.8571957 0.963039 0.8571957 0.963039 0.7620771 0.9952991 0.7620771</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p177_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p177_0">0.5237556 0.3210531 0.7925544 0.3124415 0.7925544 0.3234298 0.7915424 0.3234622 0.7915424 0.552647 0.5237556 0.552647 0.5237556 0.3210531</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p187_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p187_2">0.4498249 0.556213 0.4498249 0.7991678 0 0.7991678 0 0.5690457 0.4498249 0.556213</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p177_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p177_1">0.8278539 0.6213018 0.9629518 0.6213019 0.9629518 0.7984739 0.5308008 0.7984739 0.5308008 0.6350977 0.8278539 0.6350977 0.8278539 0.6213018</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p187_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p187_5">0.4848333 0.5524643 0 0.538633 0 0.2869822 0.4848333 0.2869822 0.4848333 0.5524643</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p188_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p188_0">0.8548279 0.9946473 0.8137358 0.993752 0.8044148 0.8431953 0.8447143 0.8431953 0.8548279 0.9946473</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p177_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p177_6">0.2837426 0.2838525 0.1955132 0.2810259 0.1955132 0.0029586 0.2837426 0.0029586 0.2837426 0.2838525</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p187_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p187_0">0.5038875 0.5582924 0.5038875 0.6067793 0.5295902 0.6060269 0.5295902 0.7991678 0.4522343 0.7991678 0.4522343 0.559766 0.5038875 0.5582924</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p187_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p187_4">0.4891231 0.2869822 0.4891231 0.498876 0.5057195 0.47615 0.5057195 0.5238252 0.4848333 0.5524643 0.4848333 0.2869822 0.4891231 0.2869822</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p177_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p177_2">0.1955132 0.2810259 0.1939987 0.2787921 0.1939987 0.0029586 0.1955132 0.0029586 0.1955132 0.2810259</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p187_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p187_3">0.4498249 0.556213 0.4522343 0.559766 0.4522343 0.7991678 0.4498249 0.7991678 0.4498249 0.556213</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p187_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p187_1">0.0005133 0.9713252 0.0021406 0.9713022 0.0020698 0.8047338 0.7917214 0.8047338 0.8035966 0.9942794 0.720877 0.9942794 0.7208819 0.9713252 0.0005133 0.9713252</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p188_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p188_2">0.9991799 0.8571957 0.9990339 0.9970414 0.963039 0.9970414 0.963039 0.8571957 0.9991799 0.8571957</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p177_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p177_5">0.2849095 0.0029586 0.2849095 0.2705858 0.3031926 0.2436275 0.3031926 0.2551648 0.2837426 0.2838525 0.2837426 0.0029586 0.2849095 0.0029586</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2176_p177_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2176_p177_4">0.5066735 0.295858 0.5237556 0.3210531 0.5237556 0.552647 0.5066735 0.552647 0.5066735 0.295858</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
 					<app:imageURI>53394632_bldg_6697_appearance/tk3019714.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
 					<app:target uri="#poly_TK3019714_p85679_1">
@@ -64237,92 +64151,6 @@
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tiaf2177.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TIAF2177_p185_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p185_1">0.9907563 0.6147143 0.9995898 0.6147143 0.9995898 0.9911746 0.9907563 0.9911746 0.9907563 0.6147143</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p176_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p176_7">0.4532823 0.0064023 0.4609742 0.0485511 0.4609742 0.0688004 0.4603717 0.0653331 0.4558649 0.0912711 0.4558649 0.5987654 0.4532823 0.5987654 0.4532823 0.0064023</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p186_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p186_0">0.730599 0.6265433 0.730599 0.7748715 0.7113855 0.7748715 0.7113856 0.6265432 0.730599 0.6265433</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p176_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p176_0">0.8833717 0.0610428 0.8833717 0.5277629 0.8871704 0.5484282 0.8871704 0.5670496 0.8833407 0.5472126 0.8833407 0.0610428 0.8833717 0.0610428</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p176_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p176_5">0.1109354 0.0140071 0.1122898 0.0065854 0.1122898 0.5987654 0.1109354 0.5987654 0.1109354 0.0140071</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p186_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p186_3">0.9415901 0.9587811 0.9460706 0.9845679 0.9371096 0.9845679 0.9415901 0.9587811</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p185_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p185_0">0.7107305 0.9907969 0.6646829 0.9907892 0.6646792 0.7098765 0.7107267 0.7098765 0.7107305 0.9907969</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p176_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p176_4">0 0.0140655 0.1109354 0.0140071 0.1109354 0.5987654 0 0.5987654 0 0.0140655</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p176_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p176_2">0.8833407 0.0610428 0.8833407 0.5472126 0.4708332 0.5469954 0.4708332 0.0610428 0.8833407 0.0610428</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p176_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p176_8">0.6654229 0.7037037 0.6646792 0.7037037 0.6646792 0.6685793 0.6654229 0.6685793 0.6654229 0.7037037</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p176_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p176_3">0.4708332 0.5469954 0.4613856 0.5987654 0.4613856 0.0610428 0.4708332 0.0610428 0.4708332 0.5469954</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p176_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p176_6">0.1122898 0.0065854 0.4532823 0.0064023 0.4532823 0.5987654 0.1122898 0.5987654 0.1122898 0.0065854</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p185_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p185_2">0.9469051 0.4938272 0.9597715 0.4938272 0.9907563 0.6147143 0.9907563 0.9911746 0.9597715 0.9911746 0.9469051 0.9911746 0.9469051 0.4938272</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p186_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p186_2">0.9358265 0.84178 0.9043937 0.964415 0.8879898 0.964415 0.8879898 0.4598765 0.9043937 0.4598765 0.9358265 0.4598765 0.9358265 0.84178</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p176_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p176_1">0.6613123 0.7346048 0.6642848 0.7346047 0.6642848 0.9879884 0.1632773 0.9879884 0.1632773 0.9433718 0.000284 0.9433787 0.0002839 0.6049664 0.6593153 0.6049383 0.6613123 0.7346048</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2177_p186_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2177_p186_1">0.7355327 0.9600567 0.7163192 0.9600567 0.7163193 0.9402286 0.7133585 0.9402286 0.7113855 0.8117284 0.7355327 0.8117284 0.7355327 0.9600567</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
 					<app:imageURI>53394632_bldg_6697_appearance/tk3010815.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
 					<app:target uri="#poly_TK3010815_p47755_5">
@@ -68455,6 +68283,178 @@
 					<app:target uri="#poly_TK3014006_p61295_0">
 						<app:TexCoordList>
 							<app:textureCoordinates ring="#line_TK3014006_p61295_0">0.538697 0 0.538697 0.418784 0.0057803 0.4187839 0.0057808 5e-7 0.538697 0</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394632_bldg_6697_appearance/tiaf2177.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TIAF2177_p176_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p176_7">0.4532823 0.0064023 0.4609742 0.0485511 0.4609742 0.0688004 0.4603717 0.0653331 0.4558649 0.0912711 0.4558649 0.5987654 0.4532823 0.5987654 0.4532823 0.0064023</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p176_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p176_5">0.1109354 0.0140071 0.1122898 0.0065854 0.1122898 0.5987654 0.1109354 0.5987654 0.1109354 0.0140071</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p186_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p186_0">0.730599 0.6265433 0.730599 0.7748715 0.7113855 0.7748715 0.7113856 0.6265432 0.730599 0.6265433</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p185_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p185_1">0.9907563 0.6147143 0.9995898 0.6147143 0.9995898 0.9911746 0.9907563 0.9911746 0.9907563 0.6147143</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p176_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p176_0">0.8833717 0.0610428 0.8833717 0.5277629 0.8871704 0.5484282 0.8871704 0.5670496 0.8833407 0.5472126 0.8833407 0.0610428 0.8833717 0.0610428</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p186_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p186_3">0.9415901 0.9587811 0.9460706 0.9845679 0.9371096 0.9845679 0.9415901 0.9587811</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p176_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p176_4">0 0.0140655 0.1109354 0.0140071 0.1109354 0.5987654 0 0.5987654 0 0.0140655</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p185_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p185_0">0.7107305 0.9907969 0.6646829 0.9907892 0.6646792 0.7098765 0.7107267 0.7098765 0.7107305 0.9907969</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p176_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p176_2">0.8833407 0.0610428 0.8833407 0.5472126 0.4708332 0.5469954 0.4708332 0.0610428 0.8833407 0.0610428</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p176_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p176_8">0.6654229 0.7037037 0.6646792 0.7037037 0.6646792 0.6685793 0.6654229 0.6685793 0.6654229 0.7037037</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p176_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p176_3">0.4708332 0.5469954 0.4613856 0.5987654 0.4613856 0.0610428 0.4708332 0.0610428 0.4708332 0.5469954</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p176_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p176_6">0.1122898 0.0065854 0.4532823 0.0064023 0.4532823 0.5987654 0.1122898 0.5987654 0.1122898 0.0065854</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p185_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p185_2">0.9469051 0.4938272 0.9597715 0.4938272 0.9907563 0.6147143 0.9907563 0.9911746 0.9597715 0.9911746 0.9469051 0.9911746 0.9469051 0.4938272</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p186_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p186_2">0.9358265 0.84178 0.9043937 0.964415 0.8879898 0.964415 0.8879898 0.4598765 0.9043937 0.4598765 0.9358265 0.4598765 0.9358265 0.84178</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p176_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p176_1">0.6613123 0.7346048 0.6642848 0.7346047 0.6642848 0.9879884 0.1632773 0.9879884 0.1632773 0.9433718 0.000284 0.9433787 0.0002839 0.6049664 0.6593153 0.6049383 0.6613123 0.7346048</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2177_p186_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2177_p186_1">0.7355327 0.9600567 0.7163192 0.9600567 0.7163193 0.9402286 0.7133585 0.9402286 0.7113855 0.8117284 0.7355327 0.8117284 0.7355327 0.9600567</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394632_bldg_6697_appearance/tiaf2176.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TIAF2176_p177_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p177_3">0.1939987 0.2787921 0 0.2725769 0 0.0029586 0.1939987 0.0029586 0.1939987 0.2787921</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p188_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p188_1">0.9952991 0.7620771 0.9991799 0.8571957 0.963039 0.8571957 0.963039 0.7620771 0.9952991 0.7620771</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p177_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p177_0">0.5237556 0.3210531 0.7925544 0.3124415 0.7925544 0.3234298 0.7915424 0.3234622 0.7915424 0.552647 0.5237556 0.552647 0.5237556 0.3210531</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p187_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p187_2">0.4498249 0.556213 0.4498249 0.7991678 0 0.7991678 0 0.5690457 0.4498249 0.556213</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p177_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p177_1">0.8278539 0.6213018 0.9629518 0.6213019 0.9629518 0.7984739 0.5308008 0.7984739 0.5308008 0.6350977 0.8278539 0.6350977 0.8278539 0.6213018</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p187_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p187_5">0.4848333 0.5524643 0 0.538633 0 0.2869822 0.4848333 0.2869822 0.4848333 0.5524643</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p188_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p188_0">0.8548279 0.9946473 0.8137358 0.993752 0.8044148 0.8431953 0.8447143 0.8431953 0.8548279 0.9946473</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p177_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p177_6">0.2837426 0.2838525 0.1955132 0.2810259 0.1955132 0.0029586 0.2837426 0.0029586 0.2837426 0.2838525</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p187_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p187_0">0.5038875 0.5582924 0.5038875 0.6067793 0.5295902 0.6060269 0.5295902 0.7991678 0.4522343 0.7991678 0.4522343 0.559766 0.5038875 0.5582924</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p187_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p187_4">0.4891231 0.2869822 0.4891231 0.498876 0.5057195 0.47615 0.5057195 0.5238252 0.4848333 0.5524643 0.4848333 0.2869822 0.4891231 0.2869822</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p177_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p177_2">0.1955132 0.2810259 0.1939987 0.2787921 0.1939987 0.0029586 0.1955132 0.0029586 0.1955132 0.2810259</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p187_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p187_3">0.4498249 0.556213 0.4522343 0.559766 0.4522343 0.7991678 0.4498249 0.7991678 0.4498249 0.556213</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p187_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p187_1">0.0005133 0.9713252 0.0021406 0.9713022 0.0020698 0.8047338 0.7917214 0.8047338 0.8035966 0.9942794 0.720877 0.9942794 0.7208819 0.9713252 0.0005133 0.9713252</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p188_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p188_2">0.9991799 0.8571957 0.9990339 0.9970414 0.963039 0.9970414 0.963039 0.8571957 0.9991799 0.8571957</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p177_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p177_5">0.2849095 0.0029586 0.2849095 0.2705858 0.3031926 0.2436275 0.3031926 0.2551648 0.2837426 0.2838525 0.2837426 0.0029586 0.2849095 0.0029586</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2176_p177_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2176_p177_4">0.5066735 0.295858 0.5237556 0.3210531 0.5237556 0.552647 0.5066735 0.552647 0.5066735 0.295858</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -78685,7 +78685,7 @@
 				</gml:Solid>
 			</bldg:lod1Solid>
 			<bldg:lod2Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember xlink:href="#poly_TIAF2177_p186_0"/>
@@ -78712,7 +78712,7 @@
 			<bldg:boundedBy>
 				<bldg:GroundSurface gml:id="gnd_TIAF2177_b_0">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2177_b_0">
 									<gml:exterior>
@@ -78727,26 +78727,9 @@
 				</bldg:GroundSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
-				<bldg:RoofSurface gml:id="roof_TIAF2177_p176_1">
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TIAF2177_p176_1">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TIAF2177_p176_1">
-											<gml:posList>35.69726609642756 139.78558948142037 15.69986297 35.69726511169737 139.78560112882312 15.69989922 35.697301235089945 139.78560571822115 16.7155199 35.69746719355406 139.78364253043512 16.71180889 35.697460832823616 139.78364172241555 16.53297494 35.69751481835078 139.78300303488453 16.53287294 35.69746657286011 139.7829969063903 15.17643916 35.69724827223374 139.78557930747405 15.18010599 35.69726609642756 139.78558948142037 15.69986297</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:RoofSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
 				<bldg:RoofSurface gml:id="roof_TIAF2177_p185_0">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2177_p185_0">
 									<gml:exterior>
@@ -78761,9 +78744,26 @@
 				</bldg:RoofSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
+				<bldg:RoofSurface gml:id="roof_TIAF2177_p176_1">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TIAF2177_p176_1">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TIAF2177_p176_1">
+											<gml:posList>35.69726609642756 139.78558948142037 15.69986297 35.69726511169737 139.78560112882312 15.69989922 35.697301235089945 139.78560571822115 16.7155199 35.69746719355406 139.78364253043512 16.71180889 35.697460832823616 139.78364172241555 16.53297494 35.69751481835078 139.78300303488453 16.53287294 35.69746657286011 139.7829969063903 15.17643916 35.69724827223374 139.78557930747405 15.18010599 35.69726609642756 139.78558948142037 15.69986297</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:RoofSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
 				<bldg:RoofSurface gml:id="roof_TIAF2177_p186_1">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2177_p186_1">
 									<gml:exterior>
@@ -78780,7 +78780,7 @@
 			<bldg:boundedBy>
 				<bldg:RoofSurface gml:id="roof_TIAF2177_p186_0">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2177_p186_0">
 									<gml:exterior>
@@ -78795,145 +78795,9 @@
 				</bldg:RoofSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TIAF2177_p185_2">
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TIAF2177_p185_2">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TIAF2177_p185_2">
-											<gml:posList>35.697289106114894 139.7856041774514 14.67051924 35.697282715615444 139.78567976388655 14.67059212 35.69726737091437 139.7858617971091 11.69846997 35.697267370827845 139.78586179850973 2.44220761 35.697282715530676 139.7856797653884 2.44200168 35.69728910604242 139.78560417880848 2.44192879 35.697289106114894 139.7856041774514 14.67051924</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:WallSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TIAF2177_p176_3">
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TIAF2177_p176_3">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TIAF2177_p176_3">
-											<gml:posList>35.69746657286011 139.7829969063903 15.17643916 35.69751481835078 139.78300303488453 16.53287294 35.69751481876744 139.783003030709 2.44393677 35.69746657313994 139.7829969026045 2.44393636 35.69746657286011 139.7829969063903 15.17643916</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:WallSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TIAF2177_p186_3">
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TIAF2177_p186_3">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TIAF2177_p186_3">
-											<gml:posList>35.69726155051889 139.78567707456943 15.29559166 35.69724038539424 139.78567438540492 14.67059208 35.697282715615444 139.78567976388655 14.67059212 35.69726155051889 139.78567707456943 15.29559166</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:WallSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TIAF2177_p176_8">
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TIAF2177_p176_8">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TIAF2177_p176_8">
-											<gml:posList>35.69726609642756 139.78558948142037 15.69986297 35.6972660964229 139.7855894814734 15.21195993 35.697265111692616 139.78560112887703 15.21197051 35.69726511169737 139.78560112882312 15.69989922 35.69726609642756 139.78558948142037 15.69986297</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:WallSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TIAF2177_p185_1">
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TIAF2177_p185_1">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TIAF2177_p185_1">
-											<gml:posList>35.69726737091437 139.7858617971091 11.69846997 35.69722503953569 139.78585641823548 11.69847233 35.69722503938752 139.78585641962843 2.44220756 35.697267370827845 139.78586179850973 2.44220761 35.69726737091437 139.7858617971091 11.69846997</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:WallSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TIAF2177_p176_6">
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TIAF2177_p176_6">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TIAF2177_p176_6">
-											<gml:posList>35.69746719355406 139.78364253043512 16.71180889 35.697301235089945 139.78560571822115 16.7155199 35.69730123503261 139.78560571980873 2.44192945 35.6974671938692 139.78364252763507 2.44263139 35.69746719355406 139.78364253043512 16.71180889</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:WallSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TIAF2177_p186_2">
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TIAF2177_p186_2">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TIAF2177_p186_2">
-											<gml:posList>35.69722503953569 139.78585641823548 11.69847233 35.69724038539424 139.78567438540492 14.67059208 35.6972484168091 139.78557939005543 14.67050167 35.69724841665837 139.78557939136516 2.44191122 35.697240385227985 139.78567438689655 2.44200163 35.69722503938752 139.78585641962843 2.44220756 35.69722503953569 139.78585641823548 11.69847233</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:WallSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TIAF2177_p176_4">
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TIAF2177_p176_4">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TIAF2177_p176_4">
-											<gml:posList>35.69751481835078 139.78300303488453 16.53287294 35.697460832823616 139.78364172241555 16.53297494 35.697460833120736 139.78364171964887 2.442631 35.69751481876744 139.783003030709 2.44393677 35.69751481835078 139.78300303488453 16.53287294</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:WallSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2177_p176_7">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2177_p176_7">
 									<gml:exterior>
@@ -78950,7 +78814,7 @@
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2177_p176_2">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2177_p176_2">
 									<gml:exterior>
@@ -78965,9 +78829,111 @@
 				</bldg:WallSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TIAF2177_p176_3">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TIAF2177_p176_3">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TIAF2177_p176_3">
+											<gml:posList>35.69746657286011 139.7829969063903 15.17643916 35.69751481835078 139.78300303488453 16.53287294 35.69751481876744 139.783003030709 2.44393677 35.69746657313994 139.7829969026045 2.44393636 35.69746657286011 139.7829969063903 15.17643916</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TIAF2177_p186_3">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TIAF2177_p186_3">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TIAF2177_p186_3">
+											<gml:posList>35.69726155051889 139.78567707456943 15.29559166 35.69724038539424 139.78567438540492 14.67059208 35.697282715615444 139.78567976388655 14.67059212 35.69726155051889 139.78567707456943 15.29559166</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TIAF2177_p176_5">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TIAF2177_p176_5">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TIAF2177_p176_5">
+											<gml:posList>35.697460832823616 139.78364172241555 16.53297494 35.69746719355406 139.78364253043512 16.71180889 35.6974671938692 139.78364252763507 2.44263139 35.697460833120736 139.78364171964887 2.442631 35.697460832823616 139.78364172241555 16.53297494</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TIAF2177_p185_2">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TIAF2177_p185_2">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TIAF2177_p185_2">
+											<gml:posList>35.697289106114894 139.7856041774514 14.67051924 35.697282715615444 139.78567976388655 14.67059212 35.69726737091437 139.7858617971091 11.69846997 35.697267370827845 139.78586179850973 2.44220761 35.697282715530676 139.7856797653884 2.44200168 35.69728910604242 139.78560417880848 2.44192879 35.697289106114894 139.7856041774514 14.67051924</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TIAF2177_p176_4">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TIAF2177_p176_4">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TIAF2177_p176_4">
+											<gml:posList>35.69751481835078 139.78300303488453 16.53287294 35.697460832823616 139.78364172241555 16.53297494 35.697460833120736 139.78364171964887 2.442631 35.69751481876744 139.783003030709 2.44393677 35.69751481835078 139.78300303488453 16.53287294</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TIAF2177_p185_1">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TIAF2177_p185_1">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TIAF2177_p185_1">
+											<gml:posList>35.69726737091437 139.7858617971091 11.69846997 35.69722503953569 139.78585641823548 11.69847233 35.69722503938752 139.78585641962843 2.44220756 35.697267370827845 139.78586179850973 2.44220761 35.69726737091437 139.7858617971091 11.69846997</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2177_p176_0">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2177_p176_0">
 									<gml:exterior>
@@ -78982,14 +78948,48 @@
 				</bldg:WallSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TIAF2177_p176_5">
+				<bldg:WallSurface gml:id="wall_TIAF2177_p186_2">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TIAF2177_p176_5">
+								<gml:Polygon gml:id="poly_TIAF2177_p186_2">
 									<gml:exterior>
-										<gml:LinearRing gml:id="line_TIAF2177_p176_5">
-											<gml:posList>35.697460832823616 139.78364172241555 16.53297494 35.69746719355406 139.78364253043512 16.71180889 35.6974671938692 139.78364252763507 2.44263139 35.697460833120736 139.78364171964887 2.442631 35.697460832823616 139.78364172241555 16.53297494</gml:posList>
+										<gml:LinearRing gml:id="line_TIAF2177_p186_2">
+											<gml:posList>35.69722503953569 139.78585641823548 11.69847233 35.69724038539424 139.78567438540492 14.67059208 35.6972484168091 139.78557939005543 14.67050167 35.69724841665837 139.78557939136516 2.44191122 35.697240385227985 139.78567438689655 2.44200163 35.69722503938752 139.78585641962843 2.44220756 35.69722503953569 139.78585641823548 11.69847233</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TIAF2177_p176_8">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TIAF2177_p176_8">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TIAF2177_p176_8">
+											<gml:posList>35.69726609642756 139.78558948142037 15.69986297 35.6972660964229 139.7855894814734 15.21195993 35.697265111692616 139.78560112887703 15.21197051 35.69726511169737 139.78560112882312 15.69989922 35.69726609642756 139.78558948142037 15.69986297</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TIAF2177_p176_6">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TIAF2177_p176_6">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TIAF2177_p176_6">
+											<gml:posList>35.69746719355406 139.78364253043512 16.71180889 35.697301235089945 139.78560571822115 16.7155199 35.69730123503261 139.78560571980873 2.44192945 35.6974671938692 139.78364252763507 2.44263139 35.69746719355406 139.78364253043512 16.71180889</gml:posList>
 										</gml:LinearRing>
 									</gml:exterior>
 								</gml:Polygon>
@@ -429552,7 +429552,7 @@
 				</gml:Solid>
 			</bldg:lod1Solid>
 			<bldg:lod2Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember xlink:href="#poly_TIAF2176_p188_0"/>
@@ -429579,7 +429579,7 @@
 			<bldg:boundedBy>
 				<bldg:GroundSurface gml:id="gnd_TIAF2176_b_0">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_b_0">
 									<gml:exterior>
@@ -429596,7 +429596,7 @@
 			<bldg:boundedBy>
 				<bldg:RoofSurface gml:id="roof_TIAF2176_p187_1">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p187_1">
 									<gml:exterior>
@@ -429611,26 +429611,9 @@
 				</bldg:RoofSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
-				<bldg:RoofSurface gml:id="roof_TIAF2176_p177_1">
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TIAF2176_p177_1">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TIAF2176_p177_1">
-											<gml:posList>35.69750844943853 139.78364741600757 16.99684627 35.69748370725034 139.78393788894374 17.14350323 35.69753593324562 139.78394466656732 15.65224627 35.697615076246755 139.7830155002906 15.18350249 35.69756691685312 139.7830092511705 16.55863992 35.69751251613518 139.7836479437423 16.88072597 35.69750844943853 139.78364741600757 16.99684627</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:RoofSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
 				<bldg:RoofSurface gml:id="roof_TIAF2176_p188_0">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p188_0">
 									<gml:exterior>
@@ -429645,9 +429628,26 @@
 				</bldg:RoofSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
+				<bldg:RoofSurface gml:id="roof_TIAF2176_p177_1">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TIAF2176_p177_1">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TIAF2176_p177_1">
+											<gml:posList>35.69750844943853 139.78364741600757 16.99684627 35.69748370725034 139.78393788894374 17.14350323 35.69753593324562 139.78394466656732 15.65224627 35.697615076246755 139.7830155002906 15.18350249 35.69756691685312 139.7830092511705 16.55863992 35.69751251613518 139.7836479437423 16.88072597 35.69750844943853 139.78364741600757 16.99684627</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:RoofSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2176_p187_2">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p187_2">
 									<gml:exterior>
@@ -429664,7 +429664,7 @@
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2176_p177_2">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p177_2">
 									<gml:exterior>
@@ -429681,7 +429681,7 @@
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2176_p187_3">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p187_3">
 									<gml:exterior>
@@ -429698,7 +429698,7 @@
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2176_p177_4">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p177_4">
 									<gml:exterior>
@@ -429715,7 +429715,7 @@
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2176_p187_4">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p187_4">
 									<gml:exterior>
@@ -429732,7 +429732,7 @@
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2176_p177_0">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p177_0">
 									<gml:exterior>
@@ -429749,7 +429749,7 @@
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2176_p187_5">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p187_5">
 									<gml:exterior>
@@ -429766,7 +429766,7 @@
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2176_p177_3">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p177_3">
 									<gml:exterior>
@@ -429783,7 +429783,7 @@
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2176_p177_5">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p177_5">
 									<gml:exterior>
@@ -429800,7 +429800,7 @@
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2176_p188_1">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p188_1">
 									<gml:exterior>
@@ -429817,7 +429817,7 @@
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2176_p188_2">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p188_2">
 									<gml:exterior>
@@ -429834,7 +429834,7 @@
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2176_p177_6">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p177_6">
 									<gml:exterior>
@@ -429851,7 +429851,7 @@
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TIAF2176_p187_0">
 					<bldg:lod2MultiSurface>
-						<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+						<gml:MultiSurface>
 							<gml:surfaceMember>
 								<gml:Polygon gml:id="poly_TIAF2176_p187_0">
 									<gml:exterior>
