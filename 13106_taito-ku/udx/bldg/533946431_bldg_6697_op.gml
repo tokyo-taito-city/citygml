@@ -259643,6 +259643,7 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0715ac37-7e3a-4292-a57c-c85e1a0b4ff2">
+			<gml:name>特別養護老人ホーム「蔵前」</gml:name>
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
