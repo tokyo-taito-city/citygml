@@ -8,9 +8,6 @@
 	</gml:boundedBy>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9f48e057-858b-460f-83ee-7eb86064b561">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38410</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -154,9 +151,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0bca56b9-cd6b-4589-a001-f41e64b121b6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13380</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -310,9 +304,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6b7347b5-ee99-4da5-801e-830c9cc317d3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16527</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -484,9 +475,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f0e2c678-ecf5-4de0-ad86-6872044d8ca7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15012</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -658,9 +646,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3ae24a16-a190-4e18-8a25-09424f53a653">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38442</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -804,9 +789,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1a988159-4f18-4adf-a4d4-fb3ba3c90007">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14710</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -960,9 +942,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9b0237b6-577d-4c36-8b2b-efdac5b4f9f2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16017</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -1134,9 +1113,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_087d4522-3311-44d3-b983-deec26998b11">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16937</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -1290,9 +1266,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b363aee0-a20f-435e-9042-3d6fc50c69cb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16845</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -1464,9 +1437,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d04c0e3b-6750-4937-a1fd-ad632155a4cd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15349</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -1620,9 +1590,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8a79adda-251c-4d41-ab76-ac1cea6bb5aa">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16836</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -1794,9 +1761,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_54dba651-025e-450c-b2da-c3b80a3faf14">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13511</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -2031,9 +1995,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c52cac09-d344-48c3-9061-2284a6a60827">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16994</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -2187,9 +2148,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5f26f7ce-6c0b-410b-859c-2d7e15b5640a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15893</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -2343,9 +2301,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_533ef956-3179-4476-afe8-6514db56ac18">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13928</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -2488,9 +2443,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_85b426f4-7e05-42f7-a04d-5c8184d619a0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16939</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -2680,9 +2632,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7ab3b049-0fc6-4085-8f98-7d441fe32918">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14017</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -2872,9 +2821,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f9d1efb0-5953-486e-8837-90ab9f4a3528">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17392</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -3046,9 +2992,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3ac43b17-5205-4133-b596-caa61b529a9f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16286</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -3274,9 +3217,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8e90ecc5-7bc4-413d-a22a-5fb07f469d2f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13165</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -3448,9 +3388,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_48f3b941-742d-4a32-9fd9-80f7b1312057">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16048</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -3658,9 +3595,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2a29f615-1fe6-45bb-bef2-746e33d0c43d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13365</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -3814,9 +3748,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_31c36936-b7e7-4c79-a458-c8a78a878e9f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13598</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -3970,9 +3901,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0bac951c-7c97-4371-bc13-5d1bf10bb6a3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13092</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -4135,9 +4063,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_99fda13c-9cfa-44d5-ba73-61269fdf741d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15260</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -4327,9 +4252,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_efdce1ec-39f9-47fe-aedc-6cf1a15cf835">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14028</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -4483,9 +4405,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_05e1b59f-ad16-4dc4-a4fe-dd5cc551abfb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13572</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -4657,9 +4576,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_62b85a3d-f9c9-4c98-a6fc-ed5c6fd3fa6a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16692</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -4813,9 +4729,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9e4470b3-868a-4131-a1ae-8ba3bda81c83">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17145</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -4969,9 +4882,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_03a66e79-883f-438f-94f0-c750dc3243f8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13804</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -5125,9 +5035,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_45fd32e5-b0b5-4b73-be24-17d6d4caf7f0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16031</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -5326,9 +5233,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ce9e0782-6920-4678-9e7b-ac83282a8937">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13098</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -5482,9 +5386,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_51b36465-5cfa-44a3-9b18-ec19dc943b31">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15540</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -5638,9 +5539,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9bf96e5f-37cc-4db8-a01f-66876ff67b84">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17290</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -5794,9 +5692,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_39a445a7-ed2b-473e-9dc0-003a23bffa7e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13364</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -5950,9 +5845,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9e4e609f-bf20-4ea2-af4e-47addb9e76a8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15483</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -6169,9 +6061,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3d304606-cbec-4a6c-ad3d-644b5aa82937">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16073</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -6325,9 +6214,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d8067639-a059-4172-abc3-07e120f291a3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13283</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -6733,9 +6619,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_41df0bbb-c6eb-44df-b098-22c89eb4d6d2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17109</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -6889,9 +6772,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_85c0bd89-0cdb-46f3-87b5-ed23c1928376">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14357</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -7081,9 +6961,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_239025ff-cb02-4629-b8ad-e2d92edfeec7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14326</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -7237,9 +7114,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f5d694d7-5cfc-4600-bece-bd29ed5d6a8c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13617</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -7402,9 +7276,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4ae5f048-7c48-4a4e-ac41-1ffbe9298afc">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17380</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -7558,9 +7429,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d89b2c13-3d3a-4f21-b7f3-f9bcbe5abe98">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17253</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -7714,9 +7582,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a592359b-c376-4d97-8f47-1a7d35e94a40">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16084</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -7870,9 +7735,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_65d7e9c1-5a94-4f12-9445-f64d871fe681">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16029</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -8026,9 +7888,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_27f888fa-faf0-4afc-8773-ed1f11e1762c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14022</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -8191,9 +8050,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_48eac52c-f45f-465b-9acb-ed41804b9b65">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15677</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -8365,9 +8221,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7e234ac7-f752-4d15-950d-2319afb3d0e8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13404</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -8511,9 +8364,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_882e3185-e2a3-4429-aee9-2ea8f52f151e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13427</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -8667,9 +8517,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a79cf090-2255-447c-a859-e04be2cc1965">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13914</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -8841,9 +8688,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_53cae729-9a4a-4463-9e81-ccd4b924c3b2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13313</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -8997,9 +8841,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0b406583-a7e3-4d30-820f-0fe8db7bfccc">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15783</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -9153,9 +8994,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_73641711-0b0b-4f66-b788-ea1b0e9f5a80">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13137</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -9300,9 +9138,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_fc5ea74a-5808-4f45-ad4a-a3b0fdb0985d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13733</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -9465,9 +9300,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_64b7c441-9998-46ee-9033-12fcacbb5c96">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15209</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -9621,9 +9453,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5afc4289-ff7f-4a9f-9ba4-8b986792f758">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14246</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -9777,9 +9606,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_47c900c6-808d-480c-adf6-ec067122261e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13385</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -9942,9 +9768,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0db64361-616e-43b9-9235-b6ce2e876a85">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15941</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -10098,9 +9921,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7cbc625c-4ab3-4f41-905a-07eca65fd1ec">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13109</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -10290,9 +10110,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_53b241bb-e985-4c66-8ad4-c2bfae5c7cb9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15464</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -10446,9 +10263,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_770a6445-bda3-48e4-8d82-28d22adf147b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15145</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -10602,9 +10416,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3cb64bd2-9b7f-4c13-ad06-378cbc79d854">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13693</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -10758,9 +10569,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d3bd974f-ed13-42dd-abd7-4ca5c855c117">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15737</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -10950,9 +10758,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b9303e65-4128-44cf-84c5-0edebe961750">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16091</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -11106,9 +10911,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3f48c4af-c098-467d-b46f-0ee691845d2a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15992</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -11262,9 +11064,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1420d9d3-b79b-461b-952f-4cf8555951dc">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16791</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -11418,9 +11217,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1a93422d-35ba-4eaf-90f8-d336d19fb6fd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16519</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -11610,9 +11406,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9663dad4-5761-454c-bf7d-b352765bdebe">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16748</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -11793,9 +11586,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f25a4e24-8435-4f0d-b151-1539c757a5c3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15780</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -11949,9 +11739,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5518ce0d-f50a-45dc-afd3-7f1f5bced4c6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14315</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -12105,9 +11892,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_43dfe895-8000-43d2-85fa-258a43ee94e8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13139</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -12261,9 +12045,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_512c0552-ce37-4d8e-8feb-2b450569f79f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13419</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -12417,9 +12198,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ac292b28-30dc-4f47-8801-e057017305c5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17327</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -12573,9 +12351,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_18615979-efdd-45d2-8a6c-b24929f09332">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17144</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -12774,9 +12549,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9a17dd51-89d7-4b79-a944-5837040cee14">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16076</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -12930,9 +12702,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9c0830b3-5dd7-4845-8cce-de414245a482">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14239</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -13122,9 +12891,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_09b87e81-1be8-4cea-8d37-c6a37ca6e443">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16820</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -13278,9 +13044,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4870b7c3-9553-4e9c-9936-9f1c7d77f420">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16673</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -13452,9 +13215,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_780a0a68-8bdd-4ac6-9095-8673d3cad3b1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14960</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -13608,9 +13368,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_247dbf54-e1eb-4efc-b6b4-5be5ccc04ca2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15645</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -13764,9 +13521,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_728afdeb-b3ed-4b07-a4f2-7038cc14dd49">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17317</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -13920,9 +13674,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_92648f16-4a8d-4243-a5c6-6f722aefe7ab">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15771</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -14076,9 +13827,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a8ed7600-7ba8-42c2-bc62-bbfb391624c7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14414</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -14232,9 +13980,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6f788d83-8cae-43a5-8c2f-939ddfdb413f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15821</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -14523,9 +14268,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8c1a0867-ae61-4ea8-a8fb-eccf8ad20b31">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13238</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -14679,9 +14421,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b868ddd7-1c2a-4603-bf65-7565ef9f3819">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15432</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -14835,9 +14574,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d1e5ebea-c809-4650-8450-fc3f144af086">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13564</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -14991,9 +14727,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5e0e5c97-f428-468a-b974-7677b8949235">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16061</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -15147,9 +14880,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bdf9b4bc-122e-451e-b6fb-2a7f455e8d49">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14456</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -15312,9 +15042,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f027efed-c21c-4553-9a00-340b8c42413d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16024</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -15468,9 +15195,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c00ef567-f598-4c5a-b09f-d38e64c300e0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13351</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -15678,9 +15402,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bde8b341-d107-4b76-bec8-27d8682a11fd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38456</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -15842,9 +15563,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c169b6cd-cbbb-48d7-892d-8a29260060fb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14826</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -16193,9 +15911,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_37624b07-1981-4b49-adf8-f6a0e2f7ebe1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14940</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -16349,9 +16064,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_dafb9768-89bf-4cb0-8ee5-7de3ad4fe9fd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17051</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -16523,9 +16235,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9c22b552-7399-40f4-a4b1-f44777fc952f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13247</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -16679,9 +16388,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1de2a71a-143c-43b2-8020-22e374954a8d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16805</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -16835,9 +16541,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b17645f6-77c2-4b82-bfbf-7a33d1a7bfef">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15519</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -16991,9 +16694,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_414cc1e3-c555-4967-aac6-2359c78cbb76">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13440</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -17147,9 +16847,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0853b457-95bd-45a4-a459-82b497e59a48">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15862</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -17303,9 +17000,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7d93a19d-6720-465b-a65d-4ebaae26f8a0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13762</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -17495,9 +17189,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9f07d870-6750-43ca-a06d-e16ba98f6d05">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17195</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -17651,9 +17342,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8f10fee2-3119-4b15-a820-31041837a37d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15059</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -17861,9 +17549,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f415f60a-d8c8-499a-a610-707bcc7775b0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16468</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -18017,9 +17702,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3c88dccb-99e5-4e6d-b3e8-e50b233deaff">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15030</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -18209,9 +17891,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2cee0600-2483-47ce-91f9-3761f675bc01">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14642</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -18455,9 +18134,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f344db68-28cd-483d-ab47-6d038bf76b49">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15929</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -18611,9 +18287,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_086b3dea-eff0-4a13-89cc-79b400c227cc">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14968</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -18785,9 +18458,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b05b71c3-c017-45c4-aa63-b331bb45efcf">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13555</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -18950,9 +18620,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ccd522b3-40b9-493f-a582-36e4caa91450">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16708</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -19106,9 +18773,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f9d79e08-bdbc-4c71-8cef-a3b0a8f014c3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16234</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -19262,9 +18926,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c911793d-f72a-48ae-994f-52f2cc7ced68">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14667</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -19436,9 +19097,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f690c0a9-d6d9-4c00-bc39-f73288c28e6c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14350</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -19628,9 +19286,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b4da7c0f-560f-4799-b096-9682fde97e36">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15658</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -19784,9 +19439,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f36a0e6d-9c0f-4404-9556-befb54b8e48e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14720</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -19940,9 +19592,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1e3ed561-bf65-4f5a-b225-a869cb9d0642">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17048</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -20096,9 +19745,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2fc17f6a-26c5-4e9c-956a-5e2b1e387eaf">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15612</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -20252,9 +19898,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_34db4214-b382-41fb-8902-0cdb71595b3c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38446</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -20425,9 +20068,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_667746da-c154-4868-8212-cef06fb5dc89">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13381</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -20617,9 +20257,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1cfbe015-01a8-4680-bb73-212b43d6b745">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15258</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -20773,9 +20410,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_636fea38-20b8-4aaf-a404-515938b0726d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14171</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -20929,9 +20563,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_71d039ac-d199-4144-8103-bbfbe4257a5a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14721</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -21085,9 +20716,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_56c2060d-3fd7-435d-bc30-0dd94197a3fb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38301</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -21231,9 +20859,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_51646150-10b2-4eec-aa31-f1f1f8dddb26">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17022</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -21388,9 +21013,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_330cd546-99e0-4a3d-a04c-0a60fab1f508">
 			<gml:name>浅草警察署観音前警備派出所</gml:name>
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14550</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -21544,9 +21166,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c2fb11e3-4b4b-4d09-858d-8a803493d5bb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13275</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -21700,9 +21319,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_12c9e73f-bb6e-41e8-87d9-df01590d742c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13774</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -21856,9 +21472,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4a02cb7c-e746-462b-bb1a-12ad5a4bc5af">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15144</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -22012,9 +21625,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d2e3951a-95ab-4b0d-8741-32db33bfd9a7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16683</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -22195,9 +21805,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_dd060d45-abb2-49a0-9b7d-f651a7fd548b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13082</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -22351,9 +21958,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_897b05f7-c44b-4072-8b79-8bf638b2ef2a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15242</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -22507,9 +22111,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_71e3b962-bad0-41b2-8c05-c65d4c06c67a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16598</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -22681,9 +22282,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_639cb76b-3327-4be4-99d8-dddbb6732c8f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17291</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -22837,9 +22435,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9728d2d9-68fd-4092-b276-10aaec68db87">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17071</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -22993,9 +22588,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7e5a42f1-7bdd-452c-aae6-f665f4107ba9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13508</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -23149,9 +22741,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e1cde771-dfb2-4689-a377-2e78d406c06b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16068</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -23323,9 +22912,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f32443a9-41cf-4e3c-b389-4655cbce3d9e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16346</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -23524,9 +23110,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_be611f4e-412a-4a2c-8794-bfbea0e5b386">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15355</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -23680,9 +23263,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f9384bdd-e27a-4f1a-b684-9282b91732b8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17241</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -23836,9 +23416,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f09bddcf-6d14-4f1d-a6d7-178e0a8ca85f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14461</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -23992,9 +23569,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_073bd521-b5f0-43e1-ad70-d526f57d77d8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14303</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -24148,9 +23722,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a542f155-0d3e-49a4-a399-2fc54d59c4ef">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16758</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -24304,9 +23875,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bd8e01ea-130d-403b-a0aa-21d264e60e9a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16273</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -24478,9 +24046,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f07b05a5-7311-4ea0-8ed5-f87368af17f7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15594</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -24634,9 +24199,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a9b31cd7-8555-4e8c-9bd8-f67888bb0a28">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14704</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -24790,9 +24352,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_fc819244-b081-4ead-99c9-558f4a8ac0fd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17166</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -24946,9 +24505,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5afeb1d5-a032-452f-b9e2-ca09a6d81c5d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38448</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -25110,9 +24666,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_28059a50-21c4-4e30-ac88-81af908443e1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13550</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -25284,9 +24837,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d05c8a7a-fd50-462a-8014-b3ed606788b8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15801</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -25440,9 +24990,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b104c1c9-a0a9-4973-ae41-5b2f9909c8f9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14670</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -25596,9 +25143,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ae0b1e2c-10e8-4c27-aa8a-fe9d546788da">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17398</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -25752,9 +25296,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_abea1da1-e2f2-4e51-b0bd-8ff317c76e0b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13245</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -25926,9 +25467,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5046f7cc-6e15-4f9f-81a7-b4cac5c492ca">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15378</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -26082,9 +25620,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_864b50a0-ac17-458e-b4cb-a510b0d59d0c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16894</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -26238,9 +25773,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c1f07178-d0ef-43e1-b74c-dcd267fae2f1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15867</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -26395,9 +25927,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_89106752-e513-4a4c-aca3-7febf417a55f">
 			<gml:name>区立浅草小学校</gml:name>
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14221</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -26668,9 +26197,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f00ba519-c65b-470b-9d8e-477134d87ea8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15367</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -26824,9 +26350,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_eec5e44c-be96-4ca7-83ce-0431d9f98063">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13653</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -26980,9 +26503,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e1be5139-da83-47b9-8335-7757f1589546">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15957</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -27136,9 +26656,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1fa75de0-dec8-4899-b4a0-55405e634dc8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15426</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -27310,9 +26827,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0d92a8ec-7aba-4fe8-830f-782777afc671">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14984</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -27475,9 +26989,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d3b72ef0-5577-4773-bee1-0cc9b3433e39">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17172</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -27631,9 +27142,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_298cc553-aace-45ee-b2db-42eb413ed7c5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15396</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -27787,9 +27295,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_cb4fca96-75b4-4f91-8fca-968fb3e09003">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15909</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -27943,9 +27448,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7e3f771a-d424-4378-930d-9f8facc1aafd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13692</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -28234,9 +27736,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_edb93294-95b1-4a8b-8b2a-6e740f98d818">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13094</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -28390,9 +27889,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f8a20305-645d-40ab-ac87-161f139feb38">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15954</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -28546,9 +28042,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_30a095e0-103f-48b6-9a90-f237586f4369">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15516</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -28738,9 +28231,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ea13c1c5-620a-4d0f-bfc4-bc4cd55c06b3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16709</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -28894,9 +28384,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_45425f2b-24ad-4608-9fb3-2b11d23d06bd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15382</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -29068,9 +28555,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d8df5d20-9143-443c-8de7-f68174273caa">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15363</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -29242,9 +28726,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d0131e36-ed45-47f1-ad92-784b8ed232ca">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15802</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -29398,9 +28879,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b5046151-47f3-44a7-b4aa-3db30d70d6e7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15806</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -29554,9 +29032,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_51e5f700-d87b-47d2-97e0-81b3ad05f755">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15764</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -29719,9 +29194,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_43c3479d-87ae-4996-9548-42b64ae9c83a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38298</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -29865,9 +29337,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d82d18fc-4ba6-4477-b61e-d4e3ae464efb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13965</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -30021,9 +29490,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a81ab0ab-a169-439b-98a6-5836b8cccfa9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14433</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -30186,9 +29652,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7c4d865b-6a10-43db-93d0-857203e0e9fc">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13532</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -30332,9 +29795,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_29f8d264-29d8-4402-b9aa-f9fe1933c4e6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13375</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -30497,9 +29957,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_069b1110-93b8-472c-adb1-b2b441e79f8c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17218</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -30743,9 +30200,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b4b3f397-8e26-4c46-9764-cb99fc873795">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13326</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -30899,9 +30353,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f097d9d5-b66d-4a2c-bafc-ceed35e41fad">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14505</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -31055,9 +30506,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e779ce2b-3271-4ddf-861b-ad983282cb9b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13655</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -31247,9 +30695,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b0d12374-8570-46ad-87a0-c29e6489accc">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15886</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -31403,9 +30848,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_988fb2da-68c1-4304-b2b8-5721a9936088">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17333</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -31577,9 +31019,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e658947c-4e01-47f8-bcb0-b33b067a9cde">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15384</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -31733,9 +31172,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_89a3b173-969d-4e64-bdbb-7f1c60b087a8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38449</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -31915,9 +31351,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3eea560d-27cb-444c-b873-8158c55500da">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13912</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -32071,9 +31504,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a28e2acf-deb8-437e-8aae-918642c2d317">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13116</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -32227,9 +31657,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a637ca88-f45e-4b74-b314-60a662bf7964">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17103</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -32383,9 +31810,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f79cef0b-f70a-453c-8b03-8a76cb59a646">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14211</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -32557,9 +31981,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6e8488ad-0b62-4e0f-96a4-40fcc31e4967">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16214</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -32893,9 +32314,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a34254b4-fd30-4919-9313-9735adb88aaa">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13507</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -33049,9 +32467,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2759dfa2-3b71-4c75-a606-86a753f029ed">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17313</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -33205,9 +32620,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_872ed11e-b4e9-4fec-840d-34c441824b68">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15665</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -33397,9 +32809,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c6dffb33-7e9d-4763-be1b-b7251f4195e5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13615</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -33553,9 +32962,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_afc28e1c-94db-465a-97aa-25fdd8223858">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13645</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -33727,9 +33133,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8e647f0a-a24c-40e7-81ed-b4c8711e9883">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17197</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -33883,9 +33286,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a5dafb6f-4cb8-4c6f-bc51-3f2c828aee29">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16008</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -34039,9 +33439,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_84f4a0e8-cba7-4b51-8f3a-f44587bc5372">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13257</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -34231,9 +33628,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1da65984-af35-4ff4-98c9-78c764dca372">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16588</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -34387,9 +33781,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d431b3c0-5a2f-4f84-b58f-c1426b99852d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17047</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -34543,9 +33934,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_82a2e8c7-1d34-4eb5-97b2-64637d53140f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16209</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -34699,9 +34087,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7cbe21df-43d1-4b13-a06d-e810deb623e7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13318</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -34900,9 +34285,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_616adba2-7f97-42eb-9d8d-23eb544cdfb5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15812</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -35056,9 +34438,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ddfb078f-eddc-4e4a-95ab-ac467d05b498">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13976</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -35212,9 +34591,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9be7687c-91d9-4996-9e5a-1eff0deb7dff">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13827</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -35404,9 +34780,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3bf9ac60-aa30-4f5e-be6f-66cb9238a718">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16322</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -35578,9 +34951,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d90f68bc-dd4c-4acf-b81f-4d474a4670e4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15904</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -35735,9 +35105,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1505ab4b-df84-48db-9b13-37c1e0c9db69">
 			<gml:name>台東花川戸郵便局</gml:name>
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15165</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -35891,9 +35258,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1bf158b3-0ad0-475b-b65f-18a9af45a00e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15032</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -36047,9 +35411,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bcd62fcb-c21c-439b-a251-2316dcdd61e0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14753</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -36203,9 +35564,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d9f03e22-deae-4089-b6cc-4591bd8257c3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14641</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -36368,9 +35726,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2f9079e7-e2cd-43a4-b654-aab2820be42a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38457</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -36532,9 +35887,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0a5dcc85-af33-4dca-a7c8-3ba9b230ebeb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15876</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -36688,9 +36040,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_28882816-0d22-4b85-acc2-cd4a843beee6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15569</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -36844,9 +36193,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8505eb44-47ca-4a65-87b2-f7f461e33ff9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16871</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -37018,9 +36364,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ef57b332-b2b9-4bd2-84a2-0a40aa054af2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14099</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -37219,9 +36562,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_04f8ab5d-dbe6-4635-a349-197204e33eff">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13348</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -37411,9 +36751,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5e9e2bc2-1c5a-493e-ab51-a6e67a7f4fd4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15107</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -37567,9 +36904,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_46f1b3bc-811e-4101-bb0e-58ec3ed67e4f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17351</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -37723,9 +37057,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_28c1b9eb-e89e-4c28-96d3-c2b5d0194d01">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14958</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -37879,9 +37210,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0e366019-09fa-4dc5-92db-ad4e10fcc337">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13589</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -38044,9 +37372,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_37484a9d-af05-46b0-9502-9a03d43f9f0d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13971</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -38236,9 +37561,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ce0ebb02-ca33-4dbb-9989-ba25db0d1b19">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13731</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -38410,9 +37732,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ee5c60c9-63e1-4b83-ae58-b97a86c0669b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17376</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -38566,9 +37885,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6765b9e2-3e37-4ecf-8700-e6d50d0e756e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13035</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -38722,9 +38038,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_890c321d-598d-4e33-8816-e78b7314358f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15124</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -38878,9 +38191,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d33eeb35-935c-48ba-99cd-032c33459317">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15514</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -39052,9 +38362,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c1973357-b6a3-42e7-b686-d7139a9d04c3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13220</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -39226,9 +38533,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b5c5d837-e423-4a06-80e9-c309043da9f8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15112</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -39418,9 +38722,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6ee96c16-9de4-4a70-94bb-4d5e3b46349b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13371</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -39592,9 +38893,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1bdea317-f111-401d-8fac-7de86b623faa">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15970</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -39748,9 +39046,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9238ea36-325d-4ccf-8b51-6d61e10a7294">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16640</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -39940,9 +39235,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ef1f8513-adb8-4581-af6f-15218c572903">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15996</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -40105,9 +39397,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7a0ddb8e-df44-48f7-bff0-25b99848cb2d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16952</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -40297,9 +39586,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_49e865e1-f871-42e4-901a-a699960e5c5f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14212</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -40471,9 +39757,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0f8cde1d-e699-42b9-b0ef-1d91fdec198f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17304</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -40708,9 +39991,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_71a4df11-7bc3-44c2-bcc5-b873ee8978e7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13552</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -40864,9 +40144,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bc5b37f0-5d5f-48b5-9b2e-52d71ad291fd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13659</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -41137,9 +40414,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_df93e94a-0a96-4b12-a011-9538f6e8dc0a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15838</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -41293,9 +40567,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d620be36-c9e4-4cdd-ae32-778ee0706e4b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16848</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -41458,9 +40729,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3ace07b2-7e61-40f6-b6df-0c81744a5e08">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16751</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -41614,9 +40882,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a0cf0847-90e5-4319-a78f-1f4fe900e74a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16949</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -41770,9 +41035,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d9260df7-484b-4c27-b422-cfb8818f868f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15000</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -41935,9 +41197,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1293db7c-5eb1-426d-9e3c-bbd07d5c61dc">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13146</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -42091,9 +41350,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_aacdd4c6-ff6c-49a2-a2d8-54b097d1deff">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16990</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -42247,9 +41503,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_018b6407-94b4-463b-9af2-814bf6c765d1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13237</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -42403,9 +41656,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9c8c90a6-82df-4b17-bb15-627acdde9f8d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16177</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -42595,9 +41845,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_642b57e1-206a-4df6-8a58-58acb6045826">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15855</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -42751,9 +41998,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2ad6f29e-34db-45e3-9151-260f2d0737db">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13736</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -42907,9 +42151,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b8fa772c-7162-4409-873f-46403864773a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13852</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -43063,9 +42304,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_82c26f08-de70-4391-bac0-a962a03b9d32">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16964</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -43237,9 +42475,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ce1fff63-32fb-4f01-bb2d-30e4289bac5a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15517</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -43393,9 +42628,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_cc3fa5fc-ad63-4f5d-8677-6fd0951c271c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15118</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -43549,9 +42781,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a726b85f-31e1-497e-a40e-bdeccfa6617e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15602</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -43714,9 +42943,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_80bf41d5-77ea-4292-a57f-f36c5d7e41b9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15557</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -43870,9 +43096,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6679e9c5-a3ee-4bee-8fd7-b65c19498bb4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14583</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -44026,9 +43249,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_382c9f3d-0622-414a-b423-cabdd76f6371">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13070</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -44182,9 +43402,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_db162372-0f11-4c72-89b3-0bbb768c07e1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13087</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -44338,9 +43555,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_96463af1-9789-45e7-8e5c-10666804c75a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14732</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -44512,9 +43726,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6fa40077-8206-410c-a802-8c0beb6f4da2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17095</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -44668,9 +43879,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_448bb790-b6d2-46c9-9158-9157a5cad055">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13151</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -44860,9 +44068,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b8a7d1e9-1e1a-4472-bb33-873d6fabba9e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13932</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -45016,9 +44221,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8ecac12b-77ee-4852-bdf8-6d9f53298a21">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15390</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -45172,9 +44374,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_359970c8-b7b9-49d7-89b4-1e36e6175e00">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14436</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -45364,9 +44563,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_79f528e2-3125-4b53-8a89-ca937e1985b7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15559</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -45520,9 +44716,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_885b1c54-6112-40ff-9b3f-e4a8854e6c10">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16202</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -45676,9 +44869,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e3154114-a8ad-4cad-8f1b-3c06540abe0b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16688</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -45868,9 +45058,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_115fef84-1ea9-4cdc-8108-7ef5fa4bae06">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13259</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -46078,9 +45265,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_eeea7e20-8724-4e0e-b34e-9d1c9af3d409">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16397</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -46252,9 +45436,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_57a8cec8-720b-4ffd-be99-aac23eaa10ef">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16195</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -46426,9 +45607,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c747bf67-8c73-4105-a994-99287e82cebf">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17049</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -46582,9 +45760,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f58dca5b-137a-4b94-a1e3-5f4e4e55d937">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38451</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -46728,9 +45903,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1d5bf651-4762-41e5-8826-aee3cf441557">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14095</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -46884,9 +46056,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f4108351-04cf-4ada-8354-bd8e04ebcdaf">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13596</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -47040,9 +46209,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1d559e79-0adb-400a-936f-370b47015ed6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17416</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -47196,9 +46362,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_52383e1d-379c-41d7-999c-b83a9a9a312f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15503</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -47370,9 +46533,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4974b4c3-a37f-4fcd-b45c-8c8ce9baad68">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15255</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -47544,9 +46704,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_771f3073-788e-43fd-ab38-0df226c7255c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13346</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -47700,9 +46857,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_345dc92d-adfd-4e41-857c-7c4ca7f53fb3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15239</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -47874,9 +47028,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f88ed0ac-0837-4a34-ab3f-591dc58d5ac4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16126</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -48030,9 +47181,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_436f7255-e035-414a-b487-c4292b30d846">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17200</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -48186,9 +47334,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8c57e26f-4121-4004-9b22-f271da625a7d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13333</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -48342,9 +47487,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b7f0f932-eb0d-49ca-93ef-188ce4660412">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13277</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -48498,9 +47640,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_28732efa-d8d1-482c-92c7-7970565e7711">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13189</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -48654,9 +47793,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_804ad4e6-b5f9-4e0e-a48a-4624253470ce">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15653</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -48810,9 +47946,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_642641cb-3917-41ce-904c-e96e815b9015">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13791</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -48966,9 +48099,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0fb0d13b-af6a-4c27-8b72-96e250d2e0c3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13586</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -49122,9 +48252,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a0009b82-64d8-4a3f-999b-b287649981f1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13469</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -49278,9 +48405,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2ff7f091-689b-464c-8b53-27178b87e48d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13548</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -49470,9 +48594,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e2d39952-d925-425f-b31c-62c2cebfdef0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13213</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -49626,9 +48747,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_76ae3103-4fb5-4cba-bd1e-a65b6606a259">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15663</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -49782,9 +48900,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1f8f59b5-8c8c-4727-a2d7-753f21046373">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15713</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -49938,9 +49053,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_dd981d92-1608-48b0-a59b-9c58b48966c5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15331</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -50130,9 +49242,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e2d97abf-f418-4370-bd86-b5a16775b96a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16382</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -50286,9 +49395,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_94462c0d-76ac-4700-aa02-f7ca2c629bba">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16191</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -50460,9 +49566,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_17d205c9-3056-4deb-8a7b-8b9b9992c1f5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14442</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -50670,9 +49773,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b4d4fb70-cab1-45a6-bcbf-f7cc477d1019">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15103</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -50826,9 +49926,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6178fc7b-056f-4988-8c08-74c43de482b9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15706</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -51000,9 +50097,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e5a0229a-c88f-4f5e-bbfc-856477c22ba4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14567</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -51183,9 +50277,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_21db4766-0dbf-42e8-b629-712021d7fc48">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16896</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -51420,9 +50511,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_db03bf86-5e11-473c-ac27-0def0dd6f9af">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17424</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -51594,9 +50682,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_591f514e-28cc-4303-ab4c-4a9683926bc4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13227</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -51750,9 +50835,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_23cd0956-9776-4f02-8bac-beb70c65bc64">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14868</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -51942,9 +51024,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6c888fa7-8002-4899-92a1-1bd924f7d5ca">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17127</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -52116,9 +51195,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e5dbf725-7162-492b-bce9-bd07c42f0e7e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16180</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -52272,9 +51348,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7ac41e44-4fa4-4112-a720-1aacc6d196c1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13230</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -52428,9 +51501,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f6a0c3d9-3f92-4a4b-a911-c407d36fcd2c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17301</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -52584,9 +51654,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_39fa93bd-04af-4665-8085-b5898775f92e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17119</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -52740,9 +51807,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4da2bcc0-9c2e-4e46-a61b-3d1689d6ceb0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16006</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -52914,9 +51978,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_42481a45-da21-4f5a-b8e8-47cd69b5c24a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14217</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -53088,9 +52149,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b5045871-4882-4c90-aef7-eaf856e8605a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16550</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -53244,9 +52302,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0a8801ab-ab11-4c43-9051-832a1862cafd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13687</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -53400,9 +52455,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_af856dc2-2518-43e6-a0d6-b69183179ad6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13620</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -53556,9 +52608,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b662603e-41c0-4bb6-ba2a-d4aa6ea4ee65">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13767</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -53721,9 +52770,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e373ee6f-ff48-41db-91af-78d8756397c2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17061</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -53877,9 +52923,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c8f554df-f042-40fb-bb75-9a2bc3da9e3f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17386</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -54033,9 +53076,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b1045e7b-e067-485d-9bf9-28aef06a1059">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15998</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -54189,9 +53229,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_630fdf1e-5636-4d8a-a9c2-2d30086a6347">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13751</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -54354,9 +53391,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_58b3646e-bfa9-4738-a504-e6cfdb01ac7d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17187</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -54582,9 +53616,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_585c6f42-3ed0-4352-8e03-11e45a8f8451">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14065</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -54774,9 +53805,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_37b5447d-99cc-4407-b468-f1e415539b8b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14407</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -54930,9 +53958,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5fa92385-338e-4abe-8e2c-d4d515e67874">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15672</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -55086,9 +54111,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_719d65f0-b571-43ae-9fe4-740422ea093d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16662</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -55332,9 +54354,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6af15fb4-f56a-4fdc-89b2-6684ec4cffa3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13746</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -55488,9 +54507,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a5e077b1-533c-411e-8492-625c503388c5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14748</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -55644,9 +54660,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_04dab5f0-3e6b-4042-8a34-7460d0519de1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13683</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -55800,9 +54813,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1c81ecbb-591f-4f7a-bc92-38985fcd6b50">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13747</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -55956,9 +54966,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1fd3cb5c-f1bb-4466-bfdc-d3585a33d72a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14504</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -56130,9 +55137,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_eec3450c-a69c-4553-9bd1-4c93d7b12d5e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13813</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -56286,9 +55290,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c53e0ee0-3524-4fe1-9294-69d2d0b106c4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13413</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -56442,9 +55443,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c1b91283-0a74-4cfc-922d-61fa235eb0c5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13352</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -56598,9 +55596,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8541688d-06c8-497e-8710-6b28fff401c2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15551</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -56763,9 +55758,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f133329d-d8a4-441d-ba49-9099561218a6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16725</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -56955,9 +55947,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b6cf3a32-7674-4f5a-9291-9e4d0b926775">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16392</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -57111,9 +56100,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_612f9394-4808-4fec-8b3a-9c8a0bc8fb56">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15084</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -57267,9 +56253,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d27ac6da-f954-4d08-94af-6cbc0ddc6f3d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17098</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -57477,9 +56460,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_97d73588-50f3-495c-b789-d99ca8e90f0f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14053</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -57633,9 +56613,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_497e2d07-3e66-43b1-ae21-b5a27b4827b3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15488</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -57789,9 +56766,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5956b1d1-3828-45e0-a3f2-e68cbec5d876">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16291</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -57945,9 +56919,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1546a068-b07f-4173-8bba-f69bd7db0185">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16103</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -58119,9 +57090,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d1bd8393-6505-41de-bb7e-6d04be8c3785">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15449</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -58275,9 +57243,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5037348a-4115-471d-91d9-a7deb1c31272">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15490</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -58449,9 +57414,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6c865834-37cb-42a3-8021-1976120d0bd8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17094</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -58623,9 +57585,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a15ffe81-d727-442e-9fc6-eb5f87748ae6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38406</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -58823,9 +57782,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b6238710-7b4b-4f0a-a143-dd011b433378">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15712</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -59015,9 +57971,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3e257fb1-7511-416d-8371-32bfef01b2c5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38682</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -59242,9 +58195,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a05bc67a-b08e-4a3e-9a9d-3edffafa9a67">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16319</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -59398,9 +58348,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_403918b5-e70f-4a44-8a5d-f07f01e9ba34">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17231</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -59554,9 +58501,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c3d0bc11-56bf-4d7e-98af-ebaafb678483">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17430</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -59710,9 +58654,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a2a0ee70-3598-4f93-b747-5b01c2886fab">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16279</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -59902,9 +58843,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7dcf98ea-54f4-4909-a2e8-9e9a325e3dc1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16924</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -60058,9 +58996,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_68b3127f-68d6-423e-9bc0-662e58bb885e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13290</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -60232,9 +59167,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_71fa4bc8-81ab-44bc-ab11-c2bc34d8833f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16605</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -60388,9 +59320,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c95316c7-1696-4af9-adef-f44619b4f650">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14652</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -60571,9 +59500,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ad34de40-4b2e-47a0-8a55-96c8cb1d9220">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13400</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -60727,9 +59653,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a5fd0ea9-599f-42ef-bc00-6cccfb171b95">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13694</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -60901,9 +59824,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_daff3295-3f27-4161-bbd1-695ee3553cd8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13859</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -61057,9 +59977,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9847a0f0-45a8-470f-b1bb-45ee32432131">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17009</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -61258,9 +60175,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ae0c73f1-0d7f-4d23-b93d-6150ec9166cd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13878</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -61414,9 +60328,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b8ea079b-33b3-4aed-8f97-a93d1a5f8f23">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16425</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -61588,9 +60499,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e66ab1b6-6d59-4b33-8d5e-934874345b02">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17412</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -61753,9 +60661,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ae9c4d6b-8522-44c5-b814-7c2722a5ebc9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14088</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -61909,9 +60814,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_cfc13d77-4ab9-4702-ad74-0c6d531d113a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17216</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -62065,9 +60967,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_abd63589-d072-4f3e-b4b3-f0f5057b0ea3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13150</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -62221,9 +61120,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5910b084-785f-434e-b7a2-1d4e23ff9e34">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14328</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -62377,9 +61273,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6bbe76ca-12a5-496e-8e1b-02df8be9478a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16840</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -62569,9 +61462,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_eb3895b5-b68f-4502-8ea2-642e54483b17">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13306</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -62725,9 +61615,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6fccfb16-e853-4c38-88df-f785eb157a54">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16506</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -62881,9 +61768,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_11c81895-92bf-4d11-99b0-d63a4d914eba">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15591</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -63037,9 +61921,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_aecbefe6-23fc-4882-9af4-13d5b1ea4a31">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14530</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -63193,9 +62074,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a2a6cb2c-af0c-45d1-8713-dce170aceb59">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15920</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -63349,9 +62227,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d0ceed0f-0306-47f2-8733-046451d36cbc">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14252</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -63505,9 +62380,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bc1bf2c7-5042-454f-beeb-49ef3147f327">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15966</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -63679,9 +62551,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5ebdc0b0-d072-49cf-93b5-6d5f80a5d009">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13738</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -63835,9 +62704,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_52f325db-cb03-48af-be68-c9bf1ee11e52">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16387</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -63991,9 +62857,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d9e9a8c8-0623-42d8-812c-497643f204b1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13152</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -64147,9 +63010,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_13d9672c-8ebb-4b03-a341-ead47eef8eb3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15248</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -64303,9 +63163,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e51e79ae-f8a9-40df-accc-62cac41d55b6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14999</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -64468,9 +63325,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bc672865-aeca-4483-9be5-88b12d1c52da">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15154</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -64624,9 +63478,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3ca68197-1b92-4e23-86a2-68f258fee996">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13778</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -64780,9 +63631,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f36473a1-3d2c-4eba-a1eb-b1a7982d015d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13478</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -64936,9 +63784,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_03909d3b-38e1-46e1-ae37-9afe899c8b60">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16066</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -65155,9 +64000,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_83aa8913-54b9-4d95-8a9f-04ce1d3ffff9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15113</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -65311,9 +64153,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f36fcd1e-5157-4b68-804d-4426c6079c8b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17019</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -65476,9 +64315,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6a2539b8-4198-48f7-b87b-9fb8747ca55f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15271</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -65632,9 +64468,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0df1f973-8393-4cda-92dc-9688a0e673ef">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16146</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -65788,9 +64621,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0286abb0-1543-41dc-bb19-cfe64093d66b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17384</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -65944,9 +64774,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_711aaa15-367e-4e51-9f79-03b5def7f311">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17065</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -66100,9 +64927,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ce916dcb-599b-479e-9dff-77d36464d71a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16587</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -66265,9 +65089,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_caffa6f5-47a5-429a-ba22-7caa04bd8f2c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16764</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -66421,9 +65242,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_cac34594-1e0c-4835-a0e4-f6b18896d98e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15894</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -66577,9 +65395,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7c030640-0cb7-4fa5-b1e3-261511281969">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13773</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -66733,9 +65548,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_009de96b-ca25-4e00-8be4-481b95de4aac">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16064</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -66907,9 +65719,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1346b075-d11e-4402-bc98-01bec1abb067">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14113</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -67063,9 +65872,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_837c9995-6555-4ddb-a99a-d6591d929777">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15869</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -67255,9 +66061,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8dd831ed-3235-42b8-83d4-38d4985d98ac">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13948</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -67411,9 +66214,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_62b93ffc-e6ea-44b7-81e0-c1d5ab396d9c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13250</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -67567,9 +66367,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_86cea008-fb61-4adc-8ec6-2e1fad3370a5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15757</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -67732,9 +66529,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f4111350-7839-4da3-b048-012418696f24">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13394</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -67906,9 +66700,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4a0fde88-b1d5-42b6-a7ce-b7e73bec9f48">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13376</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -68062,9 +66853,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_57618150-3f3c-4bbf-84b4-eddbe26a13fd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15534</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -68218,9 +67006,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3c0a2378-c51d-4ced-89fd-8789e1e44206">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17179</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -68374,9 +67159,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_312a2a57-9c7b-41c5-9471-7722d0ade5d9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13263</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -68647,9 +67429,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4c5f994b-0d0d-43d1-8e96-db348e589100">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13474</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -68839,9 +67618,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_466077a1-ce34-4e07-9f1c-cde774ad7c75">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13135</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -68995,9 +67771,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6bf0d669-e0c2-4e72-8fae-8b8204b3f221">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14162</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -69151,9 +67924,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f1e00ecb-bb9a-4e83-803b-195cc042f7a5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16606</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -69307,9 +68077,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_cdb030f5-2d65-4b72-902b-a2583422f8a9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17007</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -69490,9 +68257,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7b7b9070-b153-4976-a9df-72e6bb685b3a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13324</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -69655,9 +68419,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6742a6b8-c3b3-4305-97cd-368d08a2edeb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14738</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -69811,9 +68572,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c5fd4116-c6af-4476-bbe8-4c912d300c9e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17080</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -70057,9 +68815,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_93c99619-df89-492d-9ec2-d7094c658797">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15571</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -70249,9 +69004,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_30bc2a75-6f29-43c6-83bc-8d7aeda8bbf4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15573</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -70432,9 +69184,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_24893676-b3d3-4ec2-b499-2fc5265847c8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14469</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -70588,9 +69337,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_43818586-597b-4b6c-acb6-9bf102e099fb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13370</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -70762,9 +69508,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4a04c933-3de4-4d15-a41f-4b540615eb8a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14900</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -70918,9 +69661,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1b132930-6751-4774-ade5-f4824e006dbe">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17171</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -71110,9 +69850,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d3927688-0959-477b-849c-7178cb32eb88">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13402</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -71266,9 +70003,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_58d18765-aeef-45e6-9617-25fe59a66398">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16790</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -71458,9 +70192,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ca79c0f6-a172-45fe-a237-45e52d5e1ca1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16729</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -71614,9 +70345,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_279b59fe-0ba4-47c6-af48-cac95790975e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13603</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -71770,9 +70498,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d8209d8e-3549-4224-a194-f2100b03035b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13574</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -71926,9 +70651,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a2f76a07-d8b0-4682-91ce-31e97e177933">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38299</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -72099,9 +70821,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_31c0c58d-0c96-4830-90cc-ca9de88f86a9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13818</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -72291,9 +71010,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ff61330e-cfba-419d-88cf-398d14738e96">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13134</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -72447,9 +71163,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7430cb3d-fb2e-459c-a19e-bc772caa2d89">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15452</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -72603,9 +71316,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_533d5fad-90a3-454b-af25-6734466ca7be">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15089</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -72759,9 +71469,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0a503388-a575-44fe-9b2f-0d9c3158de11">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14057</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -72933,9 +71640,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9a76470f-95c1-4680-a868-4cd94d72228e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17342</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -73107,9 +71811,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2de067ce-e550-46ea-9bea-14cb03c9bb1c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13144</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -73272,9 +71973,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0d37c083-f450-460d-b45b-05366980564d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13453</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -73427,9 +72125,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a019fc73-ae0d-4238-a260-fef23b45c29a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16727</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -73691,9 +72386,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0b0095fe-ec39-44f3-8236-96b1165ac099">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15647</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -73847,9 +72539,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b031f1a3-5edb-4a1d-9d21-a146a9a89dc2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16890</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -74003,9 +72692,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_27a74e72-da8f-41df-a9ce-1c2bdd981499">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14673</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -74177,9 +72863,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_092ddea2-96a0-42e8-8843-32067e25e7a0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14061</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -74360,9 +73043,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e8b93884-4d5c-4e8e-9e17-d12de82aeeb4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13765</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -74516,9 +73196,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1086fa5f-4939-407e-922c-db8469618281">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15354</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -74672,9 +73349,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_01c75eac-e82a-49f3-b193-ff1bd2fc7dc7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14175</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -74828,9 +73502,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_566b8413-bdcb-430e-81c4-080a88d7bbc1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13706</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -74984,9 +73655,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d54f8073-0d5c-4f68-aade-75caeaec43dd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13414</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -75140,9 +73808,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7dab20bb-9204-4c91-93a1-1ab3f1aaed1d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17014</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -75314,9 +73979,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b0d3adff-bb85-4e7a-a5bd-709365d364d6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14979</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -75470,9 +74132,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ffded081-7522-4a7c-ace2-45f968eaf749">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14197</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -76400,9 +75059,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6d846d8c-e6dd-4a5f-9549-af85465e6246">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38444</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -76546,9 +75202,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_51000091-6e00-4d47-8767-73822afad18c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16129</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -76702,9 +75355,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f06b7004-fcdf-43b7-b1b2-2d4d70cc6bcf">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15077</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -76858,9 +75508,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1ee71d35-b8cf-4ca8-9ced-b42f74d0ac96">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14827</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -77032,9 +75679,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e5c460d1-85fa-4d03-9bc9-da72a3a0e1a4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13519</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -77215,9 +75859,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_be635b83-ea0d-42b0-8420-ae83bfd62ff6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14564</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -77371,9 +76012,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c9182996-9be8-4a50-a645-ce49b403eb5b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15513</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -77527,9 +76165,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bf95c620-e772-46cd-bc22-5e191ebc3c23">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15615</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -77692,9 +76327,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5b21034c-f830-422e-b7bc-8f8e92a1ac26">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17075</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -77848,9 +76480,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7838aa6e-b746-43cb-99b3-859c12f68de2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16198</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -78013,9 +76642,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2900a3a8-8032-411d-9300-ae2edad0581e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15031</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -78187,9 +76813,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_aed89e7d-4764-4cb0-8a67-945aa7f8ceb7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38458</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -78369,9 +76992,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_81bdb1c3-2142-49d3-8d23-2bd1dab7d271">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13320</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -78525,9 +77145,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3b55a5b4-8af9-4f57-9cf7-97066fc5e2cd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16724</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -78681,9 +77298,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f68fc935-e988-48c5-a684-55d26a0ec5bc">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16014</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -78837,9 +77451,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4c3230d1-b231-4ebe-ac2a-f9edbf61bfb9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13335</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -79011,9 +77622,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_90fc3545-19da-4cdb-8566-08f51b597d8b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17138</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -79167,9 +77775,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b6a3a494-b840-490f-98ff-248fe326ff27">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13439</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -79341,9 +77946,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_de9b7791-c33d-427a-a4fb-a2ab58fc6566">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15530</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -79506,9 +78108,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_22842821-6a14-449f-afb6-70a7579212a6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13196</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -79662,9 +78261,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_99b90f73-b6fa-4582-a9b3-0570f4a4ae52">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15456</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -79836,9 +78432,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_499e18d2-9233-4403-a3b0-77fb6d422c61">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14525</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -80055,9 +78648,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_53ff733e-c451-4b1f-9af7-3b84080fd9f7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15149</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -80283,9 +78873,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_328bcbf6-37d0-4023-b735-0ceda45e1bde">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15797</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -80439,9 +79026,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f3847fbc-4fd6-451f-8e41-51a2e39e9616">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16002</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -80595,9 +79179,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c6cc8096-f05c-4873-bfd0-c53b646f2ca7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16715</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -80787,9 +79368,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_78038ea3-0833-408c-bb64-a6c7ec2bdf19">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16569</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -80943,9 +79521,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_49a8b98f-7f8f-4efd-933e-4cd403a1c2ea">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16281</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -81099,9 +79674,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8424edfc-88b8-4df2-be44-4d854ef3e859">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13970</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -81284,9 +79856,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_cbe74f32-77da-49ef-abf1-92bae4615aad">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16166</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -81494,9 +80063,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8982f3b1-1b42-4137-bb1d-2114638716c9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15234</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -81650,9 +80216,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3f429e4b-fe1a-443c-9b0f-80308ff55009">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16746</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -81806,9 +80369,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8b56757c-9e1e-42c6-9334-3344ad49b3f5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17015</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -81971,9 +80531,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4e120bf6-4b14-4d55-b3ca-5eaaacb70495">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17391</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -82127,9 +80684,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_62966cba-a20a-4e42-a04d-671bbec9676a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13280</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -82319,9 +80873,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_045ca9fa-1ba0-4a16-92af-3e49ac284937">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16033</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -82493,9 +81044,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9c33c8c9-8251-446f-a0fd-a67e0ba0783e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16951</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -82649,9 +81197,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_75227aa8-b67f-438a-9485-b470e4f15ddb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13232</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -82886,9 +81431,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_985c1cc4-a5ee-4124-9def-160a42746d68">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13594</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -83042,9 +81584,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_fb422c10-36ae-4fec-b22a-9b6a44ced955">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13502</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -83225,9 +81764,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7bcb3c2f-9dcd-4f1b-9501-070888d109f1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16648</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -83399,9 +81935,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_03ae2715-5f0f-42c1-92e8-8bf9108567dd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17266</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -83555,9 +82088,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_fc25ecdf-29c3-4ca0-8991-500bc7caf9f9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13410</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -83711,9 +82241,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7ba7369a-4347-486a-865d-5891ee1751c1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15285</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -83867,9 +82394,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_42e31e00-998c-4e43-b523-0bf3c7dd1620">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13770</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -84023,9 +82547,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e51ae258-3f23-47da-bd1d-c38d548d6b84">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17284</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -84197,9 +82718,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3bb03257-d414-4ede-b81c-8207fa26a2a6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16474</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -84389,9 +82907,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8dc969b1-1b1f-46f3-bae3-db5f2b8e7fb2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13412</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -84545,9 +83060,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8a96b0b0-eb3f-4271-bf9d-d250bae868bf">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15359</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -84737,9 +83249,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c705edeb-052e-425d-b1c6-0320db90e55d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15006</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -84893,9 +83402,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b81354eb-7e8c-45ad-bc37-044e3bd618b3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14226</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -85049,9 +83555,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6d29511c-8cb4-4296-85e0-982cdc5a3e45">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13338</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -85205,9 +83708,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_453d64ab-7546-4be4-8b74-d69624443e64">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38400</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -85378,9 +83878,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d570e1dc-0842-4784-b787-a17554d45559">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13401</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -85561,9 +84058,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ff22bd67-45be-439b-a2ca-7919712282a4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17222</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -85735,9 +84229,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a8e08b02-5248-4f8f-9382-d5c1ff14229f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13422</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -85891,9 +84382,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5ecc1a18-bf4c-4c86-9837-cd741b78e2c0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13063</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -86047,9 +84535,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b53b0bd5-6cef-4872-a116-17398a9e4903">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13315</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -86194,9 +84679,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b549d19f-2c99-4154-887b-4bd1ea137070">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13122</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -86350,9 +84832,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_74cb3248-9841-4022-8505-e5c9115d16be">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13336</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -86506,9 +84985,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_489a0251-1fb8-4af6-a7c7-15cc6f205a9a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13215</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -86662,9 +85138,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b21a6474-9645-4087-821c-8a675516983a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16302</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -86818,9 +85291,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_25d132de-fbe0-4759-9dca-370150f7217b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16013</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -86974,9 +85444,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7a14fb95-6a59-4859-956d-f16bb2c3bebf">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14038</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -87175,9 +85642,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f92f0664-01c1-4d75-aee0-a301f25b45c4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13476</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -87331,9 +85795,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ec5f9172-d798-4131-8f81-3704e898987b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16464</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -87487,9 +85948,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4890fa22-0cfd-41b3-9234-6296f9d996c6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17152</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -87724,9 +86182,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_42d0ce87-db9a-4d41-97f5-6e6cb3c8662c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15295</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -87880,9 +86335,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_347ee4c1-16e5-4972-b32e-3f240f42c521">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16946</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -88036,9 +86488,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a477e4b6-86c2-4e93-84e6-4db28747a053">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13509</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -88200,9 +86649,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e8d7480e-4a23-499c-8006-4e9f22decfc8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15023</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -88374,9 +86820,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e88c8309-bfaf-4ff0-8ecf-a3db351c95e1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14885</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -88530,9 +86973,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d7163df8-02b5-46ed-aa27-6d6ac8e58f46">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38219</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -88676,9 +87116,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d8867f11-3bfb-47ef-883c-bb1cf455a147">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14458</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -88868,9 +87305,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7ff173b9-57d0-443b-83cd-07316b28b87c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38218</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -89077,9 +87511,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1106e7ea-5d4c-4ca8-811e-5499917220ff">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14244</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -89233,9 +87664,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e5e66927-7dc8-45e2-a15b-9ede5d1ce256">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13416</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -89389,9 +87817,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3a95e98b-30c4-40ac-b0e6-3fd6a38f6cc9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13490</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -89581,9 +88006,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0ea23a06-96a8-4aed-82f0-6cab93dbf8d0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17378</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -89773,9 +88195,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_48f790c2-c1fd-46c8-bd1d-dd53f66f6a40">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15287</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -89929,9 +88348,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_05726e60-a525-4f69-8fa2-c676ec64ab1d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16739</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -90103,9 +88519,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5220bfc6-0551-414a-a154-c6388201a0ad">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15428</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -90268,9 +88681,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f2061091-e4e8-47e0-a817-2dbc6a94c6c1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16110</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -90433,9 +88843,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7616db9f-88d3-474a-b198-11512a88f4ad">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14685</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -90589,9 +88996,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3a0425ba-e9c2-4e6d-9a2e-3f89dc03d5ca">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17004</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -90745,9 +89149,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_54bb3b25-fa6f-4350-b145-c03840a28cc5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16874</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -90901,9 +89302,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_67cc3e26-c60e-4783-9048-7448c47bfe8e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16525</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -91066,9 +89464,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7a4498e7-3741-4dff-9ae0-6d801e3e92fc">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16716</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -91240,9 +89635,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_282d2971-15e7-4a74-8999-114d38f2fb5a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16961</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -91477,9 +89869,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_15a71543-07f6-4781-bdc6-ade4fe3a8895">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15219</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -91633,9 +90022,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8739df85-d33c-471b-878b-2813f40d1223">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15699</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -91798,9 +90184,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_18974498-9f21-43b9-bac2-6d800dcecb16">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13602</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -91954,9 +90337,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_01cc973a-9bed-4bbf-9835-8b4b821379d1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15626</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -92128,9 +90508,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_75adb9d3-6332-4154-8510-5864ce83e223">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17211</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -92284,9 +90661,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ea9a4dc6-f106-4173-915f-1fe910f7677c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15198</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -92440,9 +90814,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_109ec544-e284-4afa-94db-d4405c7c4a0c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14873</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -92596,9 +90967,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_dedea3a8-eb04-4aad-b68f-9f065770d4a5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13772</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -92752,9 +91120,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4e030314-6f89-4d6b-9e98-1d9454461eac">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13163</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -93007,9 +91372,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_25fe242c-5645-47d9-99e9-0e7cd1926cf4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13276</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -93163,9 +91525,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3f119111-e513-4846-b016-d8e724e83f69">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13631</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -93319,9 +91678,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_cf062691-85f9-4ec4-9a3d-15d590334a6c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14202</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -93484,9 +91840,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9b12f99e-5492-4c83-90df-17807e5afa9b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13830</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -93630,9 +91983,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7648c776-ed50-4d12-9ba0-41425b1e10ff">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13395</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -93786,9 +92136,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6ebd86e5-8e3c-4084-93c8-af6ff7b90785">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17102</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -93996,9 +92343,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_92a39be4-4dca-4b02-b871-c9e3fa0b7aa8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14281</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -94152,9 +92496,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b433baeb-f01d-4f4f-8651-a0999314c074">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13161</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -94326,9 +92667,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a32dac76-9ac6-4339-a9dc-efe8ff07c8f2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16900</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -94500,9 +92838,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b09e699e-6b33-435f-a2a1-958a7415b4af">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13106</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -94656,9 +92991,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_dc6e1898-fc88-467e-8c1d-154c670cff55">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17331</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -94812,9 +93144,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_46dcfdfa-65f7-4556-a2d8-877f51cf37db">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17283</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -94968,9 +93297,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7878c54d-a532-404a-b6a5-37b3d8101e57">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13405</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -95124,9 +93450,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c6db9781-4c3f-4e2a-89c7-13c8c107b40d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14767</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -95280,9 +93603,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_068780a0-d8d5-4a7e-932f-9326180249f3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13288</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -95445,9 +93765,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c78c21fd-6afc-4e78-aaf3-a6f7d16db1f4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15085</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -95610,9 +93927,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_28a5fc1d-3be1-46f1-9004-822531ead41b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17149</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -95766,9 +94080,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_08aabdba-ce05-4979-b1a7-fb05987d6565">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14695</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -95922,9 +94233,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7ca1323b-ba44-46ec-8f4f-247129f554f4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17078</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -96078,9 +94386,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2d53f981-e2c4-4d92-b702-0f7bdff8bc85">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15041</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -96234,9 +94539,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e52a3326-9532-401c-88c7-d216f0a47c6f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17189</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -96390,9 +94692,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_01f8a299-8958-4fbf-986f-c425e54d750c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13700</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -96600,9 +94899,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0b39c68f-53d4-4b9f-9424-a938539c3fb1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15247</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -96756,9 +95052,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_289552ef-b7ae-41fe-a960-ac126251000a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13180</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -96912,9 +95205,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d7382b0f-df87-4f25-82c7-d234445bfe2f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13261</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -97068,9 +95358,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c8234df1-99f1-4a51-afd8-b980f5601eb3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16481</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -97242,9 +95529,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_962a530f-5491-4690-9bf0-d3be367bc4d5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13426</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -97398,9 +95682,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e999c98a-35e5-4ec9-be1a-b62bab2fc335">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16551</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -97554,9 +95835,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_83bf5555-82e6-49da-af81-9014536fc449">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14047</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -97710,9 +95988,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9fa56c6f-0f51-4608-8095-2d00973ba6be">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15071</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -97866,9 +96141,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0cda4d94-63ec-4d59-b22a-9e3fe2d33b7a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17360</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -98022,9 +96294,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f966bad9-21c7-46ec-830d-cf3f01d674c1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16161</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -98178,9 +96447,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_53bf7813-aa88-4956-9cfb-8a2d80e8b701">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16934</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -98352,9 +96618,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2f22e4cf-38f5-4751-a1bb-12de2d0faa2b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15317</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -98526,9 +96789,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_04150e12-b665-4d74-93d8-111a319cd923">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14041</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -98700,9 +96960,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_023c54b2-ffbf-4994-9848-1f4be07e9770">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15136</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -98856,9 +97113,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_80394e7a-b395-4611-847c-5c1014f19091">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14228</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -99030,9 +97284,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ae63b544-a312-4eb4-9303-7c6f0259c9a9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16825</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -99222,9 +97473,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_adf9b04d-28ad-4b5b-bbda-1561d4ce6ef3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38300</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -99386,9 +97634,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b5fae8f7-400b-47ed-8c63-5167c7cdaf35">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13254</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -99569,9 +97814,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a8960f3c-6c2c-4de7-ab6a-0b7955b88975">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14264</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -99761,9 +98003,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_52661a10-e281-4ea1-941e-943e15ad4483">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17170</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -99917,9 +98156,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_17279de8-4e04-4a3c-b825-527fbe0390c6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38426</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -100063,9 +98299,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5f782000-2123-4ca0-b10c-9e1ba3e6a7c7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13124</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -100219,9 +98452,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7602f8fb-bb7b-46cd-b8df-9177eb84ea52">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14933</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -100411,9 +98641,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_febc0e94-89c3-4325-beaa-020a162cfa41">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13191</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -100567,9 +98794,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ed63414f-2871-492d-aa79-82f1c2ed7fc1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13789</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -100723,9 +98947,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ae95bc97-dea8-48df-aa3c-065b54cdeb42">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16106</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -100897,9 +99118,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_29ca3e47-0baf-4e50-bdc3-5a0cabb2b841">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14386</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -101089,9 +99307,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4f9f455b-6f9e-4a4b-9aad-12b2977222e5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16003</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -101263,9 +99478,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0a3c587f-6d54-461f-9027-5a9657eadcde">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16870</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -101419,9 +99631,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e9afae2a-e913-4efc-8d63-a13e5d784230">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13235</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -101575,9 +99784,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_99fe4d33-7408-4d23-96f4-16a9b2ca4380">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14125</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -101857,9 +100063,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f0273083-a6a2-4077-b169-51d8243ed4ce">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13321</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -102013,9 +100216,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_666c35b6-f10c-455e-8ee5-fdc536d5c0db">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17046</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -102187,9 +100387,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_625aef9a-5341-4444-a90a-20bfd866af5c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13465</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -102343,9 +100540,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2b85947d-f6e9-4e93-b4d0-c6fbc65f6683">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17212</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -102535,9 +100729,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6d0af922-afb2-40d8-8813-2d0419055e4c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15963</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -102691,9 +100882,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c63f37ff-21e5-4de2-979d-a7f8f6cb0885">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16637</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -102919,9 +101107,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c6c14aaa-1097-42d0-8494-11cf41951b04">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15270</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -103075,9 +101260,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_40032bda-ab46-4af3-a6cf-aa6c7d197fb4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17433</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -103231,9 +101413,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b0013ba3-5fa5-4f4d-96db-530a5cae77f4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14656</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -103387,9 +101566,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ea4bafe0-0a3a-42fd-aeca-1d6e9af33f73">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15680</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -103552,9 +101728,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4dc4eb95-267a-4159-b6ae-ed24c6ca0825">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16266</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -103708,9 +101881,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c6f88691-dc6a-45d9-9be5-3449bb404a68">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15664</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -103864,9 +102034,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9a2cbd17-1e09-4af2-a728-5895489e5ff8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15550</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -104020,9 +102187,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_589ff40a-ad80-427f-a722-7967b7b4ae8e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14969</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -104176,9 +102340,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_85a17883-3777-48f3-a414-09deb5dc31bd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15174</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -104386,9 +102547,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9da3568f-8b57-45df-8d5e-3cecc96280a1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13580</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -104596,9 +102754,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f3dd6bfd-0f65-4a7b-b9e0-9aba2cbdc051">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16378</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -104796,9 +102951,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_edcbc2cf-1216-4ff0-9f19-8714f0884027">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15586</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -104988,9 +103140,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c242b068-7783-49a4-8521-b08597428dd0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14917</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -105144,9 +103293,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_af48b629-5fab-40a4-8fa7-ad766bb141e7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16795</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -105300,9 +103446,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c7db8a1b-87d0-46e3-8467-22ed622ba6d4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38293</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -105446,9 +103589,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_48f4784c-ef00-4fea-939d-3ed9a12e037f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13204</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -105602,9 +103742,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_070521ac-f480-4588-8658-e14d94f278cd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13529</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -105821,9 +103958,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a4d41ef8-6183-4a6e-8b68-b970ec0f877f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16697</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -105977,9 +104111,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d84c3e6f-cf3a-415c-b320-d5360ce42818">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14736</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -106133,9 +104264,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c3fd42d6-add9-442f-8ddd-9c3dec8f427c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15294</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -106307,9 +104435,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_cd1d3fb8-eab6-4c79-9cbb-a59087270266">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13287</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -106481,9 +104606,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4b569c63-7054-4e75-836e-2b9689ca65fd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13272</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -106638,9 +104760,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_683e97d4-e98c-4f8a-bebe-5496a0defbab">
 			<gml:name>浅草寺病院</gml:name>
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16679</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -106902,9 +105021,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_843d087e-577f-4948-80ed-c35d18e61f49">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14174</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -107058,9 +105174,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_45a2f3d7-3c7f-446e-996b-f84456378c3f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16787</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -107214,9 +105327,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9b1637a9-0996-48b8-94a0-90d5ab53041b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15770</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -107370,9 +105480,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_73266e9b-14e9-49ca-bd81-d10db783fa3f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14908</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -107527,9 +105634,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_53a022aa-906a-4d1e-8474-d3f97ef1b15f">
 			<gml:name>東京消防庁日本堤消防署二天門出張所</gml:name>
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14779</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -107683,9 +105787,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7c695779-2829-4dde-8954-d959d76604b3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16780</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -107839,9 +105940,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d0e53a4e-1c49-43f1-821b-04f358b0fc28">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38407</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -107985,9 +106083,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4e608243-c472-44a7-820e-c2f20f15024e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14921</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -108153,9 +106248,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_aa90a4ae-a138-433e-920c-288498f5d3d2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13173</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -108309,9 +106401,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3f489dc9-7214-4ab3-b2cc-4ce493b1fe04">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13542</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -108465,9 +106554,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_38a6dbb3-2884-4847-804e-9456fd95be0a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13901</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -108693,9 +106779,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c612c574-1bd2-4c1d-a77e-df28870ecb17">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16047</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -108849,9 +106932,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1663f89d-6bcb-4540-9a37-ade98180bbd7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14218</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -109050,9 +107130,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ca4468d9-8246-425b-a46a-63f86ffaffc9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13820</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -109206,9 +107283,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e87204f0-55ae-4f26-8e49-c4c21a85d108">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15738</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -109362,9 +107436,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_07a53992-f35a-4421-b647-2b0e35b3504d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16803</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -109518,9 +107589,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_20ba9fc6-5d7c-4f86-ae33-1e581fc57d1a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13138</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -109710,9 +107778,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a991d1c1-6336-4e85-9045-0a8f63bb05ae">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15455</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -109866,9 +107931,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_de22679e-5590-490d-ad12-82d20730ab11">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16888</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -110040,9 +108102,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5d364b41-835f-412f-a0aa-9f2ca3870502">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16769</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -110214,9 +108273,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2e5dbb50-6d85-4c76-a1a9-093312332bd2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15135</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -110478,9 +108534,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_29286ad7-f104-4c7c-a2e9-81bf46f525e8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14961</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -110643,9 +108696,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_30a6844f-e370-434c-b2fa-481bae6ab57f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14978</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -110799,9 +108849,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_332f2b98-9069-42c8-a6d3-1e9ece187c58">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16456</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -110955,9 +109002,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8e0d947b-32dc-4754-a708-06a4716ab492">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13575</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -111111,9 +109155,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9238b1a8-9b29-4af5-abdc-4ce6160d8f9a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16526</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -111285,9 +109326,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8d5c1d7f-fdb9-4779-91d0-465537f9fee6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13650</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -111441,9 +109479,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a26ec6e4-51cd-46cb-8d80-6e59b70a3290">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17176</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -111633,9 +109668,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_81c2bff7-88e7-422e-a755-f17d1f7cb8c3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16496</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -111789,9 +109821,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_318d2198-3bcd-44c9-a0ef-372c89f5eb3b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15181</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -111945,9 +109974,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1891c6a2-ee64-4d7e-824a-28becec7894c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15863</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -112101,9 +110127,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_27ce2c9d-e7e4-4e66-a8bd-2cd932740f18">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15926</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -112257,9 +110280,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a5cebf62-ac2f-4aa1-bc42-b6fd1520b73d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15945</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -112431,9 +110451,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_56bda603-55a4-4ffc-8bb6-0ad550f8b4a9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13547</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -112587,9 +110604,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b8aacf43-4b21-456a-b5db-3c4f8e330b0a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13442</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -112743,9 +110757,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f492453c-db5e-473d-a3c3-4c6c4bb557b3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16696</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -112917,9 +110928,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7ec72f6f-9e14-497a-8642-84c2cb96ef26">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16777</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -113073,9 +111081,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_82b87d89-6dc0-4c30-91d6-e25f615f58b0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16992</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -113274,9 +111279,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_17159425-6193-4026-9fe1-1bea505fd538">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15142</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -113475,9 +111477,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_969c74ef-d101-4ea6-a983-14d5fddeb5b6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13898</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -113640,9 +111639,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e90b7e48-aef4-4310-9211-0873b9f8c8c9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16619</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -113814,9 +111810,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5e5451a1-9868-49a7-b0c7-8c711c0d0896">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14942</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -113970,9 +111963,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_29dee38e-8223-4031-a1ea-106cef549e23">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16851</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -114162,9 +112152,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_89f4e5dd-f711-4bc6-a319-978c8e195f78">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17308</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -114354,9 +112341,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_300cfbc6-9b21-4c75-bcf7-89041a03ae9e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16635</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -114510,9 +112494,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_25fe61f8-6eaf-4844-8506-38787ed09a9f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14157</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -114666,9 +112647,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c2d145e3-17d3-48d9-81b7-e307935dfd1c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15078</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -114822,9 +112800,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_276ba9ff-9532-402d-88f8-8e2cdab79874">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15901</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -114978,9 +112953,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_447d368e-7a44-4f36-bbe3-3389b5e48574">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16005</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -115152,9 +113124,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9f39a466-3e34-4282-bf45-c0c06454350e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38460</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -115298,9 +113267,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_cb17e52d-ce62-4766-8b61-f59bb819cfd0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15370</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -115454,9 +113420,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1987acae-46df-4922-8dc2-3517020e0650">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16301</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -115600,9 +113563,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d882324b-d3fa-4eb0-bdda-cc7aca87c45a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15670</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -115774,9 +113734,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3c698d2a-fb03-4479-af1c-a96385011a79">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16419</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -115930,9 +113887,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_de6e1d74-06e6-4167-8530-3fdea854aeba">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13178</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -116104,9 +114058,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c11cf42a-d801-4c4c-ad95-228865d462dc">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15235</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -116260,9 +114211,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3a3a1267-ad2f-489c-9fa4-fd8838ca9e6c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16361</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -116416,9 +114364,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3f77e602-fbb6-4f3f-98a9-0f29313c711a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13222</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -116572,9 +114517,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d14833fe-8442-4159-8b0b-ea69fad7e896">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13950</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -116728,9 +114670,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7b94bde7-c921-44f8-acf4-9b331d1b4249">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13632</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -116902,9 +114841,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b6171124-2676-4662-81c1-95a201b37526">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15621</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -117058,9 +114994,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5200069d-84da-4c4f-a15e-bb63449a80de">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13048</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -117268,9 +115201,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c19cf739-8cec-47e8-8520-2eb48807df55">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16196</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -117424,9 +115354,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1f6ee969-8ab8-4234-afda-2d29e4096411">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15362</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -117580,9 +115507,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_398d2fbe-6fde-4220-b8b5-87da71c405eb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38405</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -117762,9 +115686,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_74df5c40-d385-49f2-b83e-85f7cb4d3f8b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38450</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -117944,9 +115865,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_49d36c2c-2ce8-4fb3-9b82-0fbee3a45039">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13723</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -118100,9 +116018,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2f18ab48-fef3-483b-8adc-7c1f306dd67d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14950</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -118256,9 +116171,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4627a57f-c237-433b-a11e-f38cf22087d8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15845</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -118466,9 +116378,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f8391f3a-1b44-4d06-8384-b5dc86e3f0a0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15848</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -118658,9 +116567,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_17c730b4-39bb-444b-86d8-bbfb05278533">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14076</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -118832,9 +116738,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_71c03275-3d5a-4a11-b95b-df1f8a132a07">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16325</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -118988,9 +116891,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_93f9eb1f-f9f5-4b92-b48a-677e7eaac46d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13504</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -119162,9 +117062,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e50eee8b-8ae0-480b-9597-9a8c5a171fc1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13674</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -119354,9 +117251,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1fd4f35d-4fb0-4a88-8e2f-46f0ef99350d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13224</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -119510,9 +117404,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c829f3ff-91b0-4c45-a625-94d29f84cf0e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13269</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -119720,9 +117611,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6216cd08-bd60-43de-ab05-b2ae32fa9f08">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13837</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -119876,9 +117764,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3d44de7b-a696-4c1a-999b-ac3fa3d6a621">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15698</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -120032,9 +117917,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_753fdf3b-88f0-4e09-8da4-92dff2ed3d4c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15505</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -120188,9 +118070,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_aebd5117-28db-43ea-8d57-b2fef9be6afd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16388</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -120362,9 +118241,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_faa31984-5c22-445c-bc9f-6a421ee74a09">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14329</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -120554,9 +118430,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1be27b51-7834-4be3-88f0-1f52b01734d4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17128</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -120710,9 +118583,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7ef9196f-763c-4fe8-9f70-002c3db36c61">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13267</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -120902,9 +118772,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_263cf185-2e42-4457-bf70-47e0094cafa7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13657</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -121085,9 +118952,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ba9efb9b-a1b9-40a2-9fd2-0b4d03bb3e72">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13302</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -121241,9 +119105,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_823581cf-a76c-47a8-9bf6-41817a1c72c0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13796</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -121397,9 +119258,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_00b93705-daa6-4d54-aa72-9e7650bc5074">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14395</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -121589,9 +119447,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_375639b4-7593-4d42-83c2-f630340a1a93">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13425</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -121745,9 +119600,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_aee78b2f-0ba7-4e10-81ad-22b046609890">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14292</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -121919,9 +119771,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_378d036e-1366-494d-8900-ffedf689d852">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13665</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -122102,9 +119951,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_06cb2fae-8787-47fb-aff1-1abdbf96ec12">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13649</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -122258,9 +120104,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f56f2e23-d8b5-4ba2-adcf-0e201e5f41ff">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13294</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -122540,9 +120383,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_65c28dc1-6930-474d-9d70-fc4f8acc572c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38459</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -122686,9 +120526,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ae416eda-4c4b-4a9b-a00b-47a4c5906263">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15485</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -122878,9 +120715,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_03eb5e05-d7a4-435a-9973-a831ab65dd12">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17164</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -123034,9 +120868,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_dfa9ca17-cfda-484c-882b-a0c9c6004290">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16736</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -123190,9 +121021,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0d09e369-aa36-45b3-af7a-4459da1d92f2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16220</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -123382,9 +121210,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_dc66dddf-c830-4938-a68d-ccabaf371150">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13806</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -123538,9 +121363,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9409f797-4541-4f84-8581-e80ade82e27b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15889</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -123694,9 +121516,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c57f2c57-4754-4bfb-8e43-44f7c5b19fea">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13516</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -123850,9 +121669,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3a1a0678-0d1c-44f8-9307-c53ab5e0bf03">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14208</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -124006,9 +121822,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b06e534b-46eb-4154-ada5-b1e271b8ebd4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17227</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -124162,9 +121975,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1a592650-83f5-4add-bd0b-8a653684b8cb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16967</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -124318,9 +122128,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f9419055-e669-482f-b3c1-c20fbd0c0c62">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16490</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -124500,9 +122307,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a8d40dd9-ad81-4876-975a-9b657aea6435">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14014</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -124656,9 +122460,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_71a37447-53a9-462f-a7a6-21f305f77590">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17361</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -124866,9 +122667,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_489dccb1-f194-4df5-8778-c2e182e08a61">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16511</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -125022,9 +122820,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1dbd96df-4f3d-447b-a45d-3312eb0e5c3d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15487</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -125187,9 +122982,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8627dede-3f6d-47eb-ab59-87a2771007b5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16105</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -125361,9 +123153,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c0fad26f-ae54-4f9b-82a7-8885a93b6900">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16172</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -125535,9 +123324,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bfc7bd11-17b0-4bdf-aa0e-39995b71d5c4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15098</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -125691,9 +123477,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7c6dbf89-4b1a-4fa1-a128-db94670dbae6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16396</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -125865,9 +123648,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9d70635d-5f7f-4c27-9ecf-71dbf4079d68">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14533</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -126075,9 +123855,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_90477b2c-6351-473a-b7ec-23cdba303fd7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17268</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -126267,9 +124044,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d748e1f1-e9fd-4c3d-aedc-289efc0f5649">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13156</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -126423,9 +124197,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d87d9bca-1e9a-4063-8178-1a47ac76f297">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16891</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -126579,9 +124350,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_470d6847-2c0b-4f43-a47b-86bef4b3fa17">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13271</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -126735,9 +124503,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b5d93ee4-f0f5-41a5-8e7e-cc2f124d3cb1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15230</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -126891,9 +124656,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_70a88ec0-f654-4be1-80af-76f5034b5caf">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15897</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -127047,9 +124809,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7add5754-8c25-4822-ad5e-2ebc5c1d78d4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15169</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -127203,9 +124962,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8285725b-67be-41e0-8a5d-1fd20657007a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15829</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -127377,9 +125133,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bcc587bd-32fa-4930-868b-8fc6af8f96a2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15101</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -127533,9 +125286,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c85e5ccc-697a-4c32-8e26-056e3a449d47">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13399</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -127689,9 +125439,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_19de4768-c219-485f-b68e-f05b766b2ef2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38443</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -127835,9 +125582,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2558b874-769d-48e6-90ba-e15dd763ac6f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15040</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -127991,9 +125735,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_217694a7-7f43-4c80-ab71-53d601391c58">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17390</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -128147,9 +125888,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_936a49d3-ea6f-41d9-aa11-6645efc7e8b3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15200</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -128303,9 +126041,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c4aadd68-0bb2-47dd-920e-63838aa71800">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17295</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -128459,9 +126194,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6186c0de-308c-4847-982a-0300a06cd371">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13913</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -128615,9 +126347,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_adffe009-e658-4c9a-b6d6-cd30f7e75f4b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16338</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -128771,9 +126500,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2a25a79d-6a96-4edf-9626-1c5ae7be6836">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16289</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -128990,9 +126716,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c13ff6ce-9247-407b-9a71-c4107756b5f2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17199</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -129146,9 +126869,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_64394949-dfeb-4c78-bccf-8396942df151">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14332</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -129302,9 +127022,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b0add0fe-2011-48f9-84cb-b62118042b03">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13533</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -129458,9 +127175,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_cf0ce7b7-0063-4898-be2e-a1e799fbd78b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14120</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -129614,9 +127328,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2e02717b-f6ab-4125-a9c9-29d8145c2ce1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15467</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -129770,9 +127481,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_fddc0fc0-42c3-4583-ae72-1138009fe49b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15861</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -129926,9 +127634,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_67e0487c-3a37-42da-b67e-6f977c65ef1d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13489</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -130100,9 +127805,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2ebf75b5-c5c9-4450-b6b0-991e7a6e22be">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13166</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -130391,9 +128093,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5574c6ba-ba75-4747-93cb-04e5cc6079e8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14064</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -130547,9 +128246,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_52874aef-83a2-42e0-bc17-5bed038cb2d4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13241</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -130703,9 +128399,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_500447e2-09e7-409b-97e4-23ea6cee6fdd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14102</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -131144,9 +128837,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_60499102-7f2a-4a91-b69b-56ea1ed02c78">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17093</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -131345,9 +129035,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e2f3fd02-af43-420c-b3f0-0e6a290d5f76">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16536</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -131537,9 +129224,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_148b462b-9aa6-42fe-825f-c083dad732d2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13590</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -131693,9 +129377,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ab9de7a4-a57d-44b2-b484-26581debdbef">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14486</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -131849,9 +129530,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3f349a80-ba12-4160-80ca-134445e2b4c7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17223</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -132005,9 +129683,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f41ec184-0de2-4f6a-91ad-fba6e1d79993">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13446</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -132179,9 +129854,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b3bf0db2-5b3d-4002-9143-9786e5b2a820">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38402</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -132325,9 +129997,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_33525d18-f7db-4ec0-8d26-819dafa8eb57">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15820</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -132481,9 +130150,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a9d743b0-1f65-4fa0-bf74-d16362ea3c26">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15128</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -132637,9 +130303,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e99b6119-2f97-4f92-b697-614fad4674b2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13332</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -132793,9 +130456,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6a46bd57-74c7-45d6-b8d6-4faacde900c4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13194</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -133066,9 +130726,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_148ab6de-fd5b-42d2-91bd-70e99a66b8fc">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15063</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -133222,9 +130879,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a8703cd9-bfbe-4e50-a88c-7c69a404d3a3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14359</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -133378,9 +131032,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4f0b5273-9164-47b8-8962-285c49bd90cb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15261</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -133534,9 +131185,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d1ffac0a-19bd-46a4-ba61-86addd39e01f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16834</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -133735,9 +131383,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0386e7fe-52ce-4273-a0ab-09834b1dea8f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13865</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -133891,9 +131536,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4eba4f3b-d581-4f28-b949-9f8bfabdec5e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15188</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -134047,9 +131689,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5c6baf66-7322-41ea-a8ba-c8d794b1a230">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17348</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -134239,9 +131878,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_60b4c854-bd15-441a-b673-c8d6a27a24ee">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38445</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -134385,9 +132021,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_11ea362e-3306-4e2b-badd-bbc412139da0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16498</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -134577,9 +132210,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_476272e6-d868-468c-969f-635abfbcb5b6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14067</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -134913,9 +132543,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_fb4a008c-ed55-4fa2-a3c0-8b913b65ae72">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14305</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -135069,9 +132696,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_271a1b93-0eba-4bae-ab1a-06a843cf31c4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13691</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -135225,9 +132849,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c982006a-4b54-4eff-9f51-339d466a28c8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15303</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -135381,9 +133002,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b15cf7d1-5722-4caa-9f57-a96ca42b8220">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14012</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -135537,9 +133155,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_343f3573-2dbe-4bcd-b4f2-354c47f54136">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13436</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -135683,9 +133298,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a9fdd456-3c67-420d-bdc4-f9a83d9fedd9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16369</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -135875,9 +133487,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d52379a9-4526-4c63-89f3-d7d02c4a5046">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15946</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -136103,9 +133712,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ea077023-0838-4ae9-8eaa-8fae9d145eb0">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13361</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -136259,9 +133865,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3ff9212a-34ac-4b6a-b241-b96a6076a6b8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13831</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -136433,9 +134036,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c608268e-b064-4089-9d6c-10d57758514d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13409</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -136589,9 +134189,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_35d14955-b5f4-4816-aff1-43ec7ddd0aff">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15148</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -136799,9 +134396,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6f387938-188f-446d-9b78-e9c36d68136c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15986</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -136955,9 +134549,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_dbd96d81-adb8-431b-ad09-de6637342ba1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17282</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -137111,9 +134702,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6d3e5e77-afef-4b01-a1cb-45c03da9d3b7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16745</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -137267,9 +134855,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_38ab09c3-e2ae-4222-9f7b-ff750644d4cd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17332</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -137423,9 +135008,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_452ad39d-63b5-4961-8c21-a3eeeec147c2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13417</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -137579,9 +135161,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c13037c3-cb9b-491f-9cfe-a5ec2d246055">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16930</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -137735,9 +135314,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3035f607-e189-49e5-8708-599f56696b7a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16933</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -137927,9 +135503,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a7e2039d-da6e-4e25-8232-08ee1bde7267">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15675</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -138128,9 +135701,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5aa1a00c-6754-4c9e-82c1-3bbfd2a0dd25">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15152</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -138284,9 +135854,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ad9cadda-0abd-45fc-826e-85341fca1620">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13634</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -138440,9 +136007,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_929e251a-74f1-4a53-b29f-2fa84ecf4dc6">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15766</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -138596,9 +136160,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bae1b2d7-e160-4cfa-82c2-e6016e6814e9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15969</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -138752,9 +136313,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d259c358-9348-4c86-a68a-939933cc77a1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38447</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -138916,9 +136474,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_eec7b51e-4e8e-4916-8454-80fcf1920c45">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13260</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -139090,9 +136645,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1d32f3bf-dfbe-4cb7-8c89-7943a58d8d46">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16826</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -139246,9 +136798,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_28646101-aed6-4ada-a58d-bb006f8baf7d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15267</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -139420,9 +136969,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ede5df27-10e5-4f80-bf45-705ddff98649">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38254</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -139602,9 +137148,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a96a578a-fd9c-4f74-80ec-80e77d371e75">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16604</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -139758,9 +137301,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3b4bf5d5-bb2f-4264-b702-81d916a7f7a3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15617</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -139923,9 +137463,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3ac3d2e4-b33a-4060-aa6b-ed6812210496">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14557</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -140079,9 +137616,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_39f4b004-a55d-4c23-815a-8bad3ddc2a68">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13742</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -140244,9 +137778,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_20fd7e26-ec4c-4d95-8cd2-808526dc4ffd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17403</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -140400,9 +137931,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_dbe5b650-b957-4599-9362-02aeccb2f600">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17373</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -140556,9 +138084,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bebb93f4-ab7a-4bcc-918c-dd10c09e766f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16756</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -140712,9 +138237,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_653c9b20-3a4c-4fcf-9d58-048dcf329a5c">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15092</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -140868,9 +138390,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_be3b42bd-d6fb-4a22-9ffb-4c5c3934aeeb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16107</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -141024,9 +138543,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_352c0cd4-7037-4907-9edc-5c5edfe0090a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13551</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -141180,9 +138696,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_262542ed-ef40-4682-9a55-95809155b12e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16151</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -141390,9 +138903,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9e19aaa4-aba0-4867-b1ab-6fd9a2300188">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13356</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -141591,9 +139101,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2dc4c4a5-2fe4-4cbd-a074-13af959af4bd">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17027</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -141765,9 +139272,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4f24275e-cf8e-4f9e-b7f7-aa964ef4b86d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16665</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -141921,9 +139425,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e698dffd-55ed-4bd9-b798-de9b8667d3e8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13946</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -142167,9 +139668,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0b0b4567-6862-4fc8-911e-15131d3cdcca">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17285</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -142323,9 +139821,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_78440321-6905-450c-8725-7c249c23ea11">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13056</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -142479,9 +139974,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_da0ffafe-4cd1-4a44-b6be-cf3382e0acf9">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13688</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -142644,9 +140136,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0a46af8a-0c3c-47c5-9c04-8bf254d9d9b3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38399</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -142790,9 +140279,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_296e58d6-14f1-4bba-ac6b-9f687481cc40">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-38401</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -142972,9 +140458,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_452e3561-0e32-43b8-ac2b-04361dcd602a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16702</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -143218,9 +140701,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f98ee779-2760-4236-af71-0cfafe60c379">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16087</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -143383,9 +140863,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ecc23f4f-6cc1-4894-8054-0c21c261ea30">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15204</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -143557,9 +141034,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8f832bae-8e4f-472b-971e-b581a48bd94b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15439</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -143731,9 +141205,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1f12cb59-ac96-47da-9bcc-02d391e18aa3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15781</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -143914,9 +141385,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_fd7faa59-71d9-4fe2-abf2-2cafb0653758">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16030</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -144106,9 +141574,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1f41b640-ab37-4976-acc9-0a8485728ea1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15871</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -144298,9 +141763,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7a33fdc1-5faf-4539-bd9f-a1212138109d">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14607</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -144454,9 +141916,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_26a427b4-cfe8-49ec-9af4-fce816c02eeb">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13240</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -144610,9 +142069,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_52f0dd7a-88e0-4c31-91a1-c455c371d0a2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13523</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -144802,9 +142258,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6c6a795a-1acc-4d73-b6dd-5a21452c9d34">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17286</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -144958,9 +142411,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5c9e477d-170d-41e4-a629-1aa8bdc7947b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17129</gen:value>
-			</gen:stringAttribute>
 			<gen:genericAttributeSet name="荒川水系荒川洪水浸水想定区域（計画規模）">
 				<gen:stringAttribute name="規模">
 					<gen:value>L1</gen:value>
@@ -145104,9 +142554,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_63a16172-60cc-4faa-8c36-25c5cc0f1c1a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13058</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -145260,9 +142707,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6eb74f3f-9324-45a3-ba38-88f676f8db47">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13382</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -145416,9 +142860,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d5cc04ef-1bae-473b-be68-fe662d8c150f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13133</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -145590,9 +143031,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_024cf21f-83af-40a6-947b-5cd8bcd2216f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13579</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -145746,9 +143184,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b00c3cf8-9c4e-429f-b65b-5ec5a4c3170b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13728</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -145902,9 +143337,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4b15860c-ca51-468d-99a2-de59f833f79f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16416</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -146058,9 +143490,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6675d10e-69d3-42e4-85b5-1717f5443b7e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13386</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -146214,9 +143643,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2b825e56-b83d-4101-92d8-e6f720e69608">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17404</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -146370,9 +143796,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_139209f5-f2fe-48ab-acfa-ee55dd73f870">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13266</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -146526,9 +143949,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_428482a6-b902-4ff0-a734-df782dc71b0f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16540</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -146754,9 +144174,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d0dd1cdc-eaaa-4d2a-b4fc-b272b8caeba3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14050</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -146910,9 +144327,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0a061138-a56d-48f3-b5b1-f0afb0ec1f82">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13273</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -147120,9 +144534,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b2c985b2-fd6b-4dfe-aab8-9abb1a50c6f4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16661</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -147456,9 +144867,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b14b4d3f-cd72-48ce-b697-5efe2e454896">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16993</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -147612,9 +145020,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_811aa32c-268e-4e0e-b0f4-64bfc38d2db2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15309</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -147813,9 +145218,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e33ec9e7-7517-4108-a16e-1e3757f1a770">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13285</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -147969,9 +145371,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_974f1814-7a6e-4f26-ae3a-1080b413ebe4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15721</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -148143,9 +145542,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9149dc4c-969e-46bd-b8c5-e824ac6069f1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13822</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -148299,9 +145695,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e6efa15d-dcfd-4d56-8d5b-7a895b25fef8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15907</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -148509,9 +145902,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3432ee8a-d815-4a27-9cba-c28698a9a2e2">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13676</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -148701,9 +146091,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_47a60091-77f6-4c59-b2e5-c9aca4eea359">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15875</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -148857,9 +146244,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_227e053e-d911-4d4e-b6fd-63edf7ee0320">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13444</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -149049,9 +146433,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_31e001e3-3747-405e-b5ea-79daa137e054">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17114</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -149205,9 +146586,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_30c16666-63d8-42ed-b690-f74f448d38ec">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15634</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -149361,9 +146739,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d22ba305-68ee-4067-92cf-1d5afada53f1">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13107</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -149553,9 +146928,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c1b894ad-b832-4150-9308-ec097c8bef99">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17011</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -149763,9 +147135,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_76e4a1c4-b5b5-4cbd-8f97-dfd710e1beae">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13741</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -149919,9 +147288,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_178908b2-9b4d-4c95-8690-6852fe807e33">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15126</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -150129,9 +147495,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_389ffcbd-56af-446d-a041-42d9e8e9f549">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15826</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -150285,9 +147648,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f8d5fa13-1dd4-4631-b803-54f8e5409638">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13679</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -150459,9 +147819,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5af67a5b-75d7-4d1c-bae4-e8b9b2c6643a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15582</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -150624,9 +147981,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_39476c51-72a2-4fa0-a7c1-56607d6e7b01">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16971</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -150780,9 +148134,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f170e69e-c670-4f6e-be3e-71cce2de00f3">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15925</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -150936,9 +148287,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3fab0895-c964-4bcf-9625-58c96a275990">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13140</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -151101,9 +148449,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c3b0414e-fa37-48f0-bdfe-c3063c0147d4">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15043</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -151275,9 +148620,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6a988290-fccc-4228-bf45-5d08c9c7bc95">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13084</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -151431,9 +148773,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f5ecf191-3380-4e41-ba23-8d97da2ec376">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15717</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -151587,9 +148926,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2c1b65f7-880f-4a3b-9146-b33ddd04d934">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17134</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -151743,9 +149079,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_8eb0ea96-d5ce-4665-bdaf-c924af724277">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13488</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -151899,9 +149232,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_601510e3-bfea-4fa2-a079-ab70982a1b55">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16528</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -152073,9 +149403,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_99abc656-0791-4673-8f05-ac3e8b0ea0fa">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15441</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -152229,9 +149556,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e25687c3-91f9-4a87-9e5a-0b4bcbceb465">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14294</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -152385,9 +149709,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_31c6394c-3e3e-4133-b47c-6291b2984579">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15795</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -152712,9 +150033,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_76a81e02-0b71-4544-a2b7-d104361296c5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-15928</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -152868,9 +150186,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3f8e45bc-3f0e-4159-a127-cd1cbe980b3b">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16355</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -153024,9 +150339,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e8b0fcfd-7878-44ad-809b-ddf4cf12ab9a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14840</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -153270,9 +150582,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_37b00d0d-3b0e-4a21-87dc-8eb883ac1b13">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16581</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -153444,9 +150753,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3da284f6-2037-4b5b-bad4-4f45f1f1a184">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17297</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -153600,9 +150906,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_5da5a79d-9192-4f78-9e9f-7fe8c9c7f97f">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16533</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -153756,9 +151059,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_df880c1a-e2e2-4929-8784-356738d9aee7">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-13538</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -153930,9 +151230,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f67add33-efea-46b4-a5f5-0da15fcc6aa5">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16343</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -154140,9 +151437,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c9f7beaa-6b81-4c81-9ba3-8c1476af372a">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-14367</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>25</gen:value>
 			</gen:stringAttribute>
@@ -154296,9 +151590,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4775a52a-f6bd-4399-991c-002e53a69b6e">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-16620</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -154452,9 +151743,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_cb5815b8-c993-4895-b8ad-08985c2fef04">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-17106</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>

@@ -8,9 +8,6 @@
 	</gml:boundedBy>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_877f4f45-cfab-4fba-b3fe-112e54cd9a86">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-22981</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
@@ -188,9 +185,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_cec934d9-bfcb-40cd-8cfd-7519b5fb4803">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-22999</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
@@ -351,9 +345,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_31891d22-68c6-4121-ac39-7d06a388f311">
 			<gml:name>区立桜橋中学校</gml:name>
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-23137</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
@@ -999,9 +990,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_be91af3c-59d7-4c99-8ff1-01350eb38d77">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-22765</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
@@ -1161,9 +1149,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_173615dd-6912-4630-acd4-50f6308e82b8">
-			<gen:stringAttribute name="建物ID">
-				<gen:value>13106-bldg-22955</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
