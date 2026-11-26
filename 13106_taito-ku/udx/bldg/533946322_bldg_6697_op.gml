@@ -22,96 +22,41 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			<app:theme>rgbTexture</app:theme>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014217.jpg</app:imageURI>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014218.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014217_p61987_4">
+					<app:target uri="#poly_TK3014218_p61989_6">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61987_4">0.4671731 0.4546483 0.5350362 0.4611058 0.5156985 0.9732665 0.4478354 0.966809 0.4671731 0.4546483</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014218_p61989_6">0.4484458 0.6571429 0.4973752 0.6571429 0.4973752 0.9983674 0.4484458 0.9983674 0.4484458 0.6571429</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014217_p61987_0">
+					<app:target uri="#poly_TK3014218_p61989_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61987_0">0.8001935 0.4863366 0.8248705 0.4886847 0.827831 0.4102759 0.8694103 0.4142323 0.8664498 0.4926412 0.8613558 0.4921564 0.8605054 0.5146781 0.815136 0.5103611 0.7966486 1 0.7808557 0.9984972 0.8001935 0.4863366</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014218_p61989_3">0 0.6571429 0.1042661 0.6571429 0.1042661 0.9983674 0 0.9983674 0 0.6571429</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014217_p61987_1">
+					<app:target uri="#poly_TK3014218_p61989_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61987_1">0.251188 0.2490322 0.2511903 0.345736 0.3212206 0.3457319 0.3212206 0.403125 0.0268475 0.403125 0.0268476 0.2963687 0 0.2963687 1e-7 0.1385348 0.2015697 0.1385348 0.2015697 0.004797 0.3794267 0.004797 0.3794266 0.2608757 0.3212207 0.2608757 0.3212207 0.2490281 0.251188 0.2490322</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014218_p61989_2">0.8543983 0.6571429 0.9947522 0.6571429 0.9947522 0.9983674 0.8543983 0.9983674 0.8543983 0.6571429</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014217_p61988_0">
+					<app:target uri="#poly_TK3014218_p61989_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61988_0">0.3212206 0.3457319 0.2511903 0.345736 0.251188 0.2490322 0.3212207 0.2490281 0.3212206 0.3457319</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014218_p61989_0">0.6473792 0.2236715 0.1918078 0.223672 0.1918076 0.6285698 0.0038766 0.6285714 0.003876 0.0069728 0.6473804 0.0069728 0.6473792 0.2236715</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014217_p61987_2">
+					<app:target uri="#poly_TK3014218_p61989_5">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61987_2">0.272085 0.4360849 0.3295877 0.4415565 0.31025 0.9537172 0.2527473 0.9482456 0.272085 0.4360849</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014218_p61989_5">0.19569 0.6571429 0.4484458 0.6571429 0.4484458 0.9983674 0.19569 0.9983674 0.19569 0.6571429</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014217_p61987_7">
+					<app:target uri="#poly_TK3014218_p61989_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61987_7">0.5992632 0.4672173 0.8001935 0.4863366 0.7808557 0.9984972 0.5799254 0.9793779 0.5992632 0.4672173</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014218_p61989_4">0.1042661 0.6571429 0.19569 0.6571429 0.19569 0.9983674 0.1042661 0.9983674 0.1042661 0.6571429</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014217_p61988_1">
+					<app:target uri="#poly_TK3014218_p61989_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61988_1">0.9468504 0.920344 0.9963561 0.920344 0.9963561 0.9964057 0.9468504 0.9964057 0.9468504 0.920344</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014217_p62076_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p62076_2">0.9172906 0.5117145 0.9444543 0.5117145 0.9444543 1 0.9172906 1 0.9172906 0.5117145</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014217_p61987_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61987_8">0.0087501 0.9250283 0.0272375 0.4353893 0 0.4327976 0.0008504 0.4102759 0.04058 0.4140563 0.0212423 0.926217 0.0087501 0.9250283</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014217_p61987_10">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61987_10">0.1506851 0.4245332 0.272085 0.4360849 0.2527473 0.9482456 0.1313473 0.9366939 0.1506851 0.4245332</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014217_p62076_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p62076_0">0.3212206 0.3663946 0.3212207 0.2608757 0.361125 0.2608757 0.3611271 0.3663928 0.3212206 0.3663946</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014217_p61987_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61987_6">0.5533616 0.4628496 0.5992632 0.4672173 0.5799254 0.9793779 0.5340239 0.9750102 0.5533616 0.4628496</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014217_p62076_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p62076_1">0.9172906 1 0.8720472 1 0.8720472 0.5117145 0.9172906 0.5117145 0.9172906 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014217_p61988_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61988_3">0.9468504 0.778125 0.9963561 0.778125 0.9963561 0.8541842 0.9468504 0.8541842 0.9468504 0.778125</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014217_p61987_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61987_5">0.5350362 0.4611058 0.5533616 0.4628496 0.5340239 0.9750102 0.5156985 0.9732665 0.5350362 0.4611058</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014217_p61988_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61988_2">0.9468504 0.8541842 0.9963561 0.8541842 0.9963561 0.920344 0.9468504 0.920344 0.9468504 0.8541842</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014217_p61987_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61987_3">0.3295877 0.4415565 0.4671731 0.4546483 0.4478354 0.966809 0.31025 0.9537172 0.3295877 0.4415565</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014217_p61987_9">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014217_p61987_9">0.04058 0.4140563 0.1506851 0.4245332 0.1313473 0.9366939 0.0212423 0.926217 0.04058 0.4140563</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014218_p61989_1">0.4973752 0.6571429 0.8543983 0.6571429 0.8543983 0.9983674 0.4973752 0.9983674 0.4973752 0.6571429</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -228,524 +173,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<app:target uri="#poly_TK3014251_p62080_6">
 						<app:TexCoordList>
 							<app:textureCoordinates ring="#line_TK3014251_p62080_6">0.3493902 0.3465657 0.2620514 0.3465657 0.2620514 0.0103649 0.3493902 0.0103649 0.3493902 0.3465657</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014221.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014221_p62002_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014221_p62002_3">0.6226149 0.8505245 0.5242524 0.8505245 0.5242524 0.0165294 0.6226149 0.0165294 0.6226149 0.8505245</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014221_p62077_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014221_p62077_0">0.8691327 0.1600232 0.9660139 0.1600232 0.966014 1 0.869133 1 0.8691327 0.1600232</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014221_p62002_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014221_p62002_2">0.2129449 0.0165294 0.2129449 1 0.1523464 1 0.1523464 0.8505245 0 0.8505245 0 0.0165294 0.2129449 0.0165294</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014221_p62002_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014221_p62002_1">0.3113074 0.0165294 0.3113074 1 0.2129449 1 0.2129449 0.0165294 0.3113074 0.0165294</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014221_p62077_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014221_p62077_1">0.9993238 0.9756098 0.9726027 0.9756098 0.9726027 0.473921 0.9993238 0.473921 0.9993238 0.9756098</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014221_p62002_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014221_p62002_0">0.6255708 0.1600232 0.8691327 0.1600232 0.869133 1 0.6255709 0.9999999 0.6255708 0.1600232</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014221_p62002_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014221_p62002_4">0.5242524 0.8505245 0.3719059 0.8505245 0.3719059 1 0.3113074 1 0.3113074 0.0165294 0.5242524 0.0165294 0.5242524 0.8505245</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014222.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014222_p61993_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014222_p61993_3">0.2442693 0.9986427 0.1925843 0.9986427 0.1925843 0.0095237 0.2442693 0.0095237 0.2442693 0.9986427</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014222_p61993_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014222_p61993_2">0.2872947 0.9986427 0.2442693 0.9986427 0.2442693 0.0095237 0.2872947 0.0095237 0.2872947 0.9986427</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014222_p61993_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014222_p61993_1">0.3091293 0.9986427 0.2872947 0.9986427 0.2872947 0.0095237 0.3091293 0.0095237 0.3091293 0.9986427</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014222_p61993_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014222_p61993_5">0.1755254 0.9986427 0.1384168 0.9986427 0.1384168 0.0095237 0.1755254 0.0095237 0.1755254 0.9986427</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014222_p61992_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014222_p61992_1">0.9999222 0.9781134 0.904277 0.9781134 0.904277 0.1428571 0.9999222 0.1428571 0.9999222 0.9781134</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014222_p61993_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014222_p61993_8">0.4953389 0.9986427 0.4953389 0.9756239 0.605967 0.9756239 0.605967 0.9986427 0.4953389 0.9986427</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014222_p61992_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014222_p61992_0">0.6269913 0.2412081 0.6269904 1 0.6089613 1 0.6089615 0.2412081 0.6269913 0.2412081</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014222_p61993_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014222_p61993_7">0.3091293 0.0095237 0.5076305 0.0095237 0.5076305 0.9756239 0.4953389 0.9756239 0.4953389 0.9986427 0.3091293 0.9986427 0.3091293 0.0095237</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014222_p61993_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014222_p61993_6">0.0122921 0.9986427 0.0122921 0.9756239 0 0.9756239 0 0.0095237 0.1384168 0.0095237 0.1384168 0.9986427 0.0122921 0.9986427</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014222_p61993_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014222_p61993_4">0.1925843 0.9986427 0.1755254 0.9986427 0.1755254 0.0095237 0.1925843 0.0095237 0.1925843 0.9986427</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014222_p61993_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014222_p61993_0">0.6269904 1 0.6269913 0.2412081 0.8119884 0.2412078 0.8119884 0.4957339 0.83701 0.4957339 0.83701 0.8502381 0.9001189 0.8502381 0.9001188 1 0.6269904 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014211.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014211_p61965_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014211_p61965_1">0.7138889 0.4772283 0.8309842 0.477228 0.8309842 0.985981 0.7138889 0.9859813 0.7138889 0.4772283</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014211_p61965_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014211_p61965_3">0.375 0.9766355 0.375 0.626952 0.6876463 0.626952 0.6876463 0.9766355 0.375 0.9766355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014211_p61965_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014211_p61965_4">0.3520406 0.8211656 0.3209797 0.9523992 0.0083333 0.9523992 0.0083333 0.6962617 0.3209797 0.6962617 0.3520406 0.8211656</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014211_p61965_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014211_p61965_2">0.3520406 0.643988 0.0393943 0.643988 0.0083333 0.5127544 0.0393943 0.3878505 0.3520406 0.3878505 0.3520406 0.643988</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014211_p61965_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014211_p61965_5">0.3209797 0.0288212 0.3209797 0.3785047 0.0083333 0.3785047 0.0083333 0.0288212 0.3209797 0.0288212</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014211_p61965_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014211_p61965_0">0.9860526 0.985981 0.8638889 0.9859813 0.8638889 0.4772283 0.9860526 0.477228 0.9860526 0.985981</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014216.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014216_p61985_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61985_7">0.0807342 0.9981999 0.026982 0.9981999 0.026982 0.4721104 0.0544899 0.4721104 0.0544899 0.4019696 0.0807342 0.4019696 0.0807342 0.9981999</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61985_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61985_8">0.2967612 0.4019696 0.2967612 0.5516032 0.2550262 0.5516032 0.2550262 0.4019696 0.2967612 0.4019696</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61984_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61984_2">0.6129666 0.1740891 0.6129666 0.0631154 0.6649781 0.0631154 0.6649781 0.1740891 0.6129666 0.1740891</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61984_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61984_0">0.5325758 0.1088232 0.4472464 0.1088232 0.4472465 0.0068928 0.5325759 0.0068928 0.5325758 0.1088232</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61985_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61985_1">0.4472464 0.1088232 0.5325758 0.1088232 0.5325758 0.1058173 0.5702977 0.1058091 0.5702977 0.2672064 0.3247341 0.2672064 0.3247341 0.2494228 0 0.2494228 0 0.0068928 0.2479949 0.0068928 0.2479949 0.1305104 0.3300637 0.1305104 0.3300637 0.0068928 0.4472465 0.0068928 0.4472464 0.1088232</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61986_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61986_1">0.6149313 0.2631579 0.6149313 0.1741435 0.8172979 0.1741435 0.8172979 0.2631579 0.6149313 0.2631579</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61985_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61985_6">0.79247 0.4019696 0.798474 0.4019696 0.798474 0.9981999 0.79247 0.9981999 0.79247 0.4019696</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61985_10">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61985_10">0.8551348 0.1417004 0.8551348 0.2633029 0.8212181 0.2633029 0.8212181 0.1417004 0.8551348 0.1417004</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61983_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61983_0">0.3300637 0.1305104 0.2479949 0.1305104 0.2479949 0.0068928 0.3300637 0.0068928 0.3300637 0.1305104</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61985_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61985_4">0.4846614 0.4019696 0.5665428 0.4019696 0.5665428 0.9981999 0.4846614 0.9981999 0.4846614 0.4019696</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61985_11">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61985_11">0.0544899 0.4019696 0.0544899 0.4721104 0 0.4721104 0 0.4019696 0.0544899 0.4019696</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61985_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61985_0">0.96932 0.4019696 0.96932 0.4721104 0.9968336 0.4721104 0.9968336 0.9981999 0.798474 0.9981999 0.798474 0.4019696 0.96932 0.4019696</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61986_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61986_0">0.5702977 0.2672064 0.5702977 0.1058091 0.609836 0.1058005 0.6098442 0.2672064 0.5702977 0.2672064</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61985_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61985_5">0.5665428 0.4019696 0.79247 0.4019696 0.79247 0.9981999 0.5665428 0.9981999 0.5665428 0.4019696</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61985_9">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61985_9">0.7466013 0.0463697 0.7466013 0.1700405 0.6994106 0.1700405 0.6994106 0.0463697 0.7466013 0.0463697</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61985_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61985_3">0.4846614 0.9981999 0.1141324 0.9981999 0.1141324 0.2753036 0.1734987 0.2753036 0.1734987 0.4019696 0.2550262 0.4019696 0.2550262 0.5516032 0.3121239 0.5516032 0.3121239 0.4019696 0.4846614 0.4019696 0.4846614 0.9981999</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61985_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61985_2">0.0807342 0.9981999 0.0807342 0.4019696 0.0797194 0.4019696 0.0797194 0.2753036 0.1141324 0.2753036 0.1141324 0.9981999 0.0807342 0.9981999</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014216_p61984_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014216_p61984_1">0.6649781 0.1740891 0.6649781 0.0631154 0.6951278 0.0631154 0.6951278 0.1740891 0.6649781 0.1740891</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014252.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014252_p62085_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62085_1">0.8251721 0.5885838 0.4387352 0.5885838 0.4387355 0.2352941 0.5433428 0.2352941 0.5433426 0.3097531 0.8251725 0.3097531 0.8251721 0.5885838</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62084_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62084_4">0.1798604 0.210084 0.4283672 0.210084 0.4283672 0.4597383 0.3594522 0.4597383 0.3594522 0.6006646 0.2283216 0.6006646 0.2283216 0.4597383 0.1798604 0.4597383 0.1798604 0.210084</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62085_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62085_0">0.4783303 0.9921231 0 0.9921231 0 0.7554482 0.1126691 0.7554482 0.1126691 0.6218487 0.2369823 0.6218487 0.2369823 0.7554482 0.4783303 0.7554482 0.4783303 0.9921231</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62082_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62082_3">0.0770395 0.1890756 0.0296165 0.1625491 0.0059289 0.1625491 0.0059289 0.0210747 0.1158283 0.0210747 0.1158283 0.1625491 0.0770395 0.1890756</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62082_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62082_0">0.7687747 0.7510585 0.7687749 0.6176471 0.9715074 0.6176471 0.9715073 0.7510583 0.7687747 0.7510585</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62084_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62084_1">0.1798604 0.4597383 0.1518169 0.4597383 0.1518169 0.210084 0.1798604 0.210084 0.1798604 0.4597383</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62085_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62085_2">0.4783303 0.7554482 0.5602394 0.7554482 0.5602394 0.9921231 0.4783303 0.9921231 0.4783303 0.7554482</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62082_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62082_2">0.2423105 0.1890756 0.1324111 0.1890756 0.1324111 0.0476012 0.1560989 0.0476012 0.2035218 0.0210748 0.2423105 0.0476012 0.2423105 0.1890756</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62085_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62085_3">0.5602394 0.7554482 0.7362554 0.7554482 0.7362554 0.9921231 0.5602394 0.9921231 0.5602394 0.7554482</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62084_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62084_0">0.8300396 0.386291 0.8300396 0.2298963 0.996214 0.2298969 0.9962141 0.6134454 0.8726078 0.6134447 0.8726078 0.3862913 0.8300396 0.386291</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62084_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62084_2">0.1518169 0.4597383 0.0814302 0.4597383 0.0814302 0.210084 0.1518169 0.210084 0.1518169 0.4597383</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62084_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62084_3">0.0814302 0.4597383 0 0.4597383 0 0.210084 0.0814302 0.210084 0.0814302 0.4597383</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62086_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62086_0">0.256917 0.1854952 0.2569171 0.109244 0.4562323 0.1092436 0.4562323 0.1854952 0.256917 0.1854952</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62082_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62082_1">0.7687749 0.7941176 0.9715075 0.7941176 0.9715073 0.9546746 0.7687747 0.9546748 0.7687749 0.7941176</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014252_p62085_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014252_p62085_4">0.7362554 0.7554482 0.7581285 0.7554482 0.7581285 0.9921231 0.7362554 0.9921231 0.7362554 0.7554482</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014223.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014223_p62004_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014223_p62004_0">0.5717172 0.0245411 0.5937845 0.0245413 0.5937846 1 0.5717178 1 0.5717172 0.0245411</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014223_p62003_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014223_p62003_5">0.2914725 0.0392156 0.5196812 0.0392156 0.5196812 0.5714085 0.5057905 0.5714085 0.5057905 0.991138 0.2914725 0.991138 0.2914725 0.0392156</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014223_p62003_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014223_p62003_1">0.5937846 1 0.5937845 0.0245413 0.8122588 0.0245434 0.8122588 0.2886401 0.9342533 0.2886435 0.9342533 1 0.5937846 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014223_p62003_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014223_p62003_0">0.0138909 0.991138 0.0138909 0.5714085 0 0.5714085 0 0.0392156 0.151416 0.0392156 0.151416 0.991138 0.0138909 0.991138</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014223_p62003_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014223_p62003_2">0.2914725 0.991138 0.2453371 0.991138 0.2453371 0.0392156 0.2914725 0.0392156 0.2914725 0.991138</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014223_p62003_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014223_p62003_4">0.1685441 0.991138 0.151416 0.991138 0.151416 0.0392156 0.1685441 0.0392156 0.1685441 0.991138</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014223_p62003_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014223_p62003_3">0.2453371 0.991138 0.1685441 0.991138 0.1685441 0.0392156 0.2453371 0.0392156 0.2453371 0.991138</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014223_p62003_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014223_p62003_6">0.5057905 0.991138 0.5057905 0.5714085 0.5690544 0.5714085 0.5690544 0.991138 0.5057905 0.991138</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014223_p62004_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014223_p62004_1">0.9984028 0.9669867 0.939394 0.9669867 0.939394 0.4705882 0.9984028 0.4705882 0.9984028 0.9669867</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014253.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014253_p62089_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62089_0">0.676816 0.2596154 0.6768159 0.5127434 0.6031761 0.5127434 0.6031746 0.2596154 0.676816 0.2596154</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62092_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62092_1">0.3040538 0.8401145 0.2269729 0.8401145 0.2269729 0.9204956 0.1940333 0.9204956 0.1940333 0.5384615 0.3040538 0.5384615 0.3040538 0.8401145</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62090_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62090_2">0.5277778 0.7080144 0.5277778 0.5393324 0.6996898 0.5393324 0.6996898 0.7080144 0.5277778 0.7080144</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62092_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62092_2">0 0.9519362 0 0.5384615 0.1940333 0.5384615 0.1940333 0.9204956 0.0968463 0.9204956 0.0968463 0.9519362 0 0.9519362</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62091_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62091_1">0.7405361 0.7596154 0.7103175 0.7596154 0.7103175 0.5450978 0.7405361 0.5450978 0.7405361 0.7596154</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62087_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62087_4">0.1210318 0.2154217 0.1380081 0.2154217 0.1380081 0.5048077 0.1210318 0.5048077 0.1210318 0.2154217</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62092_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62092_0">0.420635 0.1510927 0.5411358 0.1510927 0.5411338 0.5192307 0.4206351 0.5192304 0.420635 0.1510927</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62092_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62092_3">0.3040538 0.5384615 0.5200806 0.5384615 0.5200806 0.9928683 0.4012407 0.9928683 0.4012407 0.8401145 0.3040538 0.8401145 0.3040538 0.5384615</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62087_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62087_0">0.7996032 0.6945 0.7996033 0.5240384 0.9890614 0.5240384 0.9890614 0.6944999 0.7996032 0.6945</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62087_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62087_3">0.1663414 0.2502792 0.1833178 0.2502792 0.1833178 0.2067307 0.1963576 0.2067307 0.1963576 0.2869406 0.2296952 0.2869406 0.2296952 0.4746431 0.1663414 0.4746431 0.156746 0.3697345 0.1663414 0.2502792</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62090_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62090_0">0.5317461 0.826313 0.7177027 0.8263075 0.7177025 0.7692307 0.7914138 0.7692312 0.7914134 0.9891999 0.6832883 0.9891999 0.6832883 0.8941191 0.5317464 0.89412 0.5317461 0.826313</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62090_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62090_3">0.7460318 0.7557994 0.7460318 0.6538461 0.7889814 0.6538461 0.7889814 0.7557994 0.7460318 0.7557994</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62089_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62089_2">0.3655193 0.4060346 0.3655193 0.5192307 0.2420635 0.5192307 0.2420635 0.4060346 0.3655193 0.4060346</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62091_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62091_0">0.5476191 0.5192307 0.5476198 0.1508386 0.5991483 0.1508375 0.5991483 0.5192299 0.5476191 0.5192307</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62087_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62087_1">0.9890614 0.7451923 0.9890614 0.9382477 0.7996032 0.9382479 0.7996033 0.7451923 0.9890614 0.7451923</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62089_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62089_1">0.2420635 0.4060346 0.2420635 0.1060517 0.4112839 0.1060517 0.4112839 0.245458 0.3655193 0.245458 0.3655193 0.4060346 0.2420635 0.4060346</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62087_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62087_2">0.0882379 0.5048077 0.0882379 0.2016589 0.0210807 0.2016589 0.0210807 0.0892827 0.0059524 0.0892827 0.0059524 0.0481476 0.0552513 0.0248974 0.0985469 0.0481476 0.0985469 0.5048077 0.0882379 0.5048077</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014253_p62090_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014253_p62090_1">0.6996898 0.7692307 0.5277778 0.7692307 0.5277778 0.7080144 0.6996898 0.7080144 0.6996898 0.7692307</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014219.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014219_p61990_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014219_p61990_5">0.3047197 0.1023982 0.489013 0.1023982 0.5033666 0.1852042 0.5033666 1 0.3047197 1 0.3047197 0.1023982</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014219_p61990_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014219_p61990_3">0.5033666 0.1852042 0.6094407 0.1852042 0.6094407 1 0.5033666 1 0.5033666 0.1852042</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014219_p61990_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014219_p61990_2">0.1986456 1 0 1 0 0.1852042 0.0143522 0.1023982 0.1986456 0.1023982 0.1986456 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014219_p62075_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014219_p62075_2">0.6496955 0.3243243 0.6496955 0.2396242 0.7014548 0.2396242 0.7014548 0.3243243 0.6496955 0.3243243</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014219_p61990_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014219_p61990_4">0.1986456 0.1023982 0.2185566 0.1023982 0.2185566 0.0177919 0.2702586 0.0177919 0.2702586 0.1023982 0.3047197 0.1023982 0.3047197 1 0.1986456 1 0.1986456 0.1023982</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014219_p62075_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014219_p62075_3">0.6129707 0.3243243 0.6129707 0.2396242 0.6496955 0.2396242 0.6496955 0.3243243 0.6129707 0.3243243</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014219_p62075_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014219_p62075_0">0.9225941 0.9782026 0.9225941 0.7477492 0.9980178 0.7477478 0.9980178 0.9782029 0.9225941 0.9782026</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014219_p62075_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014219_p62075_1">0.7014548 0.3243243 0.7014548 0.2396242 0.7381798 0.2396242 0.7381798 0.3243243 0.7014548 0.3243243</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014219_p61990_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014219_p61990_0">0.6479504 1 0.6479506 0.3341075 0.9166084 0.3341074 0.9166083 0.5504409 0.8631309 0.5504409 0.8631312 0.8750059 0.9166083 0.8750059 0.9166083 0.9999999 0.6479504 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014219_p61990_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014219_p61990_1">0.6479504 1 0.6129717 0.9999999 0.6129707 0.3341074 0.6479506 0.3341075 0.6479504 1</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -923,213 +350,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014218.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014218_p61989_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014218_p61989_6">0.4484458 0.6571429 0.4973752 0.6571429 0.4973752 0.9983674 0.4484458 0.9983674 0.4484458 0.6571429</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014218_p61989_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014218_p61989_3">0 0.6571429 0.1042661 0.6571429 0.1042661 0.9983674 0 0.9983674 0 0.6571429</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014218_p61989_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014218_p61989_2">0.8543983 0.6571429 0.9947522 0.6571429 0.9947522 0.9983674 0.8543983 0.9983674 0.8543983 0.6571429</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014218_p61989_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014218_p61989_0">0.6473792 0.2236715 0.1918078 0.223672 0.1918076 0.6285698 0.0038766 0.6285714 0.003876 0.0069728 0.6473804 0.0069728 0.6473792 0.2236715</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014218_p61989_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014218_p61989_5">0.19569 0.6571429 0.4484458 0.6571429 0.4484458 0.9983674 0.19569 0.9983674 0.19569 0.6571429</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014218_p61989_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014218_p61989_4">0.1042661 0.6571429 0.19569 0.6571429 0.19569 0.9983674 0.1042661 0.9983674 0.1042661 0.6571429</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014218_p61989_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014218_p61989_1">0.4973752 0.6571429 0.8543983 0.6571429 0.8543983 0.9983674 0.4973752 0.9983674 0.4973752 0.6571429</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014220.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014220_p62001_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p62001_0">0.6441704 0.746098 0.6441709 0.6833321 0.7355883 0.6833327 0.7355879 0.746098 0.6441704 0.746098</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61995_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61995_2">0.3457031 0.4591188 0.4815906 0.4591188 0.4815906 0.564658 0.3457031 0.564658 0.3457031 0.4591188</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61995_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61995_1">0.5620537 0.322526 0.5620537 0.3331985 0.3457031 0.3331985 0.3457031 0.2276596 0.5620537 0.2276596 0.5620537 0.2632802 0.5025214 0.2632802 0.5025214 0.322526 0.5620537 0.322526</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61999_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61999_2">0.3090388 0.1378568 0.3090388 0.195129 0.0019531 0.195129 0.0019531 1e-7 0.238014 1e-7 0.238014 0.0267065 0.4289867 0.0267065 0.4289867 0.1378568 0.3090388 0.1378568</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p62001_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p62001_2">0.734375 0.0234043 0.7714952 0.0234043 0.7714952 0.0906731 0.734375 0.0906731 0.734375 0.0234043</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61997_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61997_3">0.7531097 0.5293717 0.6908078 0.5293717 0.6908078 0.5652773 0.65625 0.5652773 0.65625 0.5080664 0.6672045 0.5080664 0.6672045 0.2510638 0.7531097 0.2510638 0.7531097 0.5293717</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61998_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61998_0">0.551514 1 0.5515141 0.8814312 0.6033205 0.881431 0.6033205 1 0.551514 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61995_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61995_0">0.4333069 0.8814315 0.4333064 0.7262019 0.6033206 0.7262019 0.6033205 0.881431 0.4333069 0.8814315</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61996_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61996_3">0.9375 0.3285491 0.9963956 0.3285491 0.9963956 0.3644434 0.9375 0.3644434 0.9375 0.3285491</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61999_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61999_3">0 0.6646832 0 0.2000285 0.3434007 0.2000285 0.3434007 0.3504934 0.1740615 0.3504934 0.1740615 0.3883682 0.2639767 0.3883682 0.2639767 0.6395165 0.0738482 0.6395165 0.0738482 0.6646832 0 0.6646832</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61999_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61999_0">0.2639767 0.9963127 0.2639767 1 0 1 0 0.8576864 0.0738482 0.8576864 0.0738482 0.8828531 0.2639767 0.8828531 0.2639767 0.9428397 0.3033025 0.9428397 0.3033025 0.9963127 0.2639767 0.9963127</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p62005_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p62005_1">0.9394531 0.5638298 0.9394531 0.3673573 0.9990789 0.3673573 0.9990789 0.5638298 0.9394531 0.5638298</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p62005_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p62005_0">0.9812734 1 0.9468496 1 0.9468498 0.6374126 0.9812736 0.6374126 0.9812734 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61997_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61997_2">0.8385432 0.5293717 0.7531097 0.5293717 0.7531097 0.2510638 0.8385432 0.2510638 0.8385432 0.5293717</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61996_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61996_2">0.9375 0.2340426 0.9963956 0.2340426 0.9963956 0.2699372 0.9375 0.2699372 0.9375 0.2340426</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p62000_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p62000_3">0.6926808 0.2489362 0.6926808 0.2058297 0.7420729 0.2058297 0.7420729 0.2489362 0.6926808 0.2489362</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61996_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61996_1">0.6523077 0.8657334 0.6033205 0.8657335 0.6033206 0.7785935 0.6523082 0.7785937 0.6523077 0.8657334</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61997_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61997_1">0.8755624 0.2510638 0.8755624 0.5080664 0.9354027 0.5080664 0.9354027 0.5293717 0.8385432 0.5293717 0.8385432 0.2510638 0.8755624 0.2510638</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p62001_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p62001_1">0.734375 0.0906731 0.7714952 0.0906731 0.7714952 0.13307 0.734375 0.13307 0.734375 0.0906731</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61994_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61994_2">0.796875 0.1646184 0.9400888 0.1646184 0.9400888 0.2319149 0.796875 0.2319149 0.796875 0.1646184</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61994_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61994_0">0.3457031 1 0.3457034 0.7262019 0.4333064 0.7262019 0.4333069 0.8814315 0.5515141 0.8814312 0.551514 1 0.3457031 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61995_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61995_3">0.4815906 0.3715689 0.4815906 0.4591188 0.3457031 0.4591188 0.3457031 0.3331985 0.5620537 0.3331985 0.6531452 0.3331985 0.6531452 0.3715689 0.4815906 0.3715689</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61999_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61999_4">0.2639767 0.8828531 0.0738482 0.8828531 0.0738482 0.6395165 0.2639767 0.6395165 0.2639767 0.8828531</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p62000_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p62000_2">0.7420729 0.2489362 0.7420729 0.2058297 0.7785037 0.2058297 0.7785037 0.2489362 0.7420729 0.2489362</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61999_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61999_1">0.6033205 0.8657335 0.6523077 0.8657334 0.6523082 0.7785937 0.6033206 0.7785935 0.6033206 0.7262019 0.6441706 0.7262019 0.6441704 0.746098 0.7866118 0.746098 0.7866123 0.6374125 0.7916558 0.6374125 0.791655 0.6961821 0.8647977 0.6961821 0.8647981 0.6374126 0.9468498 0.6374126 0.9468496 1 0.6033205 1 0.6033205 0.881431 0.6033205 0.8657335</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p62000_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p62000_1">0.65625 0.2489362 0.65625 0.2058297 0.6926808 0.2058297 0.6926808 0.2489362 0.65625 0.2489362</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61996_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61996_0">0.9375 0.2699372 0.9963956 0.2699372 0.9963956 0.3285491 0.9375 0.3285491 0.9375 0.2699372</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p62001_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p62001_3">0.734375 0.13307 0.7714952 0.13307 0.7714952 0.0955244 0.7935211 0.0955244 0.7935211 0.200339 0.734375 0.200339 0.734375 0.13307</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p62000_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p62000_0">0.791655 0.6961821 0.7916558 0.6374125 0.8647981 0.6374126 0.8647977 0.6961821 0.791655 0.6961821</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61997_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61997_0">0.7866126 0.5701762 0.7866118 0.746098 0.7355879 0.746098 0.7355883 0.6833327 0.6441709 0.6833321 0.6441719 0.5701759 0.7866126 0.5701762</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61999_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61999_5">0.2639767 0.3883682 0.1740615 0.3883682 0.1740615 0.3087952 0.2639767 0.3087952 0.2639767 0.3883682</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014220_p61994_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014220_p61994_1">0.7336035 0.0341685 0.7336035 0.1957447 0.4316406 0.1957447 0.4316406 0.0341685 0.7336035 0.0341685</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
 					<app:imageURI>53394632_bldg_6697_appearance/tk3014214.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
 					<app:target uri="#poly_TK3014214_p61981_3">
@@ -1246,6 +466,219 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<app:target uri="#poly_TK3014214_p61981_2">
 						<app:TexCoordList>
 							<app:textureCoordinates ring="#line_TK3014214_p61981_2">0.6847978 0.0475552 0.6847978 0.3738318 0.6778266 0.3738318 0.6778266 0.0475552 0.6847978 0.0475552</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014219.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014219_p61990_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014219_p61990_5">0.3047197 0.1023982 0.489013 0.1023982 0.5033666 0.1852042 0.5033666 1 0.3047197 1 0.3047197 0.1023982</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014219_p61990_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014219_p61990_3">0.5033666 0.1852042 0.6094407 0.1852042 0.6094407 1 0.5033666 1 0.5033666 0.1852042</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014219_p61990_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014219_p61990_2">0.1986456 1 0 1 0 0.1852042 0.0143522 0.1023982 0.1986456 0.1023982 0.1986456 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014219_p62075_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014219_p62075_2">0.6496955 0.3243243 0.6496955 0.2396242 0.7014548 0.2396242 0.7014548 0.3243243 0.6496955 0.3243243</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014219_p61990_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014219_p61990_4">0.1986456 0.1023982 0.2185566 0.1023982 0.2185566 0.0177919 0.2702586 0.0177919 0.2702586 0.1023982 0.3047197 0.1023982 0.3047197 1 0.1986456 1 0.1986456 0.1023982</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014219_p62075_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014219_p62075_3">0.6129707 0.3243243 0.6129707 0.2396242 0.6496955 0.2396242 0.6496955 0.3243243 0.6129707 0.3243243</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014219_p62075_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014219_p62075_0">0.9225941 0.9782026 0.9225941 0.7477492 0.9980178 0.7477478 0.9980178 0.9782029 0.9225941 0.9782026</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014219_p62075_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014219_p62075_1">0.7014548 0.3243243 0.7014548 0.2396242 0.7381798 0.2396242 0.7381798 0.3243243 0.7014548 0.3243243</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014219_p61990_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014219_p61990_0">0.6479504 1 0.6479506 0.3341075 0.9166084 0.3341074 0.9166083 0.5504409 0.8631309 0.5504409 0.8631312 0.8750059 0.9166083 0.8750059 0.9166083 0.9999999 0.6479504 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014219_p61990_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014219_p61990_1">0.6479504 1 0.6129717 0.9999999 0.6129707 0.3341074 0.6479506 0.3341075 0.6479504 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014217.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014217_p61987_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61987_4">0.4671731 0.4546483 0.5350362 0.4611058 0.5156985 0.9732665 0.4478354 0.966809 0.4671731 0.4546483</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61987_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61987_0">0.8001935 0.4863366 0.8248705 0.4886847 0.827831 0.4102759 0.8694103 0.4142323 0.8664498 0.4926412 0.8613558 0.4921564 0.8605054 0.5146781 0.815136 0.5103611 0.7966486 1 0.7808557 0.9984972 0.8001935 0.4863366</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61987_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61987_1">0.251188 0.2490322 0.2511903 0.345736 0.3212206 0.3457319 0.3212206 0.403125 0.0268475 0.403125 0.0268476 0.2963687 0 0.2963687 1e-7 0.1385348 0.2015697 0.1385348 0.2015697 0.004797 0.3794267 0.004797 0.3794266 0.2608757 0.3212207 0.2608757 0.3212207 0.2490281 0.251188 0.2490322</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61988_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61988_0">0.3212206 0.3457319 0.2511903 0.345736 0.251188 0.2490322 0.3212207 0.2490281 0.3212206 0.3457319</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61987_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61987_2">0.272085 0.4360849 0.3295877 0.4415565 0.31025 0.9537172 0.2527473 0.9482456 0.272085 0.4360849</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61987_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61987_7">0.5992632 0.4672173 0.8001935 0.4863366 0.7808557 0.9984972 0.5799254 0.9793779 0.5992632 0.4672173</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61988_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61988_1">0.9468504 0.920344 0.9963561 0.920344 0.9963561 0.9964057 0.9468504 0.9964057 0.9468504 0.920344</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p62076_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p62076_2">0.9172906 0.5117145 0.9444543 0.5117145 0.9444543 1 0.9172906 1 0.9172906 0.5117145</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61987_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61987_8">0.0087501 0.9250283 0.0272375 0.4353893 0 0.4327976 0.0008504 0.4102759 0.04058 0.4140563 0.0212423 0.926217 0.0087501 0.9250283</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61987_10">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61987_10">0.1506851 0.4245332 0.272085 0.4360849 0.2527473 0.9482456 0.1313473 0.9366939 0.1506851 0.4245332</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p62076_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p62076_0">0.3212206 0.3663946 0.3212207 0.2608757 0.361125 0.2608757 0.3611271 0.3663928 0.3212206 0.3663946</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61987_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61987_6">0.5533616 0.4628496 0.5992632 0.4672173 0.5799254 0.9793779 0.5340239 0.9750102 0.5533616 0.4628496</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p62076_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p62076_1">0.9172906 1 0.8720472 1 0.8720472 0.5117145 0.9172906 0.5117145 0.9172906 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61988_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61988_3">0.9468504 0.778125 0.9963561 0.778125 0.9963561 0.8541842 0.9468504 0.8541842 0.9468504 0.778125</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61987_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61987_5">0.5350362 0.4611058 0.5533616 0.4628496 0.5340239 0.9750102 0.5156985 0.9732665 0.5350362 0.4611058</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61988_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61988_2">0.9468504 0.8541842 0.9963561 0.8541842 0.9963561 0.920344 0.9468504 0.920344 0.9468504 0.8541842</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61987_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61987_3">0.3295877 0.4415565 0.4671731 0.4546483 0.4478354 0.966809 0.31025 0.9537172 0.3295877 0.4415565</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014217_p61987_9">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014217_p61987_9">0.04058 0.4140563 0.1506851 0.4245332 0.1313473 0.9366939 0.0212423 0.926217 0.04058 0.4140563</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014222.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014222_p61993_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014222_p61993_3">0.2442693 0.9986427 0.1925843 0.9986427 0.1925843 0.0095237 0.2442693 0.0095237 0.2442693 0.9986427</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014222_p61993_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014222_p61993_2">0.2872947 0.9986427 0.2442693 0.9986427 0.2442693 0.0095237 0.2872947 0.0095237 0.2872947 0.9986427</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014222_p61993_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014222_p61993_1">0.3091293 0.9986427 0.2872947 0.9986427 0.2872947 0.0095237 0.3091293 0.0095237 0.3091293 0.9986427</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014222_p61993_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014222_p61993_5">0.1755254 0.9986427 0.1384168 0.9986427 0.1384168 0.0095237 0.1755254 0.0095237 0.1755254 0.9986427</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014222_p61992_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014222_p61992_1">0.9999222 0.9781134 0.904277 0.9781134 0.904277 0.1428571 0.9999222 0.1428571 0.9999222 0.9781134</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014222_p61993_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014222_p61993_8">0.4953389 0.9986427 0.4953389 0.9756239 0.605967 0.9756239 0.605967 0.9986427 0.4953389 0.9986427</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014222_p61992_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014222_p61992_0">0.6269913 0.2412081 0.6269904 1 0.6089613 1 0.6089615 0.2412081 0.6269913 0.2412081</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014222_p61993_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014222_p61993_7">0.3091293 0.0095237 0.5076305 0.0095237 0.5076305 0.9756239 0.4953389 0.9756239 0.4953389 0.9986427 0.3091293 0.9986427 0.3091293 0.0095237</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014222_p61993_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014222_p61993_6">0.0122921 0.9986427 0.0122921 0.9756239 0 0.9756239 0 0.0095237 0.1384168 0.0095237 0.1384168 0.9986427 0.0122921 0.9986427</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014222_p61993_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014222_p61993_4">0.1925843 0.9986427 0.1755254 0.9986427 0.1755254 0.0095237 0.1925843 0.0095237 0.1925843 0.9986427</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014222_p61993_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014222_p61993_0">0.6269904 1 0.6269913 0.2412081 0.8119884 0.2412078 0.8119884 0.4957339 0.83701 0.4957339 0.83701 0.8502381 0.9001189 0.8502381 0.9001188 1 0.6269904 1</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -1498,148 +931,349 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014226.jpg</app:imageURI>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014223.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014226_p62016_2">
+					<app:target uri="#poly_TK3014223_p62004_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014226_p62016_2">0.2947846 0.4186844 0.2947846 0.2173913 0.387071 0.2173913 0.387071 0.4186844 0.2947846 0.4186844</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014223_p62004_0">0.5717172 0.0245411 0.5937845 0.0245413 0.5937846 1 0.5717178 1 0.5717172 0.0245411</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014226_p62017_4">
+					<app:target uri="#poly_TK3014223_p62003_5">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014226_p62017_4">0.6426252 0.7884284 0.4869597 0.7884284 0.4869597 0.4347826 0.6426252 0.4347826 0.6426252 0.7884284</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014223_p62003_5">0.2914725 0.0392156 0.5196812 0.0392156 0.5196812 0.5714085 0.5057905 0.5714085 0.5057905 0.991138 0.2914725 0.991138 0.2914725 0.0392156</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014226_p62016_3">
+					<app:target uri="#poly_TK3014223_p62003_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014226_p62016_3">0.5382792 0.4186844 0.5382792 0.2173913 0.6156017 0.2173913 0.6156017 0.4186844 0.5382792 0.4186844</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014223_p62003_1">0.5937846 1 0.5937845 0.0245413 0.8122588 0.0245434 0.8122588 0.2886401 0.9342533 0.2886435 0.9342533 1 0.5937846 1</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014226_p62017_3">
+					<app:target uri="#poly_TK3014223_p62003_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014226_p62017_3">0.8306735 0.4347826 0.8306735 0.9978834 0.6481144 0.9978834 0.6481144 0.7884284 0.6426252 0.7884284 0.6426252 0.4347826 0.8306735 0.4347826</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014223_p62003_0">0.0138909 0.991138 0.0138909 0.5714085 0 0.5714085 0 0.0392156 0.151416 0.0392156 0.151416 0.991138 0.0138909 0.991138</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014226_p62016_4">
+					<app:target uri="#poly_TK3014223_p62003_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014226_p62016_4">0.4551203 0.4186844 0.4551203 0.2173913 0.5382792 0.2173913 0.5382792 0.4186844 0.4551203 0.4186844</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014223_p62003_2">0.2914725 0.991138 0.2453371 0.991138 0.2453371 0.0392156 0.2914725 0.0392156 0.2914725 0.991138</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014226_p62016_1">
+					<app:target uri="#poly_TK3014223_p62003_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014226_p62016_1">0.387071 0.4186844 0.387071 0.2173913 0.4551203 0.2173913 0.4551203 0.4186844 0.387071 0.4186844</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014223_p62003_4">0.1685441 0.991138 0.151416 0.991138 0.151416 0.0392156 0.1685441 0.0392156 0.1685441 0.991138</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014226_p62016_0">
+					<app:target uri="#poly_TK3014223_p62003_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014226_p62016_0">0.2837715 0.5176585 0.2837716 0.9972528 0 0.9972521 0 0.0955803 0.1492674 0.0955807 0.1492674 0.5176581 0.2837715 0.5176585</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014223_p62003_3">0.2453371 0.991138 0.1685441 0.991138 0.1685441 0.0392156 0.2453371 0.0392156 0.2453371 0.991138</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014226_p62017_5">
+					<app:target uri="#poly_TK3014223_p62003_6">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014226_p62017_5">0.4869597 0.7884284 0.472348 0.7884284 0.472348 0.4347826 0.4869597 0.4347826 0.4869597 0.7884284</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014223_p62003_6">0.5057905 0.991138 0.5057905 0.5714085 0.5690544 0.5714085 0.5690544 0.991138 0.5057905 0.991138</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014226_p62017_0">
+					<app:target uri="#poly_TK3014223_p62004_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014226_p62017_0">0.292304 0.0693588 0.2923041 0.9972528 0.2837716 0.9972528 0.2837715 0.5176585 0.1492674 0.5176581 0.1492674 0.0955807 0 0.0955803 0 0.0086966 0.2760063 0.0086957 0.292304 0.0693588</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014226_p62017_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014226_p62017_2">0.9965156 0.7884284 0.9819399 0.7884284 0.9819399 0.9978834 0.8306735 0.9978834 0.8306735 0.4347826 0.9965156 0.4347826 0.9965156 0.7884284</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014226_p62017_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014226_p62017_1">0.472348 0.7884284 0.2947846 0.7884284 0.2947846 0.4347826 0.472348 0.4347826 0.472348 0.7884284</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014223_p62004_1">0.9984028 0.9669867 0.939394 0.9669867 0.939394 0.4705882 0.9984028 0.4705882 0.9984028 0.9669867</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014227.jpg</app:imageURI>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014220.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014227_p62018_4">
+					<app:target uri="#poly_TK3014220_p62001_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014227_p62018_4">0.2232346 0.9487513 0.0080214 0.9487513 0.0080214 0.4739583 0.2232346 0.4739583 0.271159 0.7006232 0.2232346 0.9487513</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014220_p62001_0">0.6441704 0.746098 0.6441709 0.6833321 0.7355883 0.6833327 0.7355879 0.746098 0.6441704 0.746098</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014227_p62018_1">
+					<app:target uri="#poly_TK3014220_p61995_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014227_p62018_1">0.9859472 0.078125 0.9859473 0.4675613 0.5855616 0.4675613 0.5855615 0.078125 0.9859472 0.078125</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014220_p61995_2">0.3457031 0.4591188 0.4815906 0.4591188 0.4815906 0.564658 0.3457031 0.564658 0.3457031 0.4591188</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014227_p62018_2">
+					<app:target uri="#poly_TK3014220_p61995_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014227_p62018_2">0.559929 0.9487513 0.3447158 0.9487513 0.2967915 0.7006232 0.3447158 0.4739583 0.559929 0.4739583 0.559929 0.9487513</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014220_p61995_1">0.5620537 0.322526 0.5620537 0.3331985 0.3457031 0.3331985 0.3457031 0.2276596 0.5620537 0.2276596 0.5620537 0.2632802 0.5025214 0.2632802 0.5025214 0.322526 0.5620537 0.322526</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014227_p62018_0">
+					<app:target uri="#poly_TK3014220_p61999_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014227_p62018_0">0.5855616 0.9472066 0.5855615 0.5260416 0.9859472 0.5260417 0.9859473 0.9472066 0.5855616 0.9472066</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014220_p61999_2">0.3090388 0.1378568 0.3090388 0.195129 0.0019531 0.195129 0.0019531 1e-7 0.238014 1e-7 0.238014 0.0267065 0.4289867 0.0267065 0.4289867 0.1378568 0.3090388 0.1378568</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014227_p62018_3">
+					<app:target uri="#poly_TK3014220_p62001_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014227_p62018_3">0.0080214 0 0.2600496 0 0.2600496 0.414009 0.0080214 0.414009 0.0080214 0</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014220_p62001_2">0.734375 0.0234043 0.7714952 0.0234043 0.7714952 0.0906731 0.734375 0.0906731 0.734375 0.0234043</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014227_p62018_5">
+					<app:target uri="#poly_TK3014220_p61997_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014227_p62018_5">0.5381246 0.414009 0.2860963 0.414009 0.2860963 0 0.5381246 0 0.5381246 0.414009</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014220_p61997_3">0.7531097 0.5293717 0.6908078 0.5293717 0.6908078 0.5652773 0.65625 0.5652773 0.65625 0.5080664 0.6672045 0.5080664 0.6672045 0.2510638 0.7531097 0.2510638 0.7531097 0.5293717</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61998_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61998_0">0.551514 1 0.5515141 0.8814312 0.6033205 0.881431 0.6033205 1 0.551514 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61995_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61995_0">0.4333069 0.8814315 0.4333064 0.7262019 0.6033206 0.7262019 0.6033205 0.881431 0.4333069 0.8814315</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61996_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61996_3">0.9375 0.3285491 0.9963956 0.3285491 0.9963956 0.3644434 0.9375 0.3644434 0.9375 0.3285491</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61999_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61999_3">0 0.6646832 0 0.2000285 0.3434007 0.2000285 0.3434007 0.3504934 0.1740615 0.3504934 0.1740615 0.3883682 0.2639767 0.3883682 0.2639767 0.6395165 0.0738482 0.6395165 0.0738482 0.6646832 0 0.6646832</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61999_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61999_0">0.2639767 0.9963127 0.2639767 1 0 1 0 0.8576864 0.0738482 0.8576864 0.0738482 0.8828531 0.2639767 0.8828531 0.2639767 0.9428397 0.3033025 0.9428397 0.3033025 0.9963127 0.2639767 0.9963127</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p62005_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p62005_1">0.9394531 0.5638298 0.9394531 0.3673573 0.9990789 0.3673573 0.9990789 0.5638298 0.9394531 0.5638298</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p62005_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p62005_0">0.9812734 1 0.9468496 1 0.9468498 0.6374126 0.9812736 0.6374126 0.9812734 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61997_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61997_2">0.8385432 0.5293717 0.7531097 0.5293717 0.7531097 0.2510638 0.8385432 0.2510638 0.8385432 0.5293717</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61996_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61996_2">0.9375 0.2340426 0.9963956 0.2340426 0.9963956 0.2699372 0.9375 0.2699372 0.9375 0.2340426</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p62000_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p62000_3">0.6926808 0.2489362 0.6926808 0.2058297 0.7420729 0.2058297 0.7420729 0.2489362 0.6926808 0.2489362</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61996_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61996_1">0.6523077 0.8657334 0.6033205 0.8657335 0.6033206 0.7785935 0.6523082 0.7785937 0.6523077 0.8657334</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61997_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61997_1">0.8755624 0.2510638 0.8755624 0.5080664 0.9354027 0.5080664 0.9354027 0.5293717 0.8385432 0.5293717 0.8385432 0.2510638 0.8755624 0.2510638</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p62001_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p62001_1">0.734375 0.0906731 0.7714952 0.0906731 0.7714952 0.13307 0.734375 0.13307 0.734375 0.0906731</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61994_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61994_2">0.796875 0.1646184 0.9400888 0.1646184 0.9400888 0.2319149 0.796875 0.2319149 0.796875 0.1646184</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61994_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61994_0">0.3457031 1 0.3457034 0.7262019 0.4333064 0.7262019 0.4333069 0.8814315 0.5515141 0.8814312 0.551514 1 0.3457031 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61995_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61995_3">0.4815906 0.3715689 0.4815906 0.4591188 0.3457031 0.4591188 0.3457031 0.3331985 0.5620537 0.3331985 0.6531452 0.3331985 0.6531452 0.3715689 0.4815906 0.3715689</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61999_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61999_4">0.2639767 0.8828531 0.0738482 0.8828531 0.0738482 0.6395165 0.2639767 0.6395165 0.2639767 0.8828531</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p62000_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p62000_2">0.7420729 0.2489362 0.7420729 0.2058297 0.7785037 0.2058297 0.7785037 0.2489362 0.7420729 0.2489362</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61999_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61999_1">0.6033205 0.8657335 0.6523077 0.8657334 0.6523082 0.7785937 0.6033206 0.7785935 0.6033206 0.7262019 0.6441706 0.7262019 0.6441704 0.746098 0.7866118 0.746098 0.7866123 0.6374125 0.7916558 0.6374125 0.791655 0.6961821 0.8647977 0.6961821 0.8647981 0.6374126 0.9468498 0.6374126 0.9468496 1 0.6033205 1 0.6033205 0.881431 0.6033205 0.8657335</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p62000_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p62000_1">0.65625 0.2489362 0.65625 0.2058297 0.6926808 0.2058297 0.6926808 0.2489362 0.65625 0.2489362</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61996_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61996_0">0.9375 0.2699372 0.9963956 0.2699372 0.9963956 0.3285491 0.9375 0.3285491 0.9375 0.2699372</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p62001_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p62001_3">0.734375 0.13307 0.7714952 0.13307 0.7714952 0.0955244 0.7935211 0.0955244 0.7935211 0.200339 0.734375 0.200339 0.734375 0.13307</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p62000_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p62000_0">0.791655 0.6961821 0.7916558 0.6374125 0.8647981 0.6374126 0.8647977 0.6961821 0.791655 0.6961821</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61997_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61997_0">0.7866126 0.5701762 0.7866118 0.746098 0.7355879 0.746098 0.7355883 0.6833327 0.6441709 0.6833321 0.6441719 0.5701759 0.7866126 0.5701762</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61999_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61999_5">0.2639767 0.3883682 0.1740615 0.3883682 0.1740615 0.3087952 0.2639767 0.3087952 0.2639767 0.3883682</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014220_p61994_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014220_p61994_1">0.7336035 0.0341685 0.7336035 0.1957447 0.4316406 0.1957447 0.4316406 0.0341685 0.7336035 0.0341685</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394632_bldg_6697_appearance/tk3014224.jpg</app:imageURI>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014216.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014224_p62006_0">
+					<app:target uri="#poly_TK3014216_p61985_7">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014224_p62006_0">0.6839378 0.9966024 0.6839378 0.9319085 0.8819396 0.9319088 0.8819396 0.9966026 0.6839378 0.9966024</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014216_p61985_7">0.0807342 0.9981999 0.026982 0.9981999 0.026982 0.4721104 0.0544899 0.4721104 0.0544899 0.4019696 0.0807342 0.4019696 0.0807342 0.9981999</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014224_p62007_1">
+					<app:target uri="#poly_TK3014216_p61985_8">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014224_p62007_1">0.3314493 0.0067567 0.4077902 0.0067567 0.4077902 0.9993079 0.3314493 0.9993079 0.3314493 0.0067567</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014216_p61985_8">0.2967612 0.4019696 0.2967612 0.5516032 0.2550262 0.5516032 0.2550262 0.4019696 0.2967612 0.4019696</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014224_p62007_0">
+					<app:target uri="#poly_TK3014216_p61984_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014224_p62007_0">0.8819396 0.9319088 0.6839378 0.9319085 0.6839378 0.3989897 0.7695513 0.39899 0.7695513 0.1756756 0.8819396 0.1756759 0.8819396 0.9319088</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014216_p61984_2">0.6129666 0.1740891 0.6129666 0.0631154 0.6649781 0.0631154 0.6649781 0.1740891 0.6129666 0.1740891</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014224_p62007_4">
+					<app:target uri="#poly_TK3014216_p61984_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014224_p62007_4">0.6628986 0.0067567 0.6628986 0.1150056 0.6797476 0.1150056 0.6797476 0.9993079 0.5241044 0.9993079 0.5241044 0.0067567 0.6628986 0.0067567</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014216_p61984_0">0.5325758 0.1088232 0.4472464 0.1088232 0.4472465 0.0068928 0.5325759 0.0068928 0.5325758 0.1088232</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014224_p62006_1">
+					<app:target uri="#poly_TK3014216_p61985_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014224_p62006_1">0.888601 0.2702702 0.9974504 0.2702702 0.9974504 0.9859545 0.888601 0.9859545 0.888601 0.2702702</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014216_p61985_1">0.4472464 0.1088232 0.5325758 0.1088232 0.5325758 0.1058173 0.5702977 0.1058091 0.5702977 0.2672064 0.3247341 0.2672064 0.3247341 0.2494228 0 0.2494228 0 0.0068928 0.2479949 0.0068928 0.2479949 0.1305104 0.3300637 0.1305104 0.3300637 0.0068928 0.4472465 0.0068928 0.4472464 0.1088232</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014224_p62007_2">
+					<app:target uri="#poly_TK3014216_p61986_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014224_p62007_2">0.4077902 0.0067567 0.4659505 0.0067567 0.4659505 0.9993079 0.4077902 0.9993079 0.4077902 0.0067567</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014216_p61986_1">0.6149313 0.2631579 0.6149313 0.1741435 0.8172979 0.1741435 0.8172979 0.2631579 0.6149313 0.2631579</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014224_p62007_6">
+					<app:target uri="#poly_TK3014216_p61985_6">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014224_p62007_6">0.1344947 0.0067567 0.1344947 0.1150056 0 0.1150056 0 0.0067567 0.1344947 0.0067567</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014216_p61985_6">0.79247 0.4019696 0.798474 0.4019696 0.798474 0.9981999 0.79247 0.9981999 0.79247 0.4019696</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014224_p62007_3">
+					<app:target uri="#poly_TK3014216_p61985_10">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014224_p62007_3">0.4659505 0.0067567 0.5241044 0.0067567 0.5241044 0.9993079 0.4659505 0.9993079 0.4659505 0.0067567</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014216_p61985_10">0.8551348 0.1417004 0.8551348 0.2633029 0.8212181 0.2633029 0.8212181 0.1417004 0.8551348 0.1417004</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TK3014224_p62007_5">
+					<app:target uri="#poly_TK3014216_p61983_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014224_p62007_5">0.3314493 0.9993079 0.1176458 0.9993079 0.1176458 0.1150056 0.1344947 0.1150056 0.1344947 0.0067567 0.3314493 0.0067567 0.3314493 0.9993079</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014216_p61983_0">0.3300637 0.1305104 0.2479949 0.1305104 0.2479949 0.0068928 0.3300637 0.0068928 0.3300637 0.1305104</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014216_p61985_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014216_p61985_4">0.4846614 0.4019696 0.5665428 0.4019696 0.5665428 0.9981999 0.4846614 0.9981999 0.4846614 0.4019696</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014216_p61985_11">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014216_p61985_11">0.0544899 0.4019696 0.0544899 0.4721104 0 0.4721104 0 0.4019696 0.0544899 0.4019696</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014216_p61985_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014216_p61985_0">0.96932 0.4019696 0.96932 0.4721104 0.9968336 0.4721104 0.9968336 0.9981999 0.798474 0.9981999 0.798474 0.4019696 0.96932 0.4019696</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014216_p61986_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014216_p61986_0">0.5702977 0.2672064 0.5702977 0.1058091 0.609836 0.1058005 0.6098442 0.2672064 0.5702977 0.2672064</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014216_p61985_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014216_p61985_5">0.5665428 0.4019696 0.79247 0.4019696 0.79247 0.9981999 0.5665428 0.9981999 0.5665428 0.4019696</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014216_p61985_9">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014216_p61985_9">0.7466013 0.0463697 0.7466013 0.1700405 0.6994106 0.1700405 0.6994106 0.0463697 0.7466013 0.0463697</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014216_p61985_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014216_p61985_3">0.4846614 0.9981999 0.1141324 0.9981999 0.1141324 0.2753036 0.1734987 0.2753036 0.1734987 0.4019696 0.2550262 0.4019696 0.2550262 0.5516032 0.3121239 0.5516032 0.3121239 0.4019696 0.4846614 0.4019696 0.4846614 0.9981999</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014216_p61985_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014216_p61985_2">0.0807342 0.9981999 0.0807342 0.4019696 0.0797194 0.4019696 0.0797194 0.2753036 0.1141324 0.2753036 0.1141324 0.9981999 0.0807342 0.9981999</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014216_p61984_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014216_p61984_1">0.6649781 0.1740891 0.6649781 0.0631154 0.6951278 0.0631154 0.6951278 0.1740891 0.6649781 0.1740891</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014211.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014211_p61965_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014211_p61965_1">0.7138889 0.4772283 0.8309842 0.477228 0.8309842 0.985981 0.7138889 0.9859813 0.7138889 0.4772283</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014211_p61965_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014211_p61965_3">0.375 0.9766355 0.375 0.626952 0.6876463 0.626952 0.6876463 0.9766355 0.375 0.9766355</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014211_p61965_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014211_p61965_4">0.3520406 0.8211656 0.3209797 0.9523992 0.0083333 0.9523992 0.0083333 0.6962617 0.3209797 0.6962617 0.3520406 0.8211656</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014211_p61965_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014211_p61965_2">0.3520406 0.643988 0.0393943 0.643988 0.0083333 0.5127544 0.0393943 0.3878505 0.3520406 0.3878505 0.3520406 0.643988</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014211_p61965_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014211_p61965_5">0.3209797 0.0288212 0.3209797 0.3785047 0.0083333 0.3785047 0.0083333 0.0288212 0.3209797 0.0288212</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014211_p61965_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014211_p61965_0">0.9860526 0.985981 0.8638889 0.9859813 0.8638889 0.4772283 0.9860526 0.477228 0.9860526 0.985981</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -1737,6 +1371,372 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<app:target uri="#poly_TK3019809_p62093_3">
 						<app:TexCoordList>
 							<app:textureCoordinates ring="#line_TK3019809_p62093_3">0.882353 0.5205021 0.882353 0.1282342 0.9938638 0.1282342 0.9938638 0.323251 0.9807847 0.323251 0.9807847 0.5205021 0.882353 0.5205021</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014227.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014227_p62018_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014227_p62018_4">0.2232346 0.9487513 0.0080214 0.9487513 0.0080214 0.4739583 0.2232346 0.4739583 0.271159 0.7006232 0.2232346 0.9487513</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014227_p62018_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014227_p62018_1">0.9859472 0.078125 0.9859473 0.4675613 0.5855616 0.4675613 0.5855615 0.078125 0.9859472 0.078125</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014227_p62018_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014227_p62018_2">0.559929 0.9487513 0.3447158 0.9487513 0.2967915 0.7006232 0.3447158 0.4739583 0.559929 0.4739583 0.559929 0.9487513</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014227_p62018_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014227_p62018_0">0.5855616 0.9472066 0.5855615 0.5260416 0.9859472 0.5260417 0.9859473 0.9472066 0.5855616 0.9472066</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014227_p62018_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014227_p62018_3">0.0080214 0 0.2600496 0 0.2600496 0.414009 0.0080214 0.414009 0.0080214 0</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014227_p62018_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014227_p62018_5">0.5381246 0.414009 0.2860963 0.414009 0.2860963 0 0.5381246 0 0.5381246 0.414009</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014221.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014221_p62002_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014221_p62002_3">0.6226149 0.8505245 0.5242524 0.8505245 0.5242524 0.0165294 0.6226149 0.0165294 0.6226149 0.8505245</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014221_p62077_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014221_p62077_0">0.8691327 0.1600232 0.9660139 0.1600232 0.966014 1 0.869133 1 0.8691327 0.1600232</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014221_p62002_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014221_p62002_2">0.2129449 0.0165294 0.2129449 1 0.1523464 1 0.1523464 0.8505245 0 0.8505245 0 0.0165294 0.2129449 0.0165294</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014221_p62002_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014221_p62002_1">0.3113074 0.0165294 0.3113074 1 0.2129449 1 0.2129449 0.0165294 0.3113074 0.0165294</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014221_p62077_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014221_p62077_1">0.9993238 0.9756098 0.9726027 0.9756098 0.9726027 0.473921 0.9993238 0.473921 0.9993238 0.9756098</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014221_p62002_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014221_p62002_0">0.6255708 0.1600232 0.8691327 0.1600232 0.869133 1 0.6255709 0.9999999 0.6255708 0.1600232</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014221_p62002_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014221_p62002_4">0.5242524 0.8505245 0.3719059 0.8505245 0.3719059 1 0.3113074 1 0.3113074 0.0165294 0.5242524 0.0165294 0.5242524 0.8505245</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014252.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014252_p62085_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62085_1">0.8251721 0.5885838 0.4387352 0.5885838 0.4387355 0.2352941 0.5433428 0.2352941 0.5433426 0.3097531 0.8251725 0.3097531 0.8251721 0.5885838</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62084_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62084_4">0.1798604 0.210084 0.4283672 0.210084 0.4283672 0.4597383 0.3594522 0.4597383 0.3594522 0.6006646 0.2283216 0.6006646 0.2283216 0.4597383 0.1798604 0.4597383 0.1798604 0.210084</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62085_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62085_0">0.4783303 0.9921231 0 0.9921231 0 0.7554482 0.1126691 0.7554482 0.1126691 0.6218487 0.2369823 0.6218487 0.2369823 0.7554482 0.4783303 0.7554482 0.4783303 0.9921231</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62082_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62082_3">0.0770395 0.1890756 0.0296165 0.1625491 0.0059289 0.1625491 0.0059289 0.0210747 0.1158283 0.0210747 0.1158283 0.1625491 0.0770395 0.1890756</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62082_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62082_0">0.7687747 0.7510585 0.7687749 0.6176471 0.9715074 0.6176471 0.9715073 0.7510583 0.7687747 0.7510585</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62084_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62084_1">0.1798604 0.4597383 0.1518169 0.4597383 0.1518169 0.210084 0.1798604 0.210084 0.1798604 0.4597383</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62085_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62085_2">0.4783303 0.7554482 0.5602394 0.7554482 0.5602394 0.9921231 0.4783303 0.9921231 0.4783303 0.7554482</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62082_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62082_2">0.2423105 0.1890756 0.1324111 0.1890756 0.1324111 0.0476012 0.1560989 0.0476012 0.2035218 0.0210748 0.2423105 0.0476012 0.2423105 0.1890756</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62085_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62085_3">0.5602394 0.7554482 0.7362554 0.7554482 0.7362554 0.9921231 0.5602394 0.9921231 0.5602394 0.7554482</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62084_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62084_0">0.8300396 0.386291 0.8300396 0.2298963 0.996214 0.2298969 0.9962141 0.6134454 0.8726078 0.6134447 0.8726078 0.3862913 0.8300396 0.386291</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62084_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62084_2">0.1518169 0.4597383 0.0814302 0.4597383 0.0814302 0.210084 0.1518169 0.210084 0.1518169 0.4597383</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62084_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62084_3">0.0814302 0.4597383 0 0.4597383 0 0.210084 0.0814302 0.210084 0.0814302 0.4597383</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62086_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62086_0">0.256917 0.1854952 0.2569171 0.109244 0.4562323 0.1092436 0.4562323 0.1854952 0.256917 0.1854952</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62082_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62082_1">0.7687749 0.7941176 0.9715075 0.7941176 0.9715073 0.9546746 0.7687747 0.9546748 0.7687749 0.7941176</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014252_p62085_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014252_p62085_4">0.7362554 0.7554482 0.7581285 0.7554482 0.7581285 0.9921231 0.7362554 0.9921231 0.7362554 0.7554482</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014253.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014253_p62089_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62089_0">0.676816 0.2596154 0.6768159 0.5127434 0.6031761 0.5127434 0.6031746 0.2596154 0.676816 0.2596154</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62092_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62092_1">0.3040538 0.8401145 0.2269729 0.8401145 0.2269729 0.9204956 0.1940333 0.9204956 0.1940333 0.5384615 0.3040538 0.5384615 0.3040538 0.8401145</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62090_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62090_2">0.5277778 0.7080144 0.5277778 0.5393324 0.6996898 0.5393324 0.6996898 0.7080144 0.5277778 0.7080144</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62092_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62092_2">0 0.9519362 0 0.5384615 0.1940333 0.5384615 0.1940333 0.9204956 0.0968463 0.9204956 0.0968463 0.9519362 0 0.9519362</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62091_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62091_1">0.7405361 0.7596154 0.7103175 0.7596154 0.7103175 0.5450978 0.7405361 0.5450978 0.7405361 0.7596154</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62087_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62087_4">0.1210318 0.2154217 0.1380081 0.2154217 0.1380081 0.5048077 0.1210318 0.5048077 0.1210318 0.2154217</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62092_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62092_0">0.420635 0.1510927 0.5411358 0.1510927 0.5411338 0.5192307 0.4206351 0.5192304 0.420635 0.1510927</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62092_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62092_3">0.3040538 0.5384615 0.5200806 0.5384615 0.5200806 0.9928683 0.4012407 0.9928683 0.4012407 0.8401145 0.3040538 0.8401145 0.3040538 0.5384615</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62087_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62087_0">0.7996032 0.6945 0.7996033 0.5240384 0.9890614 0.5240384 0.9890614 0.6944999 0.7996032 0.6945</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62087_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62087_3">0.1663414 0.2502792 0.1833178 0.2502792 0.1833178 0.2067307 0.1963576 0.2067307 0.1963576 0.2869406 0.2296952 0.2869406 0.2296952 0.4746431 0.1663414 0.4746431 0.156746 0.3697345 0.1663414 0.2502792</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62090_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62090_0">0.5317461 0.826313 0.7177027 0.8263075 0.7177025 0.7692307 0.7914138 0.7692312 0.7914134 0.9891999 0.6832883 0.9891999 0.6832883 0.8941191 0.5317464 0.89412 0.5317461 0.826313</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62090_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62090_3">0.7460318 0.7557994 0.7460318 0.6538461 0.7889814 0.6538461 0.7889814 0.7557994 0.7460318 0.7557994</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62089_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62089_2">0.3655193 0.4060346 0.3655193 0.5192307 0.2420635 0.5192307 0.2420635 0.4060346 0.3655193 0.4060346</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62091_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62091_0">0.5476191 0.5192307 0.5476198 0.1508386 0.5991483 0.1508375 0.5991483 0.5192299 0.5476191 0.5192307</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62087_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62087_1">0.9890614 0.7451923 0.9890614 0.9382477 0.7996032 0.9382479 0.7996033 0.7451923 0.9890614 0.7451923</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62089_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62089_1">0.2420635 0.4060346 0.2420635 0.1060517 0.4112839 0.1060517 0.4112839 0.245458 0.3655193 0.245458 0.3655193 0.4060346 0.2420635 0.4060346</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62087_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62087_2">0.0882379 0.5048077 0.0882379 0.2016589 0.0210807 0.2016589 0.0210807 0.0892827 0.0059524 0.0892827 0.0059524 0.0481476 0.0552513 0.0248974 0.0985469 0.0481476 0.0985469 0.5048077 0.0882379 0.5048077</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014253_p62090_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014253_p62090_1">0.6996898 0.7692307 0.5277778 0.7692307 0.5277778 0.7080144 0.6996898 0.7080144 0.6996898 0.7692307</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014224.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014224_p62006_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014224_p62006_0">0.6839378 0.9966024 0.6839378 0.9319085 0.8819396 0.9319088 0.8819396 0.9966026 0.6839378 0.9966024</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014224_p62007_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014224_p62007_1">0.3314493 0.0067567 0.4077902 0.0067567 0.4077902 0.9993079 0.3314493 0.9993079 0.3314493 0.0067567</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014224_p62007_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014224_p62007_0">0.8819396 0.9319088 0.6839378 0.9319085 0.6839378 0.3989897 0.7695513 0.39899 0.7695513 0.1756756 0.8819396 0.1756759 0.8819396 0.9319088</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014224_p62007_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014224_p62007_4">0.6628986 0.0067567 0.6628986 0.1150056 0.6797476 0.1150056 0.6797476 0.9993079 0.5241044 0.9993079 0.5241044 0.0067567 0.6628986 0.0067567</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014224_p62006_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014224_p62006_1">0.888601 0.2702702 0.9974504 0.2702702 0.9974504 0.9859545 0.888601 0.9859545 0.888601 0.2702702</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014224_p62007_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014224_p62007_2">0.4077902 0.0067567 0.4659505 0.0067567 0.4659505 0.9993079 0.4077902 0.9993079 0.4077902 0.0067567</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014224_p62007_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014224_p62007_6">0.1344947 0.0067567 0.1344947 0.1150056 0 0.1150056 0 0.0067567 0.1344947 0.0067567</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014224_p62007_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014224_p62007_3">0.4659505 0.0067567 0.5241044 0.0067567 0.5241044 0.9993079 0.4659505 0.9993079 0.4659505 0.0067567</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014224_p62007_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014224_p62007_5">0.3314493 0.9993079 0.1176458 0.9993079 0.1176458 0.1150056 0.1344947 0.1150056 0.1344947 0.0067567 0.3314493 0.0067567 0.3314493 0.9993079</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394632_bldg_6697_appearance/tk3014226.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014226_p62016_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014226_p62016_2">0.2947846 0.4186844 0.2947846 0.2173913 0.387071 0.2173913 0.387071 0.4186844 0.2947846 0.4186844</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014226_p62017_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014226_p62017_4">0.6426252 0.7884284 0.4869597 0.7884284 0.4869597 0.4347826 0.6426252 0.4347826 0.6426252 0.7884284</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014226_p62016_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014226_p62016_3">0.5382792 0.4186844 0.5382792 0.2173913 0.6156017 0.2173913 0.6156017 0.4186844 0.5382792 0.4186844</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014226_p62017_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014226_p62017_3">0.8306735 0.4347826 0.8306735 0.9978834 0.6481144 0.9978834 0.6481144 0.7884284 0.6426252 0.7884284 0.6426252 0.4347826 0.8306735 0.4347826</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014226_p62016_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014226_p62016_4">0.4551203 0.4186844 0.4551203 0.2173913 0.5382792 0.2173913 0.5382792 0.4186844 0.4551203 0.4186844</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014226_p62016_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014226_p62016_1">0.387071 0.4186844 0.387071 0.2173913 0.4551203 0.2173913 0.4551203 0.4186844 0.387071 0.4186844</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014226_p62016_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014226_p62016_0">0.2837715 0.5176585 0.2837716 0.9972528 0 0.9972521 0 0.0955803 0.1492674 0.0955807 0.1492674 0.5176581 0.2837715 0.5176585</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014226_p62017_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014226_p62017_5">0.4869597 0.7884284 0.472348 0.7884284 0.472348 0.4347826 0.4869597 0.4347826 0.4869597 0.7884284</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014226_p62017_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014226_p62017_0">0.292304 0.0693588 0.2923041 0.9972528 0.2837716 0.9972528 0.2837715 0.5176585 0.1492674 0.5176581 0.1492674 0.0955807 0 0.0955803 0 0.0086966 0.2760063 0.0086957 0.292304 0.0693588</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014226_p62017_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014226_p62017_2">0.9965156 0.7884284 0.9819399 0.7884284 0.9819399 0.9978834 0.8306735 0.9978834 0.8306735 0.4347826 0.9965156 0.4347826 0.9965156 0.7884284</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014226_p62017_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014226_p62017_1">0.472348 0.7884284 0.2947846 0.7884284 0.2947846 0.4347826 0.472348 0.4347826 0.472348 0.7884284</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -2309,20 +2309,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -2330,13 +2316,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.44</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35673</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -2379,6 +2358,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35673</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3041,20 +3041,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -3062,13 +3048,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35707</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -3111,6 +3090,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35707</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3413,20 +3413,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">107.81701087</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>2021</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -3434,13 +3420,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.62</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35677</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -3483,6 +3462,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">107.81701087</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35677</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3882,20 +3882,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -3903,13 +3889,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35678</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -3952,6 +3931,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35678</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -4220,27 +4220,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35667</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -4283,6 +4262,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35667</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -4830,20 +4830,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">196.76403299</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>2021</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -4851,13 +4837,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35672</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -4900,6 +4879,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">196.76403299</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35672</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -5375,20 +5375,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -5396,13 +5382,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35708</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -5445,6 +5424,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35708</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -5803,20 +5803,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">84.87965041</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>2021</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -5824,13 +5810,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.59</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35679</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -5873,6 +5852,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">84.87965041</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35679</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -6420,20 +6420,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">44.9115469</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>2021</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -6441,13 +6427,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35709</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -6490,6 +6469,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">44.9115469</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35709</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -6849,20 +6849,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">103.42167449</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>2021</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -6870,13 +6856,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.6</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35675</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -6919,6 +6898,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">103.42167449</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35675</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -7787,20 +7787,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">508.84690552</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1241</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>2021</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -7808,13 +7794,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.52</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35681</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -7857,6 +7836,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">508.84690552</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1241</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35681</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -8162,20 +8162,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -8183,13 +8169,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.55</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35674</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -8232,6 +8211,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35674</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -9048,20 +9048,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -9069,13 +9055,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.54</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35676</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -9118,6 +9097,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35676</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -9729,20 +9729,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">101.339246</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>2021</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -9750,13 +9736,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.47</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35670</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -9799,6 +9778,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">101.339246</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35670</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -11162,20 +11162,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -11183,13 +11169,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.47</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35669</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -11232,6 +11211,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35669</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -11604,20 +11604,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -11625,13 +11611,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35682</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -11674,6 +11653,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35682</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -11957,20 +11957,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">57.831364</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>2021</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -11978,13 +11964,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35683</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -12027,6 +12006,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">57.831364</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35683</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -12385,20 +12385,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">79.3779885</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>2021</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
@@ -12406,13 +12392,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:depth uom="m">0.47</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35680</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -12455,6 +12434,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">79.3779885</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35680</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -12723,27 +12723,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-35668</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -12786,6 +12765,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-35668</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -13194,27 +13194,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
-					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
-					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-40839</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -13257,6 +13236,27 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-40839</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 </core:CityModel>
