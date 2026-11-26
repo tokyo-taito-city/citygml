@@ -570867,4 +570867,12 @@
 			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
+	<core:cityObjectMember>
+		<grp:CityObjectGroup gml:id="grp_318cf4e2-9861-442e-b7d3-d62180986e23">
+			<gml:name>1F</gml:name>
+			<grp:class codeSpace="../../codelists/CityObjectGroup_class.xml">2000</grp:class>
+			<grp:function codeSpace="../../codelists/CityObjectGroup_function.xml">1030</grp:function>
+			<grp:parent xlink:href="#bldg_3da20b05-8926-4d75-a1a7-b247da4f9f03"/>
+		</grp:CityObjectGroup>
+	</core:cityObjectMember>
 </core:CityModel>
