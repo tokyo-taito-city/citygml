@@ -106337,15 +106337,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.029</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -119621,15 +119612,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.023</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -122183,15 +122165,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.033</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -123138,15 +123111,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.065</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.065</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -134579,15 +134543,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.001</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -137202,15 +137157,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.065</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -137550,15 +137496,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.036</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.036</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -139348,15 +139285,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.015</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.015</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -149077,15 +149005,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.057</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -152735,15 +152654,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.037</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.037</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -157582,15 +157492,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.007</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.007</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -165501,15 +165402,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.028</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -172464,15 +172356,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.049</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.049</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -181252,15 +181135,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.064</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.064</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -193918,15 +193792,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.018</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.018</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -207070,15 +206935,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.044</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -210106,15 +209962,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.015</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.015</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -215518,15 +215365,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.065</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -217134,15 +216972,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.023</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.023</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -225278,15 +225107,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.005</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -227393,15 +227213,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.002</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.002</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -230500,15 +230311,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.059</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.059</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -243934,15 +243736,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.024</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -244354,15 +244147,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.064</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.064</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -247107,15 +246891,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.045</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -248476,15 +248251,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.02</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.02</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -259393,15 +259159,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.068</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -262680,15 +262437,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.066</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -264438,15 +264186,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.024</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -264840,15 +264579,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.001</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.001</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -266288,15 +266018,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.037</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.037</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -276581,15 +276302,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.057</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -280480,15 +280192,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.013</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.013</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -289150,15 +288853,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.015</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -289570,15 +289264,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.089</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.089</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -297301,15 +296986,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.073</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -298715,15 +298391,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.045</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.045</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -300201,15 +299868,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.033</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -301220,15 +300878,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.062</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.062</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -302339,15 +301988,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.057</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.057</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -304025,15 +303665,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.037</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.037</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -311377,15 +311008,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.029</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -312971,15 +312593,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.065</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.065</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -327513,15 +327126,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.064</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -340831,15 +340435,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.023</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -347908,15 +347503,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.043</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -349878,15 +349464,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.018</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -351144,15 +350721,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.066</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.066</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -358103,15 +357671,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -360714,15 +360273,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.031</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -363109,15 +362659,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.055</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -363812,15 +363353,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.171</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.171</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -391971,15 +391503,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.079</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -400151,15 +399674,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.02</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -401712,15 +401226,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.006</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -402114,15 +401619,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.016</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.016</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -403047,15 +402543,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.068</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -403449,15 +402936,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.066</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.066</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -407241,15 +406719,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.035</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -408331,15 +407800,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.04</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -410063,15 +409523,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.02</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.02</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -438431,15 +437882,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.015</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -438797,15 +438239,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.045</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.045</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -441379,15 +440812,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.023</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.023</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -447246,15 +446670,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.001</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.001</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -453645,15 +453060,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.029</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -454137,15 +453543,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.037</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.037</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -456640,15 +456037,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.069</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -458436,15 +457824,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.043</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.043</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -464770,15 +464149,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.022</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -466108,15 +465478,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.006</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -466980,15 +466341,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -467562,15 +466914,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.028</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.028</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -482353,15 +481696,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.019</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -485061,15 +484395,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.073</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -486025,15 +485350,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.058</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.058</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -489657,15 +488973,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.068</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.068</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -494020,15 +493327,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.013</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -497061,15 +496359,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.002</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.002</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -511080,15 +510369,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.018</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -512643,15 +511923,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.073</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.073</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -515519,15 +514790,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.025</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -517881,15 +517143,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.003</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.003</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -521379,15 +520632,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.078</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.078</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -525645,15 +524889,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.001</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -528421,15 +527656,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.081</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.081</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -533907,15 +533133,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.018</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.018</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -541696,15 +540913,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.036</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -544843,15 +544051,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.044</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.044</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -549038,15 +548237,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.074</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -550692,15 +549882,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.062</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -551014,15 +550195,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.029</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.029</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -552165,15 +551337,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.098</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.098</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -554516,15 +553679,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.091</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.091</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -564346,15 +563500,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.043</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.043</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -577422,15 +576567,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.054</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -582087,15 +581223,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.045</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.045</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -591451,15 +590578,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.023</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -592175,15 +591293,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.07</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -596233,15 +595342,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.042</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.042</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -601758,15 +600858,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.001</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.001</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -610728,15 +609819,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.031</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -611948,15 +611030,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.058</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.058</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -614389,15 +613462,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.02</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.02</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -618761,15 +617825,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.03</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -625952,15 +625007,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.002</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.002</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -635215,15 +634261,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.019</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -640695,15 +639732,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.005</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -645034,15 +644062,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.034</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
@@ -646642,15 +645661,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.015</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.015</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -657729,15 +656739,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.032</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -666041,15 +665042,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.068</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -671429,15 +670421,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.001</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -672811,15 +671794,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.015</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.015</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -675475,15 +674449,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -675844,15 +674809,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.044</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.044</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -685157,15 +684113,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.008</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -691316,15 +690263,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.001</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -693495,15 +692433,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.044</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.044</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -698504,15 +697433,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.059</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -698888,15 +697808,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.044</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.044</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -700730,15 +699641,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.077</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -701492,15 +700394,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.05</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -715595,15 +714488,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.018</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -717946,15 +716830,6 @@
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.042</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
@@ -719315,15 +718190,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.001</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.001</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
@@ -725116,15 +723982,6 @@
 			<uro:bldgDisasterRiskAttribute>
 				<uro:RiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">8</uro:description>
-					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.006</uro:depth>
-					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:RiverFloodingRiskAttribute>
-			</uro:bldgDisasterRiskAttribute>
-			<uro:bldgDisasterRiskAttribute>
-				<uro:RiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">9</uro:description>
 					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.006</uro:depth>
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
