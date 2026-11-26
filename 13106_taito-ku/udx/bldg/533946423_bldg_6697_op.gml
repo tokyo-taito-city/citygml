@@ -116019,7 +116019,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f5da786e-2292-49a3-9059-f02654269c17">
-			<gml:name>区立御徒町台東中学校</gml:name>
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>

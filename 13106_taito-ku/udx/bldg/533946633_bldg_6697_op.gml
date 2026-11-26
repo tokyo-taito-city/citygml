@@ -217354,7 +217354,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_93faa885-b026-4493-b31f-4d63d3269299">
-			<gml:name>区立大正小学校</gml:name>
 			<core:creationDate>2025-03-31</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:measuredHeight uom="m">23.1</bldg:measuredHeight>
