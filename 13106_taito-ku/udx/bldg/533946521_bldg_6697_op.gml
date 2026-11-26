@@ -620372,7 +620372,7 @@
 		<bldg:Building gml:id="bldg_675328ca-15af-4b95-8b2b-f46442fd9e82">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
+				<gen:value>0.8</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>27</gen:value>
