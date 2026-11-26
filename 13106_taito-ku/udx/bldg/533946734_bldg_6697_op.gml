@@ -27427,6 +27427,9 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="説明注記">
+				<gen:value>屋外利用地車庫</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>30</gen:value>
 			</gen:stringAttribute>
