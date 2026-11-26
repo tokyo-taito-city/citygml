@@ -96973,7 +96973,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -97383,7 +97387,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -98112,7 +98120,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -99053,7 +99065,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -99407,7 +99423,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -99855,7 +99875,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -100475,7 +100499,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -101247,7 +101275,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -101751,7 +101783,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -102084,7 +102120,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -102419,7 +102459,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -103407,7 +103451,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -104123,7 +104171,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -106024,7 +106076,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -106358,7 +106414,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -106749,7 +106809,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -108477,7 +108541,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -108840,7 +108908,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -109776,7 +109848,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -110243,7 +110319,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -110746,7 +110826,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -111187,7 +111271,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -111826,7 +111914,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -112217,7 +112309,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -112932,7 +113028,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -113266,7 +113366,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -114345,7 +114449,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -114916,7 +115024,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -115270,7 +115382,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -115624,7 +115740,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -116015,7 +116135,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -116406,7 +116530,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -116985,7 +117113,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -118589,7 +118721,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -119481,7 +119617,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -120152,7 +120292,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -120993,7 +121137,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -121663,7 +121811,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -122017,7 +122169,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -122428,7 +122584,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -124463,7 +124623,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -124892,7 +125056,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -125969,7 +126137,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -126342,7 +126514,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -128119,7 +128295,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -129560,7 +129740,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -130920,7 +131104,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -132113,7 +132301,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -132505,7 +132697,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -133562,7 +133758,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -133935,7 +134135,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -134401,7 +134605,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -134830,7 +135038,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -136031,7 +136243,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -137390,7 +137606,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -139429,7 +139649,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -140686,7 +140910,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -141913,7 +142141,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -142780,7 +143012,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -143153,7 +143389,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -143938,7 +144178,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -144329,7 +144573,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -144701,7 +144949,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -146196,7 +146448,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -146643,7 +146899,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -147390,7 +147650,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -147800,7 +148064,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -148191,7 +148459,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -149562,7 +149834,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -150547,7 +150823,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -150977,7 +151257,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -151387,7 +151671,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -152050,7 +152338,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -154367,7 +154659,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -154787,7 +155083,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -156530,7 +156830,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -157850,7 +158154,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -158150,7 +158458,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -158873,7 +159185,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -159264,7 +159580,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -159598,7 +159918,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -159932,7 +160256,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -160372,7 +160700,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -161258,7 +161590,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -162701,7 +163037,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -163730,7 +164070,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -164354,7 +164698,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -164738,7 +165086,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -165111,7 +165463,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -165515,7 +165871,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -165925,7 +166285,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -167607,7 +167971,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -168690,7 +169058,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -169443,7 +169815,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -170021,7 +170397,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -170570,7 +170950,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -171149,7 +171533,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -173671,7 +174059,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -174612,7 +175004,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -175900,7 +176296,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -176209,7 +176609,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -176619,7 +177023,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -178444,7 +178852,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -178797,7 +179209,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -179274,7 +179690,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -179608,7 +180028,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -180260,7 +180684,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -180652,7 +181080,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -181025,7 +181457,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -182045,7 +182481,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -182938,7 +183378,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -183378,7 +183822,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -185003,7 +185451,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -185928,7 +186380,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -186757,7 +187213,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -187085,7 +187545,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -187858,7 +188322,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -188268,7 +188736,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -188901,7 +189373,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -190185,7 +190661,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -190708,7 +191188,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -191268,7 +191752,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -192278,7 +192766,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -194298,7 +194790,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -194682,7 +195178,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -195016,7 +195516,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -197928,7 +198432,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -198699,7 +199207,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -199605,7 +200117,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -200508,7 +201024,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -200956,7 +201476,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -201417,7 +201941,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -203222,7 +203750,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -204526,7 +205058,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -204879,7 +205415,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -206211,7 +206751,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -206602,7 +207146,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -207267,7 +207815,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -208142,7 +208694,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -209908,7 +210464,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -210261,7 +210821,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -211394,7 +211958,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -212384,7 +212952,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -212776,7 +213348,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -213256,7 +213832,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -213972,7 +214552,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -214852,7 +215436,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -216205,7 +216793,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -216558,7 +217150,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -217362,7 +217958,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -218829,7 +219429,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -219258,7 +219862,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -219898,7 +220506,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -220226,7 +220838,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -222933,7 +223549,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -224021,7 +224641,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -225635,7 +226259,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -226656,7 +227284,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -227122,7 +227754,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -227952,7 +228588,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -229087,7 +229727,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -229839,7 +230483,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -230269,7 +230917,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -232247,7 +232899,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -232639,7 +233295,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -233430,7 +234090,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -233860,7 +234524,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -234853,7 +235521,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -235910,7 +236582,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -236917,7 +237593,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -237505,7 +238185,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -237896,7 +238580,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -239300,7 +239988,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -240774,7 +241466,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -241392,7 +242088,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -241860,7 +242560,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -243876,7 +244580,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -244210,7 +244918,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -245417,7 +246129,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -245846,7 +246562,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -246829,7 +247549,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -247488,7 +248212,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -247880,7 +248608,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -248721,7 +249453,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -249684,7 +250420,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -250254,7 +250994,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -251083,7 +251827,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -252002,7 +252750,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -255793,7 +256545,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -256146,7 +256902,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -256632,7 +257392,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -257061,7 +257825,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -257415,7 +258183,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -257749,7 +258521,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -258962,7 +259738,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -259719,7 +260499,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -260599,7 +261383,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -261047,7 +261835,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -261552,7 +262344,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -262180,7 +262976,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -262572,7 +263372,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -263291,7 +264095,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -263663,7 +264471,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -264338,7 +265150,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -266596,7 +267412,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -267312,7 +268132,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -267704,7 +268528,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -271221,7 +272049,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -271765,7 +272597,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -272590,7 +273426,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -272984,7 +273824,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -273337,7 +274181,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -273646,7 +274494,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -274019,7 +274871,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -275383,7 +276239,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -276702,7 +277562,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -277036,7 +277900,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -277616,7 +278484,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -278425,7 +279297,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -280108,7 +280984,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -281086,7 +281966,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -285041,7 +285925,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -285394,7 +286282,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -287243,7 +288135,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -287692,7 +288588,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -288103,7 +289003,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -288925,7 +289829,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -289316,7 +290224,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -290373,7 +291285,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -291082,7 +291998,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -291420,7 +292340,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -291981,7 +292905,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -292314,7 +293242,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -292787,7 +293719,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -293689,7 +294625,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -294081,7 +295021,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -294528,7 +295472,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -295201,7 +296149,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -296106,7 +297058,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -297321,7 +298277,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -297750,7 +298710,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -298197,7 +299161,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -298701,7 +299669,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -300656,7 +301628,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -301480,7 +302456,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -301914,7 +302894,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -302214,7 +303198,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -303729,7 +304717,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -304247,7 +305239,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -304638,7 +305634,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -305067,7 +306067,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -305496,7 +306500,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -307511,7 +308519,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -310409,7 +311421,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -310800,7 +311816,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -311154,7 +312174,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -311849,7 +312873,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -312900,7 +313928,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -313235,7 +314267,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -313897,7 +314933,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -315073,7 +316113,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -315596,7 +316640,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -315898,7 +316946,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -316896,7 +317948,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -317836,7 +318892,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -318170,7 +319230,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -319178,7 +320242,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -320726,7 +321794,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -321454,7 +322526,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -322918,7 +323994,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -323633,7 +324713,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -325086,7 +326170,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -325725,7 +326813,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -326396,7 +327488,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -327082,7 +328178,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -327436,7 +328536,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -327752,7 +328856,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -329184,7 +330292,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -330763,7 +331875,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -331303,7 +332419,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -331980,7 +333100,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -332352,7 +333476,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -333257,7 +334385,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -335205,7 +336337,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -335689,7 +336825,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -336406,7 +337546,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -337198,7 +338342,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -338706,7 +339854,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -339266,7 +340418,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -341377,7 +342533,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -341686,7 +342846,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -342894,7 +344058,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -344443,7 +345611,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -344796,7 +345968,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -345929,7 +347105,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -347064,7 +348244,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -347737,7 +348921,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -348065,7 +349253,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -348514,7 +349706,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -349235,7 +350431,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -350120,7 +351320,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -351443,7 +352647,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -352123,7 +353331,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -353464,7 +354676,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -353987,7 +355203,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -354581,7 +355801,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -355369,7 +356593,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -355731,7 +356959,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -356463,7 +357695,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -357106,7 +358342,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -357574,7 +358814,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -359855,7 +361099,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -361818,7 +363066,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -362435,7 +363687,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -363797,7 +365053,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -364849,7 +366109,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -365579,7 +366843,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -366084,7 +367352,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -366837,7 +368109,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -367266,7 +368542,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -367604,7 +368884,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -368052,7 +369336,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -369396,7 +370684,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -370360,7 +371652,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -372557,7 +373853,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -373479,7 +374779,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -374214,7 +375518,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -375216,7 +376524,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -375696,7 +377008,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -376116,7 +377432,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -376649,7 +377969,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -377532,7 +378856,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -378507,7 +379835,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -378807,7 +380139,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -379644,7 +380980,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -380644,7 +381984,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -381727,7 +383071,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -382348,7 +383696,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -384574,7 +385926,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -384908,7 +386264,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -385300,7 +386660,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -386393,7 +387757,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -388378,7 +389746,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -388792,7 +390164,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -389406,7 +390782,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -389928,7 +391308,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -390300,7 +391684,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -390989,7 +392377,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -391400,7 +392792,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -391811,7 +393207,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -392601,7 +394001,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -393049,7 +394453,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -393924,7 +395332,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -394523,7 +395935,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -396251,7 +397667,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -397890,7 +399310,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -398596,7 +400020,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -399330,7 +400758,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -400826,7 +402258,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -401160,7 +402596,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -401677,7 +403117,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -402506,7 +403950,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -403212,7 +404660,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -403889,7 +405341,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -404223,7 +405679,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -404803,7 +406263,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -405231,7 +406695,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -406233,7 +407701,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -407993,7 +409465,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -408403,7 +409879,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -408831,7 +410311,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -409847,7 +411331,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -410658,7 +412146,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -411666,7 +413158,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -412189,7 +413685,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -412561,7 +414061,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -413581,7 +415085,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -414472,7 +415980,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -414844,7 +416356,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -415178,7 +416694,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -415550,7 +417070,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -416293,7 +417817,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -417663,7 +419191,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -418699,7 +420231,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -419071,7 +420607,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -419443,7 +420983,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -421043,7 +422587,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -421453,7 +423001,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -421895,7 +423447,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -423809,7 +425365,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -424202,7 +425762,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -424593,7 +426157,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -425347,7 +426915,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -425719,7 +427291,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -426186,7 +427762,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -426807,7 +428387,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -427428,7 +429012,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -428102,7 +429690,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -429275,7 +430867,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -430574,7 +432170,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -430936,7 +432536,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -431328,7 +432932,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -431781,7 +433389,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -433020,7 +434632,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -433430,7 +435046,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -434050,7 +435670,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -434954,7 +436578,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -435650,7 +437278,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -437227,7 +438859,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -438132,7 +439768,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -439535,7 +441175,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -440059,7 +441703,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -440413,7 +442061,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -441596,7 +443248,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -442024,7 +443680,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -443476,7 +445136,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -443860,7 +445524,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -444308,7 +445976,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -444665,7 +446337,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -445301,7 +446977,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -445635,7 +447315,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -447113,7 +448797,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -447448,7 +449136,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -449602,7 +451294,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -450355,7 +452051,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -451830,7 +453530,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -453986,7 +455690,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -454320,7 +456028,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -454991,7 +456703,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -455666,7 +457382,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -457459,7 +459179,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -458382,7 +460106,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -459592,7 +461320,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -460217,7 +461949,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -460570,7 +462306,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -461228,7 +462968,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -461696,7 +463440,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -462277,7 +464025,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -463049,7 +464801,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -463459,7 +465215,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -463963,7 +465723,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -464347,7 +466111,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -464684,7 +466452,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -465037,7 +466809,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -465409,7 +467185,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -467850,7 +469630,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -469646,7 +471430,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -470056,7 +471844,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -470409,7 +472201,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -471807,7 +473603,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -472561,7 +474361,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -472914,7 +474718,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -473401,7 +475209,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -473792,7 +475604,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -474250,7 +476066,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -474809,7 +476629,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -476209,7 +478033,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -476619,7 +478447,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -478151,7 +479983,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -479168,7 +481004,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -481516,7 +483356,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -481907,7 +483751,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -482396,7 +484244,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -482843,7 +484695,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -483292,7 +485148,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -486905,7 +488765,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -488120,7 +489984,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -489005,7 +490873,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -489396,7 +491268,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -491212,7 +493088,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -492313,7 +494193,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -494421,7 +496305,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -494831,7 +496719,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -495222,7 +497114,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -495842,7 +497738,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -496887,7 +498787,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -499057,7 +500961,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -499655,7 +501563,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -500065,7 +501977,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -501847,7 +503763,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -502619,7 +504539,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -503982,7 +505906,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -505856,7 +507784,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -506342,7 +508274,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -506695,7 +508631,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -507599,7 +509539,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -508133,7 +510077,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -508637,7 +510585,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -509161,7 +511113,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -509861,7 +511817,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -512049,7 +514009,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -512590,7 +514554,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -514264,7 +516232,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -515987,7 +517959,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -516602,7 +518578,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -517088,7 +519068,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -517441,7 +519425,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -518057,7 +520045,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -518448,7 +520440,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -518801,7 +520797,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -519872,7 +521872,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -520225,7 +522229,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -520616,7 +522624,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -521307,7 +523319,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -522436,7 +524452,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -522793,7 +524813,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -523127,7 +525151,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -523936,7 +525964,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -524355,7 +526387,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -525336,7 +527372,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -525693,7 +527733,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -526123,7 +528167,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -526458,7 +528506,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -526850,7 +528902,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -527477,7 +529533,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -528615,7 +530675,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -528942,7 +531006,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -529334,7 +531402,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -530402,7 +532474,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -531765,7 +533841,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -532118,7 +534198,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -533387,7 +535471,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -534624,7 +536712,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -535015,7 +537107,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -535461,7 +537557,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -536290,7 +538390,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -536780,7 +538884,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -537228,7 +539336,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -537657,7 +539769,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -538854,7 +540970,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -540238,7 +542358,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -541028,7 +543152,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -541486,7 +543614,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -542329,7 +544461,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -543053,7 +545189,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -543577,7 +545717,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -544335,7 +546479,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -544669,7 +546817,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -545116,7 +547268,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -545850,7 +548006,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -546298,7 +548458,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -546897,7 +549061,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -548916,7 +551084,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -549327,7 +551499,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -549711,7 +551887,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -550045,7 +552225,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -553669,7 +555853,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -554101,7 +556289,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -554401,7 +556593,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -555414,7 +557610,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -556574,7 +558774,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -557675,7 +559879,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -559193,7 +561401,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -559621,7 +561833,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -559975,7 +562191,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -561597,7 +563817,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -562401,7 +564625,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -563154,7 +565382,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -566300,7 +568532,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -566730,7 +568966,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -567198,7 +569438,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -567536,7 +569780,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -567889,7 +570137,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -568508,7 +570760,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -568918,7 +571174,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -570222,7 +572482,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -570556,7 +572820,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -570966,7 +573234,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -571313,7 +573585,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -573110,7 +575386,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -573444,7 +575724,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -574613,7 +576897,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -575004,7 +577292,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -576020,7 +578312,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -576449,7 +578745,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -577395,7 +579695,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -578089,7 +580393,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -578557,7 +580865,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -579024,7 +581336,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -579446,7 +581762,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -580107,7 +582427,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -580480,7 +582804,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -580891,7 +583219,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -581758,7 +584090,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -582206,7 +584542,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -582636,7 +584976,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -583275,7 +585619,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -583647,7 +585995,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -584066,7 +586418,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -585147,7 +587503,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -586130,7 +588490,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -587403,7 +589767,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -588175,7 +590543,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -588643,7 +591015,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -589268,7 +591644,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -589717,7 +592097,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -590147,7 +592531,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -591074,7 +593462,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -591941,7 +594333,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -592268,7 +594664,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -593063,7 +595463,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -593397,7 +595801,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -595549,7 +597957,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -596015,7 +598427,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -596400,7 +598816,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -597848,7 +600268,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -598644,7 +601068,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -599010,7 +601438,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -599363,7 +601795,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -600195,7 +602631,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -601216,7 +603656,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -603022,7 +605466,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -604515,7 +606963,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -605307,7 +607759,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -605793,7 +608249,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -609747,7 +612207,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -610082,7 +612546,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -610737,7 +613205,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -611223,7 +613695,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -611937,7 +614413,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -612832,7 +615312,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -613591,7 +616075,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -615616,7 +618104,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -616789,7 +619281,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -617542,7 +620038,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -617937,7 +620437,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -618329,7 +620833,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -619343,7 +621851,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -619994,7 +622506,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -620600,7 +623116,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -621350,7 +623870,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -622349,7 +624873,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -623352,7 +625880,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -623895,7 +626427,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -624351,7 +626887,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -624742,7 +627282,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -625096,7 +627640,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -625478,7 +628026,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -625813,7 +628365,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -626471,7 +629027,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -626818,7 +629378,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -628197,7 +630761,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -628837,7 +631405,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -629266,7 +631838,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -630668,7 +633244,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -632186,7 +634766,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -634058,7 +636642,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -635253,7 +637841,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -636101,7 +638693,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -636798,7 +639394,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -637247,7 +639847,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -638452,7 +641056,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -639894,7 +642502,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -640775,7 +643387,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -641198,7 +643814,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -641875,7 +644495,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -642295,7 +644919,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -642752,7 +645380,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -643598,7 +646230,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -643989,7 +646625,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -644473,7 +647113,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -645371,7 +648015,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -645784,7 +648432,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -646243,7 +648895,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -647695,7 +650351,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -648582,7 +651242,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -650567,7 +653231,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -650901,7 +653569,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -651840,7 +654512,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -652308,7 +654984,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -653716,7 +656396,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -654145,7 +656829,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -654913,7 +657601,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -655581,7 +658273,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -656048,7 +658744,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -657250,7 +659950,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -658309,7 +661013,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -658831,7 +661539,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -659814,7 +662526,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -660419,7 +663135,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -663206,7 +665926,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -663579,7 +666303,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -664064,7 +666792,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -666018,7 +668750,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -666829,7 +669565,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -667481,7 +670221,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -667854,7 +670598,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -668208,7 +670956,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -668712,7 +671464,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -669134,7 +671890,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -669773,7 +672533,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -670805,7 +673569,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -671493,7 +674261,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -672976,7 +675748,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -673329,7 +676105,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -673750,7 +676530,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -674154,7 +676938,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -674564,7 +677352,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -674955,7 +677747,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -676497,7 +679293,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -677153,7 +679953,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -677507,7 +680311,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -677880,7 +680688,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -678881,7 +681693,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -679841,7 +682657,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -680269,7 +683089,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -680960,7 +683784,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -681389,7 +684217,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -682162,7 +684994,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -682900,7 +685736,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -683793,7 +686633,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -684239,7 +687083,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -684592,7 +687440,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -684966,7 +687818,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -687587,7 +690443,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -688738,7 +691598,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -690418,7 +693282,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -690941,7 +693809,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -691612,7 +694484,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -692457,7 +695333,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -692885,7 +695765,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -693326,7 +696210,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -694590,7 +697478,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -695076,7 +697968,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -695631,7 +698527,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -696762,7 +699662,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -697115,7 +700019,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -697582,7 +700490,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -697973,7 +700885,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -700371,7 +703287,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -701500,7 +704420,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -702005,7 +704929,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -702929,7 +705857,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -703643,7 +706575,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -704494,7 +707430,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -706256,7 +709196,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -707729,7 +710673,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -708101,7 +711049,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -711957,7 +714909,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -712423,7 +715379,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -713414,7 +716374,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -714111,7 +717075,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -714540,7 +717508,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -715042,7 +718014,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -717159,7 +720135,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -717513,7 +720493,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -718018,7 +721002,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -718884,7 +721872,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -719797,7 +722789,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -720553,7 +723549,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -722941,7 +725941,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -723276,7 +726280,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -723698,7 +726706,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -724032,7 +727044,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -725882,7 +728898,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -726201,7 +729221,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -727575,7 +730599,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -727966,7 +730994,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -728833,7 +731865,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -729838,7 +732874,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -730172,7 +733212,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -730983,7 +734027,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -731392,7 +734440,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -732146,7 +735198,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -732698,7 +735754,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -733108,7 +736168,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -733860,7 +736924,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -734232,7 +737300,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -735453,7 +738525,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -735844,7 +738920,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -736711,7 +739791,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -737602,7 +740686,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -738238,7 +741326,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -740083,7 +743175,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -742247,7 +745343,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -743576,7 +746676,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -744823,7 +747927,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -745558,7 +748666,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -746817,7 +749929,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -747476,7 +750592,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -749083,7 +752203,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -749570,7 +752694,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -749942,7 +753070,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -750580,7 +753712,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -752515,7 +755651,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -752943,7 +756083,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -754321,7 +757465,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -755255,7 +758403,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -755890,7 +759042,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -756243,7 +759399,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -756924,7 +760084,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -757259,7 +760423,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -757668,7 +760836,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -758346,7 +761518,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -759374,7 +762550,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -759945,7 +763125,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -761111,7 +764295,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -761521,7 +764709,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -762711,7 +765903,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -763912,7 +767108,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -764265,7 +767465,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -764694,7 +767898,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -765427,7 +768635,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -768200,7 +771412,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -769828,7 +773044,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -771843,7 +775063,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -772310,7 +775534,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -773808,7 +777036,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -774767,7 +777999,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -775778,7 +779014,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -776832,7 +780072,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -777528,7 +780772,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -778236,7 +781484,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -778669,7 +781921,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -779007,7 +782263,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区三筋一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>三筋一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -779741,7 +783001,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -780964,7 +784228,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -781375,7 +784643,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -784136,7 +787408,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -784702,7 +787978,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区浅草橋五丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>浅草橋五丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -785055,7 +788335,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区鳥越一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>鳥越一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -785465,7 +788749,11 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区小島一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>小島一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
