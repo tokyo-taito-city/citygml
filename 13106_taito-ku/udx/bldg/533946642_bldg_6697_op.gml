@@ -868,6 +868,99 @@
 					</app:target>
 				</app:ParameterizedTexture>
 			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394664_bldg_6697_appearance/taie3451.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIE3451_p23615_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3451_p23615_4">0.4054842 0.5041913 0.4054842 0.8866016 0 0.8866016 0 0.5041913 0.4054842 0.5041913</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIE3451_p23615_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3451_p23615_0">0.9802613 0.9834858 0.46875 0.9834859 0.46875 0.3626373 0.9802613 0.3626373 0.9802613 0.9834858</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIE3451_p23615_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3451_p23615_1">0.4054842 0.8866016 0.4054842 0.9973935 0 0.9973935 0 0.8866016 0.4054842 0.8866016</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIE3451_p23615_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3451_p23615_2">0.4054842 0.010989 0.4054842 0.3933994 0 0.3933994 0 0.010989 0.4054842 0.010989</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIE3451_p23615_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3451_p23615_3">0.4054842 0.3933994 0.4054842 0.5041913 0 0.5041913 0 0.3933994 0.4054842 0.3933994</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394664_bldg_6697_appearance/taie3036.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIE3036_p24937_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3036_p24937_0">0.5114827 0.0089155 0.5114827 0.6290323 0.0079365 0.6290323 0.0079365 0.0089155 0.5114827 0.0089155</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIE3036_p24937_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3036_p24937_2">0 0.6808876 0.3088228 0.6808876 0.3088228 1 0 1 0 0.6808876</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIE3036_p24937_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3036_p24937_3">0.3088228 0.6808876 0.4959619 0.6808876 0.4959619 1 0.3088228 1 0.3088228 0.6808876</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIE3036_p24937_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3036_p24937_4">0.4959619 0.6808876 0.8047847 0.6808876 0.8047847 1 0.4959619 1 0.4959619 0.6808876</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIE3036_p24937_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3036_p24937_1">0.8047847 0.6808876 0.9919238 0.6808876 0.9919238 1 0.8047847 1 0.8047847 0.6808876</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394664_bldg_6697_appearance/taie3037.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIE3037_p24938_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3037_p24938_1">0.8630535 0.5641025 0.9846132 0.5641025 0.9846132 0.9859762 0.8630535 0.9859762 0.8630535 0.5641025</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIE3037_p24938_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3037_p24938_0">0.0105263 0.4791211 0.0105263 2e-7 0.6104205 0 0.6104205 0.4791211 0.0105263 0.4791211</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIE3037_p24938_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3037_p24938_3">0.370747 0.5641025 0.4923066 0.5641025 0.4923066 0.9859762 0.370747 0.9859762 0.370747 0.5641025</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIE3037_p24938_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3037_p24938_2">0 0.5641025 0.370747 0.5641025 0.370747 0.9859762 0 0.9859762 0 0.5641025</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIE3037_p24938_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIE3037_p24938_4">0.4923066 0.5641025 0.8630535 0.5641025 0.8630535 0.9859762 0.4923066 0.9859762 0.4923066 0.5641025</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
 		</app:Appearance>
 	</app:appearanceMember>
 	<core:cityObjectMember>
@@ -6455,6 +6548,933 @@
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
+		</bldg:Building>
+	</core:cityObjectMember>
+	<core:cityObjectMember>
+		<bldg:Building gml:id="bldg_626735dc-b147-456d-94d9-8f11e417df88">
+			<core:creationDate>2025-03-31</core:creationDate>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
+			<bldg:measuredHeight uom="m">12</bldg:measuredHeight>
+			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
+			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
+			<bldg:lod0RoofEdge>
+				<gml:MultiSurface>
+					<gml:surfaceMember>
+						<gml:Polygon>
+							<gml:exterior>
+								<gml:LinearRing>
+									<gml:posList>35.7207978982413 139.80638601579216 0 35.72078897998901 139.8064015032473 0 35.72083257307542 139.80643925080926 0 35.72084149223387 139.80642376334956 0 35.7207978982413 139.80638601579216 0</gml:posList>
+								</gml:LinearRing>
+							</gml:exterior>
+						</gml:Polygon>
+					</gml:surfaceMember>
+				</gml:MultiSurface>
+			</bldg:lod0RoofEdge>
+			<bldg:lod1Solid>
+				<gml:Solid>
+					<gml:exterior>
+						<gml:CompositeSurface>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.7207978982413 139.80638601579216 1.319 35.72084149223387 139.80642376334956 1.319 35.72083257307542 139.80643925080926 1.319 35.72078897998901 139.8064015032473 1.319 35.7207978982413 139.80638601579216 1.319</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.7207978982413 139.80638601579216 1.319 35.72078897998901 139.8064015032473 1.319 35.72078897998901 139.8064015032473 4.877 35.7207978982413 139.80638601579216 4.877 35.7207978982413 139.80638601579216 1.319</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.72078897998901 139.8064015032473 1.319 35.72083257307542 139.80643925080926 1.319 35.72083257307542 139.80643925080926 4.877 35.72078897998901 139.8064015032473 4.877 35.72078897998901 139.8064015032473 1.319</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.72083257307542 139.80643925080926 1.319 35.72084149223387 139.80642376334956 1.319 35.72084149223387 139.80642376334956 4.877 35.72083257307542 139.80643925080926 4.877 35.72083257307542 139.80643925080926 1.319</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.72084149223387 139.80642376334956 1.319 35.7207978982413 139.80638601579216 1.319 35.7207978982413 139.80638601579216 4.877 35.72084149223387 139.80642376334956 4.877 35.72084149223387 139.80642376334956 1.319</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.7207978982413 139.80638601579216 4.877 35.72078897998901 139.8064015032473 4.877 35.72083257307542 139.80643925080926 4.877 35.72084149223387 139.80642376334956 4.877 35.7207978982413 139.80638601579216 4.877</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:CompositeSurface>
+					</gml:exterior>
+				</gml:Solid>
+			</bldg:lod1Solid>
+			<bldg:lod2Solid>
+				<gml:Solid>
+					<gml:exterior>
+						<gml:CompositeSurface>
+							<gml:surfaceMember xlink:href="#poly_TAIE3451_p23615_0"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3451_p23615_1"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3451_p23615_2"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3451_p23615_3"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3451_p23615_4"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3451_b_0"/>
+						</gml:CompositeSurface>
+					</gml:exterior>
+				</gml:Solid>
+			</bldg:lod2Solid>
+			<bldg:boundedBy>
+				<bldg:GroundSurface gml:id="gnd_TAIE3451_b_0">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3451_b_0">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3451_b_0">
+											<gml:posList>35.72079789833973 139.80638601538104 1.28476124 35.72084149182859 139.80642376318414 1.28476139 35.72083257351702 139.80643925090132 1.28476142 35.7207889800407 139.80640150310072 1.28476127 35.72079789833973 139.80638601538104 1.28476124</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:GroundSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:RoofSurface gml:id="roof_TAIE3451_p23615_0">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3451_p23615_0">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3451_p23615_0">
+											<gml:posList>35.72083257351079 139.80643925089137 3.49257159 35.720841491819215 139.8064237631796 3.49257157 35.72079789834551 139.80638601538956 3.49257141 35.72078898004963 139.8064015031038 3.49257144 35.72083257351079 139.80643925089137 3.49257159</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:RoofSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIE3451_p23615_1">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3451_p23615_1">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3451_p23615_1">
+											<gml:posList>35.72078898004963 139.8064015031038 3.49257144 35.72079789834551 139.80638601538956 3.49257141 35.72079789833973 139.80638601538104 1.28476124 35.7207889800407 139.80640150310072 1.28476127 35.72078898004963 139.8064015031038 3.49257144</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIE3451_p23615_4">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3451_p23615_4">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3451_p23615_4">
+											<gml:posList>35.72083257351079 139.80643925089137 3.49257159 35.72078898004963 139.8064015031038 3.49257144 35.7207889800407 139.80640150310072 1.28476127 35.72083257351702 139.80643925090132 1.28476142 35.72083257351079 139.80643925089137 3.49257159</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIE3451_p23615_3">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3451_p23615_3">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3451_p23615_3">
+											<gml:posList>35.720841491819215 139.8064237631796 3.49257157 35.72083257351079 139.80643925089137 3.49257159 35.72083257351702 139.80643925090132 1.28476142 35.72084149182859 139.80642376318414 1.28476139 35.720841491819215 139.8064237631796 3.49257157</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIE3451_p23615_2">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3451_p23615_2">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3451_p23615_2">
+											<gml:posList>35.72079789834551 139.80638601538956 3.49257141 35.720841491819215 139.8064237631796 3.49257157 35.72084149182859 139.80642376318414 1.28476139 35.72079789833973 139.80638601538104 1.28476124 35.72079789834551 139.80638601538956 3.49257141</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:address>
+				<core:Address>
+					<core:xalAddress>
+						<xAL:AddressDetails>
+							<xAL:Country>
+								<xAL:CountryName>日本</xAL:CountryName>
+								<xAL:Locality>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+								</xAL:Locality>
+							</xAL:Country>
+						</xAL:AddressDetails>
+					</core:xalAddress>
+				</core:Address>
+			</bldg:address>
+			<uro:bldgDataQualityAttribute>
+				<uro:DataQualityAttribute>
+					<uro:geometrySrcDescLod0 codeSpace="../../codelists/DataQualityAttribute_geometrySrcDesc.xml">000</uro:geometrySrcDescLod0>
+					<uro:geometrySrcDescLod1 codeSpace="../../codelists/DataQualityAttribute_geometrySrcDesc.xml">000</uro:geometrySrcDescLod1>
+					<uro:geometrySrcDescLod2 codeSpace="../../codelists/DataQualityAttribute_geometrySrcDesc.xml">000</uro:geometrySrcDescLod2>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">000</uro:thematicSrcDesc>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">201</uro:thematicSrcDesc>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">202</uro:thematicSrcDesc>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">400</uro:thematicSrcDesc>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">802</uro:thematicSrcDesc>
+					<uro:appearanceSrcDescLod2 codeSpace="../../codelists/DataQualityAttribute_appearanceSrcDesc.xml">1</uro:appearanceSrcDescLod2>
+					<uro:lodType codeSpace="../../codelists/Building_lodType.xml">2.0</uro:lodType>
+					<uro:lod1HeightType codeSpace="../../codelists/DataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+					<uro:publicSurveyDataQualityAttribute>
+						<uro:PublicSurveyDataQualityAttribute>
+							<uro:srcScaleLod0 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_srcScale.xml">2</uro:srcScaleLod0>
+							<uro:srcScaleLod1 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_srcScale.xml">2</uro:srcScaleLod1>
+							<uro:srcScaleLod2 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_srcScale.xml">2</uro:srcScaleLod2>
+							<uro:publicSurveySrcDescLod0 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">003</uro:publicSurveySrcDescLod0>
+							<uro:publicSurveySrcDescLod1 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">003</uro:publicSurveySrcDescLod1>
+							<uro:publicSurveySrcDescLod1 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">012</uro:publicSurveySrcDescLod1>
+							<uro:publicSurveySrcDescLod2 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">003</uro:publicSurveySrcDescLod2>
+							<uro:publicSurveySrcDescLod2 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">012</uro:publicSurveySrcDescLod2>
+						</uro:PublicSurveyDataQualityAttribute>
+					</uro:publicSurveyDataQualityAttribute>
+				</uro:DataQualityAttribute>
+			</uro:bldgDataQualityAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:RiverFloodingRiskAttribute>
+					<uro:description codeSpace="../../codelists/RiverFloodingRiskAttribute_description.xml">10</uro:description>
+					<uro:rank codeSpace="../../codelists/RiverFloodingRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.12</uro:depth>
+					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
+					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
+				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key100.xml">99</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">101</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key101.xml">9</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">102</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key102.xml">9</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">103</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key103.xml">9</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">104</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key104.xml">9</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">4</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">8</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>400</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-42569</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
+		</bldg:Building>
+	</core:cityObjectMember>
+	<core:cityObjectMember>
+		<bldg:Building gml:id="bldg_9a7a39ef-0287-4979-ae66-f31201657792">
+			<core:creationDate>2025-03-31</core:creationDate>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">454</bldg:usage>
+			<bldg:measuredHeight uom="m">-9999</bldg:measuredHeight>
+			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
+			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
+			<bldg:lod0RoofEdge>
+				<gml:MultiSurface>
+					<gml:surfaceMember>
+						<gml:Polygon>
+							<gml:exterior>
+								<gml:LinearRing>
+									<gml:posList>35.71872255307255 139.80627178286835 0 35.71870251141681 139.80630886780114 0 35.718752417444286 139.80634942406755 0 35.7187724591126 139.8063123402271 0 35.71872255307255 139.80627178286835 0</gml:posList>
+								</gml:LinearRing>
+							</gml:exterior>
+						</gml:Polygon>
+					</gml:surfaceMember>
+				</gml:MultiSurface>
+			</bldg:lod0RoofEdge>
+			<bldg:lod1Solid>
+				<gml:Solid>
+					<gml:exterior>
+						<gml:CompositeSurface>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71872255307255 139.80627178286835 2.278 35.7187724591126 139.8063123402271 2.278 35.718752417444286 139.80634942406755 2.278 35.71870251141681 139.80630886780114 2.278 35.71872255307255 139.80627178286835 2.278</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71872255307255 139.80627178286835 2.278 35.71870251141681 139.80630886780114 2.278 35.71870251141681 139.80630886780114 5.2780000000000005 35.71872255307255 139.80627178286835 5.2780000000000005 35.71872255307255 139.80627178286835 2.278</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71870251141681 139.80630886780114 2.278 35.718752417444286 139.80634942406755 2.278 35.718752417444286 139.80634942406755 5.2780000000000005 35.71870251141681 139.80630886780114 5.2780000000000005 35.71870251141681 139.80630886780114 2.278</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.718752417444286 139.80634942406755 2.278 35.7187724591126 139.8063123402271 2.278 35.7187724591126 139.8063123402271 5.2780000000000005 35.718752417444286 139.80634942406755 5.2780000000000005 35.718752417444286 139.80634942406755 2.278</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.7187724591126 139.8063123402271 2.278 35.71872255307255 139.80627178286835 2.278 35.71872255307255 139.80627178286835 5.2780000000000005 35.7187724591126 139.8063123402271 5.2780000000000005 35.7187724591126 139.8063123402271 2.278</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71872255307255 139.80627178286835 5.2780000000000005 35.71870251141681 139.80630886780114 5.2780000000000005 35.718752417444286 139.80634942406755 5.2780000000000005 35.7187724591126 139.8063123402271 5.2780000000000005 35.71872255307255 139.80627178286835 5.2780000000000005</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:CompositeSurface>
+					</gml:exterior>
+				</gml:Solid>
+			</bldg:lod1Solid>
+			<bldg:lod2Solid>
+				<gml:Solid>
+					<gml:exterior>
+						<gml:CompositeSurface>
+							<gml:surfaceMember xlink:href="#poly_TAIE3036_p24937_0"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3036_p24937_1"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3036_p24937_2"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3036_p24937_3"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3036_p24937_4"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3036_b_0"/>
+						</gml:CompositeSurface>
+					</gml:exterior>
+				</gml:Solid>
+			</bldg:lod2Solid>
+			<bldg:boundedBy>
+				<bldg:GroundSurface gml:id="gnd_TAIE3036_b_0">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3036_b_0">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3036_b_0">
+											<gml:posList>35.718722553205446 139.80627178340956 2.16936542 35.71877245944631 139.80631234038594 2.16936559 35.71875241727219 139.80634942438726 2.16936565 35.71870251104365 139.80630886739795 2.16936549 35.718722553205446 139.80627178340956 2.16936542</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:GroundSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:RoofSurface gml:id="roof_TAIE3036_p24937_0">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3036_p24937_0">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3036_p24937_0">
+											<gml:posList>35.71875241726389 139.80634942436572 5.54701265 35.718772459427385 139.80631234038407 5.54701259 35.71872255321302 139.80627178342914 5.54701243 35.718702511061856 139.8063088673978 5.5470125 35.71875241726389 139.80634942436572 5.54701265</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:RoofSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIE3036_p24937_2">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3036_p24937_2">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3036_p24937_2">
+											<gml:posList>35.71872255321302 139.80627178342914 5.54701243 35.718772459427385 139.80631234038407 5.54701259 35.71877245944631 139.80631234038594 2.16936559 35.718722553205446 139.80627178340956 2.16936542 35.71872255321302 139.80627178342914 5.54701243</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIE3036_p24937_4">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3036_p24937_4">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3036_p24937_4">
+											<gml:posList>35.71875241726389 139.80634942436572 5.54701265 35.718702511061856 139.8063088673978 5.5470125 35.71870251104365 139.80630886739795 2.16936549 35.71875241727219 139.80634942438726 2.16936565 35.71875241726389 139.80634942436572 5.54701265</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIE3036_p24937_3">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3036_p24937_3">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3036_p24937_3">
+											<gml:posList>35.718772459427385 139.80631234038407 5.54701259 35.71875241726389 139.80634942436572 5.54701265 35.71875241727219 139.80634942438726 2.16936565 35.71877245944631 139.80631234038594 2.16936559 35.718772459427385 139.80631234038407 5.54701259</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIE3036_p24937_1">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3036_p24937_1">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3036_p24937_1">
+											<gml:posList>35.718702511061856 139.8063088673978 5.5470125 35.71872255321302 139.80627178342914 5.54701243 35.718722553205446 139.80627178340956 2.16936542 35.71870251104365 139.80630886739795 2.16936549 35.718702511061856 139.8063088673978 5.5470125</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:address>
+				<core:Address>
+					<core:xalAddress>
+						<xAL:AddressDetails>
+							<xAL:Country>
+								<xAL:CountryName>日本</xAL:CountryName>
+								<xAL:Locality>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+								</xAL:Locality>
+							</xAL:Country>
+						</xAL:AddressDetails>
+					</core:xalAddress>
+				</core:Address>
+			</bldg:address>
+			<uro:bldgDataQualityAttribute>
+				<uro:DataQualityAttribute>
+					<uro:geometrySrcDescLod0 codeSpace="../../codelists/DataQualityAttribute_geometrySrcDesc.xml">000</uro:geometrySrcDescLod0>
+					<uro:geometrySrcDescLod1 codeSpace="../../codelists/DataQualityAttribute_geometrySrcDesc.xml">000</uro:geometrySrcDescLod1>
+					<uro:geometrySrcDescLod2 codeSpace="../../codelists/DataQualityAttribute_geometrySrcDesc.xml">000</uro:geometrySrcDescLod2>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">000</uro:thematicSrcDesc>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">201</uro:thematicSrcDesc>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">202</uro:thematicSrcDesc>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">400</uro:thematicSrcDesc>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">802</uro:thematicSrcDesc>
+					<uro:appearanceSrcDescLod2 codeSpace="../../codelists/DataQualityAttribute_appearanceSrcDesc.xml">1</uro:appearanceSrcDescLod2>
+					<uro:lodType codeSpace="../../codelists/Building_lodType.xml">2.0</uro:lodType>
+					<uro:lod1HeightType codeSpace="../../codelists/DataQualityAttribute_lod1HeightType.xml">0</uro:lod1HeightType>
+					<uro:publicSurveyDataQualityAttribute>
+						<uro:PublicSurveyDataQualityAttribute>
+							<uro:srcScaleLod0 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_srcScale.xml">2</uro:srcScaleLod0>
+							<uro:srcScaleLod1 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_srcScale.xml">2</uro:srcScaleLod1>
+							<uro:srcScaleLod2 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_srcScale.xml">2</uro:srcScaleLod2>
+							<uro:publicSurveySrcDescLod0 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">003</uro:publicSurveySrcDescLod0>
+							<uro:publicSurveySrcDescLod1 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">003</uro:publicSurveySrcDescLod1>
+							<uro:publicSurveySrcDescLod1 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">012</uro:publicSurveySrcDescLod1>
+							<uro:publicSurveySrcDescLod2 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">003</uro:publicSurveySrcDescLod2>
+							<uro:publicSurveySrcDescLod2 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">012</uro:publicSurveySrcDescLod2>
+						</uro:PublicSurveyDataQualityAttribute>
+					</uro:publicSurveyDataQualityAttribute>
+				</uro:DataQualityAttribute>
+			</uro:bldgDataQualityAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key100.xml">99</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">101</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key101.xml">9</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">102</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key102.xml">9</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">103</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key103.xml">9</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">104</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key104.xml">9</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">5</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">217</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">3002</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>60</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>300</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-42540</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
+		</bldg:Building>
+	</core:cityObjectMember>
+	<core:cityObjectMember>
+		<bldg:Building gml:id="bldg_7eb14ce4-d460-40c8-86a6-0cfa20d81325">
+			<core:creationDate>2025-03-31</core:creationDate>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">454</bldg:usage>
+			<bldg:measuredHeight uom="m">-9999</bldg:measuredHeight>
+			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
+			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
+			<bldg:lod0RoofEdge>
+				<gml:MultiSurface>
+					<gml:surfaceMember>
+						<gml:Polygon>
+							<gml:exterior>
+								<gml:LinearRing>
+									<gml:posList>35.71873864390355 139.80627820913006 0 35.718753425355324 139.80629000866918 0 35.71878277311998 139.80623472631433 0 35.71876799166286 139.8062229267811 0 35.71873864390355 139.80627820913006 0</gml:posList>
+								</gml:LinearRing>
+							</gml:exterior>
+						</gml:Polygon>
+					</gml:surfaceMember>
+				</gml:MultiSurface>
+			</bldg:lod0RoofEdge>
+			<bldg:lod1Solid>
+				<gml:Solid>
+					<gml:exterior>
+						<gml:CompositeSurface>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71873864390355 139.80627820913006 2.253 35.71876799166286 139.8062229267811 2.253 35.71878277311998 139.80623472631433 2.253 35.718753425355324 139.80629000866918 2.253 35.71873864390355 139.80627820913006 2.253</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71873864390355 139.80627820913006 2.253 35.718753425355324 139.80629000866918 2.253 35.718753425355324 139.80629000866918 5.253 35.71873864390355 139.80627820913006 5.253 35.71873864390355 139.80627820913006 2.253</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.718753425355324 139.80629000866918 2.253 35.71878277311998 139.80623472631433 2.253 35.71878277311998 139.80623472631433 5.253 35.718753425355324 139.80629000866918 5.253 35.718753425355324 139.80629000866918 2.253</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71878277311998 139.80623472631433 2.253 35.71876799166286 139.8062229267811 2.253 35.71876799166286 139.8062229267811 5.253 35.71878277311998 139.80623472631433 5.253 35.71878277311998 139.80623472631433 2.253</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71876799166286 139.8062229267811 2.253 35.71873864390355 139.80627820913006 2.253 35.71873864390355 139.80627820913006 5.253 35.71876799166286 139.8062229267811 5.253 35.71876799166286 139.8062229267811 2.253</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71873864390355 139.80627820913006 5.253 35.718753425355324 139.80629000866918 5.253 35.71878277311998 139.80623472631433 5.253 35.71876799166286 139.8062229267811 5.253 35.71873864390355 139.80627820913006 5.253</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:CompositeSurface>
+					</gml:exterior>
+				</gml:Solid>
+			</bldg:lod1Solid>
+			<bldg:lod2Solid>
+				<gml:Solid>
+					<gml:exterior>
+						<gml:CompositeSurface>
+							<gml:surfaceMember xlink:href="#poly_TAIE3037_p24938_0"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3037_p24938_1"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3037_p24938_2"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3037_p24938_3"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3037_p24938_4"/>
+							<gml:surfaceMember xlink:href="#poly_TAIE3037_b_0"/>
+						</gml:CompositeSurface>
+					</gml:exterior>
+				</gml:Solid>
+			</bldg:lod2Solid>
+			<bldg:boundedBy>
+				<bldg:GroundSurface gml:id="gnd_TAIE3037_b_0">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3037_b_0">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3037_b_0">
+											<gml:posList>35.71873864346844 139.80627820941373 2.16520288 35.718767991416875 139.80622292685138 2.16520278 35.71878277308376 139.80623472640872 2.16520283 35.71875342513611 139.80629000897926 2.16520292 35.71873864346844 139.80627820941373 2.16520288</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:GroundSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:RoofSurface gml:id="roof_TAIE3037_p24938_0">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3037_p24938_0">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3037_p24938_0">
+											<gml:posList>35.71878277307385 139.80623472641744 4.95337814 35.718767991413465 139.8062229268652 4.95337809 35.71873864347781 139.80627820940344 4.95337819 35.71875342513908 139.8062900089638 4.95337823 35.71878277307385 139.80623472641744 4.95337814</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:RoofSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIE3037_p24938_1">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3037_p24938_1">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3037_p24938_1">
+											<gml:posList>35.71875342513908 139.8062900089638 4.95337823 35.71873864347781 139.80627820940344 4.95337819 35.71873864346844 139.80627820941373 2.16520288 35.71875342513611 139.80629000897926 2.16520292 35.71875342513908 139.8062900089638 4.95337823</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIE3037_p24938_3">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3037_p24938_3">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3037_p24938_3">
+											<gml:posList>35.718767991413465 139.8062229268652 4.95337809 35.71878277307385 139.80623472641744 4.95337814 35.71878277308376 139.80623472640872 2.16520283 35.718767991416875 139.80622292685138 2.16520278 35.718767991413465 139.8062229268652 4.95337809</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIE3037_p24938_4">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3037_p24938_4">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3037_p24938_4">
+											<gml:posList>35.71878277307385 139.80623472641744 4.95337814 35.71875342513908 139.8062900089638 4.95337823 35.71875342513611 139.80629000897926 2.16520292 35.71878277308376 139.80623472640872 2.16520283 35.71878277307385 139.80623472641744 4.95337814</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIE3037_p24938_2">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIE3037_p24938_2">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIE3037_p24938_2">
+											<gml:posList>35.71873864347781 139.80627820940344 4.95337819 35.718767991413465 139.8062229268652 4.95337809 35.718767991416875 139.80622292685138 2.16520278 35.71873864346844 139.80627820941373 2.16520288 35.71873864347781 139.80627820940344 4.95337819</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:address>
+				<core:Address>
+					<core:xalAddress>
+						<xAL:AddressDetails>
+							<xAL:Country>
+								<xAL:CountryName>日本</xAL:CountryName>
+								<xAL:Locality>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+								</xAL:Locality>
+							</xAL:Country>
+						</xAL:AddressDetails>
+					</core:xalAddress>
+				</core:Address>
+			</bldg:address>
+			<uro:bldgDataQualityAttribute>
+				<uro:DataQualityAttribute>
+					<uro:geometrySrcDescLod0 codeSpace="../../codelists/DataQualityAttribute_geometrySrcDesc.xml">000</uro:geometrySrcDescLod0>
+					<uro:geometrySrcDescLod1 codeSpace="../../codelists/DataQualityAttribute_geometrySrcDesc.xml">000</uro:geometrySrcDescLod1>
+					<uro:geometrySrcDescLod2 codeSpace="../../codelists/DataQualityAttribute_geometrySrcDesc.xml">000</uro:geometrySrcDescLod2>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">000</uro:thematicSrcDesc>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">201</uro:thematicSrcDesc>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">202</uro:thematicSrcDesc>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">400</uro:thematicSrcDesc>
+					<uro:thematicSrcDesc codeSpace="../../codelists/DataQualityAttribute_thematicSrcDesc.xml">802</uro:thematicSrcDesc>
+					<uro:appearanceSrcDescLod2 codeSpace="../../codelists/DataQualityAttribute_appearanceSrcDesc.xml">1</uro:appearanceSrcDescLod2>
+					<uro:lodType codeSpace="../../codelists/Building_lodType.xml">2.0</uro:lodType>
+					<uro:lod1HeightType codeSpace="../../codelists/DataQualityAttribute_lod1HeightType.xml">0</uro:lod1HeightType>
+					<uro:publicSurveyDataQualityAttribute>
+						<uro:PublicSurveyDataQualityAttribute>
+							<uro:srcScaleLod0 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_srcScale.xml">2</uro:srcScaleLod0>
+							<uro:srcScaleLod1 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_srcScale.xml">2</uro:srcScaleLod1>
+							<uro:srcScaleLod2 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_srcScale.xml">2</uro:srcScaleLod2>
+							<uro:publicSurveySrcDescLod0 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">003</uro:publicSurveySrcDescLod0>
+							<uro:publicSurveySrcDescLod1 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">003</uro:publicSurveySrcDescLod1>
+							<uro:publicSurveySrcDescLod1 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">012</uro:publicSurveySrcDescLod1>
+							<uro:publicSurveySrcDescLod2 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">003</uro:publicSurveySrcDescLod2>
+							<uro:publicSurveySrcDescLod2 codeSpace="../../codelists/PublicSurveyDataQualityAttribute_publicSurveySrcDesc.xml">012</uro:publicSurveySrcDescLod2>
+						</uro:PublicSurveyDataQualityAttribute>
+					</uro:publicSurveyDataQualityAttribute>
+				</uro:DataQualityAttribute>
+			</uro:bldgDataQualityAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key100.xml">99</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">101</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key101.xml">9</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">102</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key102.xml">9</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">103</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key103.xml">9</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">104</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key104.xml">9</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:bldgKeyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:bldgKeyValuePairAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
+					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">5</uro:districtsAndZonesType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">217</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">3002</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>60</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>300</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>0001</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-42541</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 </core:CityModel>
