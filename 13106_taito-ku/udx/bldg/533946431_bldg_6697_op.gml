@@ -78190,9 +78190,6 @@
 			<gen:stringAttribute name="説明注記">
 				<gen:value>自転車置き場</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">4.7</bldg:measuredHeight>
@@ -88873,9 +88870,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_672d4ac5-51f4-4533-aa16-c8c4ddb7f7c6">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">15.6</bldg:measuredHeight>
@@ -320717,9 +320711,6 @@
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="説明注記">
 				<gen:value>トイレ</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>4</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
