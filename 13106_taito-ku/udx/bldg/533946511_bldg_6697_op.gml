@@ -11304,9 +11304,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f0e84dd3-3d72-4b3e-a37b-bf566adccf0c">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="説明注記">
-				<gen:value>付属施設</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
 			<bldg:measuredHeight uom="m">3.1</bldg:measuredHeight>
