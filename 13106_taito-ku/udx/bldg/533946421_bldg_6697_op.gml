@@ -70566,7 +70566,7 @@
 		<bldg:Building gml:id="bldg_1228444d-d7e9-4a86-bf75-cd01d141ba45">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1.00</gen:value>
+				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
@@ -71413,7 +71413,7 @@
 		<bldg:Building gml:id="bldg_27d35cb3-b95f-40ee-b49b-50fc035e695a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1.00</gen:value>
+				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
@@ -72728,7 +72728,7 @@
 		<bldg:Building gml:id="bldg_50b4a3f3-fca0-45f7-85af-f8a2e2c620f8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>0.80</gen:value>
+				<gen:value>0.8</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
@@ -73369,7 +73369,7 @@
 		<bldg:Building gml:id="bldg_36c84417-62f5-4b49-8862-4b3ba6a38da3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>0.80</gen:value>
+				<gen:value>0.8</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
@@ -74144,7 +74144,7 @@
 		<bldg:Building gml:id="bldg_79f44928-068e-4606-b2d5-111b798d9740">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1.00</gen:value>
+				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
@@ -76195,7 +76195,7 @@
 		<bldg:Building gml:id="bldg_20b18f92-98d1-4dd1-bfd4-9a23ccaa45c2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1.00</gen:value>
+				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
@@ -79739,7 +79739,7 @@
 		<bldg:Building gml:id="bldg_8915d9b6-961a-4b26-8142-13eb869d82e3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>0.80</gen:value>
+				<gen:value>0.8</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
@@ -81187,7 +81187,7 @@
 		<bldg:Building gml:id="bldg_032cf23a-9fb6-489e-9d33-683a062e2be8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>0.80</gen:value>
+				<gen:value>0.8</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
@@ -82797,7 +82797,7 @@
 		<bldg:Building gml:id="bldg_13707238-f913-4181-9200-8a7e18056b0b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1.00</gen:value>
+				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
@@ -83528,7 +83528,7 @@
 		<bldg:Building gml:id="bldg_5b514c7d-2cf7-4d4e-9aad-9943ce151e2c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1.00</gen:value>
+				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
@@ -85445,7 +85445,7 @@
 		<bldg:Building gml:id="bldg_e6e31de2-e101-4e91-9d0b-dad3f4eabe1b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>0.90</gen:value>
+				<gen:value>0.9</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
@@ -86050,7 +86050,7 @@
 		<bldg:Building gml:id="bldg_41230210-7848-4220-b7d3-0e8f2bd7f136">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1.00</gen:value>
+				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
