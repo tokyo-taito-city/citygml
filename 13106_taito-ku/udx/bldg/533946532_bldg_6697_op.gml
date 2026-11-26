@@ -76302,6 +76302,7 @@
 		<bldg:Building gml:id="bldg_ca9fd48b-7772-4c60-91d6-57004232d3b5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
+			<bldg:measuredHeight uom="m">5.2</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -82066,6 +82067,7 @@
 		<bldg:Building gml:id="bldg_82d3c234-63d7-49a4-9f4c-4f1e8f18fa9c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">-9999</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -108351,6 +108353,7 @@
 		<bldg:Building gml:id="bldg_8150edfa-c654-4c00-9140-1c7ba471712e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">3.8</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -115443,6 +115446,7 @@
 		<bldg:Building gml:id="bldg_749709de-ddda-4a88-9e14-9472e0edfd95">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">-9999</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -129390,6 +129394,7 @@
 		<bldg:Building gml:id="bldg_330540cd-c0a8-4626-97ac-c97a20ccdaee">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
+			<bldg:measuredHeight uom="m">-9999</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -131974,6 +131979,7 @@
 		<bldg:Building gml:id="bldg_d748c151-4f24-4e04-bfb2-503511b24fbf">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">29.2</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -165524,6 +165530,7 @@
 		<bldg:Building gml:id="bldg_0cda32c9-da89-4a61-9f28-fc38d7a80577">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">5.1</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -215067,6 +215074,7 @@
 		<bldg:Building gml:id="bldg_eb0295fe-af15-4d35-9047-ecd2d863a3ca">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">8.4</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -223327,6 +223335,7 @@
 		<bldg:Building gml:id="bldg_43d11455-d00f-44f8-9d0a-d0ee623c9013">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">8.5</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -223578,6 +223587,7 @@
 		<bldg:Building gml:id="bldg_ffec7e78-86d6-422f-ae80-a99f070a2937">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">4.6</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -233640,6 +233650,7 @@
 		<bldg:Building gml:id="bldg_89720db8-dd24-47f2-b254-62b7aa092411">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">-9999</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -281382,6 +281393,7 @@
 		<bldg:Building gml:id="bldg_3389f4dc-7cc7-4d3d-bf98-42de6f545d93">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">12.8</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -285681,6 +285693,7 @@
 		<bldg:Building gml:id="bldg_67497cf0-e294-431c-82ae-0f7bdfc5f0b3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">-9999</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -310007,6 +310020,7 @@
 		<bldg:Building gml:id="bldg_9f9664b7-e12b-4d66-8d03-9e16c5c25d12">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">-9999</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -350097,6 +350111,7 @@
 		<bldg:Building gml:id="bldg_ed74e532-d59c-4480-90d0-224ab081e16d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">32.2</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -352885,6 +352900,7 @@
 		<bldg:Building gml:id="bldg_0937c5f4-fa9f-4f77-8fbd-7502b4b9038b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">8.8</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -378647,6 +378663,7 @@
 		<bldg:Building gml:id="bldg_09146474-7cf9-4d0c-bd6c-571f10c6e469">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">5.7</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -387349,6 +387366,7 @@
 		<bldg:Building gml:id="bldg_1d74ab5b-d70d-4308-8496-3011d150ab75">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">11.8</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -420653,6 +420671,7 @@
 		<bldg:Building gml:id="bldg_55a9497e-b862-475a-9d7d-b77c181cb4e1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:measuredHeight uom="m">5.3</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -426334,6 +426353,7 @@
 		<bldg:Building gml:id="bldg_c4e6d535-50f1-44d5-8096-0bf854cb9c33">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
+			<bldg:measuredHeight uom="m">3.7</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
