@@ -149270,9 +149270,6 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>4</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106023004</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">8.7</bldg:measuredHeight>
@@ -169054,9 +169051,6 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106023005</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
@@ -229488,9 +229482,6 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>4</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106023004</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
@@ -352009,9 +352000,6 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106023005</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">9.6</bldg:measuredHeight>
@@ -390795,9 +390783,6 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106023005</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
 			<bldg:measuredHeight uom="m">38.6</bldg:measuredHeight>
@@ -411634,9 +411619,6 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106023005</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">402</bldg:usage>
 			<bldg:measuredHeight uom="m">3.8</bldg:measuredHeight>
@@ -414390,9 +414372,6 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106017003</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">401</bldg:usage>
