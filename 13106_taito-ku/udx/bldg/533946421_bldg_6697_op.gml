@@ -97030,6 +97030,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.39</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -107922,6 +107929,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.32</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -111423,6 +111437,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.48</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -116348,6 +116369,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.06</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -120783,6 +120811,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.27</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -130248,6 +130283,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.39</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -145084,6 +145126,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.18</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -161767,6 +161816,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.38</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -162829,6 +162885,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.27</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -172007,6 +172070,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.36</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -180470,6 +180540,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.13</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -197209,6 +197286,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.2</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -204038,6 +204122,13 @@
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.12</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -206806,6 +206897,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.48</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -212998,6 +213096,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.35</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -214515,6 +214620,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.24</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -236169,6 +236281,13 @@
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.12</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -248799,6 +248918,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.56</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -249555,6 +249681,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.25</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -257407,6 +257540,13 @@
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.13</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -267300,6 +267440,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.47</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -270888,6 +271035,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.53</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -296151,6 +296305,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.28</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -305781,6 +305942,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.27</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -307957,6 +308125,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.15</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -314227,6 +314402,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.47</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -333648,6 +333830,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.12</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -338031,6 +338220,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.2</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -352095,6 +352291,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.23</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -358787,6 +358990,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.36</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -365331,6 +365541,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.59</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -367015,6 +367232,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.44</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -372323,6 +372547,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.38</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -381713,6 +381944,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.49</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -389842,6 +390080,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.49</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -393229,6 +393474,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.48</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -411044,6 +411296,13 @@
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.15</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -417802,6 +418061,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.26</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -425791,6 +426057,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.36</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -442461,6 +442734,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.28</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -458713,6 +458993,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.2</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -485004,6 +485291,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.43</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -487397,6 +487691,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.49</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -488518,6 +488819,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.25</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -506059,6 +506367,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.12</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -507235,6 +507550,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.12</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -508297,6 +508619,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.41</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -510811,6 +511140,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.44</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -549298,6 +549634,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.36</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -551373,6 +551716,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.48</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -554950,6 +555300,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.18</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
@@ -555513,6 +555870,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.13</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -556484,6 +556848,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.34</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -557628,6 +557999,13 @@
 					<uro:adminType codeSpace="../../codelists/RiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:RiverFloodingRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.2</uro:depth>
+				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
@@ -559320,6 +559698,13 @@
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
+					<uro:depth uom="m">0.12</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">100</uro:key>
