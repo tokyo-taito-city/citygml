@@ -99276,7 +99276,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-11897</uro:buildingID>
+					<uro:buildingID>13106-bldg-43166</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -107580,7 +107580,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-11562</uro:buildingID>
+					<uro:buildingID>13106-bldg-43164</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -109605,7 +109605,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-14759</uro:buildingID>
+					<uro:buildingID>13106-bldg-42878</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -146535,7 +146535,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-13710</uro:buildingID>
+					<uro:buildingID>13106-bldg-42990</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -147885,7 +147885,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-12610</uro:buildingID>
+					<uro:buildingID>13106-bldg-43189</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -192545,7 +192545,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-14823</uro:buildingID>
+					<uro:buildingID>13106-bldg-42897</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -223257,7 +223257,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-13949</uro:buildingID>
+					<uro:buildingID>13106-bldg-43201</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -270661,7 +270661,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-12668</uro:buildingID>
+					<uro:buildingID>13106-bldg-42867</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -292017,7 +292017,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-11612</uro:buildingID>
+					<uro:buildingID>13106-bldg-43176</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -337767,7 +337767,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-14859</uro:buildingID>
+					<uro:buildingID>13106-bldg-42978</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -343652,7 +343652,7 @@
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-13886</uro:buildingID>
+					<uro:buildingID>13106-bldg-43213</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -385466,7 +385466,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-13591</uro:buildingID>
+					<uro:buildingID>13106-bldg-43210</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -413493,7 +413493,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-14165</uro:buildingID>
+					<uro:buildingID>13106-bldg-43200</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -435402,7 +435402,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-13963</uro:buildingID>
+					<uro:buildingID>13106-bldg-42889</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -439674,7 +439674,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-13576</uro:buildingID>
+					<uro:buildingID>13106-bldg-43209</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -469871,7 +469871,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-13409</uro:buildingID>
+					<uro:buildingID>13106-bldg-43212</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -476526,7 +476526,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-14524</uro:buildingID>
+					<uro:buildingID>13106-bldg-42952</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -479304,7 +479304,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-14563</uro:buildingID>
+					<uro:buildingID>13106-bldg-43014</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -498997,7 +498997,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-13108</uro:buildingID>
+					<uro:buildingID>13106-bldg-43202</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -502247,7 +502247,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-14565</uro:buildingID>
+					<uro:buildingID>13106-bldg-42954</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -505971,7 +505971,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-11809</uro:buildingID>
+					<uro:buildingID>13106-bldg-42863</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -523310,7 +523310,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-12088</uro:buildingID>
+					<uro:buildingID>13106-bldg-42854</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -527283,7 +527283,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-11820</uro:buildingID>
+					<uro:buildingID>13106-bldg-43175</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -574914,7 +574914,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-14544</uro:buildingID>
+					<uro:buildingID>13106-bldg-42903</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -585047,7 +585047,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-12288</uro:buildingID>
+					<uro:buildingID>13106-bldg-42855</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -589337,7 +589337,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-14833</uro:buildingID>
+					<uro:buildingID>13106-bldg-42890</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -596725,7 +596725,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-14985</uro:buildingID>
+					<uro:buildingID>13106-bldg-42989</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -631421,7 +631421,7 @@
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-14845</uro:buildingID>
+					<uro:buildingID>13106-bldg-42988</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -644423,7 +644423,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-13836</uro:buildingID>
+					<uro:buildingID>13106-bldg-43211</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -646634,7 +646634,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-11919</uro:buildingID>
+					<uro:buildingID>13106-bldg-42857</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -662820,7 +662820,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-14112</uro:buildingID>
+					<uro:buildingID>13106-bldg-42893</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
@@ -693751,7 +693751,7 @@
 			</uro:buildingDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-12351</uro:buildingID>
+					<uro:buildingID>13106-bldg-42865</uro:buildingID>
 					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
