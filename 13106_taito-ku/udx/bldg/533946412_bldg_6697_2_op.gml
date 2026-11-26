@@ -7,7 +7,7 @@
 		</gml:Envelope>
 	</gml:boundedBy>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_92beb4f6-3265-494a-8f95-22e67ce5ad0e">
+		<bldg:Building gml:id="bldg_92beb4f6-3265-494a-8f95-22e67ce5ad0e">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-2969</gen:value>
 			</gen:stringAttribute>
@@ -170,7 +170,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_346d417e-0851-49c6-8cb6-19c77a1316d3">
+		<bldg:Building gml:id="bldg_346d417e-0851-49c6-8cb6-19c77a1316d3">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3859</gen:value>
 			</gen:stringAttribute>
@@ -351,7 +351,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_504844b9-23aa-4ef6-84f7-9426f613c2e8">
+		<bldg:Building gml:id="bldg_504844b9-23aa-4ef6-84f7-9426f613c2e8">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4097</gen:value>
 			</gen:stringAttribute>
@@ -514,7 +514,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_c0548c2e-3168-4828-b11e-ccb695ee166c">
+		<bldg:Building gml:id="bldg_c0548c2e-3168-4828-b11e-ccb695ee166c">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3722</gen:value>
 			</gen:stringAttribute>
@@ -677,7 +677,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_9973bd27-0064-4fad-b830-ed6a31ebb99d">
+		<bldg:Building gml:id="bldg_9973bd27-0064-4fad-b830-ed6a31ebb99d">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3734</gen:value>
 			</gen:stringAttribute>
@@ -840,7 +840,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_19db786b-e75b-41fa-b0e9-08cf3d532d24">
+		<bldg:Building gml:id="bldg_19db786b-e75b-41fa-b0e9-08cf3d532d24">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4138</gen:value>
 			</gen:stringAttribute>
@@ -1003,7 +1003,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_d14e5a65-74d7-4560-9504-0e379d69dde3">
+		<bldg:Building gml:id="bldg_d14e5a65-74d7-4560-9504-0e379d69dde3">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3873</gen:value>
 			</gen:stringAttribute>
@@ -1166,7 +1166,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_25498906-89fa-43da-854f-c44861fb74d2">
+		<bldg:Building gml:id="bldg_25498906-89fa-43da-854f-c44861fb74d2">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3622</gen:value>
 			</gen:stringAttribute>
@@ -1338,7 +1338,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_1a68cee7-0525-4c5b-9c94-93082182f1f4">
+		<bldg:Building gml:id="bldg_1a68cee7-0525-4c5b-9c94-93082182f1f4">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4389</gen:value>
 			</gen:stringAttribute>
@@ -1501,7 +1501,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_add57017-c7d6-4480-8a4a-894c784a9b6f">
+		<bldg:Building gml:id="bldg_add57017-c7d6-4480-8a4a-894c784a9b6f">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3978</gen:value>
 			</gen:stringAttribute>
@@ -1664,7 +1664,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_78cf3a0f-1445-4c09-9340-ec850d82fb2f">
+		<bldg:Building gml:id="bldg_78cf3a0f-1445-4c09-9340-ec850d82fb2f">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4642</gen:value>
 			</gen:stringAttribute>
@@ -1917,7 +1917,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_6143fab9-6bf9-4ee5-bf4c-da2ff371f0d1">
+		<bldg:Building gml:id="bldg_6143fab9-6bf9-4ee5-bf4c-da2ff371f0d1">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3887</gen:value>
 			</gen:stringAttribute>
@@ -2116,7 +2116,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_2c457e6c-c626-4090-ae2f-d6962ceae483">
+		<bldg:Building gml:id="bldg_2c457e6c-c626-4090-ae2f-d6962ceae483">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4539</gen:value>
 			</gen:stringAttribute>
@@ -2279,7 +2279,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_e962874b-5112-41ef-9379-f4a09daaaa78">
+		<bldg:Building gml:id="bldg_e962874b-5112-41ef-9379-f4a09daaaa78">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3820</gen:value>
 			</gen:stringAttribute>
@@ -2469,7 +2469,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_14a97fe8-dfbf-4e5c-ac35-b2da98443390">
+		<bldg:Building gml:id="bldg_14a97fe8-dfbf-4e5c-ac35-b2da98443390">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-2766</gen:value>
 			</gen:stringAttribute>
@@ -2632,7 +2632,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_d5d8bc87-6090-4687-8be9-9ced9a6148f9">
+		<bldg:Building gml:id="bldg_d5d8bc87-6090-4687-8be9-9ced9a6148f9">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4333</gen:value>
 			</gen:stringAttribute>
@@ -2795,7 +2795,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_a194f393-1a0f-4bfc-980b-c2abfddae112">
+		<bldg:Building gml:id="bldg_a194f393-1a0f-4bfc-980b-c2abfddae112">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4645</gen:value>
 			</gen:stringAttribute>
@@ -2976,7 +2976,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_464ed0d1-4df8-4c47-8f4c-2dc04ba559eb">
+		<bldg:Building gml:id="bldg_464ed0d1-4df8-4c47-8f4c-2dc04ba559eb">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3787</gen:value>
 			</gen:stringAttribute>
@@ -3157,7 +3157,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_9566d161-cfde-4d5f-8a28-3c61ff7da138">
+		<bldg:Building gml:id="bldg_9566d161-cfde-4d5f-8a28-3c61ff7da138">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4257</gen:value>
 			</gen:stringAttribute>
@@ -3347,7 +3347,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_77a467a9-05f7-43ec-a245-9e086a74994a">
+		<bldg:Building gml:id="bldg_77a467a9-05f7-43ec-a245-9e086a74994a">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3718</gen:value>
 			</gen:stringAttribute>
@@ -3510,7 +3510,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_962da9a3-4290-44b2-a204-e30ff052a9a6">
+		<bldg:Building gml:id="bldg_962da9a3-4290-44b2-a204-e30ff052a9a6">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4163</gen:value>
 			</gen:stringAttribute>
@@ -3700,7 +3700,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_2ea32975-a1f8-42ad-b955-c12acd9fbdd0">
+		<bldg:Building gml:id="bldg_2ea32975-a1f8-42ad-b955-c12acd9fbdd0">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-2977</gen:value>
 			</gen:stringAttribute>
@@ -3863,7 +3863,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_478ef9a0-f47e-4412-92aa-340de6c6b61d">
+		<bldg:Building gml:id="bldg_478ef9a0-f47e-4412-92aa-340de6c6b61d">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3960</gen:value>
 			</gen:stringAttribute>
@@ -4026,7 +4026,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_a062f5e8-afbf-41b7-a982-3179b876571f">
+		<bldg:Building gml:id="bldg_a062f5e8-afbf-41b7-a982-3179b876571f">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3536</gen:value>
 			</gen:stringAttribute>
@@ -4261,7 +4261,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_5af3b068-3590-43cc-a64e-08faf263eb62">
+		<bldg:Building gml:id="bldg_5af3b068-3590-43cc-a64e-08faf263eb62">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-2719</gen:value>
 			</gen:stringAttribute>
@@ -4424,7 +4424,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_b9610067-bc6a-4236-b6fc-ef650f31edb2">
+		<bldg:Building gml:id="bldg_b9610067-bc6a-4236-b6fc-ef650f31edb2">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4421</gen:value>
 			</gen:stringAttribute>
@@ -4587,7 +4587,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_a1e67aee-9e0a-4e79-87f7-76897fb8c2ab">
+		<bldg:Building gml:id="bldg_a1e67aee-9e0a-4e79-87f7-76897fb8c2ab">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3742</gen:value>
 			</gen:stringAttribute>
@@ -4786,7 +4786,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_ff12080f-bb1b-4530-994a-d97839a58b3d">
+		<bldg:Building gml:id="bldg_ff12080f-bb1b-4530-994a-d97839a58b3d">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4245</gen:value>
 			</gen:stringAttribute>
@@ -4958,7 +4958,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_5bd135be-5ab8-40a6-9cf4-46c404a0585c">
+		<bldg:Building gml:id="bldg_5bd135be-5ab8-40a6-9cf4-46c404a0585c">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4259</gen:value>
 			</gen:stringAttribute>
@@ -5121,7 +5121,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_41bc38c7-de90-4c2d-b4e2-fd9f3098882e">
+		<bldg:Building gml:id="bldg_41bc38c7-de90-4c2d-b4e2-fd9f3098882e">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4474</gen:value>
 			</gen:stringAttribute>
@@ -5284,7 +5284,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_2d02b9fe-45b6-48ff-bfe0-3b6514185bba">
+		<bldg:Building gml:id="bldg_2d02b9fe-45b6-48ff-bfe0-3b6514185bba">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3583</gen:value>
 			</gen:stringAttribute>
@@ -5447,7 +5447,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_f7b0b83d-e8dd-4b2b-b18d-025ad9a52f8f">
+		<bldg:Building gml:id="bldg_f7b0b83d-e8dd-4b2b-b18d-025ad9a52f8f">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4061</gen:value>
 			</gen:stringAttribute>
@@ -5628,7 +5628,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_dc3e12e5-bb81-49d4-a963-4804fd3e84ea">
+		<bldg:Building gml:id="bldg_dc3e12e5-bb81-49d4-a963-4804fd3e84ea">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4384</gen:value>
 			</gen:stringAttribute>
@@ -5836,7 +5836,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_d2d83226-0c7b-49f4-ab50-f7958ac0f801">
+		<bldg:Building gml:id="bldg_d2d83226-0c7b-49f4-ab50-f7958ac0f801">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3743</gen:value>
 			</gen:stringAttribute>
@@ -5999,7 +5999,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_7629a0d8-042e-434d-a026-72193566db74">
+		<bldg:Building gml:id="bldg_7629a0d8-042e-434d-a026-72193566db74">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-37662</gen:value>
 			</gen:stringAttribute>
@@ -6187,7 +6187,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_2ac926f2-06ca-464d-b34d-2ff68b0908a0">
+		<bldg:Building gml:id="bldg_2ac926f2-06ca-464d-b34d-2ff68b0908a0">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3496</gen:value>
 			</gen:stringAttribute>
@@ -6386,7 +6386,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_ed659403-451e-4a4a-8770-1039a2a4028f">
+		<bldg:Building gml:id="bldg_ed659403-451e-4a4a-8770-1039a2a4028f">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-2768</gen:value>
 			</gen:stringAttribute>
@@ -6549,7 +6549,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_1318bb32-f603-41d6-8f82-e7c410b83359">
+		<bldg:Building gml:id="bldg_1318bb32-f603-41d6-8f82-e7c410b83359">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3921</gen:value>
 			</gen:stringAttribute>
@@ -6748,7 +6748,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_7fb1335b-577f-4e1c-ba1f-6811c79725f8">
+		<bldg:Building gml:id="bldg_7fb1335b-577f-4e1c-ba1f-6811c79725f8">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3676</gen:value>
 			</gen:stringAttribute>
@@ -6947,7 +6947,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_87f44104-6371-47d3-a712-00becbe1d7a5">
+		<bldg:Building gml:id="bldg_87f44104-6371-47d3-a712-00becbe1d7a5">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-2605</gen:value>
 			</gen:stringAttribute>
@@ -7110,7 +7110,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_ea6d0618-9591-4b56-ab12-877c48dbb702">
+		<bldg:Building gml:id="bldg_ea6d0618-9591-4b56-ab12-877c48dbb702">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4479</gen:value>
 			</gen:stringAttribute>
@@ -7273,7 +7273,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_32b36007-556a-4fff-811b-24e55cf5bd06">
+		<bldg:Building gml:id="bldg_32b36007-556a-4fff-811b-24e55cf5bd06">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4502</gen:value>
 			</gen:stringAttribute>
@@ -7577,7 +7577,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_1ce2068e-f7eb-4261-ae4f-8097f159204a">
+		<bldg:Building gml:id="bldg_1ce2068e-f7eb-4261-ae4f-8097f159204a">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4009</gen:value>
 			</gen:stringAttribute>
@@ -7740,7 +7740,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_92d14a6b-f99a-405a-9e53-30daaea7a51c">
+		<bldg:Building gml:id="bldg_92d14a6b-f99a-405a-9e53-30daaea7a51c">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3531</gen:value>
 			</gen:stringAttribute>
@@ -7921,7 +7921,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_79112713-ed0c-46b3-96ea-81f9541db432">
+		<bldg:Building gml:id="bldg_79112713-ed0c-46b3-96ea-81f9541db432">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4136</gen:value>
 			</gen:stringAttribute>
@@ -8084,7 +8084,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_75272b5e-7ddd-4ff7-bd66-2f43e1c9e976">
+		<bldg:Building gml:id="bldg_75272b5e-7ddd-4ff7-bd66-2f43e1c9e976">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3041</gen:value>
 			</gen:stringAttribute>
@@ -8283,7 +8283,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_f8d769d5-f01b-4353-a691-a1170a101f72">
+		<bldg:Building gml:id="bldg_f8d769d5-f01b-4353-a691-a1170a101f72">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3538</gen:value>
 			</gen:stringAttribute>
@@ -8482,7 +8482,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_8d79646d-a990-45d7-b1a1-5537a93f6baf">
+		<bldg:Building gml:id="bldg_8d79646d-a990-45d7-b1a1-5537a93f6baf">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4268</gen:value>
 			</gen:stringAttribute>
@@ -8645,7 +8645,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_9c9beb4e-3f29-4ec7-9458-42dfc65b86b7">
+		<bldg:Building gml:id="bldg_9c9beb4e-3f29-4ec7-9458-42dfc65b86b7">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-38481</gen:value>
 			</gen:stringAttribute>
@@ -8873,7 +8873,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_688922e3-b242-4b89-8443-3039677eacb7">
+		<bldg:Building gml:id="bldg_688922e3-b242-4b89-8443-3039677eacb7">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3498</gen:value>
 			</gen:stringAttribute>
@@ -9036,7 +9036,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_823ff64d-55ad-4e2e-9a3d-615992fb1bfe">
+		<bldg:Building gml:id="bldg_823ff64d-55ad-4e2e-9a3d-615992fb1bfe">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-2608</gen:value>
 			</gen:stringAttribute>
@@ -9199,7 +9199,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_e501d399-d2e6-425f-9456-a5f45940b8ab">
+		<bldg:Building gml:id="bldg_e501d399-d2e6-425f-9456-a5f45940b8ab">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3529</gen:value>
 			</gen:stringAttribute>
@@ -9362,7 +9362,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_96d34698-b8e3-42b2-8ba3-a16949da8161">
+		<bldg:Building gml:id="bldg_96d34698-b8e3-42b2-8ba3-a16949da8161">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-2656</gen:value>
 			</gen:stringAttribute>
@@ -9525,7 +9525,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_6d54dfe1-8fc7-4b7e-87ed-e1805beee409">
+		<bldg:Building gml:id="bldg_6d54dfe1-8fc7-4b7e-87ed-e1805beee409">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3740</gen:value>
 			</gen:stringAttribute>
@@ -9688,7 +9688,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_b18d3ea0-1bb4-4323-bf9c-43f2e0ce5613">
+		<bldg:Building gml:id="bldg_b18d3ea0-1bb4-4323-bf9c-43f2e0ce5613">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4414</gen:value>
 			</gen:stringAttribute>
@@ -9860,7 +9860,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_0f349f0d-e0b9-4598-8839-ab7094447bbe">
+		<bldg:Building gml:id="bldg_0f349f0d-e0b9-4598-8839-ab7094447bbe">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4381</gen:value>
 			</gen:stringAttribute>
@@ -10023,7 +10023,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_9d61aab9-c3e4-4ab9-803b-40ee309a348f">
+		<bldg:Building gml:id="bldg_9d61aab9-c3e4-4ab9-803b-40ee309a348f">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3516</gen:value>
 			</gen:stringAttribute>
@@ -10195,7 +10195,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_85d3e3cc-6433-4fcf-ab40-69bfb3da2b08">
+		<bldg:Building gml:id="bldg_85d3e3cc-6433-4fcf-ab40-69bfb3da2b08">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3377</gen:value>
 			</gen:stringAttribute>
@@ -10358,7 +10358,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_ad7778e7-8a8c-4055-83d4-13811e379e88">
+		<bldg:Building gml:id="bldg_ad7778e7-8a8c-4055-83d4-13811e379e88">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3943</gen:value>
 			</gen:stringAttribute>
@@ -10539,7 +10539,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_c33ae0a6-0ed7-405d-b9de-aca6bae973dd">
+		<bldg:Building gml:id="bldg_c33ae0a6-0ed7-405d-b9de-aca6bae973dd">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4205</gen:value>
 			</gen:stringAttribute>
@@ -10756,7 +10756,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_0a4d97ee-81ff-49e0-8c15-fb07d664fefc">
+		<bldg:Building gml:id="bldg_0a4d97ee-81ff-49e0-8c15-fb07d664fefc">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4196</gen:value>
 			</gen:stringAttribute>
@@ -10919,7 +10919,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_70ea9dda-09a0-4b07-a995-df328a582711">
+		<bldg:Building gml:id="bldg_70ea9dda-09a0-4b07-a995-df328a582711">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4218</gen:value>
 			</gen:stringAttribute>
@@ -11082,7 +11082,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_dae28ae9-39d4-4970-9f23-39434b2bf3fd">
+		<bldg:Building gml:id="bldg_dae28ae9-39d4-4970-9f23-39434b2bf3fd">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-2775</gen:value>
 			</gen:stringAttribute>
@@ -11245,7 +11245,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_a76e12c5-e4ce-4277-a6d3-890e64eb5b5b">
+		<bldg:Building gml:id="bldg_a76e12c5-e4ce-4277-a6d3-890e64eb5b5b">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3683</gen:value>
 			</gen:stringAttribute>
@@ -11408,7 +11408,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_81320014-4484-4516-bf95-b80e0be25368">
+		<bldg:Building gml:id="bldg_81320014-4484-4516-bf95-b80e0be25368">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4514</gen:value>
 			</gen:stringAttribute>
@@ -11625,7 +11625,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_69e30141-497a-4202-b58c-3710e8c395ed">
+		<bldg:Building gml:id="bldg_69e30141-497a-4202-b58c-3710e8c395ed">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3637</gen:value>
 			</gen:stringAttribute>
@@ -11806,7 +11806,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_407f8603-6c1e-4452-b250-2c4869043509">
+		<bldg:Building gml:id="bldg_407f8603-6c1e-4452-b250-2c4869043509">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4251</gen:value>
 			</gen:stringAttribute>
@@ -11969,7 +11969,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_338bd00f-c911-4fe0-b231-c78abdd6e664">
+		<bldg:Building gml:id="bldg_338bd00f-c911-4fe0-b231-c78abdd6e664">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4041</gen:value>
 			</gen:stringAttribute>
@@ -12150,7 +12150,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_d20f39d3-6738-4d7a-9c4a-20fa358c48fc">
+		<bldg:Building gml:id="bldg_d20f39d3-6738-4d7a-9c4a-20fa358c48fc">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3906</gen:value>
 			</gen:stringAttribute>
@@ -12439,7 +12439,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_a5700123-627c-4b28-839f-1a69472e1bbd">
+		<bldg:Building gml:id="bldg_a5700123-627c-4b28-839f-1a69472e1bbd">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3807</gen:value>
 			</gen:stringAttribute>
@@ -12602,7 +12602,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_270d0793-71d5-4467-8539-3ad1a256e7ca">
+		<bldg:Building gml:id="bldg_270d0793-71d5-4467-8539-3ad1a256e7ca">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-2734</gen:value>
 			</gen:stringAttribute>
@@ -12819,7 +12819,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_b775a811-8837-486e-8f57-3a4c3b58ea58">
+		<bldg:Building gml:id="bldg_b775a811-8837-486e-8f57-3a4c3b58ea58">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4353</gen:value>
 			</gen:stringAttribute>
@@ -13045,7 +13045,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_381ab61f-031c-4efb-ba3f-20a3366dcb1b">
+		<bldg:Building gml:id="bldg_381ab61f-031c-4efb-ba3f-20a3366dcb1b">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4515</gen:value>
 			</gen:stringAttribute>
@@ -13208,7 +13208,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_5d1c9265-bea8-4c37-b11e-9d3605398848">
+		<bldg:Building gml:id="bldg_5d1c9265-bea8-4c37-b11e-9d3605398848">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4038</gen:value>
 			</gen:stringAttribute>
@@ -13389,7 +13389,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_382f6aba-57d5-4888-ba47-5ecb8acd8dd4">
+		<bldg:Building gml:id="bldg_382f6aba-57d5-4888-ba47-5ecb8acd8dd4">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4411</gen:value>
 			</gen:stringAttribute>
@@ -13552,7 +13552,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_d0160043-313b-4b84-b420-dae860394ddf">
+		<bldg:Building gml:id="bldg_d0160043-313b-4b84-b420-dae860394ddf">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-2569</gen:value>
 			</gen:stringAttribute>
@@ -13715,7 +13715,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_aa18e9e6-b02e-467b-bebd-fba33ffcc395">
+		<bldg:Building gml:id="bldg_aa18e9e6-b02e-467b-bebd-fba33ffcc395">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4019</gen:value>
 			</gen:stringAttribute>
@@ -13887,7 +13887,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_4b01c664-5ab3-42a9-b324-c554a272fa78">
+		<bldg:Building gml:id="bldg_4b01c664-5ab3-42a9-b324-c554a272fa78">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4237</gen:value>
 			</gen:stringAttribute>
@@ -14050,7 +14050,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_3e757855-9e43-4a12-bf2e-d424627cf792">
+		<bldg:Building gml:id="bldg_3e757855-9e43-4a12-bf2e-d424627cf792">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4008</gen:value>
 			</gen:stringAttribute>
@@ -14276,7 +14276,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_8a632a53-17ab-4231-9e01-9e63cb077369">
+		<bldg:Building gml:id="bldg_8a632a53-17ab-4231-9e01-9e63cb077369">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3934</gen:value>
 			</gen:stringAttribute>
@@ -14439,7 +14439,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_74891ca5-bdfe-4531-a33a-3804754e8243">
+		<bldg:Building gml:id="bldg_74891ca5-bdfe-4531-a33a-3804754e8243">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3685</gen:value>
 			</gen:stringAttribute>
@@ -14602,7 +14602,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_82c179d3-adf8-480d-a8a3-ecfc3f1b4b97">
+		<bldg:Building gml:id="bldg_82c179d3-adf8-480d-a8a3-ecfc3f1b4b97">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3490</gen:value>
 			</gen:stringAttribute>
@@ -14801,7 +14801,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_98029131-f15a-4eed-8d28-0fe1090abda8">
+		<bldg:Building gml:id="bldg_98029131-f15a-4eed-8d28-0fe1090abda8">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3576</gen:value>
 			</gen:stringAttribute>
@@ -14964,7 +14964,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_8a837d95-4c28-489b-9160-86fe3c4873dd">
+		<bldg:Building gml:id="bldg_8a837d95-4c28-489b-9160-86fe3c4873dd">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4128</gen:value>
 			</gen:stringAttribute>
@@ -15163,7 +15163,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_3004e722-2530-4cb6-82d6-0337330c2db7">
+		<bldg:Building gml:id="bldg_3004e722-2530-4cb6-82d6-0337330c2db7">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4528</gen:value>
 			</gen:stringAttribute>
@@ -15326,7 +15326,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_59475f68-b7f6-4c20-9694-a613d4db5bdb">
+		<bldg:Building gml:id="bldg_59475f68-b7f6-4c20-9694-a613d4db5bdb">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4146</gen:value>
 			</gen:stringAttribute>
@@ -15489,7 +15489,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_d9bf1e71-62f7-46ae-9966-2d05138852bd">
+		<bldg:Building gml:id="bldg_d9bf1e71-62f7-46ae-9966-2d05138852bd">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3829</gen:value>
 			</gen:stringAttribute>
@@ -15652,7 +15652,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_c810db76-e314-4e32-a3c1-c60311a4b0c5">
+		<bldg:Building gml:id="bldg_c810db76-e314-4e32-a3c1-c60311a4b0c5">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4225</gen:value>
 			</gen:stringAttribute>
@@ -15815,7 +15815,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_6a0a14e5-29ad-447a-8528-9728cf96878e">
+		<bldg:Building gml:id="bldg_6a0a14e5-29ad-447a-8528-9728cf96878e">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3481</gen:value>
 			</gen:stringAttribute>
@@ -15978,7 +15978,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_3faa1da6-b603-4936-82c2-36d305b9341e">
+		<bldg:Building gml:id="bldg_3faa1da6-b603-4936-82c2-36d305b9341e">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3610</gen:value>
 			</gen:stringAttribute>
@@ -16141,7 +16141,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_ac2b2606-3a66-4470-b5bf-1dadbbb9b502">
+		<bldg:Building gml:id="bldg_ac2b2606-3a66-4470-b5bf-1dadbbb9b502">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4445</gen:value>
 			</gen:stringAttribute>
@@ -16304,7 +16304,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_d74c0e72-0d19-4895-8725-c90cae674165">
+		<bldg:Building gml:id="bldg_d74c0e72-0d19-4895-8725-c90cae674165">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-4085</gen:value>
 			</gen:stringAttribute>
@@ -16467,7 +16467,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_d1e42faa-7a0c-4b3e-90c5-fcbf24c83e88">
+		<bldg:Building gml:id="bldg_d1e42faa-7a0c-4b3e-90c5-fcbf24c83e88">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-2994</gen:value>
 			</gen:stringAttribute>
@@ -16666,7 +16666,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="BLD_d7c4c82a-89b6-41bf-862a-98f88fc973af">
+		<bldg:Building gml:id="bldg_d7c4c82a-89b6-41bf-862a-98f88fc973af">
 			<gen:stringAttribute name="建物ID">
 				<gen:value>13106-bldg-3470</gen:value>
 			</gen:stringAttribute>
