@@ -627785,9 +627785,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c4c3455b-06ad-4010-844f-3ebe828d7d57">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>

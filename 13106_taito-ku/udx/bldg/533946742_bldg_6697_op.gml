@@ -209333,9 +209333,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_47f12e5b-475c-4224-95b5-4a90b405a62d">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="説明注記">
 				<gen:value>受水槽</gen:value>
 			</gen:stringAttribute>

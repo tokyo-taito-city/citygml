@@ -23113,9 +23113,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3d670bcd-3b0d-422c-b52e-01c58f3b8ff4">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">9.5</bldg:measuredHeight>
@@ -23855,9 +23852,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_174e397e-9fb1-4fab-b2db-6b937693f5d4">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="説明注記">
 				<gen:value>門</gen:value>
 			</gen:stringAttribute>
@@ -149120,9 +149114,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b83a8da1-ecc9-4d8f-94db-2b79555cfb15">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="説明注記">
 				<gen:value>倉庫</gen:value>
 			</gen:stringAttribute>

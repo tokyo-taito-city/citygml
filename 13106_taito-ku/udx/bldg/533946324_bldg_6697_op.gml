@@ -427127,9 +427127,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_e98ed051-8b23-4f24-a957-107a6c9fa28c">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>0.85</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -554311,9 +554308,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d63eedae-a147-4d80-b6bf-6b0275682db0">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="説明注記">
 				<gen:value>自転車置き場</gen:value>
 			</gen:stringAttribute>
