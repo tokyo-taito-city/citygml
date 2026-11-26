@@ -183289,7 +183289,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_70170af7-bd84-42be-a936-fff1c5f76f9e">
-			<gml:name>東日本高速道路株式会社(関東支社)</gml:name>
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>

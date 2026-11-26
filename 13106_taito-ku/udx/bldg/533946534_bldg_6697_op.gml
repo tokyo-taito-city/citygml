@@ -532487,7 +532487,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d1d834b1-4dda-4932-bd24-410a4e584d14">
-			<gml:name>浅草警察署観音前警備派出所</gml:name>
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>

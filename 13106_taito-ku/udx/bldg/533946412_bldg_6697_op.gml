@@ -52655,7 +52655,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_376b56cb-2bfd-432c-a708-f539c3749e8a">
-			<gml:name>日本原子力発電株式会社(本店)</gml:name>
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
