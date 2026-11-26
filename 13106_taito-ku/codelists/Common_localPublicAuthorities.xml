@@ -11789,12 +11789,6 @@
 			<gml:name>47382</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id1789">
-			<gml:description>東京都境界未確定地</gml:description>
-			<gml:name>13999</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
 </gml:Dictionary>
 
 
