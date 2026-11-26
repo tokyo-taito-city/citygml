@@ -97723,7 +97723,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_86c1069d-cab9-4bb5-aa97-2b0a7772f43a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">7.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">8</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -106488,7 +106488,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_6a46110f-72df-47b7-b95c-35d56e9ffb08">
 			<core:creationDate>2025-03-31</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">11.1</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">11</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -120853,7 +120853,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_21874f87-7178-4896-b28a-9d26547b1a02">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">12.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">12</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -124405,7 +124405,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">431</bldg:usage>
-			<bldg:measuredHeight uom="m">6.9</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">7</bldg:measuredHeight>
 			<bldg:storeysAboveGround>1</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -128573,7 +128573,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">402</bldg:usage>
-			<bldg:measuredHeight uom="m">34.1</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">34</bldg:measuredHeight>
 			<bldg:storeysAboveGround>10</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -145255,7 +145255,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">401</bldg:usage>
-			<bldg:measuredHeight uom="m">16.4</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">16</bldg:measuredHeight>
 			<bldg:storeysAboveGround>3</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -154314,7 +154314,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">28.1</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">28</bldg:measuredHeight>
 			<bldg:storeysAboveGround>7</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -178164,7 +178164,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
-			<bldg:measuredHeight uom="m">12.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">12</bldg:measuredHeight>
 			<bldg:storeysAboveGround>3</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -193144,7 +193144,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">19.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">19</bldg:measuredHeight>
 			<bldg:storeysAboveGround>6</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -207885,7 +207885,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">29.7</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">30</bldg:measuredHeight>
 			<bldg:storeysAboveGround>10</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -213240,7 +213240,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">16.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">16</bldg:measuredHeight>
 			<bldg:storeysAboveGround>4</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -237931,7 +237931,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">401</bldg:usage>
-			<bldg:measuredHeight uom="m">15.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">16</bldg:measuredHeight>
 			<bldg:storeysAboveGround>3</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -239493,7 +239493,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_f4bc077a-f3c7-4c82-9252-d98afce19b2a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">20.3</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">20</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -242220,7 +242220,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">431</bldg:usage>
-			<bldg:measuredHeight uom="m">4.3</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">4</bldg:measuredHeight>
 			<bldg:storeysAboveGround>1</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -250852,7 +250852,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_1af4409e-b6e3-440e-bbbd-b5f537439d37">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">18.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">19</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -274463,7 +274463,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">401</bldg:usage>
-			<bldg:measuredHeight uom="m">24.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">24</bldg:measuredHeight>
 			<bldg:storeysAboveGround>6</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -306702,7 +306702,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
-			<bldg:measuredHeight uom="m">18.1</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">18</bldg:measuredHeight>
 			<bldg:storeysAboveGround>5</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -311519,7 +311519,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">10.4</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">10</bldg:measuredHeight>
 			<bldg:storeysAboveGround>3</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -322708,7 +322708,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_681ef1e2-c606-41a5-9f60-c8da27aab08f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">7.3</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">7</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -333780,7 +333780,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">29.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">29</bldg:measuredHeight>
 			<bldg:storeysAboveGround>10</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -347118,7 +347118,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">13.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">13</bldg:measuredHeight>
 			<bldg:storeysAboveGround>5</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -364641,7 +364641,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
-			<bldg:measuredHeight uom="m">16.8</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">17</bldg:measuredHeight>
 			<bldg:storeysAboveGround>5</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -376420,7 +376420,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_c5c3badb-00ad-4acb-aedd-d7cd06e2b7f3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">16.4</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">16</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -386460,7 +386460,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">11.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">11</bldg:measuredHeight>
 			<bldg:storeysAboveGround>4</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -391257,7 +391257,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_aaa7c14b-f7e8-4e17-bff7-d2136f51f247">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">9.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">10</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -395431,7 +395431,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_4d8d8ae3-71c5-48a5-a6bd-33badab379ba">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">14.8</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">15</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -397222,7 +397222,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">401</bldg:usage>
-			<bldg:measuredHeight uom="m">8.9</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">9</bldg:measuredHeight>
 			<bldg:storeysAboveGround>3</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -433303,7 +433303,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
-			<bldg:measuredHeight uom="m">16.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">16</bldg:measuredHeight>
 			<bldg:storeysAboveGround>2</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -444128,7 +444128,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">30.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">30</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -467952,7 +467952,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_b4b47d1b-cb12-4c76-be28-7aef603cd775">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
-			<bldg:measuredHeight uom="m">3.6</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">4</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -484230,7 +484230,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_2ab7fb88-3df8-4253-b47c-f6c464092aa3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">12.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">13</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -485837,7 +485837,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_cad8cd67-c431-4df8-ad0c-55176edfd90d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">12.6</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">13</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -491694,7 +491694,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_2aae3d37-4455-476a-a0f5-a9e908f8827e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">7.7</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">8</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -492126,7 +492126,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">12.9</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">13</bldg:measuredHeight>
 			<bldg:storeysAboveGround>4</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -492915,7 +492915,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">14.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">15</bldg:measuredHeight>
 			<bldg:storeysAboveGround>3</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -544033,7 +544033,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">12.8</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">13</bldg:measuredHeight>
 			<bldg:storeysAboveGround>4</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -562021,7 +562021,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">30.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">30</bldg:measuredHeight>
 			<bldg:storeysAboveGround>10</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -577634,7 +577634,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_457c628b-9a94-4d84-92e8-241a9e617d51">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">9.9</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">10</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -584834,7 +584834,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_cd49ed99-7864-4c71-9ac0-555cc04f7436">
 			<core:creationDate>2025-03-31</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">18.1</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">18</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -611079,7 +611079,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
-			<bldg:measuredHeight uom="m">15.8</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">16</bldg:measuredHeight>
 			<bldg:storeysAboveGround>4</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -615308,7 +615308,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_a99835cf-4612-4b1b-bada-b1406026902e">
 			<core:creationDate>2025-03-31</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">30.9</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">31</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -637545,7 +637545,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">11.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">11</bldg:measuredHeight>
 			<bldg:storeysAboveGround>3</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -640492,7 +640492,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
-			<bldg:measuredHeight uom="m">12.9</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">13</bldg:measuredHeight>
 			<bldg:storeysAboveGround>4</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -643435,7 +643435,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_7e2a6e18-c373-4a3d-bbf3-bec79fc42038">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">17.8</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">18</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
 					<gml:surfaceMember>
@@ -671905,7 +671905,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">401</bldg:usage>
-			<bldg:measuredHeight uom="m">12.7</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">13</bldg:measuredHeight>
 			<bldg:storeysAboveGround>4</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
