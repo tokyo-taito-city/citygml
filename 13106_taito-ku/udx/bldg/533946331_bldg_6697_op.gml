@@ -1396,6 +1396,7 @@
       <core:creationDate>2024-03-15</core:creationDate>
       <bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
       <bldg:measuredHeight uom="m">29.9</bldg:measuredHeight>
+      <bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
       <bldg:lod0RoofEdge>
         <gml:MultiSurface>
           <gml:surfaceMember>
@@ -2877,6 +2878,7 @@
       <core:creationDate>2024-03-15</core:creationDate>
       <bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
       <bldg:measuredHeight uom="m">36.3</bldg:measuredHeight>
+      <bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
       <bldg:lod0RoofEdge>
         <gml:MultiSurface>
           <gml:surfaceMember>
