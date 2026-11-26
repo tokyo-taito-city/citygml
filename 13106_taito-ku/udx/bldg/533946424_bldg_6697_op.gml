@@ -163562,9 +163562,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4e7c986e-d3e4-4637-803b-c4f33847d636">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>2</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
 			<bldg:measuredHeight uom="m">6.1</bldg:measuredHeight>
@@ -296484,9 +296481,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f8dc3403-7eb5-4efe-b7a1-82df01fe67fd">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>2</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
 			<bldg:measuredHeight uom="m">15.9</bldg:measuredHeight>
@@ -309442,9 +309436,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_13fe3b87-2435-4bef-bf2e-0d119f8f1ca5">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>2</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">415</bldg:usage>
 			<bldg:measuredHeight uom="m">14.6</bldg:measuredHeight>
@@ -452089,9 +452080,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_403a277f-3c12-4123-948b-916eae32e054">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>2</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">401</bldg:usage>
 			<bldg:measuredHeight uom="m">33.1</bldg:measuredHeight>
@@ -611175,9 +611163,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c870f463-2b8e-49f2-8c32-82b4b21e94da">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>2</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
 			<bldg:measuredHeight uom="m">29.3</bldg:measuredHeight>
@@ -680397,9 +680382,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_96971898-6283-44b4-8699-7ee86369ac7f">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>4</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
 			<bldg:measuredHeight uom="m">8.2</bldg:measuredHeight>

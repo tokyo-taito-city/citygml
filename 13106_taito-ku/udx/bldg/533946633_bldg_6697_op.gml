@@ -125128,9 +125128,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2fbf061e-2e4d-4acb-9b58-4981ae41d055">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>3</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
 			<bldg:measuredHeight uom="m">17.9</bldg:measuredHeight>
@@ -301730,9 +301727,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0a93ed95-7e59-4606-af68-a55e3f094efc">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>2</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
 			<bldg:measuredHeight uom="m">11</bldg:measuredHeight>
@@ -306532,9 +306526,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0163e4cd-ffcc-4eef-b5c9-f2aca48abb2c">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>2</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">17</bldg:measuredHeight>
@@ -390113,9 +390104,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bdd934bb-85e3-4fc0-ba08-210c79396d0d">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>3</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">9.7</bldg:measuredHeight>
@@ -447259,9 +447247,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ac2f32dd-dd71-44f7-94f4-13825cae8617">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">12.8</bldg:measuredHeight>
@@ -480812,9 +480797,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_fbcff526-80be-4413-a5cf-5443169b5904">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>2</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">9.1</bldg:measuredHeight>
@@ -521587,9 +521569,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9ed756b7-0c15-4345-8d35-b491cbee6bb5">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>2</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
 			<bldg:measuredHeight uom="m">13.5</bldg:measuredHeight>
@@ -554185,9 +554164,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_eb0f620b-29c3-457e-a5ac-8429fe134206">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>3</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">7.9</bldg:measuredHeight>
@@ -583280,9 +583256,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f77f5699-ee82-41b9-be50-720f5f59d895">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>2</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">9.9</bldg:measuredHeight>
@@ -587552,9 +587525,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_15274b96-0df9-4d17-8553-a73fd145cad4">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>3</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">11.2</bldg:measuredHeight>
@@ -637944,9 +637914,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7d811177-67e3-4990-af85-17f7604f60ab">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>3</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">9.6</bldg:measuredHeight>
@@ -666819,9 +666786,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6eed52b5-545e-4f55-9e6a-5f440db432bb">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>2</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
 			<bldg:measuredHeight uom="m">23.6</bldg:measuredHeight>
@@ -696653,9 +696617,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d0023637-633c-4d35-ac93-ac64f7d18db3">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>3</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
 			<bldg:measuredHeight uom="m">8.1</bldg:measuredHeight>
