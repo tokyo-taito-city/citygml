@@ -107881,8 +107881,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -110938,8 +110937,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -113015,8 +113013,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -115897,8 +115894,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -117237,8 +117233,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -119530,8 +119525,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -120587,8 +120581,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -122871,8 +122864,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -124873,8 +124865,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -126211,8 +126202,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -128802,8 +128792,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -129342,8 +129331,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -129682,8 +129670,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -131829,8 +131816,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -132223,8 +132209,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -132563,8 +132548,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -133732,8 +133716,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -134155,8 +134138,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -134861,8 +134843,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -135594,8 +135575,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -135970,8 +135950,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -140326,8 +140305,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -144430,8 +144408,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -144842,8 +144819,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -146502,8 +146478,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -157448,8 +157423,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -159354,8 +159328,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -160075,8 +160048,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -162440,8 +162412,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -164981,8 +164952,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -165393,8 +165363,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -166706,8 +166675,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -167145,8 +167113,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -168894,8 +168861,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -173604,8 +173570,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -174470,8 +174435,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -175248,8 +175212,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -175624,8 +175587,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -177836,8 +177798,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -183030,8 +182991,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -184919,8 +184879,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -185241,8 +185200,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -186778,8 +186736,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -191606,8 +191563,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -194089,8 +194045,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -198130,8 +198085,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -200812,8 +200766,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -201579,8 +201532,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -202694,8 +202646,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -206978,8 +206929,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -211096,8 +211046,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -213316,8 +213265,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -214166,8 +214114,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -221282,8 +221229,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -223532,8 +223478,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -224292,8 +224237,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -224650,8 +224594,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -233702,8 +233645,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -234838,8 +234780,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -237059,8 +237000,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -237471,8 +237411,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -237912,8 +237851,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -238751,8 +238689,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -241188,8 +241125,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -241919,8 +241855,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -242430,8 +242365,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -242788,8 +242722,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -245693,8 +245626,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -247051,8 +246983,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -249005,8 +248936,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -255440,8 +255370,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -255980,8 +255909,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -256410,8 +256338,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -267314,8 +267241,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -267672,8 +267598,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -268068,8 +267993,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -271955,8 +271879,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -273758,8 +273681,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -274969,8 +274891,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -277444,8 +277365,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -278420,8 +278340,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -279733,8 +279652,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -280956,8 +280874,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -281368,8 +281285,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -283892,8 +283808,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -286038,8 +285953,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -287347,8 +287261,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -287966,8 +287879,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -289602,8 +289514,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -290825,8 +290736,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -292416,8 +292326,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -293239,8 +293148,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -297079,8 +296987,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -297965,8 +297872,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -301297,8 +301203,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -301984,8 +301889,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -302960,8 +302864,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -305093,8 +304996,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -306873,8 +306775,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -308832,8 +308733,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -311758,8 +311658,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -319324,8 +319223,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -320552,8 +320450,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -321658,8 +321555,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -324234,8 +324130,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -325732,8 +325627,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -330971,8 +330865,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -332379,8 +332272,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -334645,8 +334537,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -334985,8 +334876,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -336629,8 +336519,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -341231,8 +341120,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -341571,8 +341459,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -347385,8 +347272,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -349388,8 +349274,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -352200,8 +352085,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -355333,8 +355217,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -355781,8 +355664,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -359252,8 +359134,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -363895,8 +363776,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -367160,8 +367040,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -367644,8 +367523,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -368074,8 +367952,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -373534,8 +373411,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -374420,8 +374296,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -375729,8 +375604,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -377124,8 +376998,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -380285,8 +380158,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -381879,8 +381751,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -384390,8 +384261,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -386618,8 +386488,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -386940,8 +386809,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -390028,8 +389896,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -390544,8 +390411,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -392189,8 +392055,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -397795,8 +397660,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -398261,8 +398125,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -398567,8 +398430,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -401673,8 +401535,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -405007,8 +404868,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -406399,8 +406259,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -407836,8 +407695,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -411006,8 +410864,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -413752,8 +413609,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -414218,8 +414074,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -416647,8 +416502,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -422899,8 +422753,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -427586,8 +427439,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -429005,8 +428857,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -429374,8 +429225,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -431404,8 +431254,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -433132,8 +432981,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -439163,8 +439011,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -440528,8 +440375,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -442021,8 +441867,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -444990,8 +444835,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -448815,8 +448659,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -455460,8 +455303,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -459444,8 +459286,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -463433,8 +463274,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -464398,8 +464238,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -465125,8 +464964,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -465591,8 +465429,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -470456,8 +470293,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -471457,8 +471293,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -475211,8 +475046,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -478238,8 +478072,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -482427,8 +482260,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -482814,8 +482646,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -484428,8 +484259,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -484824,8 +484654,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -486576,8 +486405,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -495029,8 +494857,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -495981,8 +495808,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -496748,8 +496574,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -502983,8 +502808,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -503824,8 +503648,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -504746,8 +504569,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -506608,8 +506430,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -506966,8 +506787,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -510960,8 +510780,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -511637,8 +511456,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -512665,8 +512483,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -513167,8 +512984,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -513714,8 +513530,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -515180,8 +514995,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -515880,8 +515694,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -516647,8 +516460,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -517533,8 +517345,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -521083,8 +520894,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -523432,8 +523242,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -524646,8 +524455,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -528684,8 +528492,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -529541,8 +529348,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -532465,8 +532271,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -535474,8 +535279,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -542522,8 +542326,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -544350,8 +544153,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -545555,8 +545357,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -547390,8 +547191,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -548886,8 +548686,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -552453,8 +552252,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -554976,8 +554774,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -556159,8 +555956,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -558715,8 +558511,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -559849,8 +559644,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -560955,8 +560749,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -561385,8 +561178,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -567678,8 +567470,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -569081,8 +568872,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -573448,8 +573238,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -579256,8 +579045,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -586803,8 +586591,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -587163,8 +586950,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -587622,8 +587408,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -592785,8 +592570,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -594076,8 +593860,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -594427,8 +594210,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -595866,8 +595648,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -596296,8 +596077,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -596814,8 +596594,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -605086,8 +604865,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -607174,8 +606952,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -607579,8 +607356,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -610310,8 +610086,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -610758,8 +610533,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -611960,8 +611734,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -612709,8 +612482,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -613085,8 +612857,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -613888,8 +613659,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -615469,8 +615239,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -618533,8 +618302,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -621194,8 +620962,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -621570,8 +621337,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -622036,8 +621802,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -623703,8 +623468,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -628574,8 +628338,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -628896,8 +628659,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -629710,8 +629472,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -630158,8 +629919,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -630606,8 +630366,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -630928,8 +630687,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -635699,8 +635457,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -636493,8 +636250,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -638871,8 +638627,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -639310,8 +639065,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -640605,8 +640359,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -640911,8 +640664,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -641298,8 +641050,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -641836,8 +641587,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -643540,8 +643290,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -648500,8 +648249,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -650838,8 +650586,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -653030,8 +652777,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -655115,8 +654861,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -655439,8 +655184,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -656386,8 +656130,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -657726,8 +657469,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -662172,8 +661914,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -664210,8 +663951,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -665932,8 +665672,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -666272,8 +666011,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -667414,8 +667152,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -667853,8 +667590,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -668582,8 +668318,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -669576,8 +669311,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -672642,8 +672376,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -674755,8 +674488,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -675070,8 +674802,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -683413,8 +683144,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -683843,8 +683573,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -684291,8 +684020,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -691823,8 +691551,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -692752,8 +692479,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -693067,8 +692793,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -693389,8 +693114,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -697397,8 +697121,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -698753,8 +698476,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -702477,8 +702199,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -709027,8 +708748,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -711162,8 +710882,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -712271,8 +711990,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -714189,8 +713907,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -716934,8 +716651,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -717346,8 +717062,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -720774,8 +720489,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -723787,8 +723501,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -731525,8 +731238,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -733454,8 +733166,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -734132,8 +733843,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -737897,8 +737607,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -739928,8 +739637,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -741758,8 +741466,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -743317,8 +743024,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -744720,8 +744426,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -749056,8 +748761,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -752271,8 +751975,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -754856,8 +754559,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -756846,8 +756548,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -757475,8 +757176,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -758045,8 +757745,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -760394,8 +760093,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -762118,8 +761816,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -763209,8 +762906,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -764885,8 +764581,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -766746,8 +766441,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -767464,8 +767158,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -767894,8 +767587,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -771108,8 +770800,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -773379,8 +773070,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -775427,8 +775117,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -776969,8 +776658,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -777738,8 +777426,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -780566,8 +780253,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -780881,8 +780567,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -781828,8 +781513,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -782150,8 +781834,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -786403,8 +786086,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -791529,8 +791211,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -794251,8 +793932,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -795816,8 +795496,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -796761,8 +796440,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -797101,8 +796779,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -802114,8 +801791,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -806160,8 +805836,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -806610,8 +806285,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -807752,8 +807426,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -808112,8 +807785,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -811300,8 +810972,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -811640,8 +811311,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -811962,8 +811632,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -812390,8 +812059,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -813934,8 +813602,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -818208,8 +817875,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -819408,8 +819074,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -820622,8 +820287,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -821638,8 +821302,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -832672,8 +832335,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -833493,8 +833155,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -836973,8 +836634,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -840399,8 +840059,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -841838,8 +841497,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -842394,8 +842052,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -845017,8 +844674,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草六丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -847608,8 +847264,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -848623,8 +848278,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -850490,8 +850144,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草五丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -852803,8 +852456,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -853534,8 +853186,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区浅草三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
