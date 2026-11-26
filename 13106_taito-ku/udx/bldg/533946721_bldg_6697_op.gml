@@ -4620,7 +4620,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">37.1</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">34.6</bldg:measuredHeight>
 			<bldg:storeysAboveGround>11</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -5848,7 +5848,7 @@
 		<bldg:Building gml:id="bldg_f42e597f-f859-42f7-92f9-7db03d38821b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">14.6</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">13.1</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -6356,7 +6356,7 @@
 		<bldg:Building gml:id="bldg_b8c8e6a8-206e-4f25-a35f-409861fba839">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">28.6</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">27.3</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -7206,7 +7206,7 @@
 		<bldg:Building gml:id="bldg_82ff750e-7cff-47e4-80ba-e95ded2f729d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">3.3</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">4</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -7467,7 +7467,7 @@
 		<bldg:Building gml:id="bldg_73c8362b-3e99-4c30-aba4-12258d47b64d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">31.4</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">31.8</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -7741,7 +7741,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">6.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">6.8</bldg:measuredHeight>
 			<bldg:storeysAboveGround>2</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -8148,7 +8148,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">24.7</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">24.3</bldg:measuredHeight>
 			<bldg:storeysAboveGround>6</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -8887,7 +8887,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">9.9</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">10.6</bldg:measuredHeight>
 			<bldg:storeysAboveGround>3</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -9200,7 +9200,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">8.4</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">7.8</bldg:measuredHeight>
 			<bldg:storeysAboveGround>2</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -9557,7 +9557,7 @@
 		<bldg:Building gml:id="bldg_2b18c3a8-5d26-4d94-80a4-f1857fc312e3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">3.1</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">4</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -9831,7 +9831,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">401</bldg:usage>
-			<bldg:measuredHeight uom="m">32.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">31.1</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -10320,7 +10320,7 @@
 		<bldg:Building gml:id="bldg_d267cb8a-ba7d-4431-9b54-c4256d2365c1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">4.3</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">4.9</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -11039,7 +11039,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">10.6</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">9</bldg:measuredHeight>
 			<bldg:storeysAboveGround>2</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -11830,7 +11830,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">9</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">7.8</bldg:measuredHeight>
 			<bldg:storeysAboveGround>2</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -12200,7 +12200,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">7.8</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">7.6</bldg:measuredHeight>
 			<bldg:storeysAboveGround>2</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -12682,7 +12682,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">401</bldg:usage>
-			<bldg:measuredHeight uom="m">27.6</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">26.9</bldg:measuredHeight>
 			<bldg:storeysAboveGround>7</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -13208,7 +13208,7 @@
 		<bldg:Building gml:id="bldg_0ebf649e-08f6-4674-9c66-3c58e33780bf">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">7.6</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">7</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -14033,7 +14033,7 @@
 		<bldg:Building gml:id="bldg_19f1ba29-3fe9-42b2-ab93-ba87ed83f25a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">4.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">8.3</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -14350,7 +14350,7 @@
 		<bldg:Building gml:id="bldg_7d43794f-af5a-4b00-8911-3d33d4058779">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">15.6</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">14.9</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -14846,7 +14846,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">26.7</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">24.3</bldg:measuredHeight>
 			<bldg:storeysAboveGround>7</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -15776,7 +15776,7 @@
 		<bldg:Building gml:id="bldg_d22c983c-7de1-4025-8d31-3a91dcab986b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">5.3</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">8.2</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -16093,7 +16093,7 @@
 		<bldg:Building gml:id="bldg_6e99f43f-e1cc-4e05-9642-42b5005c6652">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">3.1</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">3.7</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -16339,7 +16339,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
-			<bldg:measuredHeight uom="m">14.1</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">13.2</bldg:measuredHeight>
 			<bldg:storeysAboveGround>4</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -17064,7 +17064,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">18.4</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">16.7</bldg:measuredHeight>
 			<bldg:storeysAboveGround>5</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -17836,7 +17836,7 @@
 		<bldg:Building gml:id="bldg_ba2b7cd7-549e-4f3a-af02-cbfac5cba62e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
-			<bldg:measuredHeight uom="m">3.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">-9999</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -18491,7 +18491,7 @@
 		<bldg:Building gml:id="bldg_bdb40a72-bb06-40ad-9014-2d11a5c952cc">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">3.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">-9999</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -18752,7 +18752,7 @@
 		<bldg:Building gml:id="bldg_ae7f2d3f-e43f-4ba0-9df4-4ad875fe3f02">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">31.4</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">29.4</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -19576,7 +19576,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">14.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">14.7</bldg:measuredHeight>
 			<bldg:storeysAboveGround>4</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -20374,7 +20374,7 @@
 		<bldg:Building gml:id="bldg_13226537-c25d-4c17-bd1e-bf87e2d6924f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">24.8</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">24.5</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -21136,7 +21136,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">7.9</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">7.5</bldg:measuredHeight>
 			<bldg:storeysAboveGround>2</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -21455,7 +21455,7 @@
 		<bldg:Building gml:id="bldg_6c81893d-f2f4-459a-9c04-27a093a14bc1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">13.4</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">13.6</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -22056,7 +22056,7 @@
 		<bldg:Building gml:id="bldg_a414dff1-b60e-4025-b35f-2e1ceec7e3e9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">12.9</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">12.6</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -22368,7 +22368,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">7.8</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">7.1</bldg:measuredHeight>
 			<bldg:storeysAboveGround>2</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -22700,7 +22700,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">401</bldg:usage>
-			<bldg:measuredHeight uom="m">37.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">36</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -23570,7 +23570,7 @@
 		<bldg:Building gml:id="bldg_f5ef26b5-160a-4190-9ef4-736fddc46b6a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">7.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">9</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -23963,7 +23963,7 @@
 		<bldg:Building gml:id="bldg_d02ce010-f056-48cf-ac93-37b9f93d945c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">12.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">11.3</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -24560,7 +24560,7 @@
 		<bldg:Building gml:id="bldg_6cc73d0c-2704-4c85-9d85-8c56d93ea74a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">17.6</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">15.7</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -25136,7 +25136,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">24.6</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">24</bldg:measuredHeight>
 			<bldg:storeysAboveGround>6</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -25696,7 +25696,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
-			<bldg:measuredHeight uom="m">9.1</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">7.8</bldg:measuredHeight>
 			<bldg:storeysAboveGround>2</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -26096,7 +26096,7 @@
 		<bldg:Building gml:id="bldg_8cc48d13-7b1b-433c-aa29-61dc9a1f6ca4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">47.6</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">46.7</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -27024,7 +27024,7 @@
 		<bldg:Building gml:id="bldg_9b20b314-df30-46b7-a0ae-ae82e726d496">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">7.3</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">6.7</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -27317,7 +27317,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
-			<bldg:measuredHeight uom="m">16.6</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">15.8</bldg:measuredHeight>
 			<bldg:storeysAboveGround>5</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -27724,7 +27724,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">7.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">6.8</bldg:measuredHeight>
 			<bldg:storeysAboveGround>2</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -28118,7 +28118,7 @@
 		<bldg:Building gml:id="bldg_0d8668f4-bb1e-453c-a9ad-bcd5598760e9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">8.2</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">7.2</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -28894,7 +28894,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">9.8</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">8.8</bldg:measuredHeight>
 			<bldg:storeysAboveGround>2</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -29477,7 +29477,7 @@
 		<bldg:Building gml:id="bldg_c6a9eee8-72de-4f32-84a1-887f28a8b453">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
-			<bldg:measuredHeight uom="m">30.9</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">30</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -30678,7 +30678,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
-			<bldg:measuredHeight uom="m">9.8</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">9.3</bldg:measuredHeight>
 			<bldg:storeysAboveGround>3</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -31067,7 +31067,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
-			<bldg:measuredHeight uom="m">11.8</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">10.5</bldg:measuredHeight>
 			<bldg:storeysAboveGround>3</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -31744,7 +31744,7 @@
 		<bldg:Building gml:id="bldg_b0230c4b-29f9-49ac-b527-feba7c9e9fea">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
-			<bldg:measuredHeight uom="m">10.5</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">9.6</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -32384,7 +32384,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">28.7</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">28.9</bldg:measuredHeight>
 			<bldg:storeysAboveGround>7</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
@@ -32877,7 +32877,7 @@
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
-			<bldg:measuredHeight uom="m">16.4</bldg:measuredHeight>
+			<bldg:measuredHeight uom="m">15.8</bldg:measuredHeight>
 			<bldg:storeysAboveGround>5</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>0</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
