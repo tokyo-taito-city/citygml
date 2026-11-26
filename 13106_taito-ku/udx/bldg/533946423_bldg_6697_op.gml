@@ -642129,9 +642129,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c0d3cdf8-83c8-4268-9146-669d33e750e7">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<gen:stringAttribute name="説明注記">
-				<gen:value>自転車置き場</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="地区計画">
 				<gen:value>御徒町駅周辺地区</gen:value>
 			</gen:stringAttribute>
@@ -705105,9 +705102,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_904bf58c-8952-463d-b3ed-4fec08f5691f">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="説明注記">
-				<gen:value>倉庫</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">5.1</bldg:measuredHeight>

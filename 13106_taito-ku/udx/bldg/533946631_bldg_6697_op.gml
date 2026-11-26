@@ -120449,9 +120449,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_af2e8ca8-38af-4b28-a161-25b42328d244">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="説明注記">
-				<gen:value>自転車置き場</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">11.5</bldg:measuredHeight>
