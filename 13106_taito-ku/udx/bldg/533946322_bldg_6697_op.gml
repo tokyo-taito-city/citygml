@@ -1747,6 +1747,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_2e676059-f1fa-4846-8530-2697a2aeecdd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">27</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
@@ -2327,6 +2328,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_ed65a379-5d48-4fd3-9efe-9ac71b2d9e58">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">7.9</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
@@ -3350,6 +3352,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_3e25718e-5655-4cc2-87d3-b09f8a05d5cb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">15</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
@@ -3761,6 +3764,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_fa2b255e-327c-47a5-982b-55de080b5666">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">8.2</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
@@ -4628,6 +4632,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_8e08f5ba-2e94-4549-9c9f-d67bf1664d20">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">7.3</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
@@ -7435,6 +7440,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_b43a3a97-4b1e-41ed-9302-d2636d54a22f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">19.2</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
@@ -7752,6 +7758,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_885b8290-52d1-4f03-a3c4-d21a2d7dc8e2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">34.7</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
@@ -9238,6 +9245,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_56d75af9-244d-4faf-823d-8f22d4d19dd0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">31.9</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
@@ -10613,6 +10621,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_9336dc1e-109f-4c15-8860-fc29b54b552c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">10.6</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
@@ -11732,6 +11741,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_ae53fed7-3e1d-4060-87f7-cf9a7f0af0c5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">6.5</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
@@ -12005,6 +12015,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		<bldg:Building gml:id="bldg_1fd4d64c-ae8b-4592-a780-db1333f0379d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
+			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">4.6</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
