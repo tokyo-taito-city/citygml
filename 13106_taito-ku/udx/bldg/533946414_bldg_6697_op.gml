@@ -36567,12 +36567,12 @@
 			<bldg:storeysAboveGround>2</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
-				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:MultiSurface>
 					<gml:surfaceMember>
 						<gml:Polygon>
 							<gml:exterior>
 								<gml:LinearRing>
-									<gml:posList>35.70568889444209 139.77114634449708 0 35.70577716016083 139.7711553787738 0 35.70578058728983 139.7711050458897 0 35.705692320666614 139.7710960127739 0 35.70568889444209 139.77114634449708 0</gml:posList>
+									<gml:posList>35.705688894442666 139.77114634560218 0 35.70577716016083 139.7711553787738 0 35.70578058728983 139.7711050458897 0 35.705692320666614 139.7710960127739 0 35.705688894442666 139.77114634560218 0</gml:posList>
 								</gml:LinearRing>
 							</gml:exterior>
 						</gml:Polygon>
@@ -38096,12 +38096,12 @@
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
-				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:MultiSurface>
 					<gml:surfaceMember>
 						<gml:Polygon>
 							<gml:exterior>
 								<gml:LinearRing>
-									<gml:posList>35.706061697141855 139.77128182647576 0 35.705990312799756 139.77127384759237 0 35.70598686642758 139.7713202077197 0 35.70605841843018 139.77132820419612 0 35.706061697141855 139.77128182647576 0</gml:posList>
+									<gml:posList>35.706061697141855 139.77128182647576 0 35.705990312799756 139.77127384759237 0 35.70598686732897 139.771320207719 0 35.70605841843018 139.77132820419612 0 35.706061697141855 139.77128182647576 0</gml:posList>
 								</gml:LinearRing>
 							</gml:exterior>
 						</gml:Polygon>
@@ -45461,12 +45461,12 @@
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
-				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:MultiSurface>
 					<gml:surfaceMember>
 						<gml:Polygon>
 							<gml:exterior>
 								<gml:LinearRing>
-									<gml:posList>35.705536572679016 139.77336758337876 0 35.70552320182064 139.77353614931368 0 35.70557933243076 139.7735428419465 0 35.70559270329826 139.77337427589453 0 35.705536572679016 139.77336758337876 0</gml:posList>
+									<gml:posList>35.70553657267957 139.77336758448388 0 35.70552320182064 139.77353614931368 0 35.70557933243076 139.7735428419465 0 35.70559270329826 139.77337427589453 0 35.70553657267957 139.77336758448388 0</gml:posList>
 								</gml:LinearRing>
 							</gml:exterior>
 						</gml:Polygon>
@@ -48675,12 +48675,12 @@
 			<bldg:storeysAboveGround>5</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>1</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
-				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:MultiSurface>
 					<gml:surfaceMember>
 						<gml:Polygon>
 							<gml:exterior>
 								<gml:LinearRing>
-									<gml:posList>35.70638577281569 139.77408602424404 0 35.70647536563716 139.7740942806396 0 35.70648522843401 139.77393339490268 0 35.70639563740457 139.77392513868486 0 35.70638577281569 139.77408602424404 0</gml:posList>
+									<gml:posList>35.70638577281569 139.77408602424404 0 35.7064753647358 139.77409428064024 0 35.70648522843401 139.77393339490268 0 35.70639563740457 139.77392513868486 0 35.70638577281569 139.77408602424404 0</gml:posList>
 								</gml:LinearRing>
 							</gml:exterior>
 						</gml:Polygon>
@@ -94791,12 +94791,12 @@
 			<bldg:storeysAboveGround>12</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
-				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:MultiSurface>
 					<gml:surfaceMember>
 						<gml:Polygon>
 							<gml:exterior>
 								<gml:LinearRing>
-									<gml:posList>35.707169786585155 139.77188285550932 0 35.70717063289526 139.7718615279927 0 35.70717133975703 139.77185131049035 0 35.707146406600835 139.77184871931107 0 35.7069862656017 139.77183207191965 0 35.7069532891117 139.77182864371596 0 35.70694493559822 139.7719494209958 0 35.70716361180423 139.77197215392542 0 35.707169786585155 139.77188285550932 0</gml:posList>
+									<gml:posList>35.707169786585155 139.77188285550932 0 35.70717063289526 139.7718615279927 0 35.70717133975703 139.77185131049035 0 35.707146406600835 139.77184871931107 0 35.7069862656017 139.77183207191965 0 35.7069532891117 139.77182864371596 0 35.706944935598784 139.77194942210093 0 35.70716361180423 139.77197215392542 0 35.707169786585155 139.77188285550932 0</gml:posList>
 								</gml:LinearRing>
 							</gml:exterior>
 						</gml:Polygon>
@@ -168722,12 +168722,12 @@
 			<bldg:storeysAboveGround>1</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
-				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:MultiSurface>
 					<gml:surfaceMember>
 						<gml:Polygon>
 							<gml:exterior>
 								<gml:LinearRing>
-									<gml:posList>35.708215764567164 139.77405992031916 0 35.70818483007088 139.7741909120466 0 35.70822807441576 139.7742062637654 0 35.70825900802763 139.77407527307886 0 35.708215764567164 139.77405992031916 0</gml:posList>
+									<gml:posList>35.708215764567164 139.77405992031916 0 35.70818483097225 139.77419091204595 0 35.70822807441576 139.7742062637654 0 35.70825900802763 139.77407527307886 0 35.708215764567164 139.77405992031916 0</gml:posList>
 								</gml:LinearRing>
 							</gml:exterior>
 						</gml:Polygon>
@@ -187886,12 +187886,12 @@
 			<bldg:storeysAboveGround>4</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
-				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:MultiSurface>
 					<gml:surfaceMember>
 						<gml:Polygon>
 							<gml:exterior>
 								<gml:LinearRing>
-									<gml:posList>35.70603388069863 139.77423110478975 0 35.706031470796056 139.77428141263744 0 35.70622059799031 139.77429502969758 0 35.70622389098547 139.77419281799095 0 35.70624961513322 139.77419466996074 0 35.70625511557003 139.77407979631457 0 35.7061961748353 139.7740755531703 0 35.70619298610112 139.77414212133192 0 35.706056786932265 139.77412976180645 0 35.70603388069863 139.77423110478975 0</gml:posList>
+									<gml:posList>35.70603388069863 139.77423110478975 0 35.706031470796056 139.77428141263744 0 35.70622059799085 139.77429503080273 0 35.70622389098547 139.77419281799095 0 35.70624961513322 139.77419466996074 0 35.70625511557003 139.77407979631457 0 35.7061961748353 139.7740755531703 0 35.70619298610112 139.77414212133192 0 35.706056786932265 139.77412976180645 0 35.70603388069863 139.77423110478975 0</gml:posList>
 								</gml:LinearRing>
 							</gml:exterior>
 						</gml:Polygon>
@@ -216290,12 +216290,12 @@
 			<bldg:storeysAboveGround>4</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
-				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:MultiSurface>
 					<gml:surfaceMember>
 						<gml:Polygon>
 							<gml:exterior>
 								<gml:LinearRing>
-									<gml:posList>35.70441490137772 139.7738055869882 0 35.70457889580883 139.773828282031 0 35.70458454856232 139.773766876383 0 35.70442055411936 139.77374418035933 0 35.70441490137772 139.7738055869882 0</gml:posList>
+									<gml:posList>35.70441490137772 139.7738055869882 0 35.70457889580883 139.773828282031 0 35.70458454766094 139.7737668763837 0 35.70442055411936 139.77374418035933 0 35.70441490137772 139.7738055869882 0</gml:posList>
 								</gml:LinearRing>
 							</gml:exterior>
 						</gml:Polygon>
@@ -265753,12 +265753,12 @@
 			<bldg:storeysAboveGround>9999</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
-				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:MultiSurface>
 					<gml:surfaceMember>
 						<gml:Polygon>
 							<gml:exterior>
 								<gml:LinearRing>
-									<gml:posList>35.70778174693586 139.77417882667467 0 35.70767996442127 139.7741603388264 0 35.70767524602455 139.77419938913837 0 35.70777702943464 139.77421787703454 0 35.70778174693586 139.77417882667467 0</gml:posList>
+									<gml:posList>35.70778174693586 139.77417882667467 0 35.70767996442127 139.7741603388264 0 35.70767524602509 139.7741993902435 0 35.70777702943464 139.77421787703454 0 35.70778174693586 139.77417882667467 0</gml:posList>
 								</gml:LinearRing>
 							</gml:exterior>
 						</gml:Polygon>
@@ -271522,12 +271522,12 @@
 			<bldg:storeysAboveGround>5</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
-				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:MultiSurface>
 					<gml:surfaceMember>
 						<gml:Polygon>
 							<gml:exterior>
 								<gml:LinearRing>
-									<gml:posList>35.70641454077624 139.77116918080603 0 35.706337753120195 139.77116021157403 0 35.70633446425158 139.7712025369848 0 35.706411251904555 139.77121150625703 0 35.70641454077624 139.77116918080603 0</gml:posList>
+									<gml:posList>35.70641454077624 139.77116918080603 0 35.706337753120195 139.77116021157403 0 35.70633446335022 139.7712025369855 0 35.706411251904555 139.77121150625703 0 35.70641454077624 139.77116918080603 0</gml:posList>
 								</gml:LinearRing>
 							</gml:exterior>
 						</gml:Polygon>
@@ -280939,12 +280939,12 @@
 			<bldg:storeysAboveGround>5</bldg:storeysAboveGround>
 			<bldg:storeysBelowGround>9999</bldg:storeysBelowGround>
 			<bldg:lod0RoofEdge>
-				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:MultiSurface>
 					<gml:surfaceMember>
 						<gml:Polygon>
 							<gml:exterior>
 								<gml:LinearRing>
-									<gml:posList>35.704859354592784 139.7734156054786 0 35.704825992375035 139.7734122267307 0 35.70482121971203 139.77348304518222 0 35.704925909879115 139.7734936510659 0 35.70493851885003 139.7734949257727 0 35.70494936195297 139.7734960238779 0 35.70495413462338 139.77342520531377 0 35.7049306834479 139.7734228292064 0 35.704859354592784 139.7734156054786 0</gml:posList>
+									<gml:posList>35.70485935459334 139.77341560658368 0 35.704825992375035 139.7734122267307 0 35.70482121971203 139.77348304518222 0 35.704925909879115 139.7734936510659 0 35.70493851885003 139.7734949257727 0 35.70494936195297 139.7734960238779 0 35.70495413462338 139.77342520531377 0 35.7049306834479 139.7734228292064 0 35.70485935459334 139.77341560658368 0</gml:posList>
 								</gml:LinearRing>
 							</gml:exterior>
 						</gml:Polygon>
