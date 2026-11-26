@@ -23110,9 +23110,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>8</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">9.5</bldg:measuredHeight>
@@ -23854,9 +23851,6 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="説明注記">
 				<gen:value>門</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>8</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
@@ -148918,9 +148912,6 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="説明注記">
 				<gen:value>倉庫</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>7</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>7</gen:value>
