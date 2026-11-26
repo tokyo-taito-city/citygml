@@ -42593,14 +42593,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106032002</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="土砂災害警戒区域">
-				<gen:stringAttribute name="区域区分">
-					<gen:value>2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="現象区分">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">11.7</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -68407,14 +68399,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106032002</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="土砂災害警戒区域">
-				<gen:stringAttribute name="区域区分">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="現象区分">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">8.0</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -74805,14 +74789,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106032002</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="土砂災害警戒区域">
-				<gen:stringAttribute name="区域区分">
-					<gen:value>2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="現象区分">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">9.4</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
