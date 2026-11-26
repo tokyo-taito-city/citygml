@@ -64714,6 +64714,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
 			<bldg:measuredHeight uom="m">22.7</bldg:measuredHeight>
@@ -69878,6 +69881,9 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1e6d9bb0-ebaf-435b-92ba-a0e05c576250">
 			<core:creationDate>2025-03-31</core:creationDate>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">4.9</bldg:measuredHeight>
@@ -76255,6 +76261,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
 			<bldg:measuredHeight uom="m">4.2</bldg:measuredHeight>
@@ -82337,6 +82346,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
 			<bldg:measuredHeight uom="m">24</bldg:measuredHeight>
@@ -83428,6 +83440,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
@@ -92785,6 +92800,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
@@ -102958,6 +102976,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
@@ -114118,6 +114139,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">4.5</bldg:measuredHeight>
@@ -115950,6 +115974,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
@@ -124027,6 +124054,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">7.2</bldg:measuredHeight>
@@ -126030,6 +126060,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
@@ -133348,6 +133381,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">402</bldg:usage>
 			<bldg:measuredHeight uom="m">10.2</bldg:measuredHeight>
@@ -138363,6 +138399,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
 			<bldg:measuredHeight uom="m">6.5</bldg:measuredHeight>
@@ -141381,6 +141420,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
 			<bldg:measuredHeight uom="m">3</bldg:measuredHeight>
@@ -143073,6 +143115,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
 			<bldg:measuredHeight uom="m">9.7</bldg:measuredHeight>
@@ -144341,6 +144386,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
@@ -181894,6 +181942,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">4.5</bldg:measuredHeight>
@@ -199230,6 +199281,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">12.5</bldg:measuredHeight>
@@ -200371,6 +200425,9 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_bf4eca91-3144-4f19-b257-dbc13bea5bc1">
 			<core:creationDate>2025-03-31</core:creationDate>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">7.9</bldg:measuredHeight>
@@ -206012,6 +206069,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
@@ -212420,6 +212480,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">10.2</bldg:measuredHeight>
@@ -213943,6 +214006,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
@@ -220444,6 +220510,9 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1803fad4-46cf-4f9e-aabf-1e07db1b7fe5">
 			<core:creationDate>2025-03-31</core:creationDate>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">3.7</bldg:measuredHeight>
@@ -227968,6 +228037,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
 			<bldg:measuredHeight uom="m">6</bldg:measuredHeight>
@@ -233089,6 +233161,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
@@ -245081,6 +245156,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
 			<bldg:measuredHeight uom="m">3.3</bldg:measuredHeight>
@@ -246742,6 +246820,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
@@ -251971,6 +252052,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
@@ -260300,6 +260384,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
@@ -269638,6 +269725,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
@@ -279775,6 +279865,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">8.6</bldg:measuredHeight>
@@ -280174,6 +280267,9 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_357cdb66-7641-4958-b79f-9a2384ee0311">
 			<core:creationDate>2025-03-31</core:creationDate>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">5.9</bldg:measuredHeight>
@@ -296929,6 +297025,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">7.3</bldg:measuredHeight>
@@ -302227,6 +302326,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
@@ -307816,6 +307918,9 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
@@ -316697,6 +316802,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
 			<bldg:measuredHeight uom="m">7.7</bldg:measuredHeight>
@@ -318680,6 +318788,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
 			<bldg:measuredHeight uom="m">11.1</bldg:measuredHeight>
@@ -319978,6 +320089,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
@@ -325511,6 +325625,9 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7bbae1aa-1a6f-47ea-af6f-3a42c9964ee8">
 			<core:creationDate>2025-03-31</core:creationDate>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">5.4</bldg:measuredHeight>
@@ -326273,6 +326390,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
@@ -333908,6 +334028,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">8.1</bldg:measuredHeight>
@@ -341173,6 +341296,9 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
@@ -349713,6 +349839,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">454</bldg:usage>
 			<bldg:measuredHeight uom="m">4.9</bldg:measuredHeight>
@@ -353648,6 +353777,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
@@ -378963,6 +379095,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">10.2</bldg:measuredHeight>
@@ -396031,6 +396166,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
@@ -420144,6 +420282,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">9.4</bldg:measuredHeight>
@@ -423443,6 +423584,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">11.7</bldg:measuredHeight>
@@ -425305,6 +425449,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
@@ -429043,6 +429190,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009002</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
@@ -444865,6 +445015,9 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
+			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
 			<bldg:measuredHeight uom="m">8.9</bldg:measuredHeight>
@@ -447333,6 +447486,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106009001</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="地区計画">
+				<gen:value>谷中地区</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
