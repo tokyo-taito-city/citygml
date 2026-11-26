@@ -94302,14 +94302,6 @@
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001166723-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>1</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001165015-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>92</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -189337,14 +189329,6 @@
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001165718-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>1</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001164613-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>90</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -214381,14 +214365,6 @@
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001174905-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>1</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001157640-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>92</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -216646,14 +216622,6 @@
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001175997-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>1</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001164616-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>91</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -223219,15 +223187,6 @@
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001160456-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>2</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000079212-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001150703-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>94</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -268620,14 +268579,6 @@
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001166775-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>1</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001164619-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>91</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -275884,14 +275835,6 @@
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001166240-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>1</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001165018-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>89</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -283785,14 +283728,6 @@
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001166595-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>1</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001165016-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>88</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -299303,14 +299238,6 @@
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001166413-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>1</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001165019-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>94</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -303046,15 +302973,6 @@
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001174617-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>2</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001164617-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001164618-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>92</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -319251,14 +319169,6 @@
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001170273-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>1</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001165017-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>89</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>

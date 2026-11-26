@@ -54164,20 +54164,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001168149-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>7</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000022376-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000022385-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000022386-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000022378-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000022382-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000022383-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000022384-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>85</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 			<uro:buildingDataQualityAttribute>
 				<uro:BuildingDataQualityAttribute>
 					<uro:srcScale codeSpace="../../codelists/BuildingDataQualityAttribute_srcScale.xml">1</uro:srcScale>
@@ -100730,14 +100716,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001171928-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>1</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000022304-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>90</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 			<uro:buildingDataQualityAttribute>
 				<uro:BuildingDataQualityAttribute>
 					<uro:srcScale codeSpace="../../codelists/BuildingDataQualityAttribute_srcScale.xml">1</uro:srcScale>
@@ -108512,17 +108490,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001167551-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>4</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001163171-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001100429-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001100430-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001163170-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>90</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 			<uro:buildingDataQualityAttribute>
 				<uro:BuildingDataQualityAttribute>
 					<uro:srcScale codeSpace="../../codelists/BuildingDataQualityAttribute_srcScale.xml">1</uro:srcScale>
@@ -150893,14 +150860,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105000028042-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>1</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000022138-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>81</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 			<uro:buildingDataQualityAttribute>
 				<uro:BuildingDataQualityAttribute>
 					<uro:srcScale codeSpace="../../codelists/BuildingDataQualityAttribute_srcScale.xml">1</uro:srcScale>
@@ -232680,17 +232639,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001177406-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>4</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001186785-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000022139-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000022140-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001165692-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>68</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 			<uro:buildingDataQualityAttribute>
 				<uro:BuildingDataQualityAttribute>
 					<uro:srcScale codeSpace="../../codelists/BuildingDataQualityAttribute_srcScale.xml">1</uro:srcScale>
@@ -246766,16 +246714,6 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105001152509-0000</uro:realEstateIDOfBuilding>
-					<uro:numberOfRealEstateIDOfLand>3</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001186786-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000022433-0000</uro:realEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105001100377-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>86</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 			<uro:buildingDataQualityAttribute>
 				<uro:BuildingDataQualityAttribute>
 					<uro:srcScale codeSpace="../../codelists/BuildingDataQualityAttribute_srcScale.xml">1</uro:srcScale>
