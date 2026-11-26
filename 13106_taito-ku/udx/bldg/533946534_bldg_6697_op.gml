@@ -264380,9 +264380,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d39994cb-641c-491e-ac39-38e67561e70e">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<gen:stringAttribute name="説明注記">
-				<gen:value>物置</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">5.4</bldg:measuredHeight>
@@ -467850,9 +467847,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b7bd4126-19ce-46fd-aa38-c5a75ed717bd">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<gen:stringAttribute name="説明注記">
-				<gen:value>物置</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">3.5</bldg:measuredHeight>

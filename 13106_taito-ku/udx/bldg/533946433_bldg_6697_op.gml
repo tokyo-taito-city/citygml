@@ -99904,9 +99904,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_59a8b31d-3d7d-4850-9e6b-bee09b5e4495">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<gen:stringAttribute name="説明注記">
-				<gen:value>倉庫</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">9.7</bldg:measuredHeight>

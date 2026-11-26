@@ -503803,9 +503803,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7dcc1e32-352e-450b-a92c-133d56c46d62">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<gen:stringAttribute name="説明注記">
-				<gen:value>渡り廊下</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">19.4</bldg:measuredHeight>
