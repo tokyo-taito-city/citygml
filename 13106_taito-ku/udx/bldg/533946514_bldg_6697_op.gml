@@ -16243,9 +16243,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_ffbba862-4f7c-4ff0-b0a6-b513e2ef137f">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
 			<bldg:measuredHeight uom="m">5.3</bldg:measuredHeight>
@@ -23612,9 +23609,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_300ce3e3-8a8c-4d2d-b009-1f959fd0216e">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>0.9</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
@@ -33438,9 +33432,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_c2f2638c-6c9c-4ef0-8567-d7cf06b7a537">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
@@ -59293,9 +59284,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0671c211-e98c-40a6-81fb-42dbb9e9229f">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
 			<bldg:measuredHeight uom="m">7.9</bldg:measuredHeight>
@@ -69064,9 +69052,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_fd747c90-314f-4dbc-b75f-92a6769ff6c4">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
 			<bldg:measuredHeight uom="m">19.6</bldg:measuredHeight>
@@ -93197,9 +93182,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_277b5110-dc22-4f4a-ae0a-627d6665fef1">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="説明注記">
 				<gen:value>トイレ</gen:value>
 			</gen:stringAttribute>

@@ -204660,9 +204660,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f6375b0e-d59e-4dc2-ae4b-ad4e123a825e">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>0.9</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -535424,9 +535421,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_18dcdab8-b454-4ba4-9fc7-bc41df68fbb5">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
