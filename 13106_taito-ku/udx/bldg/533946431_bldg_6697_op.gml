@@ -92627,7 +92627,7 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7e5985b6-73a8-4500-b82c-9567e31f8384">
-			<gml:name>都立蔵前工業高等学校</gml:name>
+			<gml:name>都立蔵前工科高等学校</gml:name>
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>

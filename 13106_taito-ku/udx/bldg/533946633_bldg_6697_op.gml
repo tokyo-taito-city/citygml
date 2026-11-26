@@ -284755,7 +284755,7 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_2633d410-bb4c-4aff-9738-1ee41769aee7">
-			<gml:name>東京都台東区立台東病院</gml:name>
+			<gml:name>台東区立台東病院</gml:name>
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
