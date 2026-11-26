@@ -368056,6 +368056,12 @@
 					</uro:publicSurveyDataQualityAttribute>
 				</uro:DataQualityAttribute>
 			</uro:bldgDataQualityAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
+					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
+					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">91.6474435</uro:buildingRoofEdgeArea>
