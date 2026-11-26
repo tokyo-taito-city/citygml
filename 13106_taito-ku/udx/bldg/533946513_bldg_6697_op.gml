@@ -37728,9 +37728,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_0c43bbcb-eff2-409b-8cf5-cec9a6ffe709">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>0.9</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -40665,9 +40662,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_3e01b88c-0cc9-4c60-be0e-bcdb179c00b9">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -95827,9 +95821,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_9deb7ef0-4572-4655-9890-0ed65dc134e8">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">401</bldg:usage>
 			<bldg:measuredHeight uom="m">18.1</bldg:measuredHeight>
@@ -144027,9 +144018,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_beb8c2e8-9953-4d71-bcc4-33e521572b5d">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
