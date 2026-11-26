@@ -55802,9 +55802,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_12eb6771-f84d-44d3-ba9e-bbe36f136514">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="説明注記">
-				<gen:value>屋外利用地車庫</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">454</bldg:usage>
 			<bldg:measuredHeight uom="m">13.2</bldg:measuredHeight>

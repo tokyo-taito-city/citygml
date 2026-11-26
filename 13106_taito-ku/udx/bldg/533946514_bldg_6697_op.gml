@@ -93176,9 +93176,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_277b5110-dc22-4f4a-ae0a-627d6665fef1">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="説明注記">
-				<gen:value>トイレ</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">454</bldg:usage>
 			<bldg:measuredHeight uom="m">3.8</bldg:measuredHeight>
