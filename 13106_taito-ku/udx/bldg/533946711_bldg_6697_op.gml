@@ -247286,6 +247286,9 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_67b101ad-122d-41fb-835f-c1775a2b5418">
 			<core:creationDate>2025-03-31</core:creationDate>
+			<gen:stringAttribute name="大字・町コード">
+				<gen:value>32</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106032007</gen:value>
 			</gen:stringAttribute>
