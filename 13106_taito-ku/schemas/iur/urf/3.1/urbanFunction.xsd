@@ -1,15 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xs:schema xmlns:urf="https://www.geospatial.jp/iur/urf/3.0" xmlns:core="http://www.opengis.net/citygml/2.0" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:gml="http://www.opengis.net/gml" xmlns:uro="https://www.geospatial.jp/iur/uro/3.0" targetNamespace="https://www.geospatial.jp/iur/urf/3.0" elementFormDefault="qualified" attributeFormDefault="unqualified" version="3.0.4">
+<xs:schema xmlns:urf="https://www.geospatial.jp/iur/urf/3.1" xmlns:core="http://www.opengis.net/citygml/2.0" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:gml="http://www.opengis.net/gml" xmlns:uro="https://www.geospatial.jp/iur/uro/3.1" targetNamespace="https://www.geospatial.jp/iur/urf/3.1" elementFormDefault="qualified" attributeFormDefault="unqualified" version="3.1.1">
 	<xs:annotation>
 		<xs:documentation>XML Schema for City Planning Decision</xs:documentation>
 		<xs:documentation>This XML Schema extends Urban Planning Module of i-UR</xs:documentation>
+		<xs:documentation>3D都市モデル標準製品仕様書第4.0版に対応</xs:documentation>
+		<xs:documentation>都市計画データ標準製品仕様書第1.2版に対応</xs:documentation>
 	</xs:annotation>
 	<xs:import namespace="http://www.opengis.net/gml" schemaLocation="http://schemas.opengis.net/gml/3.1.1/base/gml.xsd"/>
 	<xs:import namespace="http://www.opengis.net/citygml/2.0" schemaLocation="http://schemas.opengis.net/citygml/2.0/cityGMLBase.xsd"/>
 	<xs:import namespace="http://www.opengis.net/gml" schemaLocation="http://schemas.opengis.net/gml/3.1.1/base/gml.xsd"/>
-	<xs:import namespace="https://www.geospatial.jp/iur/uro/3.0" schemaLocation="../../uro/3.0/urbanObject.xsd">
+	<xs:import namespace="https://www.geospatial.jp/iur/uro/3.1" schemaLocation="../../uro/3.1/urbanObject.xsd">
 		<xs:annotation>
-			<xs:documentation>第3.2版修正</xs:documentation>
+			<xs:documentation>第3.5版修正</xs:documentation>
 		</xs:annotation>
 	</xs:import>
 	<xs:complexType name="UrbanFunctionType" abstract="true">
@@ -84,6 +86,16 @@
 					<xs:element name="lod-1MultiPoint" type="gml:MultiPointPropertyType" minOccurs="0"/>
 					<xs:element name="lod0MultiPoint" type="gml:MultiPointPropertyType" minOccurs="0"/>
 					<xs:element name="target" type="urf:TargetPropertyType" minOccurs="0" maxOccurs="unbounded"/>
+					<xs:element name="keyValuePairAttribute" type="uro:KeyValuePairAttributePropertyType" minOccurs="0" maxOccurs="unbounded">
+						<xs:annotation>
+							<xs:documentation>i-UR v3.1更新</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="dataQualityAttribute" type="uro:DataQualityAttributePropertyType" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版更新</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
@@ -115,6 +127,11 @@
 				<xs:sequence>
 					<xs:element name="boundary" type="urf:BoundaryPropertyType" minOccurs="0" maxOccurs="unbounded"/>
 					<xs:element name="location" type="xs:string" minOccurs="0"/>
+					<xs:element name="urbanParkAttribute" type="urf:UrbanParkAttributePropertyType" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第3.5版追加</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
@@ -125,6 +142,41 @@
 			<xs:element ref="urf:Zone"/>
 		</xs:sequence>
 		<xs:attributeGroup ref="gml:AssociationAttributeGroup"/>
+	</xs:complexType>
+	<xs:element name="UrbanParkAttribute" type="urf:UrbanParkAttributeType">
+		<xs:annotation>
+			<xs:documentation>第3.5版追加</xs:documentation>
+			<xs:documentation>都市公園法第２条第１項 公園</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:complexType name="UrbanParkAttributeType">
+		<xs:sequence>
+			<xs:element name="parkCode" type="gml:CodeType">
+				<xs:annotation>
+					<xs:documentation>Common_parkType.xml</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="startFrom" type="xs:date"/>
+			<xs:element name="breakdownOfNominalArea" type="urf:BreakdownOfNominalAreaPropertyType" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="UrbanParkAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="urf:UrbanParkAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
+	<!-- 敷地面積の内訳 -->
+	<xs:element name="BreakdownOfNominalArea" type="urf:BreakdownOfNominalAreaType"/>
+	<xs:complexType name="BreakdownOfNominalAreaPropertyType">
+		<xs:sequence>
+			<xs:element ref="urf:BreakdownOfNominalArea"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="BreakdownOfNominalAreaType">
+		<xs:sequence>
+			<xs:element name="breakdown" type="xs:string"/>
+			<xs:element name="areaInSquareMeter" type="gml:MeasureType"/>
+		</xs:sequence>
 	</xs:complexType>
 	<!-- ===================================================================== -->
 	<!-- ======================    City Planning Decision    ================= -->
@@ -279,9 +331,17 @@
 		<xs:complexContent>
 			<xs:extension base="urf:DistrictsAndZonesType">
 				<xs:sequence>
-					<xs:element name="floorAreaRate" type="xs:double"/>
+					<xs:element name="floorAreaRate" type="xs:integer">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="minimumSiteArea" type="gml:MeasureType" minOccurs="0"/>
-					<xs:element name="buildingCoverageRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="buildingCoverageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="wallSetbackDistance" type="gml:StringOrRefType" minOccurs="0"/>
 					<xs:element name="buildingHeightLimits" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="buildingRestrictions" type="gml:StringOrRefType" minOccurs="0"/>
@@ -388,8 +448,16 @@
 		<xs:complexContent>
 			<xs:extension base="urf:DistrictsAndZonesType">
 				<xs:sequence>
-					<xs:element name="floorAreaRate" type="xs:double"/>
-					<xs:element name="maximumBuildingCoverageRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="floorAreaRate" type="xs:integer">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="maximumBuildingCoverageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="minimumSiteArea" type="gml:MeasureType" minOccurs="0"/>
 				</xs:sequence>
 			</xs:extension>
@@ -433,9 +501,21 @@
 		<xs:complexContent>
 			<xs:extension base="urf:DistrictsAndZonesType">
 				<xs:sequence>
-					<xs:element name="maximumFloorAreaRate" type="xs:double" minOccurs="1" maxOccurs="unbounded"/>
-					<xs:element name="minimumFloorAreaRate" type="xs:double" minOccurs="1" maxOccurs="unbounded"/>
-					<xs:element name="maximumBuildingCoverageRate" type="xs:double" minOccurs="1" maxOccurs="unbounded"/>
+					<xs:element name="maximumFloorAreaRate" type="xs:integer" minOccurs="1" maxOccurs="unbounded">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="minimumFloorAreaRate" type="xs:integer" minOccurs="1" maxOccurs="unbounded">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="maximumBuildingCoverageRate" type="xs:integer" minOccurs="1" maxOccurs="unbounded">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="minimumBuildingArea" type="gml:MeasureType" minOccurs="1" maxOccurs="unbounded"/>
 					<xs:element name="setbackSize" type="gml:StringOrRefType" minOccurs="0"/>
 				</xs:sequence>
@@ -458,7 +538,11 @@
 		<xs:complexContent>
 			<xs:extension base="urf:DistrictsAndZonesType">
 				<xs:sequence>
-					<xs:element name="floorAreaRate" type="xs:double"/>
+					<xs:element name="floorAreaRate" type="xs:integer">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="maximumBuildingHeight" type="gml:LengthType"/>
 					<xs:element name="setbackSize" type="gml:StringOrRefType"/>
 				</xs:sequence>
@@ -482,9 +566,21 @@
 			<xs:extension base="urf:DistrictsAndZonesType">
 				<xs:sequence>
 					<xs:element name="useToBeInduced" type="gml:StringOrRefType"/>
-					<xs:element name="maximumFloorAreaRate" type="xs:double"/>
-					<xs:element name="minimumFloorAreaRate" type="xs:double"/>
-					<xs:element name="maximumBuildingCoverageRate" type="xs:double"/>
+					<xs:element name="maximumFloorAreaRate" type="xs:integer">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="minimumFloorAreaRate" type="xs:integer">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="maximumBuildingCoverageRate" type="xs:integer">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="minimumBuildingArea" type="gml:MeasureType"/>
 					<xs:element name="maximumBuildingHeight" type="gml:StringOrRefType"/>
 					<xs:element name="setbackSize" type="gml:StringOrRefType"/>
@@ -529,8 +625,16 @@
 			<xs:extension base="urf:DistrictsAndZonesType">
 				<xs:sequence>
 					<xs:element name="useToBeInduced" type="gml:StringOrRefType" minOccurs="0"/>
-					<xs:element name="maximumFloorAreaRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="maximumBuildingCoverageRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="maximumFloorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="maximumBuildingCoverageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="maximumBuildingHeight" type="gml:StringOrRefType" minOccurs="0"/>
 					<xs:element name="setbackSize" type="gml:StringOrRefType" minOccurs="0"/>
 					<xs:element name="otherRestrictions" type="gml:StringOrRefType" minOccurs="0"/>
@@ -555,8 +659,16 @@
 			<xs:extension base="urf:DistrictsAndZonesType">
 				<xs:sequence>
 					<xs:element name="useToBeInduced" type="gml:StringOrRefType"/>
-					<xs:element name="maximumFloorAreaRate" type="xs:double"/>
-					<xs:element name="minimumFloorAreaRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="maximumFloorAreaRate" type="xs:integer">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="minimumFloorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="minimumBuildingArea" type="gml:MeasureType" minOccurs="0"/>
 					<xs:element name="maximumBuildingHeight" type="gml:StringOrRefType" minOccurs="0">
 						<xs:annotation>
@@ -605,7 +717,11 @@
 				<xs:sequence>
 					<xs:element name="minimumSiteArea" type="gml:MeasureType"/>
 					<xs:element name="setbackSize" type="gml:StringOrRefType" minOccurs="0"/>
-					<xs:element name="minimumFrontageRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="minimumFrontageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="minimumBuildingHeight" type="gml:LengthType" minOccurs="0"/>
 				</xs:sequence>
 			</xs:extension>
@@ -652,7 +768,11 @@
 		<xs:complexContent>
 			<xs:extension base="urf:DistrictsAndZonesType">
 				<xs:sequence>
-					<xs:element name="buildingCoverageRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="buildingCoverageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="buildingHeightLimits" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="wallSetbackDistanceWithRoad" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="wallSetbackDistanceWithAdjoiningLand" type="gml:LengthType" minOccurs="0"/>
@@ -693,7 +813,11 @@
 		<xs:complexContent>
 			<xs:extension base="urf:DistrictsAndZonesType">
 				<xs:sequence>
-					<xs:element name="floorAreaRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="floorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
@@ -796,7 +920,11 @@
 		<xs:complexContent>
 			<xs:extension base="urf:DistrictsAndZonesType">
 				<xs:sequence>
-					<xs:element name="minimumGreeningRate" type="xs:double"/>
+					<xs:element name="minimumGreeningRate" type="xs:integer">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
@@ -1231,7 +1359,11 @@
 					<xs:element name="storeysAboveGround" type="xs:nonNegativeInteger" minOccurs="0"/>
 					<xs:element name="storeysBelowGround" type="xs:nonNegativeInteger" minOccurs="0"/>
 					<xs:element name="setbackSize" type="gml:StringOrRefType" minOccurs="0"/>
-					<xs:element name="floorAreaRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="floorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="buildingUsage" type="xs:string" minOccurs="0"/>
 					<xs:element name="siteArea" type="gml:MeasureType" minOccurs="0"/>
 				</xs:sequence>
@@ -1804,8 +1936,16 @@
 		<xs:complexContent>
 			<xs:extension base="urf:UrbanFacilityType">
 				<xs:sequence>
-					<xs:element name="buildingCoverageRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="floorAreaRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="buildingCoverageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="floorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="numberOfLowRiseHousing" type="xs:integer" minOccurs="0"/>
 					<xs:element name="numberOfMiddleRiseHousing" type="xs:integer" minOccurs="0"/>
 					<xs:element name="numberOfHighRiseHousing" type="xs:integer" minOccurs="0"/>
@@ -1832,8 +1972,16 @@
 		<xs:complexContent>
 			<xs:extension base="urf:UrbanFacilityType">
 				<xs:sequence>
-					<xs:element name="buildingCoverageRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="floorAreaRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="buildingCoverageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="floorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="publicFacilitiesAllocationPolicy" type="gml:StringOrRefType" minOccurs="0"/>
 					<xs:element name="scheduledExecutor" type="xs:string" minOccurs="0"/>
 				</xs:sequence>
@@ -1859,9 +2007,21 @@
 					<xs:element name="specificUtilityAndPublicFacilities" type="gml:StringOrRefType" minOccurs="0"/>
 					<xs:element name="maximumBuildingHeight" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="minimumBuildingHeight" type="gml:LengthType" minOccurs="0"/>
-					<xs:element name="maximumFloorAreaRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="minimumFloorAreaRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="maximumBuildingCoverageRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="maximumFloorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="minimumFloorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="maximumBuildingCoverageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
@@ -1884,8 +2044,16 @@
 				<xs:sequence>
 					<xs:element name="distributionBusinessPark" type="gml:StringOrRefType" minOccurs="0"/>
 					<xs:element name="publicAndUtilityFacilities" type="gml:StringOrRefType" minOccurs="0"/>
-					<xs:element name="buildingCoverageRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="floorAreaRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="buildingCoverageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="floorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="maximumBuildingHeight" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="minimumBuildingHeight" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="setbackSize" type="gml:StringOrRefType" minOccurs="0"/>
@@ -2057,9 +2225,21 @@
 					<xs:element name="utilityFacilities" type="gml:StringOrRefType" minOccurs="0"/>
 					<xs:element name="maximumBuildingHeight" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="minimumBuildingHeight" type="gml:LengthType" minOccurs="0"/>
-					<xs:element name="maximumFloorAreaRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="minimumFloorAreaRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="maximumBuildingCoverageRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="maximumFloorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="minimumFloorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="maximumBuildingCoverageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
@@ -2086,9 +2266,21 @@
 					<xs:element name="utilityFacilities" type="gml:StringOrRefType" minOccurs="0"/>
 					<xs:element name="maximumBuildingHeight" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="minimumBuildingHeight" type="gml:LengthType" minOccurs="0"/>
-					<xs:element name="maximumFloorAreaRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="minimumFloorAreaRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="maximumBuildingCoverageRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="maximumFloorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="minimumFloorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="maximumBuildingCoverageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
@@ -2115,9 +2307,21 @@
 					<xs:element name="utilityFacilities" type="gml:StringOrRefType" minOccurs="0"/>
 					<xs:element name="maximumBuildingHeight" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="minimumBuildingHeight" type="gml:LengthType" minOccurs="0"/>
-					<xs:element name="maximumFloorAreaRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="minimumFloorAreaRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="maximumBuildingCoverageRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="maximumFloorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="minimumFloorAreaRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="maximumBuildingCoverageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
@@ -2385,10 +2589,18 @@
 				<xs:sequence>
 					<xs:element name="buildingRestrictions" type="gml:StringOrRefType" minOccurs="0"/>
 					<xs:element name="useRestrictions" type="gml:StringOrRefType" minOccurs="0"/>
-					<xs:element name="maximumFloorAreaRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="minimumFloorAreaRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="maximumBuildingCoverageRate" type="xs:double" minOccurs="0"/>
-					<xs:element name="minimumBuildingCoverageRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="maximumFloorAreaRate" type="xs:integer" minOccurs="0"/>
+					<xs:element name="minimumFloorAreaRate" type="xs:integer" minOccurs="0"/>
+					<xs:element name="maximumBuildingCoverageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="minimumBuildingCoverageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="minimumSiteArea" type="gml:MeasureType" minOccurs="0"/>
 					<xs:element name="minimumBuildingArea" type="gml:MeasureType" minOccurs="0"/>
 					<xs:element name="minimumGroundHeight" type="gml:LengthType" minOccurs="0"/>
@@ -2398,11 +2610,19 @@
 					<xs:element name="minimumBuildingHeight" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="minimumFloorHeight" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="buildingDesignRestriction" type="gml:StringOrRefType" minOccurs="0"/>
-					<xs:element name="minimumGreeningRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="minimumGreeningRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="fenceGuideline" type="gml:StringOrRefType" minOccurs="0"/>
 					<xs:element name="restrictionsForFireProtection" type="gml:StringOrRefType" minOccurs="0"/>
 					<xs:element name="restrictionsForNoiseProtection" type="gml:StringOrRefType" minOccurs="0"/>
-					<xs:element name="minimumFrontageRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="minimumFrontageRate" type="xs:integer" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
@@ -2977,7 +3197,11 @@
 	</xs:complexType>
 	<xs:complexType name="EconomicActivityTypeType">
 		<xs:sequence>
-			<xs:element name="numberOfOfficers" type="urf:EconomicActivitySumTypePropertyType" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="numberOfOffices" type="urf:EconomicActivitySumTypePropertyType" minOccurs="0" maxOccurs="unbounded">
+				<xs:annotation>
+					<xs:documentation>第1.1版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
 			<xs:element name="numberOfEmployees" type="urf:EconomicActivitySumTypePropertyType" minOccurs="0" maxOccurs="unbounded"/>
 			<xs:element name="retailSales" type="urf:EconomicActivitySumTypePropertyType" minOccurs="0" maxOccurs="unbounded"/>
 			<xs:element name="manufactureShipments" type="urf:EconomicActivitySumTypePropertyType" minOccurs="0" maxOccurs="unbounded"/>
@@ -3161,7 +3385,11 @@
 			</xs:extension>
 		</xs:complexContent>
 	</xs:complexType>
-	<xs:element name="UrbanFacilityStatus" type="urf:UrbanFacilityStatusType"/>
+	<xs:element name="UrbanFacilityStatus" type="urf:UrbanFacilityStatusType" substitutionGroup="urf:_UrbanFunction">
+		<xs:annotation>
+			<xs:documentation>第1.1版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
 	<xs:complexType name="UrbanFacilityStatusPropertyType">
 		<xs:sequence minOccurs="0">
 			<xs:element ref="urf:UrbanFacilityStatus"/>
@@ -3169,18 +3397,22 @@
 		<xs:attributeGroup ref="gml:AssociationAttributeGroup"/>
 	</xs:complexType>
 	<xs:complexType name="UrbanFacilityStatusType">
-		<xs:sequence>
-			<xs:element name="id" type="xs:string"/>
-			<xs:element name="dateOfDecision" type="xs:date" minOccurs="0"/>
-			<xs:element name="facilityName" type="xs:string" minOccurs="0"/>
-			<xs:element name="isPlanned" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="isImplemented" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="costUptToLastYear" type="xs:double" minOccurs="0"/>
-			<xs:element name="totalCost" type="xs:double" minOccurs="0"/>
-			<xs:element name="isCompleted" type="xs:string" minOccurs="0"/>
-			<xs:element name="startDate" type="xs:date" minOccurs="0"/>
-			<xs:element name="completedDate" type="xs:date" minOccurs="0"/>
-		</xs:sequence>
+		<xs:complexContent>
+			<xs:extension base="urf:UrbanFunctionType">
+				<xs:sequence>
+					<xs:element name="id" type="xs:string"/>
+					<xs:element name="dateOfDecision" type="xs:date" minOccurs="0"/>
+					<xs:element name="facilityName" type="xs:string" minOccurs="0"/>
+					<xs:element name="isPlanned" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="isImplemented" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="costUptToLastYear" type="xs:double" minOccurs="0"/>
+					<xs:element name="totalCost" type="xs:double" minOccurs="0"/>
+					<xs:element name="isCompleted" type="xs:string" minOccurs="0"/>
+					<xs:element name="startDate" type="xs:date" minOccurs="0"/>
+					<xs:element name="completedDate" type="xs:date" minOccurs="0"/>
+				</xs:sequence>
+			</xs:extension>
+		</xs:complexContent>
 	</xs:complexType>
 	<xs:element name="PublicTransitFacility" type="urf:PublicTransitFacilityType" substitutionGroup="urf:_UrbanFunction"/>
 	<xs:complexType name="PublicTransitFacilityPropertyType">
@@ -3195,8 +3427,16 @@
 				<xs:sequence>
 					<xs:element name="id" type="xs:string"/>
 					<xs:element name="companyName" type="xs:string" minOccurs="0"/>
-					<xs:element name="companyType" type="xs:string" minOccurs="0"/>
-					<xs:element name="facilityType" type="xs:string" minOccurs="0"/>
+					<xs:element name="companyType" type="gml:CodeType" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>都市計画データ標準製品仕様書第1.2版</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="facilityType" type="gml:CodeType" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>都市計画データ標準製品仕様書第1.2版</xs:documentation>
+						</xs:annotation>					
+					</xs:element>
 					<xs:element name="secionName" type="xs:string" minOccurs="0"/>
 					<xs:element name="frequencyOfService" type="xs:integer" minOccurs="0"/>
 					<xs:element name="numberOfCustomers" type="xs:integer" minOccurs="0"/>
@@ -3204,7 +3444,11 @@
 			</xs:extension>
 		</xs:complexContent>
 	</xs:complexType>
-	<xs:element name="LandPrice" type="urf:LandPriceType"/>
+	<xs:element name="LandPrice" type="urf:LandPriceType" substitutionGroup="urf:_UrbanFunction">
+		<xs:annotation>
+			<xs:documentation>第1.1版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
 	<xs:complexType name="LandPricePropertyType">
 		<xs:sequence minOccurs="0">
 			<xs:element ref="urf:LandPrice"/>
@@ -3212,66 +3456,74 @@
 		<xs:attributeGroup ref="gml:AssociationAttributeGroup"/>
 	</xs:complexType>
 	<xs:complexType name="LandPriceType">
-		<xs:sequence>
-			<xs:element name="pointCode" type="xs:string"/>
-			<xs:element name="pointCodeOfLastYear" type="xs:string" minOccurs="0"/>
-			<xs:element name="fiscalYear" type="xs:gYear" minOccurs="0"/>
-			<xs:element name="landPrice" type="xs:integer" minOccurs="0"/>
-			<xs:element name="variability" type="xs:double" minOccurs="0"/>
-			<xs:element name="isSelected" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="isAddressChanged" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="isAcreageChanged" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="isUseChanged" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="isBuildingStructureChanged" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="isSupplyFacilitiesChanged" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="isDistanceFromStationChanged" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="isUseDistrictChanged" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="isFirePreventionChanged" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="isUrbanPlanAreaChanged" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="isBuildingCoverageRateChanged" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="isFloorAreaRateChanged" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="cityCode" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-			<xs:element name="cityName" type="xs:string" minOccurs="0"/>
-			<xs:element name="location" type="xs:string" minOccurs="0"/>
-			<xs:element name="address" type="xs:string" minOccurs="0"/>
-			<xs:element name="acreage" type="gml:MeasureType" minOccurs="0"/>
-			<xs:element name="useStatus" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
-			<xs:element name="useStatusDescription" type="xs:string" minOccurs="0"/>
-			<xs:element name="useType" type="xs:string" minOccurs="0"/>
-			<xs:element name="buildingStructure" type="xs:string" minOccurs="0"/>
-			<xs:element name="water" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="gas" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="sewerage" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="shape" type="xs:string" minOccurs="0"/>
-			<xs:element name="frontageRate" type="xs:double" minOccurs="0"/>
-			<xs:element name="depthRate" type="xs:double" minOccurs="0"/>
-			<xs:element name="storeysAboveGround" type="xs:nonNegativeInteger" minOccurs="0"/>
-			<xs:element name="storeysBelowGround" type="xs:nonNegativeInteger" minOccurs="0"/>
-			<xs:element name="frontageRoad" type="xs:string" minOccurs="0"/>
-			<xs:element name="frontageRoadDirection" type="xs:string" minOccurs="0"/>
-			<xs:element name="frontageRoadWidth" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="stationSquare" type="xs:string" minOccurs="0"/>
-			<xs:element name="frontageRoadSurface" type="xs:string" minOccurs="0"/>
-			<xs:element name="sideRoad" type="xs:string" minOccurs="0"/>
-			<xs:element name="sideRoadDirection" type="xs:string" minOccurs="0"/>
-			<xs:element name="transportationFacilities" type="xs:string" minOccurs="0"/>
-			<xs:element name="surroundings" type="xs:string" minOccurs="0"/>
-			<xs:element name="stationName" type="xs:string" minOccurs="0"/>
-			<xs:element name="distanceFromStation" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="useDistrict" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="firePrevention" type="xs:string" minOccurs="0"/>
-			<xs:element name="urbanPlanType" type="xs:string" minOccurs="0"/>
-			<xs:element name="heightControl" type="xs:string" minOccurs="0"/>
-			<xs:element name="forest" type="xs:string" minOccurs="0"/>
-			<xs:element name="park" type="xs:string" minOccurs="0"/>
-			<xs:element name="buildingCoverageRate" type="xs:integer" minOccurs="0"/>
-			<xs:element name="floorAreaRate" type="xs:integer" minOccurs="0"/>
-			<xs:element name="extraFloorAreaRate" type="xs:string" minOccurs="0"/>
-			<xs:element name="isSame" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="selectionStatus" type="xs:string" minOccurs="0"/>
-			<xs:element name="landPriceHistory" type="urf:ValueByCodesPropertyType" minOccurs="0" maxOccurs="unbounded"/>
-			<xs:element name="attributeHistory" type="urf:ValueByCodesPropertyType" minOccurs="0" maxOccurs="unbounded"/>
-		</xs:sequence>
+		<xs:complexContent>
+			<xs:extension base="urf:UrbanFunctionType">
+				<xs:sequence>
+					<xs:element name="pointCode" type="xs:string"/>
+					<xs:element name="pointCodeOfLastYear" type="xs:string" minOccurs="0"/>
+					<xs:element name="fiscalYear" type="xs:gYear" minOccurs="0"/>
+					<xs:element name="landPrice" type="xs:integer" minOccurs="0"/>
+					<xs:element name="variability" type="xs:double" minOccurs="0"/>
+					<xs:element name="isSelected" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="isAddressChanged" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="isAcreageChanged" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="isUseChanged" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="isBuildingStructureChanged" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="isSupplyFacilitiesChanged" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="isDistanceFromStationChanged" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="isUseDistrictChanged" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="isFirePreventionChanged" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="isUrbanPlanAreaChanged" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="isBuildingCoverageRateChanged" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="isFloorAreaRateChanged" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="cityCode" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
+					<xs:element name="cityName" type="xs:string" minOccurs="0"/>
+					<xs:element name="location" type="xs:string" minOccurs="0"/>
+					<xs:element name="address" type="xs:string" minOccurs="0"/>
+					<xs:element name="acreage" type="gml:MeasureType" minOccurs="0"/>
+					<xs:element name="useStatus" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+					<xs:element name="useStatusDescription" type="xs:string" minOccurs="0"/>
+					<xs:element name="useType" type="xs:string" minOccurs="0"/>
+					<xs:element name="buildingStructure" type="xs:string" minOccurs="0"/>
+					<xs:element name="water" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="gas" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="sewerage" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="shape" type="xs:string" minOccurs="0"/>
+					<xs:element name="frontageRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="depthRate" type="xs:double" minOccurs="0"/>
+					<xs:element name="storeysAboveGround" type="xs:nonNegativeInteger" minOccurs="0"/>
+					<xs:element name="storeysBelowGround" type="xs:nonNegativeInteger" minOccurs="0"/>
+					<xs:element name="frontageRoad" type="xs:string" minOccurs="0"/>
+					<xs:element name="frontageRoadDirection" type="xs:string" minOccurs="0"/>
+					<xs:element name="frontageRoadWidth" type="gml:LengthType" minOccurs="0"/>
+					<xs:element name="stationSquare" type="xs:string" minOccurs="0"/>
+					<xs:element name="frontageRoadSurface" type="xs:string" minOccurs="0"/>
+					<xs:element name="sideRoad" type="xs:string" minOccurs="0"/>
+					<xs:element name="sideRoadDirection" type="xs:string" minOccurs="0"/>
+					<xs:element name="transportationFacilities" type="xs:string" minOccurs="0"/>
+					<xs:element name="surroundings" type="xs:string" minOccurs="0"/>
+					<xs:element name="stationName" type="xs:string" minOccurs="0"/>
+					<xs:element name="distanceFromStation" type="gml:LengthType" minOccurs="0"/>
+					<xs:element name="useDistrict" type="gml:CodeType" minOccurs="0"/>
+					<xs:element name="firePrevention" type="xs:string" minOccurs="0"/>
+					<xs:element name="urbanPlanAreaType" type="xs:string" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第1.1版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="heightControl" type="xs:string" minOccurs="0"/>
+					<xs:element name="forest" type="xs:string" minOccurs="0"/>
+					<xs:element name="park" type="xs:string" minOccurs="0"/>
+					<xs:element name="buildingCoverageRate" type="xs:integer" minOccurs="0"/>
+					<xs:element name="floorAreaRate" type="xs:integer" minOccurs="0"/>
+					<xs:element name="extraFloorAreaRate" type="xs:string" minOccurs="0"/>
+					<xs:element name="isSame" type="xs:boolean" minOccurs="0"/>
+					<xs:element name="selectionStatus" type="xs:string" minOccurs="0"/>
+					<xs:element name="landPriceHistory" type="urf:ValueByCodesPropertyType" minOccurs="0" maxOccurs="unbounded"/>
+					<xs:element name="attributeHistory" type="urf:ValueByCodesPropertyType" minOccurs="0" maxOccurs="unbounded"/>
+				</xs:sequence>
+			</xs:extension>
+		</xs:complexContent>
 	</xs:complexType>
 	<xs:element name="NaturalConditions" type="urf:NaturalConditionsType" substitutionGroup="urf:_UrbanFunction"/>
 	<xs:complexType name="NaturalConditionsPropertyType">
