@@ -1,0 +1,12 @@
+{
+ "boundary": "2020年度（v1） → 2020年度（v2）",
+ "number": 3,
+ "title": "拡張属性（キーと値の組）：入れ物の要素名の変更＋要素の削除",
+ "group": "キーと値",
+ "kind": "MIXED",
+ "description": "## 1　概要\n\n2020年度（v1）から2020年度（v2）への更新のうち、「拡張属性（キーと値の組）」について、複数の区分の変更が重なる建物を対象として、当該要素を2020年度（v2）の公式データの記載に置き換えるものです。\n\n## 2　変更内容\n\n同一の建物の同一の属性に、複数の区分の変更が重なる建物について、変更後の記載に置き換えます。属性は建物ごとに一括して置き換えるため、区分ごとに分けず、一件として反映しています。\n\n対象の要素：uro:extendedAttribute、uro:keyValuePairAttribute 又は uro:bldgKeyValuePairAttribute\n\n主な変更内容（棟数の多い順）は、下表のとおりです。\n\n| 項目 | 変更前 | 変更後 | 棟数 |\n|---|---|---|---:|\n| キー 2（LOD1の立ち上げに使用する建築物の高さ）の値（codeValue） | 2 | 記載なし | 38,156 |\n| （要素の名称） | extendedAttribute/KeyValuePair | keyValuePairAttribute/KeyValuePairAttribute | 38,156 |\n\n変更の例は、下表のとおりです。\n\n| 建物 ID | 変更内容 |\n|---|---|\n| 13106-bldg-38609 | （要素の名称）：extendedAttribute/KeyValuePair → keyValuePairAttribute/KeyValuePairAttribute<br>キー 2（LOD1の立ち上げに使用する建築物の高さ）の値（codeValue）：2 → 記載なし |\n| 13106-bldg-24 | （要素の名称）：extendedAttribute/KeyValuePair → keyValuePairAttribute/KeyValuePairAttribute<br>キー 2（LOD1の立ち上げに使用する建築物の高さ）の値（codeValue）：2 → 記載なし |\n| 13106-bldg-9 | （要素の名称）：extendedAttribute/KeyValuePair → keyValuePairAttribute/KeyValuePairAttribute<br>キー 2（LOD1の立ち上げに使用する建築物の高さ）の値（codeValue）：2 → 記載なし |\n\n## 3　経緯及び背景\n\n（1）2020年度（v2）の公式データは、2020年度（v1）の公式データを、i-UR 2.0 に合わせて記載し直して再配布されたものです（v1 は 2022年4月、v2 は 2023年4月の公開）。\n\n（2）建物 ID 及び座標は、v1 と v2 とで全棟同一です。\n\n（3）v1 の拡張属性（uro:extendedAttribute）は、v2 において uro:keyValuePairAttribute に改められています。\n\n（4）v1 のキー「2」（LOD1 の立ち上げに使用する建築物の高さ）は、v2 ではデータ品質属性の lod1HeightType として記載されています（値「2」（点群から取得した中央値）は同一の意味です）。このため、本件では当該キーが削除されています。\n\n## 4　対象件数\n\n本件の対象は、38,156 棟です。\n\n## 5　判定基準\n\n次に該当する建物を対象としています。\n\n- 複数の区分に該当するもの：同一の建物の同一の属性に、2以上の区分が該当すること。区分の組合せ及び棟数は、「4　対象件数」のとおりです。\n\n各区分の判定基準は、次のとおりです。\n\n- 入れ物の要素名の変更：属性を格納する要素（プロパティ及びクラス）の名称が異なり、その内部の項目の位置及び値がすべて同一であること。\n- 要素の削除：変更前にのみ記載された項目があること（不明値、位置の変更及び LOD ごとの項目への分割に該当するものを除く。）。\n\n比較に当たっては、要素名の名前空間、codeSpace、前後の空白及び子要素の並び順の相違は、差として扱っていません。\n\n## 6　検証及び記録\n\n（1）対象建物の一覧は、本件の記録（`manifest.csv`）のとおりです。\n\n（2）2020年度（v2）に係るすべての変更を反映した状態と、2020年度（v2）の公式データとを比較し、内容に差がないことを確認しています（最後の段階の記録 `check_before_F.json`）。\n",
+ "counts": {
+  "建物": 38156,
+  "内訳：入れ物の要素名の変更＋要素の削除": 38156
+ }
+}

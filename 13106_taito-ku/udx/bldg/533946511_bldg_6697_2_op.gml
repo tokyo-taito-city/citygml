@@ -275,24 +275,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -437,24 +431,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -570,24 +558,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -714,24 +696,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -973,18 +949,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">10</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -1111,24 +1081,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -1291,18 +1255,12 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">10</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -1438,24 +1396,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -1816,18 +1768,12 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">10</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -1954,24 +1900,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -2105,24 +2045,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -2492,24 +2426,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -2690,24 +2618,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -2895,24 +2817,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3046,24 +2962,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3235,24 +3145,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3380,18 +3284,12 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">10</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3507,18 +3405,12 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">10</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3733,24 +3625,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3913,18 +3799,12 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">10</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -4130,24 +4010,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -4401,24 +4275,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -4552,18 +4420,12 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">10</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -4679,24 +4541,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -4823,24 +4679,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -5030,18 +4880,12 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">10</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -5258,18 +5102,12 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">10</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -5702,24 +5540,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -6053,24 +5885,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -6440,24 +6266,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -6701,18 +6521,12 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">10</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -6846,24 +6660,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -7153,18 +6961,12 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">10</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -7318,24 +7120,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -7451,24 +7247,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -7593,24 +7383,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -7762,24 +7546,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -7895,24 +7673,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -8255,24 +8027,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -8399,18 +8165,12 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">10</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -8562,24 +8322,18 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetails>
 			</uro:buildingDetails>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">2</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key2.xml">2</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
-			<uro:extendedAttribute>
-				<uro:KeyValuePair>
-					<uro:key codeSpace="../../codelists/extendedAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/extendedAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePair>
-			</uro:extendedAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 </core:CityModel>
