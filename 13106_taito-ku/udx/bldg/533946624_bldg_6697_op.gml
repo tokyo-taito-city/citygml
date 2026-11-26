@@ -491773,16 +491773,6 @@
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:bldgKeyValuePairAttribute>
-			<uro:bldgRealEstateIDAttribute>
-				<uro:RealEstateIDAttribute>
-					<uro:realEstateIDOfBuilding>0105000079258-000B</uro:realEstateIDOfBuilding>
-					<uro:numberOfBuildingUnitOwnership>1</uro:numberOfBuildingUnitOwnership>
-					<uro:realEstateIDOfBuildingUnitOwnership>0105001168239-0000</uro:realEstateIDOfBuildingUnitOwnership>
-					<uro:numberOfRealEstateIDOfLand>1</uro:numberOfRealEstateIDOfLand>
-					<uro:realEstateIDOfLand>0105000079258-0000</uro:realEstateIDOfLand>
-					<uro:matchingScore>77</uro:matchingScore>
-				</uro:RealEstateIDAttribute>
-			</uro:bldgRealEstateIDAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
