@@ -66106,12 +66106,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1165</uro:buildingID>
@@ -67816,12 +67816,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1008</uro:buildingID>
@@ -70915,12 +70915,12 @@
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1152</uro:buildingID>
@@ -78815,12 +78815,12 @@
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1180</uro:buildingID>
@@ -81242,12 +81242,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-981</uro:buildingID>
@@ -83542,12 +83542,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1121</uro:buildingID>
@@ -100416,12 +100416,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">2</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1189</uro:buildingID>
@@ -138500,12 +138500,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1032</uro:buildingID>
@@ -140768,12 +140768,12 @@
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-41310</uro:buildingID>
@@ -144619,12 +144619,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1074</uro:buildingID>
@@ -150869,12 +150869,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1117</uro:buildingID>
@@ -171314,12 +171314,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1039</uro:buildingID>
@@ -193712,12 +193712,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1174</uro:buildingID>
@@ -194399,12 +194399,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1178</uro:buildingID>
@@ -197176,12 +197176,12 @@
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-939</uro:buildingID>
@@ -207059,12 +207059,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-41307</uro:buildingID>
@@ -225101,12 +225101,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1053</uro:buildingID>
@@ -226492,12 +226492,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1014</uro:buildingID>
@@ -238792,12 +238792,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1006</uro:buildingID>
@@ -239182,12 +239182,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1022</uro:buildingID>
@@ -240784,12 +240784,12 @@
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-931</uro:buildingID>
@@ -244477,12 +244477,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1173</uro:buildingID>
@@ -246265,12 +246265,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1049</uro:buildingID>
@@ -252475,12 +252475,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1062</uro:buildingID>
@@ -257581,12 +257581,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1160</uro:buildingID>
@@ -267309,12 +267309,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1078</uro:buildingID>
@@ -276011,12 +276011,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1216</uro:buildingID>
@@ -289875,12 +289875,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-967</uro:buildingID>
@@ -296936,12 +296936,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1146</uro:buildingID>
@@ -304315,12 +304315,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-962</uro:buildingID>
@@ -307866,12 +307866,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1162</uro:buildingID>
@@ -311205,12 +311205,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1020</uro:buildingID>
@@ -317000,12 +317000,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1091</uro:buildingID>
@@ -330737,12 +330737,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1000</uro:buildingID>
@@ -339623,12 +339623,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-982</uro:buildingID>
@@ -344407,12 +344407,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1043</uro:buildingID>
@@ -354466,12 +354466,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-955</uro:buildingID>
@@ -356653,12 +356653,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1013</uro:buildingID>
@@ -367203,12 +367203,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1061</uro:buildingID>
@@ -374115,12 +374115,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">2</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1212</uro:buildingID>
@@ -376303,12 +376303,12 @@
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">2</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1209</uro:buildingID>
@@ -379468,12 +379468,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-945</uro:buildingID>
@@ -382840,12 +382840,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">2</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1195</uro:buildingID>
@@ -383410,12 +383410,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1123</uro:buildingID>
@@ -386251,12 +386251,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1055</uro:buildingID>
@@ -396855,12 +396855,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1133</uro:buildingID>
@@ -399390,12 +399390,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-996</uro:buildingID>
@@ -406178,12 +406178,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-958</uro:buildingID>
@@ -407743,12 +407743,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1147</uro:buildingID>
@@ -409492,12 +409492,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-924</uro:buildingID>
@@ -410929,12 +410929,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1098</uro:buildingID>
@@ -412889,12 +412889,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-954</uro:buildingID>
@@ -413513,12 +413513,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1065</uro:buildingID>
@@ -423439,12 +423439,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-41303</uro:buildingID>
@@ -424816,12 +424816,12 @@
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1166</uro:buildingID>
@@ -432358,12 +432358,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1089</uro:buildingID>
@@ -443176,12 +443176,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1139</uro:buildingID>
@@ -475445,12 +475445,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">2</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-1202</uro:buildingID>
@@ -484560,12 +484560,12 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-948</uro:buildingID>

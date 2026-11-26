@@ -12981,12 +12981,12 @@
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingLandSlideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:LandSlideRiskAttribute>
 					<uro:description codeSpace="../../codelists/LandSlideRiskAttribute_description.xml">1</uro:description>
 					<uro:areaType codeSpace="../../codelists/LandSlideRiskAttribute_areaType.xml">1</uro:areaType>
-				</uro:BuildingLandSlideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+				</uro:LandSlideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-15886</uro:buildingID>
