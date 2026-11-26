@@ -2,8 +2,8 @@
 <core:CityModel xmlns:grp="http://www.opengis.net/citygml/cityobjectgroup/2.0" xmlns:core="http://www.opengis.net/citygml/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:smil20lang="http://www.w3.org/2001/SMIL20/Language" xmlns:pbase="http://www.opengis.net/citygml/profiles/base/2.0" xmlns:smil20="http://www.w3.org/2001/SMIL20/" xmlns:bldg="http://www.opengis.net/citygml/building/2.0" xmlns:uro="https://www.geospatial.jp/iur/uro/2.0" xmlns:xAL="urn:oasis:names:tc:ciq:xsdschema:xAL:2.0" xmlns:luse="http://www.opengis.net/citygml/landuse/2.0" xmlns:urf="https://www.geospatial.jp/iur/urf/2.0" xmlns:app="http://www.opengis.net/citygml/appearance/2.0" xmlns:gen="http://www.opengis.net/citygml/generics/2.0" xmlns:dem="http://www.opengis.net/citygml/relief/2.0" xmlns:tex="http://www.opengis.net/citygml/texturedsurface/2.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:tun="http://www.opengis.net/citygml/tunnel/2.0" xmlns:veg="http://www.opengis.net/citygml/vegetation/2.0" xmlns:sch="http://www.ascc.net/xml/schematron" xmlns:frn="http://www.opengis.net/citygml/cityfurniture/2.0" xmlns:gml="http://www.opengis.net/gml" xmlns:tran="http://www.opengis.net/citygml/transportation/2.0" xmlns:wtr="http://www.opengis.net/citygml/waterbody/2.0" xmlns:brid="http://www.opengis.net/citygml/bridge/2.0" xsi:schemaLocation="https://www.geospatial.jp/iur/uro/2.0  ../../schemas/iur/uro/2.0/urbanObject.xsd  https://www.geospatial.jp/iur/urf/2.0  ../../schemas/iur/urf/2.0/urbanFunction.xsd  http://www.opengis.net/citygml/2.0  http://schemas.opengis.net/citygml/2.0/cityGMLBase.xsd  http://www.opengis.net/citygml/landuse/2.0  http://schemas.opengis.net/citygml/landuse/2.0/landUse.xsd http://www.opengis.net/citygml/building/2.0  http://schemas.opengis.net/citygml/building/2.0/building.xsd http://www.opengis.net/citygml/transportation/2.0  http://schemas.opengis.net/citygml/transportation/2.0/transportation.xsd http://www.opengis.net/citygml/generics/2.0  http://schemas.opengis.net/citygml/generics/2.0/generics.xsd http://www.opengis.net/citygml/waterbody/2.0  http://schemas.opengis.net/citygml/waterbody/2.0/waterBody.xsd http://www.opengis.net/citygml/relief/2.0  http://schemas.opengis.net/citygml/relief/2.0/relief.xsd http://www.opengis.net/citygml/cityobjectgroup/2.0  http://schemas.opengis.net/citygml/cityobjectgroup/2.0/cityObjectGroup.xsd http://www.opengis.net/gml  http://schemas.opengis.net/gml/3.1.1/base/gml.xsd http://www.opengis.net/citygml/appearance/2.0  http://schemas.opengis.net/citygml/appearance/2.0/appearance.xsd">
 	<gml:boundedBy>
 		<gml:Envelope srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
-			<gml:lowerCorner>35.716551199006965 139.76867579494063 5.462</gml:lowerCorner>
-			<gml:upperCorner>35.721059932306254 139.7749568337708 44.65</gml:upperCorner>
+			<gml:lowerCorner>35.71662691268119 139.76867579494063 5.462</gml:lowerCorner>
+			<gml:upperCorner>35.721059932306254 139.77528774967882 44.65</gml:upperCorner>
 		</gml:Envelope>
 	</gml:boundedBy>
 	<core:cityObjectMember>
@@ -13719,203 +13719,6 @@
 					<uro:description codeSpace="../../codelists/BuildingRiverFloodingRiskAttribute_description.xml">1</uro:description>
 					<uro:rankOrg codeSpace="../../codelists/BuildingRiverFloodingRiskAttribute_rankOrg.xml">1</uro:rankOrg>
 					<uro:depth uom="m">0.003</uro:depth>
-					<uro:adminType codeSpace="../../codelists/BuildingRiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
-					<uro:scale codeSpace="../../codelists/BuildingRiverFloodingRiskAttribute_scale.xml">2</uro:scale>
-				</uro:BuildingRiverFloodingRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
-			<uro:keyValuePairAttribute>
-				<uro:KeyValuePairAttribute>
-					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
-					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
-				</uro:KeyValuePairAttribute>
-			</uro:keyValuePairAttribute>
-			<uro:keyValuePairAttribute>
-				<uro:KeyValuePairAttribute>
-					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
-				</uro:KeyValuePairAttribute>
-			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
-		</bldg:Building>
-	</core:cityObjectMember>
-	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_124b55fe-cf3e-403b-acfe-eaa2e2c031c0">
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>4</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>3</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
-				<gen:value>13106004003</gen:value>
-			</gen:stringAttribute>
-			<bldg:measuredHeight uom="m">12.3</bldg:measuredHeight>
-			<bldg:lod0RoofEdge>
-				<gml:MultiSurface>
-					<gml:surfaceMember>
-						<gml:Polygon>
-							<gml:exterior>
-								<gml:LinearRing>
-									<gml:posList>35.71668916706531 139.76968160807252 15.571 35.716699495510184 139.7696111834208 15.571 35.716665690131755 139.76960336295534 15.571 35.716665524883844 139.7696045026147 15.571 35.716562281844126 139.769579658922 15.571 35.716551199006965 139.7696552566882 15.571 35.71659658758848 139.76966430252986 15.571 35.71657323935689 139.76979536554433 15.571 35.71663219703441 139.76981112401984 15.571 35.71665635141414 139.76967553421426 15.571 35.71668916706531 139.76968160807252 15.571</gml:posList>
-								</gml:LinearRing>
-							</gml:exterior>
-						</gml:Polygon>
-					</gml:surfaceMember>
-				</gml:MultiSurface>
-			</bldg:lod0RoofEdge>
-			<bldg:lod1Solid>
-				<gml:Solid>
-					<gml:exterior>
-						<gml:CompositeSurface>
-							<gml:surfaceMember>
-								<gml:Polygon>
-									<gml:exterior>
-										<gml:LinearRing>
-											<gml:posList>35.71668916706531 139.76968160807252 6.468 35.71665635141414 139.76967553421426 6.468 35.71663219703441 139.76981112401984 6.468 35.71657323935689 139.76979536554433 6.468 35.71659658758848 139.76966430252986 6.468 35.716551199006965 139.7696552566882 6.468 35.716562281844126 139.769579658922 6.468 35.716665524883844 139.7696045026147 6.468 35.716665690131755 139.76960336295534 6.468 35.716699495510184 139.7696111834208 6.468 35.71668916706531 139.76968160807252 6.468</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-							<gml:surfaceMember>
-								<gml:Polygon>
-									<gml:exterior>
-										<gml:LinearRing>
-											<gml:posList>35.71668916706531 139.76968160807252 6.468 35.716699495510184 139.7696111834208 6.468 35.716699495510184 139.7696111834208 15.571 35.71668916706531 139.76968160807252 15.571 35.71668916706531 139.76968160807252 6.468</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-							<gml:surfaceMember>
-								<gml:Polygon>
-									<gml:exterior>
-										<gml:LinearRing>
-											<gml:posList>35.716699495510184 139.7696111834208 6.468 35.716665690131755 139.76960336295534 6.468 35.716665690131755 139.76960336295534 15.571 35.716699495510184 139.7696111834208 15.571 35.716699495510184 139.7696111834208 6.468</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-							<gml:surfaceMember>
-								<gml:Polygon>
-									<gml:exterior>
-										<gml:LinearRing>
-											<gml:posList>35.716665690131755 139.76960336295534 6.468 35.716665524883844 139.7696045026147 6.468 35.716665524883844 139.7696045026147 15.571 35.716665690131755 139.76960336295534 15.571 35.716665690131755 139.76960336295534 6.468</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-							<gml:surfaceMember>
-								<gml:Polygon>
-									<gml:exterior>
-										<gml:LinearRing>
-											<gml:posList>35.716665524883844 139.7696045026147 6.468 35.716562281844126 139.769579658922 6.468 35.716562281844126 139.769579658922 15.571 35.716665524883844 139.7696045026147 15.571 35.716665524883844 139.7696045026147 6.468</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-							<gml:surfaceMember>
-								<gml:Polygon>
-									<gml:exterior>
-										<gml:LinearRing>
-											<gml:posList>35.716562281844126 139.769579658922 6.468 35.716551199006965 139.7696552566882 6.468 35.716551199006965 139.7696552566882 15.571 35.716562281844126 139.769579658922 15.571 35.716562281844126 139.769579658922 6.468</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-							<gml:surfaceMember>
-								<gml:Polygon>
-									<gml:exterior>
-										<gml:LinearRing>
-											<gml:posList>35.716551199006965 139.7696552566882 6.468 35.71659658758848 139.76966430252986 6.468 35.71659658758848 139.76966430252986 15.571 35.716551199006965 139.7696552566882 15.571 35.716551199006965 139.7696552566882 6.468</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-							<gml:surfaceMember>
-								<gml:Polygon>
-									<gml:exterior>
-										<gml:LinearRing>
-											<gml:posList>35.71659658758848 139.76966430252986 6.468 35.71657323935689 139.76979536554433 6.468 35.71657323935689 139.76979536554433 15.571 35.71659658758848 139.76966430252986 15.571 35.71659658758848 139.76966430252986 6.468</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-							<gml:surfaceMember>
-								<gml:Polygon>
-									<gml:exterior>
-										<gml:LinearRing>
-											<gml:posList>35.71657323935689 139.76979536554433 6.468 35.71663219703441 139.76981112401984 6.468 35.71663219703441 139.76981112401984 15.571 35.71657323935689 139.76979536554433 15.571 35.71657323935689 139.76979536554433 6.468</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-							<gml:surfaceMember>
-								<gml:Polygon>
-									<gml:exterior>
-										<gml:LinearRing>
-											<gml:posList>35.71663219703441 139.76981112401984 6.468 35.71665635141414 139.76967553421426 6.468 35.71665635141414 139.76967553421426 15.571 35.71663219703441 139.76981112401984 15.571 35.71663219703441 139.76981112401984 6.468</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-							<gml:surfaceMember>
-								<gml:Polygon>
-									<gml:exterior>
-										<gml:LinearRing>
-											<gml:posList>35.71665635141414 139.76967553421426 6.468 35.71668916706531 139.76968160807252 6.468 35.71668916706531 139.76968160807252 15.571 35.71665635141414 139.76967553421426 15.571 35.71665635141414 139.76967553421426 6.468</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-							<gml:surfaceMember>
-								<gml:Polygon>
-									<gml:exterior>
-										<gml:LinearRing>
-											<gml:posList>35.71668916706531 139.76968160807252 15.571 35.716699495510184 139.7696111834208 15.571 35.716665690131755 139.76960336295534 15.571 35.716665524883844 139.7696045026147 15.571 35.716562281844126 139.769579658922 15.571 35.716551199006965 139.7696552566882 15.571 35.71659658758848 139.76966430252986 15.571 35.71657323935689 139.76979536554433 15.571 35.71663219703441 139.76981112401984 15.571 35.71665635141414 139.76967553421426 15.571 35.71668916706531 139.76968160807252 15.571</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:CompositeSurface>
-					</gml:exterior>
-				</gml:Solid>
-			</bldg:lod1Solid>
-			<bldg:address>
-				<core:Address>
-					<core:xalAddress>
-						<xAL:AddressDetails>
-							<xAL:Country>
-								<xAL:CountryName>日本</xAL:CountryName>
-								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区池之端三丁目</xAL:LocalityName>
-								</xAL:Locality>
-							</xAL:Country>
-						</xAL:AddressDetails>
-					</core:xalAddress>
-				</core:Address>
-			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-17483</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
-			<uro:buildingDetailAttribute>
-				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">186.31862</uro:buildingRoofEdgeArea>
-					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">5</uro:districtsAndZonesType>
-					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetailAttribute>
-			</uro:buildingDetailAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingRiverFloodingRiskAttribute>
-					<uro:description codeSpace="../../codelists/BuildingRiverFloodingRiskAttribute_description.xml">1</uro:description>
-					<uro:rankOrg codeSpace="../../codelists/BuildingRiverFloodingRiskAttribute_rankOrg.xml">1</uro:rankOrg>
-					<uro:depth uom="m">0.056</uro:depth>
 					<uro:adminType codeSpace="../../codelists/BuildingRiverFloodingRiskAttribute_adminType.xml">2</uro:adminType>
 					<uro:scale codeSpace="../../codelists/BuildingRiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
@@ -65486,6 +65289,209 @@
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
+		</bldg:Building>
+	</core:cityObjectMember>
+	<core:cityObjectMember>
+		<bldg:Building gml:id="bldg_5589cead-ad05-458b-95e4-458729207e25">
+			<gen:stringAttribute name="大字・町コード">
+				<gen:value>8</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
+				<gen:value>13106008000</gen:value>
+			</gen:stringAttribute>
+			<bldg:measuredHeight uom="m">17.1</bldg:measuredHeight>
+			<bldg:lod0RoofEdge>
+				<gml:MultiSurface>
+					<gml:surfaceMember>
+						<gml:Polygon>
+							<gml:exterior>
+								<gml:LinearRing>
+									<gml:posList>35.71921430532637 139.77528774967882 29.834 35.71934433268003 139.77501906818088 29.834 35.719148577074144 139.77487673557067 29.834 35.719176761565 139.77481857624028 29.834 35.718958103740185 139.77465946069944 29.834 35.71882834726874 139.77492747921448 29.834 35.7189748700128 139.7750340345083 29.834 35.718946415327885 139.7750928569904 29.834 35.719057466639164 139.77517365191457 29.834 35.71902904795703 139.7752325075406 29.834 35.71907584414706 139.77526419561923 29.834 35.71910439923499 139.77520779473852 29.834 35.71921430532637 139.77528774967882 29.834</gml:posList>
+								</gml:LinearRing>
+							</gml:exterior>
+						</gml:Polygon>
+					</gml:surfaceMember>
+				</gml:MultiSurface>
+			</bldg:lod0RoofEdge>
+			<bldg:lod1Solid>
+				<gml:Solid>
+					<gml:exterior>
+						<gml:CompositeSurface>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71921430532637 139.77528774967882 15.966 35.71910439923499 139.77520779473852 15.966 35.71907584414706 139.77526419561923 15.966 35.71902904795703 139.7752325075406 15.966 35.719057466639164 139.77517365191457 15.966 35.718946415327885 139.7750928569904 15.966 35.7189748700128 139.7750340345083 15.966 35.71882834726874 139.77492747921448 15.966 35.718958103740185 139.77465946069944 15.966 35.719176761565 139.77481857624028 15.966 35.719148577074144 139.77487673557067 15.966 35.71934433268003 139.77501906818088 15.966 35.71921430532637 139.77528774967882 15.966</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71921430532637 139.77528774967882 15.966 35.71934433268003 139.77501906818088 15.966 35.71934433268003 139.77501906818088 29.834 35.71921430532637 139.77528774967882 29.834 35.71921430532637 139.77528774967882 15.966</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71934433268003 139.77501906818088 15.966 35.719148577074144 139.77487673557067 15.966 35.719148577074144 139.77487673557067 29.834 35.71934433268003 139.77501906818088 29.834 35.71934433268003 139.77501906818088 15.966</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.719148577074144 139.77487673557067 15.966 35.719176761565 139.77481857624028 15.966 35.719176761565 139.77481857624028 29.834 35.719148577074144 139.77487673557067 29.834 35.719148577074144 139.77487673557067 15.966</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.719176761565 139.77481857624028 15.966 35.718958103740185 139.77465946069944 15.966 35.718958103740185 139.77465946069944 29.834 35.719176761565 139.77481857624028 29.834 35.719176761565 139.77481857624028 15.966</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.718958103740185 139.77465946069944 15.966 35.71882834726874 139.77492747921448 15.966 35.71882834726874 139.77492747921448 29.834 35.718958103740185 139.77465946069944 29.834 35.718958103740185 139.77465946069944 15.966</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71882834726874 139.77492747921448 15.966 35.7189748700128 139.7750340345083 15.966 35.7189748700128 139.7750340345083 29.834 35.71882834726874 139.77492747921448 29.834 35.71882834726874 139.77492747921448 15.966</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.7189748700128 139.7750340345083 15.966 35.718946415327885 139.7750928569904 15.966 35.718946415327885 139.7750928569904 29.834 35.7189748700128 139.7750340345083 29.834 35.7189748700128 139.7750340345083 15.966</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.718946415327885 139.7750928569904 15.966 35.719057466639164 139.77517365191457 15.966 35.719057466639164 139.77517365191457 29.834 35.718946415327885 139.7750928569904 29.834 35.718946415327885 139.7750928569904 15.966</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.719057466639164 139.77517365191457 15.966 35.71902904795703 139.7752325075406 15.966 35.71902904795703 139.7752325075406 29.834 35.719057466639164 139.77517365191457 29.834 35.719057466639164 139.77517365191457 15.966</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71902904795703 139.7752325075406 15.966 35.71907584414706 139.77526419561923 15.966 35.71907584414706 139.77526419561923 29.834 35.71902904795703 139.7752325075406 29.834 35.71902904795703 139.7752325075406 15.966</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71907584414706 139.77526419561923 15.966 35.71910439923499 139.77520779473852 15.966 35.71910439923499 139.77520779473852 29.834 35.71907584414706 139.77526419561923 29.834 35.71907584414706 139.77526419561923 15.966</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71910439923499 139.77520779473852 15.966 35.71921430532637 139.77528774967882 15.966 35.71921430532637 139.77528774967882 29.834 35.71910439923499 139.77520779473852 29.834 35.71910439923499 139.77520779473852 15.966</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+							<gml:surfaceMember>
+								<gml:Polygon>
+									<gml:exterior>
+										<gml:LinearRing>
+											<gml:posList>35.71921430532637 139.77528774967882 29.834 35.71934433268003 139.77501906818088 29.834 35.719148577074144 139.77487673557067 29.834 35.719176761565 139.77481857624028 29.834 35.718958103740185 139.77465946069944 29.834 35.71882834726874 139.77492747921448 29.834 35.7189748700128 139.7750340345083 29.834 35.718946415327885 139.7750928569904 29.834 35.719057466639164 139.77517365191457 29.834 35.71902904795703 139.7752325075406 29.834 35.71907584414706 139.77526419561923 29.834 35.71910439923499 139.77520779473852 29.834 35.71921430532637 139.77528774967882 29.834</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:CompositeSurface>
+					</gml:exterior>
+				</gml:Solid>
+			</bldg:lod1Solid>
+			<bldg:address>
+				<core:Address>
+					<core:xalAddress>
+						<xAL:AddressDetails>
+							<xAL:Country>
+								<xAL:CountryName>日本</xAL:CountryName>
+								<xAL:Locality>
+									<xAL:LocalityName Type="Town">東京都台東区上野公園</xAL:LocalityName>
+								</xAL:Locality>
+							</xAL:Country>
+						</xAL:AddressDetails>
+					</core:xalAddress>
+				</core:Address>
+			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-20624</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
+					<uro:buildingRoofEdgeArea uom="m2">1603.07495</uro:buildingRoofEdgeArea>
+					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">3</uro:districtsAndZonesType>
+					<uro:surveyYear>2016</uro:surveyYear>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key105.xml">3</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">20</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
 			<uro:buildingDataQualityAttribute>
