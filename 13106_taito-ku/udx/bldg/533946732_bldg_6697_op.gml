@@ -101728,8 +101728,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -102850,8 +102849,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -103698,8 +103696,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -105491,8 +105488,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -109851,8 +109847,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -112761,8 +112756,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -117892,8 +117886,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -119124,8 +119117,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -123951,8 +123943,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -125413,8 +125404,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -126802,8 +126792,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -129008,8 +128997,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -132031,8 +132019,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -135126,8 +135113,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -138446,8 +138432,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -138779,8 +138764,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -141955,8 +141939,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -143261,8 +143244,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -146207,8 +146189,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -154225,8 +154206,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -156205,8 +156185,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -159633,8 +159612,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -161773,8 +161751,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -163188,8 +163165,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -166183,8 +166159,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -166878,8 +166853,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -167695,8 +167669,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -168782,8 +168755,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -169524,8 +169496,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -170902,8 +170873,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -173622,8 +173592,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -174863,8 +174832,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -175466,8 +175434,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -176363,8 +176330,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -178393,8 +178359,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -187867,8 +187832,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -193075,8 +193039,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -193857,8 +193820,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -197153,8 +197115,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -198760,8 +198721,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -200484,8 +200444,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -202026,8 +201985,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -203170,8 +203128,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -204188,8 +204145,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -205500,8 +205456,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -206530,8 +206485,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -207931,8 +207885,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -213991,8 +213944,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -217412,8 +217364,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -223195,8 +223146,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -224544,8 +224494,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -227360,8 +227309,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -231233,8 +231181,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -232101,8 +232048,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -232441,8 +232387,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -234131,8 +234076,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -236532,8 +236476,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -239489,8 +239432,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -246223,8 +246165,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -246664,8 +246605,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -247478,8 +247418,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -247901,8 +247840,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -248324,8 +248262,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -248657,8 +248594,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -249999,8 +249935,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -251082,8 +251017,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -254575,8 +254509,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -256658,8 +256591,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -261343,8 +261275,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -261737,8 +261668,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -266825,8 +266755,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -270522,8 +270451,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -270952,8 +270880,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -272461,8 +272388,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -275767,8 +275693,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -277071,8 +276996,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -279538,8 +279462,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -283034,8 +282957,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -284635,8 +284557,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -285058,8 +284979,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -286730,8 +286650,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -287567,8 +287486,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -289228,8 +289146,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -289658,8 +289575,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -290045,8 +289961,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -291562,8 +291477,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -294418,8 +294332,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -296643,8 +296556,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -298298,8 +298210,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -302753,8 +302664,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -304647,8 +304557,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -305668,8 +305577,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -306781,8 +306689,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -307150,8 +307057,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -307555,8 +307461,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -308012,8 +307917,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -309997,8 +309901,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -314560,8 +314463,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -315493,8 +315395,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -316637,8 +316538,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -317096,8 +316996,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -317436,8 +317335,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -319510,8 +319408,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -322986,8 +322883,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -323445,8 +323341,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -323803,8 +323698,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -324700,8 +324594,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -326606,8 +326499,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -327775,8 +327667,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -328169,8 +328060,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -328563,8 +328453,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -331072,8 +330961,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -332349,8 +332237,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -332862,8 +332749,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -334829,8 +334715,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -335722,8 +335607,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -341992,8 +341876,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -345533,8 +345416,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -346419,8 +346301,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -346795,8 +346676,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -355327,8 +355207,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -359674,8 +359553,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -362187,8 +362065,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -363066,8 +362943,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -364763,8 +364639,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -365157,8 +365032,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -368110,8 +367984,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -369380,8 +369253,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -370237,8 +370109,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -371825,8 +371696,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -372916,8 +372786,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -373596,8 +373465,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -374206,8 +374074,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -374798,8 +374665,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -378769,8 +378635,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -380226,8 +380091,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -381887,8 +381751,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -383908,8 +383771,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -386311,8 +386173,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -390404,8 +390265,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -391218,8 +391078,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -393501,8 +393360,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -395789,8 +395647,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -400506,8 +400363,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -401356,8 +401212,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -402186,8 +402041,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -404411,8 +404265,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -407169,8 +407022,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -416099,8 +415951,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -417586,8 +417437,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -419193,8 +419043,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -420673,8 +420522,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -428186,8 +428034,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -429607,8 +429454,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -430360,8 +430206,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -430826,8 +430671,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -433305,8 +433149,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -434103,8 +433946,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -436022,8 +435864,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -439452,8 +439293,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -442585,8 +442425,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -443664,8 +443503,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -445263,8 +445101,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -445704,8 +445541,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -449717,8 +449553,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -450032,8 +449867,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -459892,8 +459726,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -460482,8 +460315,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -463348,8 +463180,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -463735,8 +463566,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -466789,8 +466619,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -467967,8 +467796,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -469291,8 +469119,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -469811,8 +469638,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -470787,8 +470613,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -471554,8 +471379,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -473287,8 +473111,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -473717,8 +473540,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -477171,8 +476993,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -478237,8 +478058,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -481454,8 +481274,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -483990,8 +483809,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -484402,8 +484220,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -486971,8 +486788,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -494919,8 +494735,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -502545,8 +502360,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -503800,8 +503614,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -507079,8 +506892,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -507430,8 +507242,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -508339,8 +508150,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -511825,8 +511635,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -516059,8 +515868,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -518037,8 +517845,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -519057,8 +518864,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -523286,8 +523092,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -524732,8 +524537,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -528711,8 +528515,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -531886,8 +531689,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -536382,8 +536184,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -540967,8 +540768,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -543085,8 +542885,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -543906,8 +543705,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -548391,8 +548189,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -551435,8 +551232,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -557450,8 +557246,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -558219,8 +558014,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -558748,8 +558542,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -561348,8 +561141,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -564883,8 +564675,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -566057,8 +565848,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -567572,8 +567362,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -568193,8 +567982,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -568838,8 +568626,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -571319,8 +571106,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -572465,8 +572251,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区東浅草二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -572787,8 +572572,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -573974,8 +573758,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -574878,8 +574661,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -580009,8 +579791,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -580859,8 +580640,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -583262,8 +583042,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -584737,8 +584516,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -585569,8 +585347,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -589088,8 +588865,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -592462,8 +592238,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -594137,8 +593912,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -594940,8 +594714,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -595262,8 +595035,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -600375,8 +600147,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -601627,8 +601398,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -607544,8 +607314,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -609156,8 +608925,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -611194,8 +610962,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -614311,8 +614078,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -614633,8 +614399,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -614955,8 +614720,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -619234,8 +618998,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -620174,8 +619937,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -620568,8 +620330,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -622538,8 +622299,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -623094,8 +622854,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -623679,8 +623438,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -625976,8 +625734,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -628882,8 +628639,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -631164,8 +630920,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -632021,8 +631776,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -632361,8 +632115,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -632820,8 +632573,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -633555,8 +633307,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -635069,8 +634820,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -637354,8 +637104,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -646331,8 +646080,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -650288,8 +650036,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -654456,8 +654203,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -656976,8 +656722,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -659100,8 +658845,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -660233,8 +659977,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -661516,8 +661259,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -661831,8 +661573,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -662225,8 +661966,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -662895,8 +662635,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -664675,8 +664414,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -665597,8 +665335,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -669283,8 +669020,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -670223,8 +669959,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -672633,8 +672368,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -678939,8 +678673,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -682420,8 +682153,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -684015,8 +683747,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -684591,8 +684322,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -691305,8 +691035,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -694740,8 +694469,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -699037,8 +698765,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -700820,8 +700547,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -701951,8 +701677,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -704719,8 +704444,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -706632,8 +706356,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -707457,8 +707180,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -712973,8 +712695,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -716136,8 +715857,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -718639,8 +718359,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -723383,8 +723102,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -725029,8 +724747,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -727876,8 +727593,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -733581,8 +733297,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -734550,8 +734265,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -735809,8 +735523,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -738542,8 +738255,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -740103,8 +739815,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -740425,8 +740136,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -740830,8 +740540,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -743826,8 +743535,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -750261,8 +749969,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -751219,8 +750926,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -752393,8 +752099,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -753844,8 +753549,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -755505,8 +755209,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -756782,8 +756485,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -757711,8 +757413,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -758579,8 +758280,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -764638,8 +764338,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -769724,8 +769423,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -770875,8 +770573,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -771377,8 +771074,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -772101,8 +771797,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -774203,8 +773898,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -774951,8 +774645,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -776497,8 +776190,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -777024,8 +776716,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区清川二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -778932,8 +778623,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -779901,8 +779591,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -785274,8 +784963,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -785625,8 +785313,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -787628,8 +787315,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -793314,8 +793000,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -797479,8 +797164,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -799647,8 +799331,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -800032,8 +799715,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -803236,8 +802918,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -807740,8 +807421,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -809071,8 +808751,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -809512,8 +809191,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -811184,8 +810862,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -815258,8 +814935,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -816018,8 +815694,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -819601,8 +819276,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -823165,8 +822839,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -823534,8 +823207,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -824793,8 +824465,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -826228,8 +825899,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -828993,8 +828663,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -831808,8 +831477,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -835287,8 +834955,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -836072,8 +835739,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -836915,8 +836581,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -842165,8 +841830,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -842480,8 +842144,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -843485,8 +843148,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -844371,8 +844033,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区三ノ輪一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -847277,8 +846938,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区東浅草二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -848206,8 +847866,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -849303,8 +848962,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -850160,8 +849818,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -851849,8 +851506,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区日本堤一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>

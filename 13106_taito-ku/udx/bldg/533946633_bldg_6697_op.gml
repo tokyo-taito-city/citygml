@@ -90201,8 +90201,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -94198,8 +94197,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -97676,8 +97674,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -99652,8 +99649,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -104772,8 +104768,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -106273,8 +106268,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -108061,8 +108055,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -109644,8 +109637,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -110357,8 +110349,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -116631,8 +116622,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -122108,8 +122098,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -122565,8 +122554,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -123490,8 +123478,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -128272,8 +128259,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -129021,8 +129007,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -130822,8 +130807,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -132142,8 +132126,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -132518,8 +132501,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -133312,8 +133294,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -134506,8 +134487,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -137847,8 +137827,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -139864,8 +139843,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -141347,8 +141325,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -143409,8 +143386,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -148531,8 +148507,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -150680,8 +150655,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -153210,8 +153184,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -156047,8 +156020,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -157443,8 +157415,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -158227,8 +158198,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -160210,8 +160180,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -162119,8 +162088,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -162585,8 +162553,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -167355,8 +167322,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -169203,8 +169169,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -170271,8 +170236,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -171236,8 +171200,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -172664,8 +172627,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -174146,8 +174108,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -175857,8 +175818,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -176215,8 +176175,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -176609,8 +176568,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -179863,8 +179821,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -181165,8 +181122,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -181878,8 +181834,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -182218,8 +182173,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -185995,8 +185949,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -186335,8 +186288,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -187239,8 +187191,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -190667,8 +190618,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -192346,8 +192296,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -193221,8 +193170,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -195755,8 +195703,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -200083,8 +200030,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -200940,8 +200886,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -202152,8 +202097,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -202564,8 +202508,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -204388,8 +204331,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -204710,8 +204652,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -206342,8 +206283,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -210020,8 +209960,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -210895,8 +210834,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -212984,8 +212922,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -215871,8 +215808,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -218189,8 +218125,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -223493,8 +223428,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -227533,8 +227467,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -234112,8 +234045,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -238673,8 +238605,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -239103,8 +239034,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -241943,8 +241873,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -242782,8 +242711,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -243307,8 +243235,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -245593,8 +245520,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -250506,8 +250432,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -250936,8 +250861,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -251420,8 +251344,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -252758,8 +252681,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -254361,8 +254283,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -265266,8 +265187,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -265979,8 +265899,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -269725,8 +269644,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -274493,8 +274411,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -275148,8 +275065,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -275560,8 +275476,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -276880,8 +276795,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -278737,8 +278651,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -282466,8 +282379,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -287900,8 +287812,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -291428,8 +291339,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -291989,8 +291899,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -292599,8 +292508,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -292993,8 +292901,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -293351,8 +293258,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -296271,8 +296177,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -298578,8 +298483,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -302925,8 +302829,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -306124,8 +306027,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -307082,8 +306984,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -307863,8 +307764,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -309747,8 +309647,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -312942,8 +312841,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -314064,8 +313962,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -314386,8 +314283,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -315513,8 +315409,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -320872,8 +320767,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -323263,8 +323157,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -325008,8 +324901,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -325357,8 +325249,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -328709,8 +328600,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -332496,8 +332386,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -335584,8 +335473,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -340437,8 +340325,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -341168,8 +341055,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -343113,8 +342999,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -344516,8 +344401,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -348542,8 +348426,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -348936,8 +348819,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -353627,8 +353509,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -356213,8 +356094,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -357052,8 +356932,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -361105,8 +360984,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -361481,8 +361359,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -366580,8 +366457,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -369152,8 +369028,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -372306,8 +372181,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -377067,8 +376941,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -382233,8 +382106,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -382627,8 +382499,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -383014,8 +382885,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -389374,8 +389244,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -392339,8 +392208,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -393385,8 +393253,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -400191,8 +400058,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -400711,8 +400577,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -411370,8 +411235,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -412220,8 +412084,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -412542,8 +412405,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -418503,8 +418365,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -419832,8 +419693,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -420172,8 +420032,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -421528,8 +421387,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -421958,8 +421816,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -423139,8 +422996,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -435934,8 +435790,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -440560,8 +440415,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -442397,8 +442251,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -444655,8 +444508,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -445580,8 +445432,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -448586,8 +448437,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -449788,8 +449638,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -452454,8 +452303,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -454441,8 +454289,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束四丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -459620,8 +459467,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -460724,8 +460570,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -464900,8 +464745,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -465564,8 +465408,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -468483,8 +468326,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -469593,8 +469435,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -471188,8 +471029,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -472656,8 +472496,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -473657,8 +473496,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -479190,8 +479028,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -481428,8 +481265,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -485252,8 +485088,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -487590,8 +487425,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -488393,8 +488227,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -488733,8 +488566,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -491286,8 +491118,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -491644,8 +491475,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -493670,8 +493500,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -496379,8 +496208,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -498414,8 +498242,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -501187,8 +501014,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -502926,8 +502752,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -505694,8 +505519,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -507300,8 +507124,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -507703,8 +507526,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -510333,8 +510155,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -511375,8 +511196,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -513709,8 +513529,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -516152,8 +515971,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -516749,8 +516567,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -522956,8 +522773,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -525034,8 +524850,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -525626,8 +525441,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -526357,8 +526171,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -527515,8 +527328,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -528941,8 +528753,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -532413,8 +532224,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -532830,8 +532640,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -534568,8 +534377,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -540722,8 +540530,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -542401,8 +542208,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -543878,8 +543684,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -548365,8 +548170,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -550548,8 +550352,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -553363,8 +553166,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -555003,8 +554805,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -556723,8 +556524,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -557171,8 +556971,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -567061,8 +566860,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -569246,8 +569044,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -574563,8 +574360,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -575384,8 +575180,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -576205,8 +576000,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -578703,8 +578497,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -579097,8 +578890,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -579509,8 +579301,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -579957,8 +579748,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -582232,8 +582022,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -582572,8 +582361,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -584991,8 +584779,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -586340,8 +586127,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -587619,8 +587405,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -588566,8 +588351,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -588998,8 +588782,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -591542,8 +591325,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -597258,8 +597040,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -598939,8 +598720,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -600661,8 +600441,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -601963,8 +601742,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -604703,8 +604481,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -606335,8 +606112,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -608224,8 +608000,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -610433,8 +610208,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -613784,8 +613558,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -614515,8 +614288,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -616885,8 +616657,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -618735,8 +618506,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -622236,8 +622006,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -622605,8 +622374,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -624280,8 +624048,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -624980,8 +624747,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -628148,8 +627914,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -629679,8 +629444,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -631599,8 +631363,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -633730,8 +633493,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -636484,8 +636246,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -639663,8 +639424,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -643046,8 +642806,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -644384,8 +644143,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -646351,8 +646109,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -646673,8 +646430,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -646995,8 +646751,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -647947,8 +647702,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -654082,8 +653836,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -663132,8 +662885,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -665955,8 +665707,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -669239,8 +668990,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -674976,8 +674726,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -675730,8 +675479,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -678718,8 +678466,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -686561,8 +686308,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -690989,8 +690735,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -691536,8 +691281,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -692393,8 +692137,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -692852,8 +692595,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -694075,8 +693817,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -694649,8 +694390,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -695713,8 +695453,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -698636,8 +698375,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -700675,8 +700413,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -701772,8 +701509,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -706674,8 +706410,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -706996,8 +706731,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -708873,8 +708607,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -711359,8 +711092,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -716946,8 +716678,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -721827,8 +721558,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -724031,8 +723761,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -729263,8 +728992,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -731897,8 +731625,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -734664,8 +734391,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区千束二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -735804,8 +735530,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -737268,8 +736993,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区竜泉三丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -739087,8 +738811,7 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
-									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
