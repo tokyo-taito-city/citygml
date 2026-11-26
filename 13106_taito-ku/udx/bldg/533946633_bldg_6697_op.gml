@@ -122818,9 +122818,6 @@
 			<gen:stringAttribute name="説明注記">
 				<gen:value>倉庫</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>18</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
