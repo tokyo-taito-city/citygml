@@ -727,4 +727,17 @@
 <gml:name>5221</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>
+<gml:dictionaryEntry>
+<gml:Definition gml:id="UrbanPlan_areaType_122">
+<gml:description>都市機能誘導区域</gml:description>
+<gml:name>6001</gml:name>
+</gml:Definition>
+</gml:dictionaryEntry>
+<gml:dictionaryEntry>
+<gml:Definition gml:id="UrbanPlan_areaType_123">
+<gml:description>居住誘導区域</gml:description>
+<gml:name>6002</gml:name>
+</gml:Definition>
+</gml:dictionaryEntry>
+
 </gml:Dictionary>

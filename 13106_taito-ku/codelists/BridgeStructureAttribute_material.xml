@@ -55,4 +55,10 @@
 <gml:name>90</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>
+<gml:dictionaryEntry>
+<gml:Definition gml:id="BridgeStructureAttribute_material_10">
+<gml:description>不明</gml:description>
+<gml:name>99</gml:name>
+</gml:Definition>
+</gml:dictionaryEntry>
 </gml:Dictionary>

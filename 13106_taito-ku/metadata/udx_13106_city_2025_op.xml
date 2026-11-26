@@ -3,30 +3,28 @@
   <identificationInfo>
     <MD_DataIdentification>
       <citation>
-        <title>土砂災害警戒区域モデル_13106_city_2024_op</title>
+        <title>3D都市モデル_13106_city_2025</title>
         <date>
-          <date>2025-03-21</date>
+          <date>2026-03-31</date>
           <dateType>003</dateType>
         </date>
       </citation>
-      <abstract>3D災害リスク情報は、3D都市モデルと重畳表示することで、都市のレジリエンスの向上に向け、地方公共団体の防災まちづくりや住民への防災啓発、民間利用などの様々なユースケースが期待されます。本データは、LoD1の土砂災害警戒区域のデータです。本データは、「土砂災害警戒区域等における土砂災害防止対策の推進に関する法律」に基づき指定を行った土砂災害警戒区域等（土砂災害警戒区域及び土砂災害特別警戒区域）に基づき作成しています。土砂災害警戒区域等に指定されていない区域においても土砂災害が発生する場合があります。
-</abstract>
+      <abstract>3D都市モデルとは、都市空間に存在する建物や街路といったオブジェクトに名称や用途、建設年といった都市活動情報を付与することで、都市空間そのものを再現する3D都市空間情報プラットフォームです。 様々な都市活動データが3D都市モデルに統合され、フィジカル空間とサイバー空間の高度な融合が実現します。これにより、都市計画立案の高度化や、都市活動のシミュレーション、分析等を行うことが可能となります。本データには、建物、地形、道路、土地利用、用途地域、高度地区、防火地域又は準防火地域、橋梁、都市設備、植生、地下街、水部が含まれます。建物のLOD0は、都市計画基本図（1/2,500）の平面図形です。建物のLOD1は、LOD0の図形に、航空写真測量により取得した点群を使って、一律の高さ（中央値）を付与した立体図形です。建物のLOD２は、航空写真測量成果や航空レーザ―成果から、建物の立体的な形状を図化した立体図形です。また、建物には、属性として都市計画基礎調査の結果に基づき、建物利用情報等の属性を付与しています。ただし、原典資料の位置の正しさの違いや、作成された時期の違いにより、現状を正確に反映していない場合があることにご注意ください。</abstract>
       <purpose>本データの主な利用目的は、1. 都市に関わる様々な地理空間データを格納する基盤、2. 都市の現況情報の統合化や可視化、高度な分析・ビジュアライゼーション、3. 「スマート東京」にかかる産学官の各種プロジェクトです。</purpose>
       <status>001</status>
       <pointOfContact>
-        <organisationName>東京都都市整備局都市づくり政策部広域調整課</organisationName>
+        <organisationName>台東区都市づくり部都市計画課</organisationName>
         <contactInfo>
           <phone>
-            <voice>03-5388-3227</voice>
-            <facsimile>03-5388-1351</facsimile>
+            <voice> 03-5246-1364</voice>
+            <facsimile>03-5246-1359</facsimile>
           </phone>
           <address>
-            <deliveryPoint>西新宿2-8-1</deliveryPoint>
-            <city>新宿区</city>
+            <deliveryPoint>東上野４-５-６</deliveryPoint>
+            <city>台東区</city>
             <administrativeArea>東京都</administrativeArea>
-            <postalCode>163-8001</postalCode>
+            <postalCode>110-8615</postalCode>
             <country>jpn</country>
-            <electronicMailAddress>S0000170＠section.metro.tokyo.jp</electronicMailAddress>
           </address>
         </contactInfo>
         <role>010</role>
@@ -51,6 +49,27 @@
         </contactInfo>
         <role>006</role>
       </pointOfContact>
+      <pointOfContact>
+        <organisationName>国際航業株式会社</organisationName>
+        <contactInfo>
+          <phone>
+            <voice>042-307-7424</voice>
+            <facsimile>042-330-1050</facsimile>
+          </phone>
+          <address>
+            <deliveryPoint>晴見町2-24-1</deliveryPoint>
+            <city>府中市</city>
+            <administrativeArea>東京都</administrativeArea>
+            <postalCode>183-0057</postalCode>
+            <country>jpn</country>
+          </address>
+          <onlineResource>
+            <linkage>www.kkc.co.jp/</linkage>
+            <description>国際航業株式会社ホームページ</description>
+          </onlineResource>
+        </contactInfo>
+        <role>006</role>
+      </pointOfContact>
       <resourceConstraints>
         <MD_Constraints>
           <useLimitation>Licensed under CC BY 4.0</useLimitation>
@@ -58,40 +77,64 @@
       </resourceConstraints>
       <descriptiveKeywords>
         <MD_Keywords>
-          <keyword>東京都台東区（島しょ部を除く）</keyword>
+          <keyword>東京都台東区</keyword>
           <type>002</type>
         </MD_Keywords>
         <MD_Keywords>
-          <keyword>土砂災害警戒区域</keyword>
-          <keyword>土砂災害特別警戒区域</keyword>
+          <keyword>建築物</keyword>
+          <keyword>土地利用</keyword>
+          <keyword>交通（道路）</keyword>
+          <keyword>地形</keyword>
+          <keyword>都市計画決定情報</keyword>
+          <keyword>橋梁</keyword>
+          <keyword>都市設備</keyword>
+          <keyword>植生</keyword>
+          <keyword>地下街</keyword>
+          <keyword>水部</keyword>
           <type>005</type>
         </MD_Keywords>
         <MD_Keywords>
+          <keyword>LOD0</keyword>
           <keyword>LOD1</keyword>
+          <keyword>LOD2</keyword>
+          <keyword>LOD3</keyword>
           <type>005</type>
         </MD_Keywords>
         <MD_Keywords>
-          <keyword>防災</keyword>
+          <keyword>洪水浸水想定</keyword>
+          <keyword>高潮浸水想定</keyword>
+          <keyword>土砂災害警戒区域</keyword>
           <type>005</type>
         </MD_Keywords>
         <MD_Keywords>
-          <keyword>東京都土砂災害警戒区域データ（令和5年）</keyword>
+          <keyword>航空写真測量成果</keyword>
+          <keyword>航空レーザー測量成果</keyword>
+          <keyword>土地利用現況調査、建物利用現況調査</keyword>
+          <keyword>都市計画決定情報、都市計画決定図書</keyword>
+          <keyword>東京都2500地形図</keyword>
+          <keyword>MMS点群データ</keyword>
+          <keyword>LidarSLAM計測成果</keyword>
+          <keyword>基盤地図情報</keyword>
+          <keyword>国土基本情報</keyword>
+          <keyword>国土数値情報（駅、緊急輸送路データ）</keyword>
           <type>005</type>
         </MD_Keywords>
       </descriptiveKeywords>
       <spatialRepresentationType>001</spatialRepresentationType>
+      <spatialRepresentationType>004</spatialRepresentationType>
       <spatialResolution>
         <equivalentScale>
-          <denominator>25000</denominator>
+          <denominator>2500</denominator>
         </equivalentScale>
       </spatialResolution>
       <language>
         <isoCode>jpn</isoCode>
       </language>
       <characterSet>004</characterSet>
+      <topicCategory>013</topicCategory>
       <topicCategory>017</topicCategory>
       <extent>
-        <description>東京都（島しょ部を除く）にかかる範囲。</description>
+        <description>都市の３Ｄデジタルマップのためのデータ製品仕様書に基づくデータ製品の空間範囲は、東京都とする。時間範囲は任意であり、特に定めない。なお東京都23区、多摩部における整備範囲は次の通りとする。 LOD1作成範囲　東京都23区、多摩部全域　1787.32km²  LOD2作成範囲　「新しい都市づくりのための都市開発諸制度活用方針」で定める「拠点等の地域」内、都市再生緊急整備地域、国立競技場周辺・羽田空港等、東村山市ランドマーク14棟、板橋区の一部、江戸川区の一部、台東区全域、狛江市全域、八王子市（中心地区、南大沢地区）、高輪地区　90.08km²、東村山市前川にかかる橋梁　42箇所 LOD3作成範囲　都市再生緊急整備地域の都市設備・植生・交通（道路）、上野・浅草周辺、八王子駅周辺、多摩センター駅周辺、南大沢駅周辺、立川駅周辺、町田駅周辺、錦糸町・亀戸駅周辺、渋谷駅周辺、新宿駅周辺、池袋駅周辺、東京駅周辺の交通（道路、徒歩道）・都市設備　16.06km、虎ノ門地区の建築物・都市設備　0.19km²、竹芝地区の橋梁2箇所、東村山市前川にかかる橋梁3箇所、東村山市前川河道周辺の地形　0.37km² 、東京駅周辺、新宿駅周辺、渋谷駅周辺、池袋駅周辺の地下街 4箇所、東京都23区、多摩部全域の水部</description>
         <geographicElement>
           <EX_GeographicBoundingBox>
             <extentTypeCode>1</extentTypeCode>
@@ -105,15 +148,37 @@
               </authority>
               <code>JGD2011 / (B,L)</code>
             </extentReferenceSystem>
-            <westBoundLongitude>138.988284979806</westBoundLongitude>
-            <eastBoundLongitude>139.768748309832</eastBoundLongitude>
-            <southBoundLatitude>35.5128102799767</southBoundLatitude>
-            <northBoundLatitude>35.8649128717112</northBoundLatitude>
+            <westBoundLongitude>138.943024</westBoundLongitude>
+            <eastBoundLongitude>139.918841</eastBoundLongitude>
+            <southBoundLatitude>35.501151</southBoundLatitude>
+            <northBoundLatitude>35.898583</northBoundLatitude>
+          </EX_GeographicBoundingBox>
+          <EX_GeographicBoundingBox>
+            <extentTypeCode>1</extentTypeCode>
+            <extentReferenceSystem>
+              <authority>
+                <title>測量法施行令（昭和24年政令第322号）</title>
+                <date>
+                  <date>2011-10-21</date>
+                  <dateType>003</dateType>
+                </date>
+              </authority>
+              <code>JGD2011, TP / (B, L), H</code>
+            </extentReferenceSystem>
+            <westBoundLongitude>138.943024</westBoundLongitude>
+            <eastBoundLongitude>139.918841</eastBoundLongitude>
+            <southBoundLatitude>35.501151</southBoundLatitude>
+            <northBoundLatitude>35.898583</northBoundLatitude>
           </EX_GeographicBoundingBox>
           <EX_GeographicDescription>
             <extentTypeCode>1</extentTypeCode>
             <geographicIdentifier>
-              <code>東京都（島しょ部を除く）</code>
+              <code>東京都台東区</code>
+            </geographicIdentifier>
+          </EX_GeographicDescription>
+          <EX_GeographicDescription>
+            <geographicIdentifier>
+              <code>東京都</code>
             </geographicIdentifier>
           </EX_GeographicDescription>
         </geographicElement>
@@ -126,48 +191,41 @@
         <level>009</level>
         <extent>
           <geographicElement>
-            <EX_GeographicBoundingBox>
-              <extentTypeCode>1</extentTypeCode>
-              <extentReferenceSystem>
-                <authority>
-                  <title>測量法施行令（昭和24年政令第322号）</title>
-                  <date>
-                    <date>2011-10-21</date>
-                    <dateType>003</dateType>
-                  </date>
-                </authority>
-                <code>JGD2011 / (B,L)</code>
-              </extentReferenceSystem>
-              <westBoundLongitude>138.988284979806</westBoundLongitude>
-              <eastBoundLongitude>139.768748309832</eastBoundLongitude>
-              <southBoundLatitude>35.5128102799767</southBoundLatitude>
-              <northBoundLatitude>35.8649128717112</northBoundLatitude>
-            </EX_GeographicBoundingBox>
             <EX_GeographicDescription>
               <extentTypeCode>1</extentTypeCode>
               <geographicIdentifier>
-                <code>東京都（島しょ部を除く）</code>
+                <code>台東区</code>
               </geographicIdentifier>
             </EX_GeographicDescription>
           </geographicElement>
         </extent>
-        <levelDescription>lsld: 土砂災害警戒区域</levelDescription>
+        <levelDescription>建築物、交通（道路）、交通（徒歩道）、地形、土地利用、都市計画決定情報、橋梁、都市設備、植生、地下街、水部</levelDescription>
       </scope>
       <lineage>
         <LI_Lineage>
-          <statement>東京都土砂災害警戒区域データから作成。</statement>
+          <statement>本データ製品は、R5年度に3D都市モデル標準製品仕様書第3.4版に準拠し作成されたデータ製品を3D都市モデル標準製品仕様書第4.1版にバージョンアップし、R7年度に建築物、道路、都市計画情報、災害リスクの時点更新と水部の新規整備、その他の地物のバージョンアップを実施した成果であるため、バージョンアップのみの地物については、再度品質評価を実施する必要がある項目のみを対象としている。
+建築物は、都市計画基本図。地形は、航空写真測量成果より作成したデータ。建築物の属性「計測高さ」は、航空写真測量成果より作成したデータ。
+なお、以下の範囲は東京都以外が整備したモデルが含まれている。
+・建築物LOD2の国立競技場周辺、羽田空港周辺地区等、台東区（台東区2024年度）、東村山市ランドマーク14棟および23区内の橋梁の一部（国土交通省2020年度）
+・建築物LOD2の高輪周辺地区、都市設備LOD3及び建築物LOD3の虎ノ門地区（国土交通省2023年度）
+・建築物LOD2の板橋地区（国土交通省2022年度）
+・建築物LOD1及びLOD2の八王子市（八王子市2022年度）
+・建築物LOD1の西東京市（西東京市2022年度）
+・建築物LOD2及び橋梁LOD2の江戸川区の一部（江戸川区2023年度）
+・橋梁LOD3及びLOD2、地形LOD3の東村山市内一部（東村山市2023年度）
+・建築物LOD3、都市設備LOD3、地下街LOD4、徒歩道LOD3（台東区2025年度）</statement>
         </LI_Lineage>
       </lineage>
       <report>
         <DQ_Element>
-          <evaluationMethodDescription>3D都市モデル標準製品仕様書第4.1版　データ品質　に従い実施。</evaluationMethodDescription>
+          <evaluationMethodDescription>3D都市モデル標準製品仕様書第5.0版　データ品質　に従い実施。</evaluationMethodDescription>
           <typeOfQualityEvaluation>001</typeOfQualityEvaluation>
           <result>
             <DQ_ConformanceResult>
               <specification>
                 <title>東京都　都市の３Ｄデジタルマップのためのデータ製品仕様書</title>
                 <date>
-                  <date>2025-03-21</date>
+                  <date>2026-03-31</date>
                   <dateType>003</dateType>
                 </date>
               </specification>
@@ -175,23 +233,20 @@
 【C02】参照データと都市モデルに含まれる各地物のインスタンス数が等しい。
 【C03】参照データに存在しないのに地物インスタンスが存在する場合、あるいは参照データに存在するのに地物インスタンスが存在しない場合をエラーとする。1 個以上のエラーが存在するサブメッシュをエラーサブメッシュとする。誤率（％）＝エラーサブメッシュの数／100×100
 【C04】応用スキーマごとに定義された、各LOD において使用可能な地物型以外のインスタンスが含まれている場合にエラーとする。
-【C-bldg-01】データ製品内に、属性「uro:buildingID」が同一となるインスタンスがない。
-【C-bldg-02】参照データに含まれる IfcBuilding 及び IfcSpace のインスタンス数と、建築物モデル（LOD4）に含まれるbldg:Building 及び bldg:Room のインスタンス数が等しい。
-【C-bldg-03】建築物モデル（LOD4）に含まれる bldg:Window 及び bldg:Door のインスタンスと参照データに含まれるIfcWindow 及び IfcDoor のインスタンス数が等しい。
-【C-bldg-04】参照データに含まれる IfcBuildingElement 及びこの下位型のインスタンスと建築物モデル(LOD4)に含まれるbldg:IntBuildingInstallation のインスタンス数が等しい。</explanation>
+【C-bldg-01】データ製品内に、属性「uro:buildingID」が同一となるインスタンスがない。</explanation>
               <pass>1</pass>
             </DQ_ConformanceResult>
           </result>
         </DQ_Element>
         <DQ_Element>
-          <evaluationMethodDescription>3D都市モデル標準製品仕様書第4.1版　データ品質　に従い実施。</evaluationMethodDescription>
+          <evaluationMethodDescription>3D都市モデル標準製品仕様書第5.0版　データ品質　に従い実施。</evaluationMethodDescription>
           <typeOfQualityEvaluation>002</typeOfQualityEvaluation>
           <result>
             <DQ_ConformanceResult>
               <specification>
                 <title>東京都　都市の３Ｄデジタルマップのためのデータ製品仕様書</title>
                 <date>
-                  <date>2025-03-21</date>
+                  <date>2026-03-31</date>
                   <dateType>003</dateType>
                 </date>
               </specification>
@@ -199,22 +254,20 @@
 【C03】参照データに存在しないのに地物インスタンスが存在する場合、あるいは参照データに存在するのに地物インスタンスが存在しない場合をエラーとする。1 個以上のエラーが存在するサブメッシュをエラーサブメッシュとする。誤率（％）＝エラーサブメッシュの数／100×100
 【C05】拡張製品仕様書が作成対象とする主題属性及び関連役割のうち、必ず出力すべきインスタンスの漏れ。
 【C06】拡張製品仕様書で作成対象としている主題属性及び関連役割のインスタンスの漏れ。
-【C07】幾何オブジェクトの作成に使用する原典資料の種類の漏れ。
-【C08】幾何オブジェクトの作成に使用する公共測量成果の種類の漏れ。
-【C-bldg-02】参照データに含まれる IfcBuilding 及び IfcSpace のインスタンス数と、建築物モデル（LOD4）に含まれるbldg:Building 及び bldg:Room のインスタンス数が等しい。</explanation>
+【C07】幾何オブジェクトの作成に使用する原典資料の種類の漏れ。</explanation>
               <pass>1</pass>
             </DQ_ConformanceResult>
           </result>
         </DQ_Element>
         <DQ_Element>
-          <evaluationMethodDescription>3D都市モデル標準製品仕様書第4.1版　データ品質　に従い実施。</evaluationMethodDescription>
+          <evaluationMethodDescription>3D都市モデル標準製品仕様書第5.0版　データ品質　に従い実施。</evaluationMethodDescription>
           <typeOfQualityEvaluation>005</typeOfQualityEvaluation>
           <result>
             <DQ_ConformanceResult>
               <specification>
                 <title>東京都　都市の３Ｄデジタルマップのためのデータ製品仕様書</title>
                 <date>
-                  <date>2025-03-21</date>
+                  <date>2026-03-31</date>
                   <dateType>003</dateType>
                 </date>
               </specification>
@@ -225,14 +278,14 @@
           </result>
         </DQ_Element>
         <DQ_Element>
-          <evaluationMethodDescription>3D都市モデル標準製品仕様書第4.1版　データ品質　に従い実施。</evaluationMethodDescription>
+          <evaluationMethodDescription>3D都市モデル標準製品仕様書第5.0版　データ品質　に従い実施。</evaluationMethodDescription>
           <typeOfQualityEvaluation>004</typeOfQualityEvaluation>
           <result>
             <DQ_ConformanceResult>
               <specification>
                 <title>東京都　都市の３Ｄデジタルマップのためのデータ製品仕様書</title>
                 <date>
-                  <date>2025-03-21</date>
+                  <date>2026-03-31</date>
                   <dateType>003</dateType>
                 </date>
               </specification>
@@ -245,14 +298,14 @@
           </result>
         </DQ_Element>
         <DQ_Element>
-          <evaluationMethodDescription>3D都市モデル標準製品仕様書第4.1版　データ品質　に従い実施。</evaluationMethodDescription>
+          <evaluationMethodDescription>3D都市モデル標準製品仕様書第5.0版　データ品質　に従い実施。</evaluationMethodDescription>
           <typeOfQualityEvaluation>006</typeOfQualityEvaluation>
           <result>
             <DQ_ConformanceResult>
               <specification>
                 <title>東京都　都市の３Ｄデジタルマップのためのデータ製品仕様書</title>
                 <date>
-                  <date>2025-03-21</date>
+                  <date>2026-03-31</date>
                   <dateType>003</dateType>
                 </date>
               </specification>
@@ -271,7 +324,6 @@
 【L-bldg-01】エラーとなるインスタンスが 0 個の場合に合格。エラーとなる bldg:Building が 1 個以上の場合は不合格。
 【L-bldg-02】1 つの bldg:Building について、これを構成する bldg:BuildingPart が空間属性として保持する立体（gml:Solid）同士が離れていない。
 【L-bldg-03】bldg:_Opening の下位クラスのインスタンスが、これを集約する bldg:_BoundarySurface の下位クラスのインスタンスに包含されていない場合にエラーとする。
-【L-bldg-07】bldg:_Opening の下位クラスのインスタンスの空間属性（bldg:lod4MultiSurface）が、これを集約するbldg:_BoundarySurface の下位クラスのインスタンスの空間属性（bldg:lod4MultiSurface）と境界線を共有していない場合にエラーとする。
 【L-bldg-10】建築物（bldg:Building）の外形を構成する境界面は常に法線ベクトルが外向きであり、部屋（bldg:Building）を構成する境界面は、常に法線ベクトルが内向きである。
 【L-bldg-12】全ての bldg:Room、bldg:IntBuildingInstallation、bldg:BuildingFurniture の幾何オブジェクト（gml:Solid 又gml:MultiSurface）が、これを含む bldg:Building の幾何オブジェクト（gml:Solid 又は gml:MultiSurface）の内側に含まれていなければならない。
 【L-bldg-13】bldg:Roomを構成する境界面の辺と、これと接すべき隣接する境界面の辺との間に閾値（0.001m）以上の距離がある場合にエラーとする。
@@ -284,14 +336,14 @@ tran:lod3MultiSurface）は、境界線を共有するか、又は、離れて�
           </result>
         </DQ_Element>
         <DQ_Element>
-          <evaluationMethodDescription>3D都市モデル標準製品仕様書第4.1版　データ品質　に従い実施。</evaluationMethodDescription>
+          <evaluationMethodDescription>3D都市モデル標準製品仕様書第5.0版　データ品質　に従い実施。</evaluationMethodDescription>
           <typeOfQualityEvaluation>003</typeOfQualityEvaluation>
           <result>
             <DQ_ConformanceResult>
               <specification>
                 <title>東京都　都市の３Ｄデジタルマップのためのデータ製品仕様書</title>
                 <date>
-                  <date>2025-03-21</date>
+                  <date>2026-03-31</date>
                   <dateType>003</dateType>
                 </date>
               </specification>
@@ -310,14 +362,14 @@ tran:lod3MultiSurface）は、境界線を共有するか、又は、離れて�
           </result>
         </DQ_Element>
         <DQ_Element>
-          <evaluationMethodDescription>3D都市モデル標準製品仕様書第4.1版　データ品質　に従い実施。</evaluationMethodDescription>
+          <evaluationMethodDescription>3D都市モデル標準製品仕様書第5.0版　データ品質　に従い実施。</evaluationMethodDescription>
           <typeOfQualityEvaluation>007</typeOfQualityEvaluation>
           <result>
             <DQ_ConformanceResult>
               <specification>
                 <title>東京都　都市の３Ｄデジタルマップのためのデータ製品仕様書</title>
                 <date>
-                  <date>2025-03-21</date>
+                  <date>2026-03-31</date>
                   <dateType>003</dateType>
                 </date>
               </specification>
@@ -342,14 +394,14 @@ tran:lod3MultiSurface）は、境界線を共有するか、又は、離れて�
           </result>
         </DQ_Element>
         <DQ_Element>
-          <evaluationMethodDescription>3D都市モデル標準製品仕様書第4.1版　データ品質　に従い実施。</evaluationMethodDescription>
+          <evaluationMethodDescription>3D都市モデル標準製品仕様書第5.0版　データ品質　に従い実施。</evaluationMethodDescription>
           <typeOfQualityEvaluation>014</typeOfQualityEvaluation>
           <result>
             <DQ_ConformanceResult>
               <specification>
                 <title>東京都　都市の３Ｄデジタルマップのためのデータ製品仕様書</title>
                 <date>
-                  <date>2025-03-21</date>
+                  <date>2026-03-31</date>
                   <dateType>003</dateType>
                 </date>
               </specification>
@@ -360,14 +412,14 @@ tran:lod3MultiSurface）は、境界線を共有するか、又は、離れて�
           </result>
         </DQ_Element>
         <DQ_Element>
-          <evaluationMethodDescription>3D都市モデル標準製品仕様書第4.1版　データ品質　に従い実施。</evaluationMethodDescription>
+          <evaluationMethodDescription>3D都市モデル標準製品仕様書第5.0版　データ品質　に従い実施。</evaluationMethodDescription>
           <typeOfQualityEvaluation>015</typeOfQualityEvaluation>
           <result>
             <DQ_ConformanceResult>
               <specification>
                 <title>東京都　都市の３Ｄデジタルマップのためのデータ製品仕様書</title>
                 <date>
-                  <date>2025-03-21</date>
+                  <date>2026-03-31</date>
                   <dateType>003</dateType>
                 </date>
               </specification>
@@ -377,14 +429,14 @@ tran:lod3MultiSurface）は、境界線を共有するか、又は、離れて�
           </result>
         </DQ_Element>
         <DQ_Element>
-          <evaluationMethodDescription>3D都市モデル標準製品仕様書第4.1版　データ品質　に従い実施。</evaluationMethodDescription>
+          <evaluationMethodDescription>3D都市モデル標準製品仕様書第5.0版　データ品質　に従い実施。</evaluationMethodDescription>
           <typeOfQualityEvaluation>013</typeOfQualityEvaluation>
           <result>
             <DQ_ConformanceResult>
               <specification>
                 <title>東京都　都市の３Ｄデジタルマップのためのデータ製品仕様書</title>
                 <date>
-                  <date>2025-03-21</date>
+                  <date>2026-03-31</date>
                   <dateType>003</dateType>
                 </date>
               </specification>
@@ -408,7 +460,7 @@ tran:lod3MultiSurface）は、境界線を共有するか、又は、離れて�
         </MD_Format>
         <MD_Format>
           <name>i-UR</name>
-          <version>3.1</version>
+          <version>3.2</version>
         </MD_Format>
       </distributionFormat>
       <transferOptions>
@@ -416,6 +468,12 @@ tran:lod3MultiSurface）は、境界線を共有するか、又は、離れて�
           <onLine>
             <linkage>https://front.geospatial.jp/</linkage>
             <description>G空間情報センター</description>
+          </onLine>
+        </MD_DigitalTransferOptions>
+        <MD_DigitalTransferOptions>
+          <onLine>
+            <linkage>www.mlit.go.jp/plateau/</linkage>
+            <description>Project PLATEAU</description>
           </onLine>
         </MD_DigitalTransferOptions>
       </transferOptions>
@@ -435,32 +493,31 @@ tran:lod3MultiSurface）は、境界線を共有するか、又は、離れて�
       </referenceSystemIdentifier>
     </MD_ReferenceSystem>
   </referenceSystemInfo>
-  <fileIdentifier>udx_13106_city_2024_lsld_op</fileIdentifier>
+  <fileIdentifier>udx_13106_city_2025_op</fileIdentifier>
   <language>
     <isoCode>jpn</isoCode>
   </language>
   <characterSet>004</characterSet>
-  <parentIdentifier>udx_13106_city_2024_lsld_op</parentIdentifier>
+  <parentIdentifier>udx_13106_city_2025_op</parentIdentifier>
   <hierarchyLevel>005</hierarchyLevel>
   <contact>
-    <organisationName>東京都都市整備局都市づくり政策部広域調整課</organisationName>
+    <organisationName>台東区都市づくり部都市計画課</organisationName>
     <contactInfo>
       <phone>
-        <voice>03-5388-3227</voice>
-        <facsimile>03-5388-1351</facsimile>
+        <voice> 03-5246-1364</voice>
+        <facsimile>03-5246-1359</facsimile>
       </phone>
       <address>
-        <deliveryPoint>西新宿2-8-1</deliveryPoint>
-        <city>新宿区</city>
+        <deliveryPoint>東上野４-５-６</deliveryPoint>
+        <city>台東区</city>
         <administrativeArea>東京都</administrativeArea>
-        <postalCode>163-8001</postalCode>
+        <postalCode>110-8615</postalCode>
         <country>jpn</country>
-        <electronicMailAddress>S0000170＠section.metro.tokyo.jp</electronicMailAddress>
       </address>
     </contactInfo>
     <role>010</role>
   </contact>
-  <dateStamp>2024-12-02</dateStamp>
+  <dateStamp>2026-03-31</dateStamp>
   <metadataStandardName>JMP</metadataStandardName>
   <metadataStandardVersion>2.0</metadataStandardVersion>
 </MD_Metadata>
