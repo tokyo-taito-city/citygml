@@ -144680,7 +144680,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_7588be65-6723-4f35-a4f9-ffcb7c3f0e51">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:measuredHeight uom="m">8.6</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
@@ -145139,7 +145139,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1c1cef9b-6196-4738-aa3a-ab0c0b52dff8">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:measuredHeight uom="m">29.6</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
@@ -159529,7 +159529,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_038d6cc2-0603-437c-a37a-b6c634452fc5">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:measuredHeight uom="m">17.7</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
@@ -162028,7 +162028,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106019002</gen:value>
 			</gen:stringAttribute>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
 			<bldg:measuredHeight uom="m">15.7</bldg:measuredHeight>
 			<bldg:storeysAboveGround>5</bldg:storeysAboveGround>
@@ -188037,7 +188037,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_fa4d59a4-70c6-40a1-9355-49c1fc2f2ef3">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:measuredHeight uom="m">12.9</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
@@ -194178,7 +194178,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a77adcba-8ce8-4b4f-a740-b5317a021eef">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:measuredHeight uom="m">26.3</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
@@ -221495,7 +221495,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_15a603f4-97a7-44c2-b066-e0bdf7cf1556">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:measuredHeight uom="m">21.8</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
@@ -302699,7 +302699,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_a01166b6-444a-482b-a44e-55062e69a867">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:measuredHeight uom="m">26.7</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
@@ -339111,7 +339111,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_02edc014-2357-449d-ae15-8b52e9666828">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:measuredHeight uom="m">13.2</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
@@ -346828,7 +346828,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_1cf35a58-3c6c-4bbd-93ff-2cadd0667bf3">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:measuredHeight uom="m">20.3</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
@@ -352924,7 +352924,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106019001</gen:value>
 			</gen:stringAttribute>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">413</bldg:usage>
 			<bldg:measuredHeight uom="m">20.8</bldg:measuredHeight>
 			<bldg:storeysAboveGround>5</bldg:storeysAboveGround>
@@ -370874,7 +370874,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106019002</gen:value>
 			</gen:stringAttribute>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">412</bldg:usage>
 			<bldg:measuredHeight uom="m">16.9</bldg:measuredHeight>
 			<bldg:storeysAboveGround>5</bldg:storeysAboveGround>
@@ -417067,7 +417067,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_def42698-5a36-4244-8466-0fa456fd395c">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:measuredHeight uom="m">22.7</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
@@ -431959,7 +431959,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_f501aef4-8ad7-4191-a507-19f5a12e5faa">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:measuredHeight uom="m">34.1</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
@@ -443641,7 +443641,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106019001</gen:value>
 			</gen:stringAttribute>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">401</bldg:usage>
 			<bldg:measuredHeight uom="m">31.2</bldg:measuredHeight>
 			<bldg:storeysAboveGround>9</bldg:storeysAboveGround>
@@ -499332,7 +499332,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106019002</gen:value>
 			</gen:stringAttribute>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">411</bldg:usage>
 			<bldg:measuredHeight uom="m">29.6</bldg:measuredHeight>
 			<bldg:storeysAboveGround>2</bldg:storeysAboveGround>

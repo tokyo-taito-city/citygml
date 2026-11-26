@@ -149613,7 +149613,7 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_eab0fb84-ad86-4dc1-929c-5aa60c37b297">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
 					<gml:surfaceMember>
@@ -183104,7 +183104,7 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_4915f2e9-010a-48b3-8607-d4e34a2abf0c">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
+			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:measuredHeight uom="m">4.1</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
