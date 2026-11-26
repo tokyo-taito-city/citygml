@@ -16246,9 +16246,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>8</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
 			<bldg:measuredHeight uom="m">5.3</bldg:measuredHeight>
@@ -23617,9 +23614,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>4</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
@@ -33446,9 +33440,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>4</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
@@ -59305,9 +59296,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>8</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
 			<bldg:measuredHeight uom="m">7.9</bldg:measuredHeight>
@@ -69078,9 +69066,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>8</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>
@@ -93217,9 +93202,6 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="説明注記">
 				<gen:value>トイレ</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>8</gen:value>
 			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">9999</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">454</bldg:usage>

@@ -102537,9 +102537,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
@@ -138204,9 +138201,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
@@ -200683,9 +200677,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>30</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
@@ -265707,9 +265698,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>30</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
@@ -267103,9 +267091,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
@@ -308732,9 +308717,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -316430,9 +316412,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>30</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
@@ -392953,9 +392932,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -403210,9 +403186,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
@@ -449419,9 +449392,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -472232,9 +472202,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
 			</gen:stringAttribute>
@@ -481108,9 +481075,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
@@ -513818,9 +513782,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
@@ -574577,9 +574538,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
@@ -576221,9 +576179,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
@@ -604772,9 +604727,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
@@ -631143,9 +631095,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>30</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
@@ -652141,9 +652090,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
@@ -660189,9 +660135,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>34</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
@@ -693084,9 +693027,6 @@
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
-			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
@@ -693612,9 +693552,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>1</gen:value>
@@ -734009,9 +733946,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>22</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>2</gen:value>
@@ -781782,9 +781716,6 @@
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="大字・町コード">
-				<gen:value>34</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
