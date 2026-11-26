@@ -135,6 +135,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-568</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">48.14975</uro:buildingRoofEdgeArea>
@@ -342,6 +349,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-720</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">66.62814</uro:buildingRoofEdgeArea>
@@ -504,6 +518,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-764</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">63.60128</uro:buildingRoofEdgeArea>
@@ -666,6 +687,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-621</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">64.27673</uro:buildingRoofEdgeArea>
@@ -927,6 +955,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1191</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">270.78696</uro:buildingRoofEdgeArea>
@@ -1078,6 +1113,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-561</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">76.46343</uro:buildingRoofEdgeArea>
@@ -1240,6 +1282,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-789</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">33.35029</uro:buildingRoofEdgeArea>
@@ -1456,6 +1505,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1375</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">301.16082</uro:buildingRoofEdgeArea>
@@ -1618,6 +1674,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-654</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">101.51210</uro:buildingRoofEdgeArea>
@@ -1834,6 +1897,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-855</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">117.00884</uro:buildingRoofEdgeArea>
@@ -2014,6 +2084,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-686</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">137.11092</uro:buildingRoofEdgeArea>
@@ -2194,6 +2271,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-562</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">111.62285</uro:buildingRoofEdgeArea>
@@ -2374,6 +2458,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-777</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">207.11488</uro:buildingRoofEdgeArea>
@@ -2536,6 +2627,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-647</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">107.02930</uro:buildingRoofEdgeArea>
@@ -2698,6 +2796,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-529</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">73.33192</uro:buildingRoofEdgeArea>
@@ -2896,6 +3001,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1298</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">309.24149</uro:buildingRoofEdgeArea>
@@ -3058,6 +3170,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1208</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">66.70035</uro:buildingRoofEdgeArea>
@@ -3220,6 +3339,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1004</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">47.66276</uro:buildingRoofEdgeArea>
@@ -3391,6 +3517,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1154</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">177.92694</uro:buildingRoofEdgeArea>
@@ -3542,6 +3675,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-521</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">51.03077</uro:buildingRoofEdgeArea>
@@ -3695,6 +3835,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1242</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
@@ -3856,6 +4003,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-490</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">36.67105</uro:buildingRoofEdgeArea>
@@ -4018,6 +4172,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1178</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">112.78770</uro:buildingRoofEdgeArea>
@@ -4169,6 +4330,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-528</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">179.86122</uro:buildingRoofEdgeArea>
@@ -4349,6 +4517,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-861</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">44.80753</uro:buildingRoofEdgeArea>
@@ -4500,6 +4675,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-539</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">38.23192</uro:buildingRoofEdgeArea>
@@ -4662,6 +4844,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-952</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">58.86192</uro:buildingRoofEdgeArea>
@@ -4842,6 +5031,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1141</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">69.55683</uro:buildingRoofEdgeArea>
@@ -5049,6 +5245,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-723</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">76.17216</uro:buildingRoofEdgeArea>
@@ -5211,6 +5414,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-682</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">53.61880</uro:buildingRoofEdgeArea>
@@ -5380,6 +5590,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-564</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">49.79623</uro:buildingRoofEdgeArea>
@@ -5542,6 +5759,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1268</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">33.24420</uro:buildingRoofEdgeArea>
@@ -5693,6 +5917,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-496</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">89.37682</uro:buildingRoofEdgeArea>
@@ -5855,6 +6086,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-701</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">57.11530</uro:buildingRoofEdgeArea>
@@ -6017,6 +6255,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-685</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">34.13841</uro:buildingRoofEdgeArea>
@@ -6179,6 +6424,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1205</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">41.37015</uro:buildingRoofEdgeArea>
@@ -6341,6 +6593,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-768</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">25.88823</uro:buildingRoofEdgeArea>
@@ -6512,6 +6771,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-736</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">74.98508</uro:buildingRoofEdgeArea>
@@ -6663,6 +6929,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-479</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">23.61673</uro:buildingRoofEdgeArea>
@@ -6816,6 +7089,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-38506</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
@@ -7013,6 +7293,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-756</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">191.63964</uro:buildingRoofEdgeArea>
@@ -7175,6 +7462,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-649</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">149.43595</uro:buildingRoofEdgeArea>
@@ -7364,6 +7658,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1132</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">41.85721</uro:buildingRoofEdgeArea>
@@ -7526,6 +7827,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-841</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">61.38290</uro:buildingRoofEdgeArea>
@@ -7688,6 +7996,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-679</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">84.37732</uro:buildingRoofEdgeArea>
@@ -7850,6 +8165,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-688</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">31.22536</uro:buildingRoofEdgeArea>
@@ -8012,6 +8334,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-573</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">45.66886</uro:buildingRoofEdgeArea>
@@ -8174,6 +8503,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-922</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">76.00625</uro:buildingRoofEdgeArea>
@@ -8336,6 +8672,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-577</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">58.56975</uro:buildingRoofEdgeArea>
@@ -8526,6 +8869,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-38504</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
@@ -8687,6 +9037,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-864</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">87.44266</uro:buildingRoofEdgeArea>
@@ -8849,6 +9206,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-747</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">80.86575</uro:buildingRoofEdgeArea>
@@ -9018,6 +9382,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-500</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">162.81266</uro:buildingRoofEdgeArea>
@@ -9180,6 +9551,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1389</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">53.54910</uro:buildingRoofEdgeArea>
@@ -9333,6 +9711,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-652</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
@@ -9539,6 +9924,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-843</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">31.51570</uro:buildingRoofEdgeArea>
@@ -9701,6 +10093,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-956</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">44.81295</uro:buildingRoofEdgeArea>
@@ -9863,6 +10262,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1468</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">65.05519</uro:buildingRoofEdgeArea>
@@ -10097,6 +10503,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1471</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">207.03080</uro:buildingRoofEdgeArea>
@@ -10295,6 +10708,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-950</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">95.60658</uro:buildingRoofEdgeArea>
@@ -10565,6 +10985,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-814</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">192.13340</uro:buildingRoofEdgeArea>
@@ -10727,6 +11154,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1470</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">164.57539</uro:buildingRoofEdgeArea>
@@ -10889,6 +11323,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-821</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">55.84144</uro:buildingRoofEdgeArea>
@@ -11040,6 +11481,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-698</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">37.83982</uro:buildingRoofEdgeArea>
@@ -11202,6 +11650,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-943</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">103.85421</uro:buildingRoofEdgeArea>
@@ -11400,6 +11855,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-794</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">39.14982</uro:buildingRoofEdgeArea>
@@ -11562,6 +12024,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-741</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">55.73735</uro:buildingRoofEdgeArea>
@@ -11731,6 +12200,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-644</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">76.76280</uro:buildingRoofEdgeArea>
@@ -11893,6 +12369,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-487</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">49.32667</uro:buildingRoofEdgeArea>
@@ -12055,6 +12538,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1368</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">87.91562</uro:buildingRoofEdgeArea>
@@ -12217,6 +12707,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-696</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">44.54356</uro:buildingRoofEdgeArea>
@@ -12379,6 +12876,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-655</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">86.85460</uro:buildingRoofEdgeArea>
@@ -12541,6 +13045,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1402</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">107.18825</uro:buildingRoofEdgeArea>
@@ -12712,6 +13223,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1033</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">48.89147</uro:buildingRoofEdgeArea>
@@ -12872,6 +13390,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-580</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">53.68945</uro:buildingRoofEdgeArea>
@@ -13034,6 +13559,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-761</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">71.88160</uro:buildingRoofEdgeArea>
@@ -13196,6 +13728,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1358</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">78.21239</uro:buildingRoofEdgeArea>
@@ -13376,6 +13915,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-695</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">50.19027</uro:buildingRoofEdgeArea>
@@ -13527,6 +14073,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-586</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">52.77250</uro:buildingRoofEdgeArea>
@@ -13705,6 +14258,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-558</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">85.61209</uro:buildingRoofEdgeArea>
@@ -13903,6 +14463,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-926</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">107.68545</uro:buildingRoofEdgeArea>
@@ -14074,6 +14641,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-907</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">40.59728</uro:buildingRoofEdgeArea>
@@ -14272,6 +14846,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1011</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">628.81261</uro:buildingRoofEdgeArea>
@@ -14423,6 +15004,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-650</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">45.89353</uro:buildingRoofEdgeArea>
@@ -14574,6 +15162,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-588</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">68.85799</uro:buildingRoofEdgeArea>
@@ -14736,6 +15331,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1120</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">39.68134</uro:buildingRoofEdgeArea>
@@ -14898,6 +15500,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-905</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">71.87136</uro:buildingRoofEdgeArea>
@@ -15060,6 +15669,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1279</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">188.48889</uro:buildingRoofEdgeArea>
@@ -15222,6 +15838,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-635</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">39.13209</uro:buildingRoofEdgeArea>
@@ -15391,6 +16014,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-473</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">43.82466</uro:buildingRoofEdgeArea>
@@ -15562,6 +16192,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-744</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">39.64505</uro:buildingRoofEdgeArea>
@@ -15832,6 +16469,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1233</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">353.14859</uro:buildingRoofEdgeArea>
@@ -15994,6 +16638,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1251</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">75.50633</uro:buildingRoofEdgeArea>
@@ -16156,6 +16807,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1365</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">75.86352</uro:buildingRoofEdgeArea>
@@ -16307,6 +16965,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-582</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">52.10718</uro:buildingRoofEdgeArea>
@@ -16458,6 +17123,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-507</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">50.09230</uro:buildingRoofEdgeArea>
@@ -16620,6 +17292,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1119</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">68.66562</uro:buildingRoofEdgeArea>
@@ -16771,6 +17450,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-565</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">24.67302</uro:buildingRoofEdgeArea>
@@ -16933,6 +17619,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-672</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">52.16830</uro:buildingRoofEdgeArea>
@@ -17131,6 +17824,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-1166</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">62.87300</uro:buildingRoofEdgeArea>
@@ -17282,6 +17982,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-570</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">48.84217</uro:buildingRoofEdgeArea>
@@ -17444,6 +18151,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-966</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">183.95125</uro:buildingRoofEdgeArea>
@@ -17613,6 +18327,13 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-538</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:buildingDetails>
 				<uro:BuildingDetails>
 					<uro:buildingRoofEdgeArea uom="m2">150.64053</uro:buildingRoofEdgeArea>
