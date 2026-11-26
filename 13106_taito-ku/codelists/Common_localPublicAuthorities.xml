@@ -1,16 +1,76 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="Common_localPublicAuthoritiesType">
-	<gml:name>Common_localPublicAuthoritiesType</gml:name>
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_dd988bf1-5047-4c9f-9971-08088ceb17d9">
+	<gml:name>Common_localPublicAuthorities</gml:name>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1">
 			<gml:description>北海道</gml:description>
-			<gml:name>01000</gml:name>
+			<gml:name>01</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id2">
 			<gml:description>北海道札幌市</gml:description>
 			<gml:name>01100</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1789">
+			<gml:description>北海道札幌市中央区</gml:description>
+			<gml:name>01101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1790">
+			<gml:description>北海道札幌市北区</gml:description>
+			<gml:name>01102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1791">
+			<gml:description>北海道札幌市東区</gml:description>
+			<gml:name>01103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1792">
+			<gml:description>北海道札幌市白石区</gml:description>
+			<gml:name>01104</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1793">
+			<gml:description>北海道札幌市豊平区</gml:description>
+			<gml:name>01105</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1794">
+			<gml:description>北海道札幌市南区</gml:description>
+			<gml:name>01106</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1795">
+			<gml:description>北海道札幌市西区</gml:description>
+			<gml:name>01107</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1796">
+			<gml:description>北海道札幌市厚別区</gml:description>
+			<gml:name>01108</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1797">
+			<gml:description>北海道札幌市手稲区</gml:description>
+			<gml:name>01109</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1798">
+			<gml:description>北海道札幌市清田区</gml:description>
+			<gml:name>01110</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -1084,7 +1144,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id181">
 			<gml:description>青森県</gml:description>
-			<gml:name>02000</gml:name>
+			<gml:name>02</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -1330,7 +1390,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id222">
 			<gml:description>岩手県</gml:description>
-			<gml:name>03000</gml:name>
+			<gml:name>03</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -1534,13 +1594,43 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id256">
 			<gml:description>宮城県</gml:description>
-			<gml:name>04000</gml:name>
+			<gml:name>04</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id257">
 			<gml:description>宮城県仙台市</gml:description>
 			<gml:name>04100</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1799">
+			<gml:description>宮城県仙台市青葉区</gml:description>
+			<gml:name>04101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1800">
+			<gml:description>宮城県仙台市宮城野区</gml:description>
+			<gml:name>04102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1801">
+			<gml:description>宮城県仙台市若林区</gml:description>
+			<gml:name>04103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1802">
+			<gml:description>宮城県仙台市太白区</gml:description>
+			<gml:name>04104</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1803">
+			<gml:description>宮城県仙台市泉区</gml:description>
+			<gml:name>04105</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -1750,7 +1840,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id292">
 			<gml:description>秋田県</gml:description>
-			<gml:name>05000</gml:name>
+			<gml:name>05</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -1906,7 +1996,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id318">
 			<gml:description>山形県</gml:description>
-			<gml:name>06000</gml:name>
+			<gml:name>06</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -2122,7 +2212,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id354">
 			<gml:description>福島県</gml:description>
-			<gml:name>07000</gml:name>
+			<gml:name>07</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -2482,7 +2572,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id414">
 			<gml:description>茨城県</gml:description>
-			<gml:name>08000</gml:name>
+			<gml:name>08</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -2752,7 +2842,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id459">
 			<gml:description>栃木県</gml:description>
-			<gml:name>09000</gml:name>
+			<gml:name>09</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -2908,7 +2998,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id485">
 			<gml:description>群馬県</gml:description>
-			<gml:name>10000</gml:name>
+			<gml:name>10</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -3124,13 +3214,73 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id521">
 			<gml:description>埼玉県</gml:description>
-			<gml:name>11000</gml:name>
+			<gml:name>11</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id522">
 			<gml:description>埼玉県さいたま市</gml:description>
 			<gml:name>11100</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1804">
+			<gml:description>埼玉県さいたま市西区</gml:description>
+			<gml:name>11101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1805">
+			<gml:description>埼玉県さいたま市北区</gml:description>
+			<gml:name>11102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1806">
+			<gml:description>埼玉県さいたま市大宮区</gml:description>
+			<gml:name>11103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1807">
+			<gml:description>埼玉県さいたま市見沼区</gml:description>
+			<gml:name>11104</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1808">
+			<gml:description>埼玉県さいたま市中央区</gml:description>
+			<gml:name>11105</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1809">
+			<gml:description>埼玉県さいたま市桜区</gml:description>
+			<gml:name>11106</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1810">
+			<gml:description>埼玉県さいたま市浦和区</gml:description>
+			<gml:name>11107</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1811">
+			<gml:description>埼玉県さいたま市南区</gml:description>
+			<gml:name>11108</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1812">
+			<gml:description>埼玉県さいたま市緑区</gml:description>
+			<gml:name>11109</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1813">
+			<gml:description>埼玉県さいたま市岩槻区</gml:description>
+			<gml:name>11110</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -3508,13 +3658,49 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id585">
 			<gml:description>千葉県</gml:description>
-			<gml:name>12000</gml:name>
+			<gml:name>12</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id586">
 			<gml:description>千葉県千葉市</gml:description>
 			<gml:name>12100</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1814">
+			<gml:description>千葉県千葉市中央区</gml:description>
+			<gml:name>12101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1815">
+			<gml:description>千葉県千葉市花見川区</gml:description>
+			<gml:name>12102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1816">
+			<gml:description>千葉県千葉市稲毛区</gml:description>
+			<gml:name>12103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1817">
+			<gml:description>千葉県千葉市若葉区</gml:description>
+			<gml:name>12104</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1818">
+			<gml:description>千葉県千葉市緑区</gml:description>
+			<gml:name>12105</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1819">
+			<gml:description>千葉県千葉市美浜区</gml:description>
+			<gml:name>12106</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -3838,7 +4024,13 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id640">
 			<gml:description>東京都</gml:description>
-			<gml:name>13000</gml:name>
+			<gml:name>13</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1964">
+			<gml:description>東京都特別区</gml:description>
+			<gml:name>13100</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -4216,7 +4408,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id703">
 			<gml:description>神奈川県</gml:description>
-			<gml:name>14000</gml:name>
+			<gml:name>14</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -4226,15 +4418,183 @@
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1820">
+			<gml:description>神奈川県横浜市鶴見区</gml:description>
+			<gml:name>14101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1821">
+			<gml:description>神奈川県横浜市神奈川区</gml:description>
+			<gml:name>14102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1822">
+			<gml:description>神奈川県横浜市西区</gml:description>
+			<gml:name>14103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1823">
+			<gml:description>神奈川県横浜市中区</gml:description>
+			<gml:name>14104</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1824">
+			<gml:description>神奈川県横浜市南区</gml:description>
+			<gml:name>14105</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1825">
+			<gml:description>神奈川県横浜市保土ケ谷区</gml:description>
+			<gml:name>14106</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1826">
+			<gml:description>神奈川県横浜市磯子区</gml:description>
+			<gml:name>14107</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1827">
+			<gml:description>神奈川県横浜市金沢区</gml:description>
+			<gml:name>14108</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1828">
+			<gml:description>神奈川県横浜市港北区</gml:description>
+			<gml:name>14109</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1829">
+			<gml:description>神奈川県横浜市戸塚区</gml:description>
+			<gml:name>14110</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1830">
+			<gml:description>神奈川県横浜市港南区</gml:description>
+			<gml:name>14111</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1831">
+			<gml:description>神奈川県横浜市旭区</gml:description>
+			<gml:name>14112</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1832">
+			<gml:description>神奈川県横浜市緑区</gml:description>
+			<gml:name>14113</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1833">
+			<gml:description>神奈川県横浜市瀬谷区</gml:description>
+			<gml:name>14114</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1834">
+			<gml:description>神奈川県横浜市栄区</gml:description>
+			<gml:name>14115</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1835">
+			<gml:description>神奈川県横浜市泉区</gml:description>
+			<gml:name>14116</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1836">
+			<gml:description>神奈川県横浜市青葉区</gml:description>
+			<gml:name>14117</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1837">
+			<gml:description>神奈川県横浜市都筑区</gml:description>
+			<gml:name>14118</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id705">
 			<gml:description>神奈川県川崎市</gml:description>
 			<gml:name>14130</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1838">
+			<gml:description>神奈川県川崎市川崎区</gml:description>
+			<gml:name>14131</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1839">
+			<gml:description>神奈川県川崎市幸区</gml:description>
+			<gml:name>14132</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1840">
+			<gml:description>神奈川県川崎市中原区</gml:description>
+			<gml:name>14133</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1841">
+			<gml:description>神奈川県川崎市高津区</gml:description>
+			<gml:name>14134</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1842">
+			<gml:description>神奈川県川崎市多摩区</gml:description>
+			<gml:name>14135</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1843">
+			<gml:description>神奈川県川崎市宮前区</gml:description>
+			<gml:name>14136</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1844">
+			<gml:description>神奈川県川崎市麻生区</gml:description>
+			<gml:name>14137</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id706">
 			<gml:description>神奈川県相模原市</gml:description>
 			<gml:name>14150</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1845">
+			<gml:description>神奈川県相模原市緑区</gml:description>
+			<gml:name>14151</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1846">
+			<gml:description>神奈川県相模原市中央区</gml:description>
+			<gml:name>14152</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1847">
+			<gml:description>神奈川県相模原市南区</gml:description>
+			<gml:name>14153</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -4420,13 +4780,61 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id737">
 			<gml:description>新潟県</gml:description>
-			<gml:name>15000</gml:name>
+			<gml:name>15</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id738">
 			<gml:description>新潟県新潟市</gml:description>
 			<gml:name>15100</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1848">
+			<gml:description>新潟県新潟市北区</gml:description>
+			<gml:name>15101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1849">
+			<gml:description>新潟県新潟市東区</gml:description>
+			<gml:name>15102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1850">
+			<gml:description>新潟県新潟市中央区</gml:description>
+			<gml:name>15103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1851">
+			<gml:description>新潟県新潟市江南区</gml:description>
+			<gml:name>15104</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1852">
+			<gml:description>新潟県新潟市秋葉区</gml:description>
+			<gml:name>15105</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1853">
+			<gml:description>新潟県新潟市南区</gml:description>
+			<gml:name>15106</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1854">
+			<gml:description>新潟県新潟市西区</gml:description>
+			<gml:name>15107</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1855">
+			<gml:description>新潟県新潟市西蒲区</gml:description>
+			<gml:name>15108</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -4606,7 +5014,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id768">
 			<gml:description>富山県</gml:description>
-			<gml:name>16000</gml:name>
+			<gml:name>16</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -4702,7 +5110,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id784">
 			<gml:description>石川県</gml:description>
-			<gml:name>17000</gml:name>
+			<gml:name>17</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -4822,7 +5230,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id804">
 			<gml:description>福井県</gml:description>
-			<gml:name>18000</gml:name>
+			<gml:name>18</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -4930,7 +5338,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id822">
 			<gml:description>山梨県</gml:description>
-			<gml:name>19000</gml:name>
+			<gml:name>19</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -5098,7 +5506,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id850">
 			<gml:description>長野県</gml:description>
-			<gml:name>20000</gml:name>
+			<gml:name>20</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -5566,7 +5974,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id928">
 			<gml:description>岐阜県</gml:description>
-			<gml:name>21000</gml:name>
+			<gml:name>21</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -5824,7 +6232,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id971">
 			<gml:description>静岡県</gml:description>
-			<gml:name>22000</gml:name>
+			<gml:name>22</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -5834,9 +6242,69 @@
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1856">
+			<gml:description>静岡県静岡市葵区</gml:description>
+			<gml:name>22101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1857">
+			<gml:description>静岡県静岡市駿河区</gml:description>
+			<gml:name>22102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1858">
+			<gml:description>静岡県静岡市清水区</gml:description>
+			<gml:name>22103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id973">
 			<gml:description>静岡県浜松市</gml:description>
 			<gml:name>22130</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1859">
+			<gml:description>静岡県浜松市中区</gml:description>
+			<gml:name>22131</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1860">
+			<gml:description>静岡県浜松市東区</gml:description>
+			<gml:name>22132</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1861">
+			<gml:description>静岡県浜松市西区</gml:description>
+			<gml:name>22133</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1862">
+			<gml:description>静岡県浜松市南区</gml:description>
+			<gml:name>22134</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1863">
+			<gml:description>静岡県浜松市北区</gml:description>
+			<gml:name>22135</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1864">
+			<gml:description>静岡県浜松市浜北区</gml:description>
+			<gml:name>22136</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1865">
+			<gml:description>静岡県浜松市天竜区</gml:description>
+			<gml:name>22137</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -6040,13 +6508,109 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1007">
 			<gml:description>愛知県</gml:description>
-			<gml:name>23000</gml:name>
+			<gml:name>23</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1008">
 			<gml:description>愛知県名古屋市</gml:description>
 			<gml:name>23100</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1866">
+			<gml:description>愛知県名古屋市千種区</gml:description>
+			<gml:name>23101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1867">
+			<gml:description>愛知県名古屋市東区</gml:description>
+			<gml:name>23102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1868">
+			<gml:description>愛知県名古屋市北区</gml:description>
+			<gml:name>23103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1869">
+			<gml:description>愛知県名古屋市西区</gml:description>
+			<gml:name>23104</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1870">
+			<gml:description>愛知県名古屋市中村区</gml:description>
+			<gml:name>23105</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1871">
+			<gml:description>愛知県名古屋市中区</gml:description>
+			<gml:name>23106</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1872">
+			<gml:description>愛知県名古屋市昭和区</gml:description>
+			<gml:name>23107</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1873">
+			<gml:description>愛知県名古屋市瑞穂区</gml:description>
+			<gml:name>23108</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1874">
+			<gml:description>愛知県名古屋市熱田区</gml:description>
+			<gml:name>23109</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1875">
+			<gml:description>愛知県名古屋市中川区</gml:description>
+			<gml:name>23110</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1876">
+			<gml:description>愛知県名古屋市港区</gml:description>
+			<gml:name>23111</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1877">
+			<gml:description>愛知県名古屋市南区</gml:description>
+			<gml:name>23112</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1878">
+			<gml:description>愛知県名古屋市守山区</gml:description>
+			<gml:name>23113</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1879">
+			<gml:description>愛知県名古屋市緑区</gml:description>
+			<gml:name>23114</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1880">
+			<gml:description>愛知県名古屋市名東区</gml:description>
+			<gml:name>23115</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1881">
+			<gml:description>愛知県名古屋市天白区</gml:description>
+			<gml:name>23116</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -6370,7 +6934,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1062">
 			<gml:description>三重県</gml:description>
-			<gml:name>24000</gml:name>
+			<gml:name>24</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -6550,7 +7114,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1092">
 			<gml:description>滋賀県</gml:description>
-			<gml:name>25000</gml:name>
+			<gml:name>25</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -6670,13 +7234,79 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1112">
 			<gml:description>京都府</gml:description>
-			<gml:name>26000</gml:name>
+			<gml:name>26</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1113">
 			<gml:description>京都府京都市</gml:description>
 			<gml:name>26100</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1882">
+			<gml:description>京都府京都市北区</gml:description>
+			<gml:name>26101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1883">
+			<gml:description>京都府京都市上京区</gml:description>
+			<gml:name>26102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1884">
+			<gml:description>京都府京都市左京区</gml:description>
+			<gml:name>26103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1885">
+			<gml:description>京都府京都市中京区</gml:description>
+			<gml:name>26104</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1886">
+			<gml:description>京都府京都市東山区</gml:description>
+			<gml:name>26105</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1887">
+			<gml:description>京都府京都市下京区</gml:description>
+			<gml:name>26106</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1888">
+			<gml:description>京都府京都市南区</gml:description>
+			<gml:name>26107</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1889">
+			<gml:description>京都府京都市右京区</gml:description>
+			<gml:name>26108</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1890">
+			<gml:description>京都府京都市伏見区</gml:description>
+			<gml:name>26109</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1891">
+			<gml:description>京都府京都市山科区</gml:description>
+			<gml:name>26110</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1892">
+			<gml:description>京都府京都市西京区</gml:description>
+			<gml:name>26111</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -6832,7 +7462,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1139">
 			<gml:description>大阪府</gml:description>
-			<gml:name>27000</gml:name>
+			<gml:name>27</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -6842,9 +7472,195 @@
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1893">
+			<gml:description>大阪府大阪市都島区</gml:description>
+			<gml:name>27102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1894">
+			<gml:description>大阪府大阪市福島区</gml:description>
+			<gml:name>27103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1895">
+			<gml:description>大阪府大阪市此花区</gml:description>
+			<gml:name>27104</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1896">
+			<gml:description>大阪府大阪市西区</gml:description>
+			<gml:name>27106</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1897">
+			<gml:description>大阪府大阪市港区</gml:description>
+			<gml:name>27107</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1898">
+			<gml:description>大阪府大阪市大正区</gml:description>
+			<gml:name>27108</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1899">
+			<gml:description>大阪府大阪市天王寺区</gml:description>
+			<gml:name>27109</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1900">
+			<gml:description>大阪府大阪市浪速区</gml:description>
+			<gml:name>27111</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1901">
+			<gml:description>大阪府大阪市西淀川区</gml:description>
+			<gml:name>27113</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1902">
+			<gml:description>大阪府大阪市東淀川区</gml:description>
+			<gml:name>27114</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1903">
+			<gml:description>大阪府大阪市東成区</gml:description>
+			<gml:name>27115</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1904">
+			<gml:description>大阪府大阪市生野区</gml:description>
+			<gml:name>27116</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1905">
+			<gml:description>大阪府大阪市旭区</gml:description>
+			<gml:name>27117</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1906">
+			<gml:description>大阪府大阪市城東区</gml:description>
+			<gml:name>27118</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1907">
+			<gml:description>大阪府大阪市阿倍野区</gml:description>
+			<gml:name>27119</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1908">
+			<gml:description>大阪府大阪市住吉区</gml:description>
+			<gml:name>27120</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1909">
+			<gml:description>大阪府大阪市東住吉区</gml:description>
+			<gml:name>27121</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1910">
+			<gml:description>大阪府大阪市西成区</gml:description>
+			<gml:name>27122</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1911">
+			<gml:description>大阪府大阪市淀川区</gml:description>
+			<gml:name>27123</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1912">
+			<gml:description>大阪府大阪市鶴見区</gml:description>
+			<gml:name>27124</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1913">
+			<gml:description>大阪府大阪市住之江区</gml:description>
+			<gml:name>27125</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1914">
+			<gml:description>大阪府大阪市平野区</gml:description>
+			<gml:name>27126</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1915">
+			<gml:description>大阪府大阪市北区</gml:description>
+			<gml:name>27127</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1916">
+			<gml:description>大阪府大阪市中央区</gml:description>
+			<gml:name>27128</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1141">
 			<gml:description>大阪府堺市</gml:description>
 			<gml:name>27140</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1917">
+			<gml:description>大阪府堺市堺区</gml:description>
+			<gml:name>27141</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1918">
+			<gml:description>大阪府堺市中区</gml:description>
+			<gml:name>27142</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1919">
+			<gml:description>大阪府堺市東区</gml:description>
+			<gml:name>27143</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1920">
+			<gml:description>大阪府堺市西区</gml:description>
+			<gml:name>27144</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1921">
+			<gml:description>大阪府堺市南区</gml:description>
+			<gml:name>27145</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1922">
+			<gml:description>大阪府堺市北区</gml:description>
+			<gml:name>27146</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1923">
+			<gml:description>大阪府堺市美原区</gml:description>
+			<gml:name>27147</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -7096,13 +7912,67 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1183">
 			<gml:description>兵庫県</gml:description>
-			<gml:name>28000</gml:name>
+			<gml:name>28</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1184">
 			<gml:description>兵庫県神戸市</gml:description>
 			<gml:name>28100</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1924">
+			<gml:description>兵庫県神戸市東灘区</gml:description>
+			<gml:name>28101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1925">
+			<gml:description>兵庫県神戸市灘区</gml:description>
+			<gml:name>28102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1926">
+			<gml:description>兵庫県神戸市兵庫区</gml:description>
+			<gml:name>28105</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1927">
+			<gml:description>兵庫県神戸市長田区</gml:description>
+			<gml:name>28106</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1928">
+			<gml:description>兵庫県神戸市須磨区</gml:description>
+			<gml:name>28107</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1929">
+			<gml:description>兵庫県神戸市垂水区</gml:description>
+			<gml:name>28108</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1930">
+			<gml:description>兵庫県神戸市北区</gml:description>
+			<gml:name>28109</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1931">
+			<gml:description>兵庫県神戸市中央区</gml:description>
+			<gml:name>28110</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1932">
+			<gml:description>兵庫県神戸市西区</gml:description>
+			<gml:name>28111</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -7348,7 +8218,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1225">
 			<gml:description>奈良県</gml:description>
-			<gml:name>29000</gml:name>
+			<gml:name>29</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -7588,7 +8458,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1265">
 			<gml:description>和歌山県</gml:description>
-			<gml:name>30000</gml:name>
+			<gml:name>30</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -7774,7 +8644,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1296">
 			<gml:description>鳥取県</gml:description>
-			<gml:name>31000</gml:name>
+			<gml:name>31</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -7894,7 +8764,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1316">
 			<gml:description>島根県</gml:description>
-			<gml:name>32000</gml:name>
+			<gml:name>32</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -8014,13 +8884,37 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1336">
 			<gml:description>岡山県</gml:description>
-			<gml:name>33000</gml:name>
+			<gml:name>33</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1337">
 			<gml:description>岡山県岡山市</gml:description>
 			<gml:name>33100</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1933">
+			<gml:description>岡山県岡山市北区</gml:description>
+			<gml:name>33101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1934">
+			<gml:description>岡山県岡山市中区</gml:description>
+			<gml:name>33102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1935">
+			<gml:description>岡山県岡山市東区</gml:description>
+			<gml:name>33103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1936">
+			<gml:description>岡山県岡山市南区</gml:description>
+			<gml:name>33104</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -8182,13 +9076,61 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1364">
 			<gml:description>広島県</gml:description>
-			<gml:name>34000</gml:name>
+			<gml:name>34</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1365">
 			<gml:description>広島県広島市</gml:description>
 			<gml:name>34100</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1937">
+			<gml:description>広島県広島市中区</gml:description>
+			<gml:name>34101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1938">
+			<gml:description>広島県広島市東区</gml:description>
+			<gml:name>34102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1939">
+			<gml:description>広島県広島市南区</gml:description>
+			<gml:name>34103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1940">
+			<gml:description>広島県広島市西区</gml:description>
+			<gml:name>34104</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1941">
+			<gml:description>広島県広島市安佐南区</gml:description>
+			<gml:name>34105</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1942">
+			<gml:description>広島県広島市安佐北区</gml:description>
+			<gml:name>34106</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1943">
+			<gml:description>広島県広島市安芸区</gml:description>
+			<gml:name>34107</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1944">
+			<gml:description>広島県広島市佐伯区</gml:description>
+			<gml:name>34108</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -8326,7 +9268,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1388">
 			<gml:description>山口県</gml:description>
-			<gml:name>35000</gml:name>
+			<gml:name>35</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -8446,7 +9388,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1408">
 			<gml:description>徳島県</gml:description>
-			<gml:name>36000</gml:name>
+			<gml:name>36</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -8596,7 +9538,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1433">
 			<gml:description>香川県</gml:description>
-			<gml:name>37000</gml:name>
+			<gml:name>37</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -8704,7 +9646,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1451">
 			<gml:description>愛媛県</gml:description>
-			<gml:name>38000</gml:name>
+			<gml:name>38</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -8830,7 +9772,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1472">
 			<gml:description>高知県</gml:description>
-			<gml:name>39000</gml:name>
+			<gml:name>39</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -9040,7 +9982,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1507">
 			<gml:description>福岡県</gml:description>
-			<gml:name>40000</gml:name>
+			<gml:name>40</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -9050,9 +9992,93 @@
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1945">
+			<gml:description>福岡県北九州市門司区</gml:description>
+			<gml:name>40101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1946">
+			<gml:description>福岡県北九州市若松区</gml:description>
+			<gml:name>40103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1947">
+			<gml:description>福岡県北九州市戸畑区</gml:description>
+			<gml:name>40105</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1948">
+			<gml:description>福岡県北九州市小倉北区</gml:description>
+			<gml:name>40106</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1949">
+			<gml:description>福岡県北九州市小倉南区</gml:description>
+			<gml:name>40107</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1950">
+			<gml:description>福岡県北九州市八幡東区</gml:description>
+			<gml:name>40108</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1951">
+			<gml:description>福岡県北九州市八幡西区</gml:description>
+			<gml:name>40109</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1509">
 			<gml:description>福岡県福岡市</gml:description>
 			<gml:name>40130</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1952">
+			<gml:description>福岡県福岡市東区</gml:description>
+			<gml:name>40131</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1953">
+			<gml:description>福岡県福岡市博多区</gml:description>
+			<gml:name>40132</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1954">
+			<gml:description>福岡県福岡市中央区</gml:description>
+			<gml:name>40133</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1955">
+			<gml:description>福岡県福岡市南区</gml:description>
+			<gml:name>40134</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1956">
+			<gml:description>福岡県福岡市西区</gml:description>
+			<gml:name>40135</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1957">
+			<gml:description>福岡県福岡市城南区</gml:description>
+			<gml:name>40136</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1958">
+			<gml:description>福岡県福岡市早良区</gml:description>
+			<gml:name>40137</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -9406,7 +10432,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1568">
 			<gml:description>佐賀県</gml:description>
-			<gml:name>41000</gml:name>
+			<gml:name>41</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -9532,7 +10558,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1589">
 			<gml:description>長崎県</gml:description>
-			<gml:name>42000</gml:name>
+			<gml:name>42</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -9664,13 +10690,43 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1611">
 			<gml:description>熊本県</gml:description>
-			<gml:name>43000</gml:name>
+			<gml:name>43</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1612">
 			<gml:description>熊本県熊本市</gml:description>
 			<gml:name>43100</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1959">
+			<gml:description>熊本県熊本市中央区</gml:description>
+			<gml:name>43101</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1960">
+			<gml:description>熊本県熊本市東区</gml:description>
+			<gml:name>43102</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1961">
+			<gml:description>熊本県熊本市西区</gml:description>
+			<gml:name>43103</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1962">
+			<gml:description>熊本県熊本市南区</gml:description>
+			<gml:name>43104</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1963">
+			<gml:description>熊本県熊本市北区</gml:description>
+			<gml:name>43105</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -9940,7 +10996,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1657">
 			<gml:description>大分県</gml:description>
-			<gml:name>44000</gml:name>
+			<gml:name>44</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -10054,7 +11110,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1676">
 			<gml:description>宮崎県</gml:description>
-			<gml:name>45000</gml:name>
+			<gml:name>45</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -10216,7 +11272,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1703">
 			<gml:description>鹿児島県</gml:description>
-			<gml:name>46000</gml:name>
+			<gml:name>46</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -10480,7 +11536,7 @@
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1747">
 			<gml:description>沖縄県</gml:description>
-			<gml:name>47000</gml:name>
+			<gml:name>47</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
@@ -10727,6 +11783,12 @@
 		<gml:Definition gml:id="id1788">
 			<gml:description>沖縄県与那国町</gml:description>
 			<gml:name>47382</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id1789">
+			<gml:description>所属未定</gml:description>
+			<gml:name>13999</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 </gml:Dictionary>

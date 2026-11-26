@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="Building_buildingStructureType">
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_f0b36a83-c2ef-4abc-a5de-8d83bddce386">
 	<gml:name>Building_buildingStructureType</gml:name>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1">
@@ -43,7 +43,6 @@
 			<gml:name>611</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
-	<!-- 2021-01-18 各都市のデータ定義書を踏まえ、以下のコードを追加 -->
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id8">
 			<gml:description>非木造</gml:description>
