@@ -28880,292 +28880,6 @@
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394652_bldg_6697_appearance/tiaf2186.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TIAF2186_p1264_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1264_8">0.8064116 0.9238521 0.8064116 0.9251701 0.7568359 0.9238521 0.8064116 0.9238521</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p758_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p758_1">0.9859188 0.9977324 0.9877751 0.9581594 0.9824219 0.955697 0.9876289 0.9402695 0.9928897 0.9426894 0.9963564 0.9389447 0.9956921 0.9408368 0.9992931 0.9424932 0.9992931 0.995895 0.9882754 0.990827 0.9859188 0.9977324</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1254_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1254_3">0.8398748 0.8391181 0.8866625 0.8539389 0.8866625 0.9087301 0.7885742 0.9087301 0.7885742 0.8553684 0.8398748 0.8391181</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1247_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1247_2">0.71378 0.928557 0.7169763 0.99426 0.5071941 1 0.5058594 0.934246 0.71378 0.928557</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1077_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1077_1">0.6358894 0.9251701 0.5068359 0.9251701 0.5068359 0.921617 0.6358894 0.921617 0.6358894 0.9251701</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1247_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1247_6">0.0014648 0.1039811 0.1307758 0.1039811 0.1307758 0.1273968 0.0613179 0.1257874 0.0613179 0.1388889 0.0101818 0.122709 0.0014648 0.125467 0.0014648 0.1039811</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1246_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1246_3">0.9415548 0.5183859 0.8738313 0.5183859 0.8738313 0.5173775 0.901878 0.5124649 0.901878 0.4905632 0.9415548 0.4905632 0.9415548 0.5183859</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1247_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1247_5">0.1733398 0.1400226 0.1787827 0.1409761 0.1787827 0.2359182 0.1733398 0.2359182 0.1733398 0.1400226</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1250_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1250_3">0.3071606 0.2437642 0.3071571 0.5151643 0.1606972 0.5151642 0.1606973 0.2437642 0.3071606 0.2437642</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1077_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1077_2">0.6376953 0.9251701 0.6376953 0.9219394 0.7541324 0.9219394 0.7541324 0.9232738 0.7550417 0.9232057 0.7550417 0.9251701 0.6376953 0.9251701</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1248_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1248_0">0.4853875 0.8106576 0.4858486 0.807323 0.4824219 0.8073926 0.4862242 0.7834862 0.8221681 0.7834862 0.8189418 0.8066663 0.8205597 0.8069711 0.8200247 0.8106576 0.4853875 0.8106576</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1250_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1250_4">0.1378673 0.5151642 0.0166063 0.5151641 0.0102546 0.3672903 0 0.2437642 0.1340538 0.2437642 0.1343413 0.2458394 0.1378697 0.2458672 0.1378673 0.5151642</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1334_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1334_1">0.71875 0.537415 0.9776007 0.537415 0.9776007 0.591432 0.855531 0.5938116 0.855531 0.5896921 0.71875 0.5917152 0.71875 0.537415</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1253_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1253_2">0.7557418 0.4107959 0.7557418 0.4909297 0.6875 0.4909297 0.6875 0.4107959 0.7557418 0.4107959</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1253_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1253_1">0.9812197 0.7505669 0.9812197 0.9114507 0.9306641 0.9093046 0.9306641 0.7505669 0.9812197 0.7505669</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1334_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1334_0">0.5662598 0.5054408 0.5653298 0.5147392 0.3095703 0.5147392 0.3150243 0.4567838 0.5752116 0.4003409 0.5627297 0.5055127 0.5662598 0.5054408</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1284_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1284_2">0.71875 0.5362812 0.71875 0.530635 0.8452098 0.5197625 0.8452098 0.5245585 0.71875 0.5362812</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1247_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1247_4">0.1308565 0.1450342 0.1308565 0.2409297 0.0014648 0.2409297 0.0014648 0.1450342 0.1308565 0.1450342</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1250_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1250_5">0.9399759 0.9137235 0.9399759 0.9970493 0.9384916 0.9977324 0.9384766 0.9144136 0.9399759 0.9137235</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1250_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1250_0">0.8691557 0.6932867 0.8691557 0.6415691 0.8673086 0.640984 0.8673086 0.6345938 0.9876825 0.6345938 0.9876825 0.6403018 0.9835898 0.6397426 0.9835898 0.6932867 0.8691557 0.6932867</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1247_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1247_0">0.1684663 0.2312433 0.1352539 0.237052 0.1352539 0.1411564 0.1379682 0.1411564 0.1379682 0.2360839 0.1673824 0.229778 0.1673824 0.2167217 0.1684663 0.2167217 0.1684663 0.2312433</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1250_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1250_1">0.5952501 0.9187425 0.5182369 0.9158399 0.5171347 0.9187425 0.5068359 0.9134711 0.5075061 0.9117062 0.5176505 0.9167619 0.5200546 0.9104308 0.5971485 0.9137432 0.5952501 0.9187425</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1264_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1264_5">0.5120728 0.7780926 0.4814453 0.7780926 0.4814453 0.7052155 0.5120728 0.7052155 0.5120728 0.7780926</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1264_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1264_7">0.6451438 0.6884302 0.6451438 0.7025062 0.4828293 0.7034504 0.4828293 0.6884302 0.6451438 0.6884302</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1247_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1247_7">0.208751 0.0924036 0.208751 0.2355601 0.1962431 0.2355601 0.1962431 0.2060397 0.1831055 0.2060397 0.1845787 0.1599994 0.1863445 0.1599994 0.1885823 0.0924036 0.208751 0.0924036</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1246_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1246_0">0.5771484 0.4890037 0.5771484 0.4047619 0.6870084 0.4047619 0.6870086 0.4890046 0.5771484 0.4890037</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1248_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1248_3">0.5986328 0.9195011 0.5986462 0.9178289 0.5995711 0.9178289 0.6001421 0.9195011 0.5986328 0.9195011</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1250_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1250_2">0.7177734 0.6287301 0.7808765 0.5996859 0.7808765 0.5963719 0.7926363 0.5963719 0.7926363 0.5996859 0.8673086 0.6345938 0.8673086 0.640984 0.7177734 0.641117 0.7177734 0.6287301</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1254_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1254_2">0.783707 0.9047723 0.4829102 0.9047723 0.4829102 0.8112245 0.5477217 0.8112245 0.5477217 0.8514106 0.783707 0.8514106 0.783707 0.9047723</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1268_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1268_1">0.8942738 0.7312925 0.8942738 0.7832093 0.7806432 0.7832093 0.7806432 0.7312925 0.8942738 0.7312925</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1253_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1253_3">0.8854929 0.9127603 0.8854929 0.9251701 0.8076172 0.9251701 0.8076172 0.9127603 0.8854929 0.9127603</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1246_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1246_1">0.8694415 0.4206349 0.8694415 0.5174141 0.8738313 0.5173775 0.8738313 0.5183859 0.8291016 0.5183859 0.8291016 0.4206349 0.8694415 0.4206349</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1246_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1246_2">0.9415548 0.5183859 0.9415548 0.4905632 0.986285 0.4763942 0.986285 0.5183859 0.9415548 0.5183859</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1264_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1264_2">0.6891048 0.7780926 0.5602108 0.7780926 0.5602108 0.7052155 0.6891048 0.7052155 0.6891048 0.7780926</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1077_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1077_0">0.5202383 0.3310658 0.3095703 0.3310633 0.3095703 0.3071712 0.5202383 0.3071712 0.5202383 0.3310658</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1247_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1247_1">0.9318332 0.9342934 0.9285663 0.988651 0.9358121 0.9892471 0.9351655 1 0.7169763 0.99426 0.71378 0.928557 0.9318332 0.9342934</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1253_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1253_0">0.7760357 0.4107959 0.7760357 0.474585 0.780555 0.474585 0.780555 0.4856066 0.7557418 0.4909297 0.7557418 0.4107959 0.7760357 0.4107959</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1254_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1254_0">0.0676055 0.7929127 0.0676049 0.7041252 0.0021614 0.7041256 0.0014648 0.6865079 0.4743307 0.6865079 0.4743307 0.7929127 0.0676055 0.7929127</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1247_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1247_3">0.1258735 0.0033109 0.1258735 0.0992063 0.0014648 0.0992063 0.0014648 0.0033109 0.1258735 0.0033109</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p842_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p842_0">0.7031273 0.685941 0.6363923 0.685941 0.6363411 0.6831124 0.3720703 0.647808 0.3799977 0.5587474 0.7169731 0.531822 0.7031273 0.685941</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1254_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1254_1">0.2717295 0.7987528 0.2717295 0.808113 0.478417 0.8081129 0.478417 0.9051574 0.0055512 0.9051574 0.0014648 0.8018072 0.2673841 0.8027059 0.2673934 0.7987528 0.2717295 0.7987528</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p758_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p758_0">0.3096026 0.3893912 0.3095703 0.3840771 0.5567442 0.3328149 0.5567442 0.399093 0.3918997 0.3880225 0.3096026 0.3893912</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1248_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1248_1">0.9133669 0.6938776 0.9017382 0.9112401 0.8974609 0.9112401 0.9072706 0.6938776 0.9133669 0.6938776</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1254_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1254_4">0.8936292 0.9031349 0.8911133 0.9031349 0.8911133 0.8497732 0.8936292 0.8497732 0.8936292 0.9031349</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1248_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1248_2">0.9183356 0.7129906 0.9289455 0.9106516 0.9256658 0.9106516 0.9150391 0.7120181 0.9167674 0.7120181 0.9168207 0.7129906 0.9183356 0.7129906</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1264_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1264_6">0.4828293 0.6884302 0.4828293 0.7034504 0.4814453 0.7040817 0.4814453 0.6884302 0.4828293 0.6884302</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1264_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1264_3">0.5602108 0.7780926 0.524919 0.7780926 0.524919 0.7052155 0.5602108 0.7052155 0.5602108 0.7780926</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1284_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1284_1">0.5771484 0.5181406 0.5807639 0.4911323 0.8289921 0.4911341 0.8251988 0.5181406 0.5771484 0.5181406</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p843_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p843_0">0.370187 0.5163496 0.369653 0.5213382 0.3623869 0.5198629 0.3436938 0.685941 0.0009766 0.685941 0.0107598 0.6112193 0.2410113 0.5623103 0.2382891 0.5444205 0.370187 0.5163496</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1264_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1264_1">0.0009766 0.9988662 0.0009766 0.9121485 0.0819812 0.9121485 0.2441543 0.9250429 0.2442328 0.9128146 0.5053987 0.91825 0.5056781 0.9208153 0.4638548 0.9251301 0.4640132 0.9272 0.3297836 0.9469076 0.3308928 0.9570903 0.2788655 0.9647289 0.2816251 0.9900643 0.2216744 0.9988662 0.0009766 0.9988662</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1264_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1264_0">0.7489306 0.7787189 0.7489306 0.783314 0.7352233 0.7832637 0.7352233 0.7778038 0.7327273 0.7768348 0.7327273 0.7780926 0.6891048 0.7780926 0.6891048 0.7052155 0.7745231 0.7052155 0.7745231 0.7645451 0.7489306 0.7787189</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1284_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1284_0">0.9972169 0.776644 0.9862093 0.9367036 0.9824219 0.9367036 0.9920104 0.776644 0.9972169 0.776644</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p843_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p843_4">0.6829126 0.9186481 0.6494201 0.9161018 0.6476983 0.9203339 0.6376953 0.914966 0.6844107 0.914966 0.6829126 0.9186481</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1268_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1268_0">0.7806432 0.7312925 0.7806432 0.7832093 0.7763672 0.7818549 0.7763672 0.7312925 0.7806432 0.7312925</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p843_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p843_2">0.9404297 0.923295 0.9404297 0.9212483 0.9766055 0.9212483 0.9759036 0.923295 0.9404297 0.923295</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TIAF2186_p1264_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TIAF2186_p1264_4">0.524919 0.7780926 0.5120728 0.7780926 0.5120728 0.7052155 0.524919 0.7052155 0.524919 0.7780926</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
 					<app:imageURI>53394652_bldg_6697_appearance/tk3014841.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
 					<app:target uri="#poly_TK3014841_p64893_1">
@@ -67672,6 +67386,298 @@
 					<app:target uri="#poly_TK3014936_p65220_0">
 						<app:TexCoordList>
 							<app:textureCoordinates ring="#line_TK3014936_p65220_0">2e-7 0.010101 0.0871567 0.010101 0.0871565 0.4027924 0 0.4027924 2e-7 0.010101</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394652_bldg_6697_appearance/tiaf2186.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TIAF2186_p1254_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1254_2">0.783707 0.9047723 0.4829102 0.9047723 0.4829102 0.8112245 0.5477217 0.8112245 0.5477217 0.8514106 0.783707 0.8514106 0.783707 0.9047723</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p843_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p843_4">0.6829126 0.9186481 0.6494201 0.9161018 0.6476983 0.9203339 0.6376953 0.914966 0.6844107 0.914966 0.6829126 0.9186481</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1264_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1264_8">0.8064116 0.9238521 0.8064116 0.9251701 0.7568359 0.9238521 0.8064116 0.9238521</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1247_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1247_0">0.1684663 0.2312433 0.1352539 0.237052 0.1352539 0.1411564 0.1379682 0.1411564 0.1379682 0.2360839 0.1673824 0.229778 0.1673824 0.2167217 0.1684663 0.2167217 0.1684663 0.2312433</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1253_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1253_2">0.7557418 0.4107959 0.7557418 0.4909297 0.6875 0.4909297 0.6875 0.4107959 0.7557418 0.4107959</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1264_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1264_7">0.6451438 0.6884302 0.6451438 0.7025062 0.4828293 0.7034504 0.4828293 0.6884302 0.6451438 0.6884302</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1247_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1247_6">0.0014648 0.1039811 0.1307758 0.1039811 0.1307758 0.1273968 0.0613179 0.1257874 0.0613179 0.1388889 0.0101818 0.122709 0.0014648 0.125467 0.0014648 0.1039811</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1253_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1253_3">0.8854929 0.9127603 0.8854929 0.9251701 0.8076172 0.9251701 0.8076172 0.9127603 0.8854929 0.9127603</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1077_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1077_1">0.6358894 0.9251701 0.5068359 0.9251701 0.5068359 0.921617 0.6358894 0.921617 0.6358894 0.9251701</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1246_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1246_1">0.8694415 0.4206349 0.8694415 0.5174141 0.8738313 0.5173775 0.8738313 0.5183859 0.8291016 0.5183859 0.8291016 0.4206349 0.8694415 0.4206349</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1250_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1250_1">0.5952501 0.9187425 0.5182369 0.9158399 0.5171347 0.9187425 0.5068359 0.9134711 0.5075061 0.9117062 0.5176505 0.9167619 0.5200546 0.9104308 0.5971485 0.9137432 0.5952501 0.9187425</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1248_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1248_2">0.9183356 0.7129906 0.9289455 0.9106516 0.9256658 0.9106516 0.9150391 0.7120181 0.9167674 0.7120181 0.9168207 0.7129906 0.9183356 0.7129906</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1268_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1268_0">0.7806432 0.7312925 0.7806432 0.7832093 0.7763672 0.7818549 0.7763672 0.7312925 0.7806432 0.7312925</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1247_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1247_5">0.1733398 0.1400226 0.1787827 0.1409761 0.1787827 0.2359182 0.1733398 0.2359182 0.1733398 0.1400226</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1246_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1246_2">0.9415548 0.5183859 0.9415548 0.4905632 0.986285 0.4763942 0.986285 0.5183859 0.9415548 0.5183859</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1247_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1247_4">0.1308565 0.1450342 0.1308565 0.2409297 0.0014648 0.2409297 0.0014648 0.1450342 0.1308565 0.1450342</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1264_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1264_2">0.6891048 0.7780926 0.5602108 0.7780926 0.5602108 0.7052155 0.6891048 0.7052155 0.6891048 0.7780926</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1264_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1264_4">0.524919 0.7780926 0.5120728 0.7780926 0.5120728 0.7052155 0.524919 0.7052155 0.524919 0.7780926</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1264_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1264_5">0.5120728 0.7780926 0.4814453 0.7780926 0.4814453 0.7052155 0.5120728 0.7052155 0.5120728 0.7780926</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1250_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1250_2">0.7177734 0.6287301 0.7808765 0.5996859 0.7808765 0.5963719 0.7926363 0.5963719 0.7926363 0.5996859 0.8673086 0.6345938 0.8673086 0.640984 0.7177734 0.641117 0.7177734 0.6287301</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1246_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1246_3">0.9415548 0.5183859 0.8738313 0.5183859 0.8738313 0.5173775 0.901878 0.5124649 0.901878 0.4905632 0.9415548 0.4905632 0.9415548 0.5183859</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1250_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1250_0">0.8691557 0.6932867 0.8691557 0.6415691 0.8673086 0.640984 0.8673086 0.6345938 0.9876825 0.6345938 0.9876825 0.6403018 0.9835898 0.6397426 0.9835898 0.6932867 0.8691557 0.6932867</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p843_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p843_2">0.9404297 0.923295 0.9404297 0.9212483 0.9766055 0.9212483 0.9759036 0.923295 0.9404297 0.923295</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1284_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1284_2">0.71875 0.5362812 0.71875 0.530635 0.8452098 0.5197625 0.8452098 0.5245585 0.71875 0.5362812</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1250_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1250_5">0.9399759 0.9137235 0.9399759 0.9970493 0.9384916 0.9977324 0.9384766 0.9144136 0.9399759 0.9137235</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p758_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p758_1">0.9859188 0.9977324 0.9877751 0.9581594 0.9824219 0.955697 0.9876289 0.9402695 0.9928897 0.9426894 0.9963564 0.9389447 0.9956921 0.9408368 0.9992931 0.9424932 0.9992931 0.995895 0.9882754 0.990827 0.9859188 0.9977324</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1268_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1268_1">0.8942738 0.7312925 0.8942738 0.7832093 0.7806432 0.7832093 0.7806432 0.7312925 0.8942738 0.7312925</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1264_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1264_6">0.4828293 0.6884302 0.4828293 0.7034504 0.4814453 0.7040817 0.4814453 0.6884302 0.4828293 0.6884302</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1247_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1247_7">0.208751 0.0924036 0.208751 0.2355601 0.1962431 0.2355601 0.1962431 0.2060397 0.1831055 0.2060397 0.1845787 0.1599994 0.1863445 0.1599994 0.1885823 0.0924036 0.208751 0.0924036</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1334_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1334_1">0.71875 0.537415 0.9776007 0.537415 0.9776007 0.591432 0.855531 0.5938116 0.855531 0.5896921 0.71875 0.5917152 0.71875 0.537415</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1077_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1077_2">0.6376953 0.9251701 0.6376953 0.9219394 0.7541324 0.9219394 0.7541324 0.9232738 0.7550417 0.9232057 0.7550417 0.9251701 0.6376953 0.9251701</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1253_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1253_0">0.7760357 0.4107959 0.7760357 0.474585 0.780555 0.474585 0.780555 0.4856066 0.7557418 0.4909297 0.7557418 0.4107959 0.7760357 0.4107959</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1248_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1248_3">0.5986328 0.9195011 0.5986462 0.9178289 0.5995711 0.9178289 0.6001421 0.9195011 0.5986328 0.9195011</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1254_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1254_4">0.8936292 0.9031349 0.8911133 0.9031349 0.8911133 0.8497732 0.8936292 0.8497732 0.8936292 0.9031349</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1247_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1247_3">0.1258735 0.0033109 0.1258735 0.0992063 0.0014648 0.0992063 0.0014648 0.0033109 0.1258735 0.0033109</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1264_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1264_0">0.7489306 0.7787189 0.7489306 0.783314 0.7352233 0.7832637 0.7352233 0.7778038 0.7327273 0.7768348 0.7327273 0.7780926 0.6891048 0.7780926 0.6891048 0.7052155 0.7745231 0.7052155 0.7745231 0.7645451 0.7489306 0.7787189</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1264_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1264_3">0.5602108 0.7780926 0.524919 0.7780926 0.524919 0.7052155 0.5602108 0.7052155 0.5602108 0.7780926</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1248_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1248_1">0.9133669 0.6938776 0.9017382 0.9112401 0.8974609 0.9112401 0.9072706 0.6938776 0.9133669 0.6938776</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1284_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1284_0">0.9972169 0.776644 0.9862093 0.9367036 0.9824219 0.9367036 0.9920104 0.776644 0.9972169 0.776644</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1254_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1254_3">0.8398748 0.8391181 0.8866625 0.8539389 0.8866625 0.9087301 0.7885742 0.9087301 0.7885742 0.8553684 0.8398748 0.8391181</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394652_bldg_6697_appearance/tiaf218600.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TIAF2186_p1254_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1254_1">0.2717295 0.7987528 0.2717295 0.808113 0.478417 0.8081129 0.478417 0.9051574 0.0055512 0.9051574 0.0014648 0.8018072 0.2673841 0.8027059 0.2673934 0.7987528 0.2717295 0.7987528</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1250_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1250_4">0.1378673 0.5151642 0.0166063 0.5151641 0.0102546 0.3672903 0 0.2437642 0.1340538 0.2437642 0.1343413 0.2458394 0.1378697 0.2458672 0.1378673 0.5151642</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1247_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1247_1">0.9318332 0.9342934 0.9285663 0.988651 0.9358121 0.9892471 0.9351655 1 0.7169763 0.99426 0.71378 0.928557 0.9318332 0.9342934</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1248_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1248_0">0.4853875 0.8106576 0.4858486 0.807323 0.4824219 0.8073926 0.4862242 0.7834862 0.8221681 0.7834862 0.8189418 0.8066663 0.8205597 0.8069711 0.8200247 0.8106576 0.4853875 0.8106576</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1254_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1254_0">0.0676055 0.7929127 0.0676049 0.7041252 0.0021614 0.7041256 0.0014648 0.6865079 0.4743307 0.6865079 0.4743307 0.7929127 0.0676055 0.7929127</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p758_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p758_0">0.3096026 0.3893912 0.3095703 0.3840771 0.5567442 0.3328149 0.5567442 0.399093 0.3918997 0.3880225 0.3096026 0.3893912</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1264_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1264_1">0.0009766 0.9988662 0.0009766 0.9121485 0.0819812 0.9121485 0.2441543 0.9250429 0.2442328 0.9128146 0.5053987 0.91825 0.5056781 0.9208153 0.4638548 0.9251301 0.4640132 0.9272 0.3297836 0.9469076 0.3308928 0.9570903 0.2788655 0.9647289 0.2816251 0.9900643 0.2216744 0.9988662 0.0009766 0.9988662</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1284_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1284_1">0.5771484 0.5181406 0.5807639 0.4911323 0.8289921 0.4911341 0.8251988 0.5181406 0.5771484 0.5181406</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p842_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p842_0">0.7031273 0.685941 0.6363923 0.685941 0.6363411 0.6831124 0.3720703 0.647808 0.3799977 0.5587474 0.7169731 0.531822 0.7031273 0.685941</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1334_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1334_0">0.5662598 0.5054408 0.5653298 0.5147392 0.3095703 0.5147392 0.3150243 0.4567838 0.5752116 0.4003409 0.5627297 0.5055127 0.5662598 0.5054408</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1250_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1250_3">0.3071606 0.2437642 0.3071571 0.5151643 0.1606972 0.5151642 0.1606973 0.2437642 0.3071606 0.2437642</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p843_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p843_0">0.370187 0.5163496 0.369653 0.5213382 0.3623869 0.5198629 0.3436938 0.685941 0.0009766 0.685941 0.0107598 0.6112193 0.2410113 0.5623103 0.2382891 0.5444205 0.370187 0.5163496</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1077_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1077_0">0.5202383 0.3310658 0.3095703 0.3310633 0.3095703 0.3071712 0.5202383 0.3071712 0.5202383 0.3310658</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1253_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1253_1">0.9812197 0.7505669 0.9812197 0.9114507 0.9306641 0.9093046 0.9306641 0.7505669 0.9812197 0.7505669</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1246_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1246_0">0.5771484 0.4890037 0.5771484 0.4047619 0.6870084 0.4047619 0.6870086 0.4890046 0.5771484 0.4890037</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TIAF2186_p1247_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TIAF2186_p1247_2">0.71378 0.928557 0.7169763 0.99426 0.5071941 1 0.5058594 0.934246 0.71378 0.928557</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
