@@ -36483,72 +36483,6 @@
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394661_bldg_6697_appearance/tk020874.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK020874_p2539_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK020874_p2539_2">0.0774248 0.2102836 0.0774248 0.2503505 0 0.2503505 0 0.2102836 0.0774248 0.2102836</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK020874_p2537_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK020874_p2537_0">0.9994894 0.8455865 0.9994894 0.9830508 0.9311741 0.9830507 0.9311741 0.4978257 0.9641717 0.4978258 0.9641717 0.8455865 0.9994894 0.8455865</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK020874_p2539_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK020874_p2539_0">0.1656186 0.3305085 0.0588174 0.3305085 0.0040487 0.3305085 0.0040486 0.2580602 0.1656186 0.2580602 0.1656186 0.3305085</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK020874_p2535_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK020874_p2535_4">0.2327935 0.9597952 0.2327935 0.6567796 0.3760009 0.6567796 0.3760009 0.6942983 0.4000044 0.8292752 0.3760009 0.9597952 0.2327935 0.9597952</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK020874_p2538_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK020874_p2538_0">0.1700405 0.2542373 0.3057479 0.2542373 0.3057479 0.3278446 0.1700405 0.3278446 0.1700405 0.2542373</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK020874_p2535_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK020874_p2535_0">0.9156983 0.9574094 0.6750973 0.9574094 0.5202429 0.9574094 0.520243 0.6822034 0.9156984 0.6822034 0.9156983 0.9574094</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK020874_p2535_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK020874_p2535_1">0.5202429 0.6358852 0.520243 0.3686441 0.9156984 0.3686441 0.9156983 0.6358852 0.5202429 0.6358852</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK020874_p2535_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK020874_p2535_3">0.4190283 0.6483051 0.5000693 0.6483051 0.5000693 0.9480697 0.4190283 0.9480697 0.4190283 0.6483051</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK020874_p2539_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK020874_p2539_1">0 0.2102836 0 0.0084746 0.1428877 0.0084746 0.1428877 0.0829768 0.0774248 0.2102836 0 0.2102836</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK020874_p2537_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK020874_p2537_1">0.2968584 0.0571207 0.2968584 0.118345 0.2193661 0.118345 0.1971562 0.1615369 0.1538462 0.2457627 0.1538462 0.0571207 0.2968584 0.0571207</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK020874_p2535_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK020874_p2535_2">0.1732837 0.6087173 0.0300763 0.6087173 0.0060729 0.4781973 0.0300763 0.3432204 0.1732837 0.3432204 0.1732837 0.6087173</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK020874_p2535_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK020874_p2535_5">0.213029 0.9565443 0.0060729 0.9565443 0.0060729 0.6567796 0.213029 0.6567796 0.213029 0.9565443</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
 					<app:imageURI>53394661_bldg_6697_appearance/taia2476.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
 					<app:target uri="#poly_TAIA2476_p15104_0">
@@ -60750,6 +60684,72 @@
 					<app:target uri="#poly_TAIA1625_p39335_2">
 						<app:TexCoordList>
 							<app:textureCoordinates ring="#line_TAIA1625_p39335_2">0.6541296 1 0.4757576 1 0.4757576 0.0791884 0.6541296 0.0791884 0.6541296 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394661_bldg_6697_appearance/tk020874.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK020874_p2539_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK020874_p2539_2">0.0774248 0.2102836 0.0774248 0.2503505 0 0.2503505 0 0.2102836 0.0774248 0.2102836</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK020874_p2537_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK020874_p2537_0">0.9994894 0.8455865 0.9994894 0.9830508 0.9311741 0.9830507 0.9311741 0.4978257 0.9641717 0.4978258 0.9641717 0.8455865 0.9994894 0.8455865</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK020874_p2539_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK020874_p2539_0">0.1656186 0.3305085 0.0588174 0.3305085 0.0040487 0.3305085 0.0040486 0.2580602 0.1656186 0.2580602 0.1656186 0.3305085</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK020874_p2535_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK020874_p2535_4">0.2327935 0.9597952 0.2327935 0.6567796 0.3760009 0.6567796 0.3760009 0.6942983 0.4000044 0.8292752 0.3760009 0.9597952 0.2327935 0.9597952</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK020874_p2538_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK020874_p2538_0">0.1700405 0.2542373 0.3057479 0.2542373 0.3057479 0.3278446 0.1700405 0.3278446 0.1700405 0.2542373</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK020874_p2535_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK020874_p2535_0">0.9156983 0.9574094 0.6750973 0.9574094 0.5202429 0.9574094 0.520243 0.6822034 0.9156984 0.6822034 0.9156983 0.9574094</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK020874_p2535_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK020874_p2535_1">0.5202429 0.6358852 0.520243 0.3686441 0.9156984 0.3686441 0.9156983 0.6358852 0.5202429 0.6358852</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK020874_p2535_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK020874_p2535_3">0.4190283 0.6483051 0.5000693 0.6483051 0.5000693 0.9480697 0.4190283 0.9480697 0.4190283 0.6483051</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK020874_p2539_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK020874_p2539_1">0 0.2102836 0 0.0084746 0.1428877 0.0084746 0.1428877 0.0829768 0.0774248 0.2102836 0 0.2102836</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK020874_p2537_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK020874_p2537_1">0.2968584 0.0571207 0.2968584 0.118345 0.2193661 0.118345 0.1971562 0.1615369 0.1538462 0.2457627 0.1538462 0.0571207 0.2968584 0.0571207</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK020874_p2535_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK020874_p2535_2">0.1732837 0.6087173 0.0300763 0.6087173 0.0060729 0.4781973 0.0300763 0.3432204 0.1732837 0.3432204 0.1732837 0.6087173</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK020874_p2535_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK020874_p2535_5">0.213029 0.9565443 0.0060729 0.9565443 0.0060729 0.6567796 0.213029 0.6567796 0.213029 0.9565443</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -307593,7 +307593,6 @@
 			</bldg:lod2Solid>
 			<bldg:boundedBy>
 				<bldg:GroundSurface gml:id="gnd_TK020874_b_0">
-					<core:creationDate>2024-03-15</core:creationDate>
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
 							<gml:surfaceMember>
@@ -307611,7 +307610,6 @@
 			</bldg:boundedBy>
 			<bldg:boundedBy>
 				<bldg:RoofSurface gml:id="roof_TK020874_p2537_0">
-					<core:creationDate>2024-03-15</core:creationDate>
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
 							<gml:surfaceMember>
@@ -307629,7 +307627,6 @@
 			</bldg:boundedBy>
 			<bldg:boundedBy>
 				<bldg:RoofSurface gml:id="roof_TK020874_p2539_0">
-					<core:creationDate>2024-03-15</core:creationDate>
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
 							<gml:surfaceMember>
@@ -307647,7 +307644,6 @@
 			</bldg:boundedBy>
 			<bldg:boundedBy>
 				<bldg:RoofSurface gml:id="roof_TK020874_p2535_1">
-					<core:creationDate>2024-03-15</core:creationDate>
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
 							<gml:surfaceMember>
@@ -307665,7 +307661,6 @@
 			</bldg:boundedBy>
 			<bldg:boundedBy>
 				<bldg:RoofSurface gml:id="roof_TK020874_p2535_0">
-					<core:creationDate>2024-03-15</core:creationDate>
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
 							<gml:surfaceMember>
@@ -307682,26 +307677,7 @@
 				</bldg:RoofSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TK020874_p2537_1">
-					<core:creationDate>2024-03-15</core:creationDate>
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface>
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TK020874_p2537_1">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TK020874_p2537_1">
-											<gml:posList>35.72493680049788 139.77501075785992 4.44702271 35.72494470220748 139.77499908328278 4.44702198 35.72494470220259 139.7749990832556 8.08390904 35.72495027659937 139.77499084721234 9.12626944 35.72496114689649 139.77497478659214 11.15890846 35.724936800497304 139.77501075779736 11.15890978 35.72493680049788 139.77501075785992 4.44702271</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:WallSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TK020874_p2539_2">
-					<core:creationDate>2024-03-15</core:creationDate>
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
 							<gml:surfaceMember>
@@ -307718,8 +307694,24 @@
 				</bldg:WallSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TK020874_p2535_3">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TK020874_p2535_3">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TK020874_p2535_3">
+											<gml:posList>35.72498680841726 139.77492233455857 11.15891052 35.72496494475101 139.77495463764433 11.15890831 35.7249649447813 139.77495463764797 4.44702125 35.72498680847061 139.77492233452813 4.44702345 35.72498680841726 139.77492233455857 11.15891052</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TK020874_p2535_4">
-					<core:creationDate>2024-03-15</core:creationDate>
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
 							<gml:surfaceMember>
@@ -307737,7 +307729,6 @@
 			</bldg:boundedBy>
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TK020874_p2538_0">
-					<core:creationDate>2024-03-15</core:creationDate>
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
 							<gml:surfaceMember>
@@ -307754,8 +307745,24 @@
 				</bldg:WallSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TK020874_p2537_1">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TK020874_p2537_1">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TK020874_p2537_1">
+											<gml:posList>35.72493680049788 139.77501075785992 4.44702271 35.72494470220748 139.77499908328278 4.44702198 35.72494470220259 139.7749990832556 8.08390904 35.72495027659937 139.77499084721234 9.12626944 35.72496114689649 139.77497478659214 11.15890846 35.724936800497304 139.77501075779736 11.15890978 35.72493680049788 139.77501075785992 4.44702271</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TK020874_p2535_5">
-					<core:creationDate>2024-03-15</core:creationDate>
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
 							<gml:surfaceMember>
@@ -307772,26 +307779,7 @@
 				</bldg:WallSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TK020874_p2535_3">
-					<core:creationDate>2024-03-15</core:creationDate>
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface>
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TK020874_p2535_3">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TK020874_p2535_3">
-											<gml:posList>35.72498680841726 139.77492233455857 11.15891052 35.72496494475101 139.77495463764433 11.15890831 35.7249649447813 139.77495463764797 4.44702125 35.72498680847061 139.77492233452813 4.44702345 35.72498680841726 139.77492233455857 11.15891052</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:WallSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TK020874_p2539_1">
-					<core:creationDate>2024-03-15</core:creationDate>
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
 							<gml:surfaceMember>
@@ -307809,7 +307797,6 @@
 			</bldg:boundedBy>
 			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TK020874_p2535_2">
-					<core:creationDate>2024-03-15</core:creationDate>
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
 							<gml:surfaceMember>
