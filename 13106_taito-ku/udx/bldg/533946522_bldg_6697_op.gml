@@ -93518,9 +93518,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -93873,9 +93873,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -94372,9 +94372,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -95947,9 +95947,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -96410,9 +96410,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.81</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -96837,9 +96837,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -97246,9 +97246,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -97575,9 +97575,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.01</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -97984,9 +97984,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -98447,9 +98447,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -98866,9 +98866,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -99239,9 +99239,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -99630,9 +99630,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.58</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -100718,9 +100718,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -101163,9 +101163,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -102035,9 +102035,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -102390,9 +102390,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -102907,9 +102907,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.67</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -103236,9 +103236,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.81</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -103996,9 +103996,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.56</uro:depth>
+					<uro:depth uom="m">1.18</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -104495,9 +104495,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -104904,9 +104904,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -105565,9 +105565,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -105956,9 +105956,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.58</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -106347,9 +106347,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -107129,9 +107129,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -107484,9 +107484,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -107813,9 +107813,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.09</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -108901,9 +108901,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.46</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -109400,9 +109400,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -110723,9 +110723,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -111559,9 +111559,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.07</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -111899,9 +111899,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.55</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -112254,9 +112254,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -112612,9 +112612,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -114425,9 +114425,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -114888,9 +114888,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -115333,9 +115333,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.09</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -115692,9 +115692,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.63</uro:depth>
+					<uro:depth uom="m">1.3</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -116047,9 +116047,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -116501,9 +116501,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -116964,9 +116964,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -117468,9 +117468,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -117823,9 +117823,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.05</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -118214,9 +118214,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -118857,9 +118857,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -119302,9 +119302,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -119631,9 +119631,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -119986,9 +119986,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -120413,9 +120413,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -120771,9 +120771,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -122193,9 +122193,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -122710,9 +122710,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -123155,9 +123155,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -123708,9 +123708,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -124117,9 +124117,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -124598,9 +124598,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.81</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -125097,9 +125097,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -125542,9 +125542,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -125969,9 +125969,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -127143,9 +127143,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -127939,9 +127939,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.01</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -128483,9 +128483,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.47</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.17</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -128964,9 +128964,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -129872,9 +129872,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.65</uro:depth>
+					<uro:depth uom="m">1.35</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -131793,9 +131793,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -132166,9 +132166,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -132917,9 +132917,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -133290,9 +133290,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -133681,9 +133681,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.41</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.11</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -134108,9 +134108,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -134589,9 +134589,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -134944,9 +134944,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -136017,9 +136017,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.67</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -136355,9 +136355,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -136692,9 +136692,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.6</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -137212,9 +137212,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -137567,9 +137567,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -138282,9 +138282,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -138619,9 +138619,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -138974,9 +138974,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -139365,9 +139365,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -140805,9 +140805,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -141358,9 +141358,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -141974,9 +141974,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.46</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.09</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -142740,9 +142740,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.63</uro:depth>
+					<uro:depth uom="m">1.33</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -143257,9 +143257,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -143675,9 +143675,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.49</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.13</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -144120,9 +144120,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -144475,9 +144475,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -144884,9 +144884,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -145941,9 +145941,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.58</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -146368,9 +146368,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.81</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -146777,9 +146777,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.01</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -147168,9 +147168,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -147932,9 +147932,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -148287,9 +148287,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -148660,9 +148660,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -149087,9 +149087,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -149460,9 +149460,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -149833,9 +149833,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.6</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -150278,9 +150278,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -150867,9 +150867,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -151888,9 +151888,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -152271,9 +152271,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.12</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -152752,9 +152752,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -153143,9 +153143,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -153678,9 +153678,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.6</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -154123,9 +154123,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -154824,9 +154824,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -155153,9 +155153,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -155850,9 +155850,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.51</uro:depth>
+					<uro:depth uom="m">1.19</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -156475,9 +156475,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -156884,9 +156884,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -157599,9 +157599,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.81</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -158332,9 +158332,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -158858,9 +158858,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -159423,9 +159423,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.57</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -159796,9 +159796,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -160367,9 +160367,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -161127,9 +161127,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.6</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -161536,9 +161536,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -162597,9 +162597,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -164176,9 +164176,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.58</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -164567,9 +164567,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -165048,9 +165048,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.02</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -165511,9 +165511,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -165974,9 +165974,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.56</uro:depth>
+					<uro:depth uom="m">1.05</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -166440,9 +166440,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.41</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -166984,9 +166984,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -167339,9 +167339,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -167789,9 +167789,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -168162,9 +168162,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -168715,9 +168715,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -169044,9 +169044,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -169741,9 +169741,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -170100,9 +170100,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.71</uro:depth>
+					<uro:depth uom="m">1.38</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -170545,9 +170545,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.43</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.07</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -170918,9 +170918,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -172000,9 +172000,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -172481,9 +172481,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -173223,9 +173223,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -173740,9 +173740,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -174311,9 +174311,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -174640,9 +174640,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -175144,9 +175144,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -175868,9 +175868,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.68</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -176241,9 +176241,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -176799,9 +176799,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.68</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -177271,9 +177271,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -177824,9 +177824,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -178179,9 +178179,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -178526,9 +178526,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -178971,9 +178971,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -179668,9 +179668,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:depth uom="m">0.47</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -180585,9 +180585,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -180940,9 +180940,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -181269,9 +181269,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -181660,9 +181660,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.49</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.17</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -182123,9 +182123,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.45</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.09</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -183751,9 +183751,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -184381,9 +184381,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -184736,9 +184736,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.01</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -185271,9 +185271,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.6</uro:depth>
+					<uro:depth uom="m">1.3</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -185629,9 +185629,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -186774,9 +186774,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -187165,9 +187165,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -187520,9 +187520,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.43</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.07</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -187932,9 +187932,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -188350,9 +188350,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.58</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -188822,9 +188822,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.67</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -189249,9 +189249,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -189748,9 +189748,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.55</uro:depth>
+					<uro:depth uom="m">1.25</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -190463,9 +190463,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -190908,9 +190908,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.05</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -191443,9 +191443,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -191924,9 +191924,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.48</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.18</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -192441,9 +192441,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -192796,9 +192796,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -193125,9 +193125,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -193580,9 +193580,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -193935,9 +193935,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -194362,9 +194362,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -195437,9 +195437,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -195810,9 +195810,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.55</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -196826,9 +196826,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.6</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -197155,9 +197155,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.07</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -197600,9 +197600,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -198556,9 +198556,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:depth uom="m">0.43</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -199028,9 +199028,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -199743,9 +199743,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.51</uro:depth>
+					<uro:depth uom="m">1.19</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -200332,9 +200332,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.64</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -201011,9 +201011,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -201420,9 +201420,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:depth uom="m">0.38</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -201778,9 +201778,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -202214,9 +202214,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -202978,9 +202978,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -203397,9 +203397,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.63</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -203726,9 +203726,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -205506,9 +205506,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.59</uro:depth>
+					<uro:depth uom="m">1.26</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -205879,9 +205879,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -206653,9 +206653,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.13</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -207080,9 +207080,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.66</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -207435,9 +207435,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -207934,9 +207934,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -208433,9 +208433,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -208950,9 +208950,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -209377,9 +209377,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.45</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.07</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -210123,9 +210123,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.58</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -210452,9 +210452,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -210781,9 +210781,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -211253,9 +211253,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -212490,9 +212490,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.6</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -212845,9 +212845,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -213756,9 +213756,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.68</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -214067,9 +214067,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -214656,9 +214656,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -215173,9 +215173,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -215528,9 +215528,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -215973,9 +215973,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.05</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -216526,9 +216526,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -217151,9 +217151,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -217812,9 +217812,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -218167,9 +218167,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -218543,9 +218543,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.56</uro:depth>
+					<uro:depth uom="m">1.18</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -220745,9 +220745,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -221154,9 +221154,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -221566,9 +221566,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.67</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -221993,9 +221993,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -222348,9 +222348,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.66</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -223701,9 +223701,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.49</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.11</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -224146,9 +224146,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -224807,9 +224807,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -225769,9 +225769,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -226214,9 +226214,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -226623,9 +226623,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -227410,9 +227410,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.64</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -227801,9 +227801,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -228309,9 +228309,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -229617,9 +229617,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.04</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -230517,9 +230517,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.68</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -230872,9 +230872,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.01</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -231371,9 +231371,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -231924,9 +231924,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -232369,9 +232369,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -233143,9 +233143,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -233624,9 +233624,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.64</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -234349,9 +234349,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.67</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -234740,9 +234740,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -235177,9 +235177,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.61</uro:depth>
+					<uro:depth uom="m">1.06</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -235748,9 +235748,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -236466,9 +236466,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.5</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -236903,9 +236903,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.55</uro:depth>
+					<uro:depth uom="m">1.17</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -237243,9 +237243,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -237706,9 +237706,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -238160,9 +238160,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -238623,9 +238623,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -239086,9 +239086,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -239603,9 +239603,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -240012,9 +240012,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -240565,9 +240565,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -241001,9 +241001,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.58</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -241446,9 +241446,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -241858,9 +241858,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.51</uro:depth>
+					<uro:depth uom="m">1.2</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -242919,9 +242919,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -243337,9 +243337,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -243944,9 +243944,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -244371,9 +244371,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -244843,9 +244843,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -245252,9 +245252,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -245679,9 +245679,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -246052,9 +246052,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.53</uro:depth>
+					<uro:depth uom="m">1.15</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -246425,9 +246425,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -247117,9 +247117,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -247778,9 +247778,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -248493,9 +248493,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.58</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -248866,9 +248866,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.01</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -249311,9 +249311,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.59</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -250345,9 +250345,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.51</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -250700,9 +250700,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -251504,9 +251504,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -252057,9 +252057,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.51</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -252386,9 +252386,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -252759,9 +252759,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -253186,9 +253186,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.45</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.09</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -253577,9 +253577,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.02</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -254094,9 +254094,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -254647,9 +254647,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -255002,9 +255002,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -255357,9 +255357,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.67</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -255730,9 +255730,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -256958,9 +256958,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -257439,9 +257439,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.05</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -257812,9 +257812,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -258585,9 +258585,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -258994,9 +258994,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -259403,9 +259403,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -259741,9 +259741,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -260114,9 +260114,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -260649,9 +260649,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -261292,9 +261292,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -262110,9 +262110,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.56</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -262690,9 +262690,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -263387,9 +263387,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -263895,9 +263895,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -264448,9 +264448,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -264857,9 +264857,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.64</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -265266,9 +265266,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.02</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -265595,9 +265595,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.68</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -265950,9 +265950,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.08</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -266305,9 +266305,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.57</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -266750,9 +266750,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -267558,9 +267558,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -268147,9 +268147,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:depth uom="m">0.45</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -268547,9 +268547,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -268902,9 +268902,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -270107,9 +270107,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -270804,9 +270804,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -271556,9 +271556,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -272284,9 +272284,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -272675,9 +272675,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.41</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -273012,9 +273012,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -273367,9 +273367,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -273851,9 +273851,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -274180,9 +274180,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -274553,9 +274553,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -275698,9 +275698,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:depth uom="m">0.47</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -276092,9 +276092,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -276591,9 +276591,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -277000,9 +277000,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -277332,9 +277332,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.63</uro:depth>
+					<uro:depth uom="m">1.3</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -277705,9 +277705,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -278141,9 +278141,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -278514,9 +278514,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.48</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.18</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -279661,9 +279661,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.44</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.13</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -280070,9 +280070,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -280497,9 +280497,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -281014,9 +281014,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -281369,9 +281369,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -282390,9 +282390,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -282781,9 +282781,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -283136,9 +283136,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -283573,9 +283573,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -284858,7 +284858,7 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
 					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
@@ -285429,9 +285429,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -285811,9 +285811,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -286629,9 +286629,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -287915,9 +287915,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -288378,9 +288378,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -288769,9 +288769,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -289160,9 +289160,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -289587,9 +289587,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -290032,9 +290032,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.01</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -290441,9 +290441,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -291138,9 +291138,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -291853,9 +291853,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.06</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -292185,9 +292185,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -292540,9 +292540,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -293579,9 +293579,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -294119,9 +294119,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -294492,9 +294492,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.53</uro:depth>
+					<uro:depth uom="m">1.15</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -294883,9 +294883,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.43</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -295292,9 +295292,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -295665,9 +295665,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -296020,9 +296020,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.04</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -296722,9 +296722,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -297311,9 +297311,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -298035,9 +298035,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -298732,9 +298732,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.56</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -299087,9 +299087,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -299604,9 +299604,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -300211,9 +300211,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -301237,9 +301237,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.63</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -301592,9 +301592,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.56</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -302356,9 +302356,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -303206,9 +303206,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -303579,9 +303579,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -304042,9 +304042,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.55</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -304397,9 +304397,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -304914,9 +304914,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.68</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -305269,9 +305269,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -305750,9 +305750,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -306514,9 +306514,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -306923,9 +306923,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.81</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -307386,9 +307386,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -307849,9 +307849,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -308222,9 +308222,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -308595,9 +308595,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -308968,9 +308968,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -309413,9 +309413,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.07</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -309966,9 +309966,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -310528,9 +310528,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.43</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.06</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -311387,9 +311387,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -311859,9 +311859,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.67</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -312988,9 +312988,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.02</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -313433,9 +313433,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -313881,9 +313881,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -314380,9 +314380,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -314897,9 +314897,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.43</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.06</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -315435,9 +315435,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.58</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -315979,9 +315979,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -316478,9 +316478,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -317846,9 +317846,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -318255,9 +318255,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -318664,9 +318664,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.44</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.14</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -319500,9 +319500,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.05</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -319945,9 +319945,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -320354,9 +320354,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.51</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -320943,9 +320943,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -321717,9 +321717,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -322144,9 +322144,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -322553,9 +322553,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -322926,9 +322926,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -323767,9 +323767,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.01</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -324125,9 +324125,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:depth uom="m">0.17</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -324606,9 +324606,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -324961,9 +324961,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -325316,9 +325316,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:depth uom="m">0.46</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -325725,9 +325725,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -326152,9 +326152,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -327523,9 +327523,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -327986,9 +327986,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.81</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -328333,9 +328333,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -329066,9 +329066,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.5</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -329475,9 +329475,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.43</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.07</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -329956,9 +329956,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.44</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.13</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -330311,9 +330311,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -330774,9 +330774,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -331620,9 +331620,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -331949,9 +331949,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -333024,9 +333024,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -333505,9 +333505,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -335228,9 +335228,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -335835,9 +335835,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -336604,9 +336604,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -337016,9 +337016,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -337811,9 +337811,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -338238,9 +338238,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.56</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -339627,9 +339627,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -340198,9 +340198,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -340841,9 +340841,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -341296,9 +341296,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.51</uro:depth>
+					<uro:depth uom="m">1.18</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -341669,9 +341669,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -342006,9 +342006,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.62</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -342541,9 +342541,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -343459,9 +343459,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -344120,9 +344120,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -344475,9 +344475,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.02</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -345285,9 +345285,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -345658,9 +345658,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -346466,9 +346466,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -346821,9 +346821,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.46</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.09</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -347230,9 +347230,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -347918,9 +347918,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.62</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -348507,9 +348507,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.41</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -349060,9 +349060,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -349888,9 +349888,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -350351,9 +350351,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.41</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.04</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -350680,9 +350680,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -351161,9 +351161,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -351683,9 +351683,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -352056,9 +352056,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -352537,9 +352537,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.04</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -352946,9 +352946,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -353954,9 +353954,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.51</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -354309,9 +354309,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -355240,9 +355240,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:depth uom="m">0.28</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -355595,9 +355595,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -356022,9 +356022,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -356485,9 +356485,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -356814,9 +356814,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -357169,9 +357169,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -357704,9 +357704,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -358113,9 +358113,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.68</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -359924,9 +359924,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.02</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -360351,9 +360351,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -360724,9 +360724,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.59</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -361246,9 +361246,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -361619,9 +361619,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.62</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -362208,9 +362208,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -363119,9 +363119,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -363474,9 +363474,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -364346,9 +364346,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -364704,9 +364704,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.02</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -365230,9 +365230,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -366354,9 +366354,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:depth uom="m">0.08</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -366817,9 +366817,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.56</uro:depth>
+					<uro:depth uom="m">1.26</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -367355,9 +367355,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.55</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -367764,9 +367764,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -368281,9 +368281,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -368636,9 +368636,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:depth uom="m">0.36</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -369423,9 +369423,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -369778,9 +369778,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -370812,9 +370812,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -371185,9 +371185,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -371684,9 +371684,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -372507,9 +372507,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -372988,9 +372988,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.43</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.07</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -373622,9 +373622,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.47</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.11</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -374139,9 +374139,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -374450,9 +374450,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.53</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -374841,9 +374841,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.56</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -375304,9 +375304,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -375740,9 +375740,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -376095,9 +376095,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -376684,9 +376684,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.44</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.14</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -377108,9 +377108,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.64</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -378430,9 +378430,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -379001,9 +379001,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -379356,9 +379356,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -379711,9 +379711,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -380547,9 +380547,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -380920,9 +380920,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.08</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -381383,9 +381383,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.52</uro:depth>
+					<uro:depth uom="m">1.23</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -382187,9 +382187,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -383149,9 +383149,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -383594,9 +383594,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:depth uom="m">0.42</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -384260,9 +384260,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.66</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -384651,9 +384651,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.68</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -385033,9 +385033,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -385676,9 +385676,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.21</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -386008,9 +386008,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -386588,9 +386588,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -387290,9 +387290,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.41</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.04</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -388165,9 +388165,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -388520,9 +388520,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -389019,9 +389019,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -389518,9 +389518,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.49</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.17</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -390565,9 +390565,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -391046,9 +391046,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.01</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -391428,9 +391428,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -391981,9 +391981,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.57</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -392642,9 +392642,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.01</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -393033,9 +393033,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.6</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -393424,9 +393424,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -394063,9 +394063,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -394526,9 +394526,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -395341,9 +395341,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.67</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -395688,9 +395688,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -396115,9 +396115,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.67</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -396843,9 +396843,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.68</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -397378,9 +397378,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -397751,9 +397751,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.64</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -398273,9 +398273,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -398646,9 +398646,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.62</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -399037,9 +399037,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -399734,9 +399734,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -400161,9 +400161,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -400984,9 +400984,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -401339,9 +401339,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:depth uom="m">0.43</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -401722,9 +401722,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -402131,9 +402131,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.63</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -402594,9 +402594,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.62</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -403057,9 +403057,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -403466,9 +403466,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -403893,9 +403893,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -404698,9 +404698,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -405555,9 +405555,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -406343,9 +406343,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -406734,9 +406734,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.43</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.07</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -407251,9 +407251,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -407993,9 +407993,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -408348,9 +408348,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -408757,9 +408757,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -409292,9 +409292,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -410080,9 +410080,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -410435,9 +410435,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -410880,9 +410880,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -411271,9 +411271,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -411986,9 +411986,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.56</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -412629,9 +412629,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.41</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.11</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -414748,9 +414748,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -416403,9 +416403,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -416848,9 +416848,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -417275,9 +417275,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -417797,9 +417797,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -418535,9 +418535,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.48</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.23</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -418890,9 +418890,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -419353,9 +419353,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -419798,9 +419798,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -420189,9 +420189,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.04</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -420544,9 +420544,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -420971,9 +420971,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -421686,9 +421686,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:depth uom="m">0.43</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -422077,9 +422077,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.81</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -422711,9 +422711,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -423372,9 +423372,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.02</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -424092,9 +424092,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.02</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -424483,9 +424483,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -426233,9 +426233,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -427324,9 +427324,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -428089,9 +428089,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -428444,9 +428444,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -429015,9 +429015,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.68</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -429496,9 +429496,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -430004,9 +430004,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -430377,9 +430377,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -430786,9 +430786,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -431195,9 +431195,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -431550,9 +431550,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -432247,9 +432247,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -433043,9 +433043,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -433416,9 +433416,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.57</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -433843,9 +433843,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -434702,9 +434702,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.55</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -435147,9 +435147,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -435631,9 +435631,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.64</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -436076,9 +436076,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -436557,9 +436557,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -438032,9 +438032,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -438441,9 +438441,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -438814,9 +438814,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -439292,9 +439292,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.5</uro:depth>
+					<uro:depth uom="m">1.12</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -440524,9 +440524,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -440969,9 +440969,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -441396,9 +441396,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -441832,9 +441832,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.57</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -442313,9 +442313,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -442812,9 +442812,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.06</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -443203,9 +443203,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -443967,9 +443967,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -444359,9 +444359,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.53</uro:depth>
+					<uro:depth uom="m">1.15</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -444804,9 +444804,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -445676,9 +445676,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -446139,9 +446139,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -446656,9 +446656,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.63</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -447263,9 +447263,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.63</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -447636,9 +447636,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -448081,9 +448081,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -448544,9 +448544,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.02</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -448938,9 +448938,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -449401,9 +449401,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -449819,9 +449819,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -450547,7 +450547,7 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.45</uro:depth>
 				</uro:HighTideRiskAttribute>
@@ -451357,9 +451357,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.41</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.04</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -452279,9 +452279,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -453300,9 +453300,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.6</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -453655,9 +453655,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -454620,9 +454620,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.5</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -455495,9 +455495,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.04</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -455850,9 +455850,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -456223,9 +456223,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -456650,9 +456650,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.64</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -457190,9 +457190,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.52</uro:depth>
+					<uro:depth uom="m">1.2</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -458453,9 +458453,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -458862,9 +458862,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.49</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -459173,9 +459173,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.56</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -459648,9 +459648,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -460165,9 +460165,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.04</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -461096,9 +461096,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -461847,9 +461847,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -462683,9 +462683,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -463432,9 +463432,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -463790,9 +463790,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.45</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.12</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -464780,9 +464780,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -465225,9 +465225,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -465637,9 +465637,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.05</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -466118,9 +466118,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.54</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -466635,9 +466635,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -466990,9 +466990,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -467579,9 +467579,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:depth uom="m">0.34</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -468150,9 +468150,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -468917,9 +468917,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -469398,9 +469398,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.62</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -469951,9 +469951,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -470396,9 +470396,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -471048,9 +471048,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -471424,9 +471424,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -472119,9 +472119,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -472448,9 +472448,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -473312,9 +473312,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -473670,9 +473670,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.49</uro:depth>
+					<uro:depth uom="m">0.47</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -474079,9 +474079,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -474470,9 +474470,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -475410,9 +475410,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -475783,9 +475783,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -476097,9 +476097,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -476578,9 +476578,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -476987,9 +476987,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -477450,9 +477450,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.81</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -477859,9 +477859,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -478304,9 +478304,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -479335,9 +479335,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.48</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.11</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -479861,9 +479861,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -480216,9 +480216,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -481019,9 +481019,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.5</uro:depth>
+					<uro:depth uom="m">1.18</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -481614,9 +481614,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.55</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -482005,9 +482005,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -482363,9 +482363,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -483119,9 +483119,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.67</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -483618,9 +483618,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -484279,9 +484279,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -484742,9 +484742,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -485071,9 +485071,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -486042,9 +486042,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -486487,9 +486487,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -486953,9 +486953,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -487308,9 +487308,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -487663,9 +487663,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -488108,9 +488108,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -488679,9 +488679,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -489034,9 +489034,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -490858,9 +490858,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -491213,7 +491213,7 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
 					<uro:depth uom="m">0.18</uro:depth>
 				</uro:HighTideRiskAttribute>
@@ -493621,9 +493621,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.53</uro:depth>
+					<uro:depth uom="m">1.22</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -494030,9 +494030,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -494651,9 +494651,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -495797,9 +495797,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -496188,9 +496188,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -496669,9 +496669,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -497078,9 +497078,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.62</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -497613,9 +497613,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -498063,9 +498063,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.55</uro:depth>
+					<uro:depth uom="m">1.22</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -498711,9 +498711,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -499215,9 +499215,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:depth uom="m">0.48</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -499660,9 +499660,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -500069,9 +500069,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -500609,9 +500609,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.55</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -500967,9 +500967,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -501376,9 +501376,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.68</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -501848,9 +501848,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.02</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -502329,9 +502329,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -502779,9 +502779,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -504795,9 +504795,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -505820,9 +505820,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -506265,9 +506265,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -508460,9 +508460,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.56</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -508869,9 +508869,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.55</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -509314,9 +509314,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -510047,9 +510047,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -510420,9 +510420,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.81</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -511090,9 +511090,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -511652,9 +511652,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -512331,9 +512331,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -512660,9 +512660,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -513105,9 +513105,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -513460,9 +513460,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.6</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -515102,9 +515102,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -515529,9 +515529,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -516118,9 +516118,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.05</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -516545,9 +516545,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -516990,9 +516990,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -517489,9 +517489,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -517898,9 +517898,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.58</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -518253,9 +518253,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -518680,9 +518680,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -519953,9 +519953,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -520461,9 +520461,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -520915,9 +520915,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.62</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -521396,9 +521396,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -522304,9 +522304,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -522749,9 +522749,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -523140,9 +523140,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.64</uro:depth>
+					<uro:depth uom="m">1.26</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -523783,9 +523783,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -524166,9 +524166,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -524719,9 +524719,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -525128,9 +525128,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -525655,9 +525655,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -526136,9 +526136,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -526509,9 +526509,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -526900,9 +526900,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -527561,9 +527561,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.54</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -527934,9 +527934,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:depth uom="m">0.36</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -528438,9 +528438,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -528793,9 +528793,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -529397,9 +529397,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.12</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -529860,9 +529860,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.63</uro:depth>
+					<uro:depth uom="m">1.31</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -530979,9 +530979,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.57</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -531761,9 +531761,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -532153,9 +532153,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.53</uro:depth>
+					<uro:depth uom="m">1.15</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -532634,9 +532634,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -533160,9 +533160,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">1.66</uro:depth>
+					<uro:depth uom="m">2.33</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -533515,9 +533515,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -533924,9 +533924,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -534858,9 +534858,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.63</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -536095,9 +536095,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -536425,9 +536425,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.49</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.16</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -536924,9 +536924,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -537351,9 +537351,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -537886,9 +537886,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.51</uro:depth>
+					<uro:depth uom="m">1.12</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -538241,9 +538241,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -538614,9 +538614,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -539149,9 +539149,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -539507,9 +539507,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.05</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -540348,9 +540348,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -541706,9 +541706,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.56</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -542115,9 +542115,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -542569,9 +542569,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:depth uom="m">0.33</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -542945,9 +542945,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.67</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -543354,9 +543354,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -543727,9 +543727,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -544271,9 +544271,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -544860,9 +544860,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.63</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -545323,9 +545323,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -545786,9 +545786,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -546231,9 +546231,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -546712,9 +546712,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -547121,9 +547121,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -547623,9 +547623,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -548167,9 +548167,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.6</uro:depth>
+					<uro:depth uom="m">1.27</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -548675,9 +548675,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -549048,9 +549048,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.64</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -549421,9 +549421,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -549794,9 +549794,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.81</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -550329,9 +550329,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -550702,9 +550702,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -551031,9 +551031,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -551755,9 +551755,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -552182,9 +552182,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.57</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -552645,9 +552645,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -553144,9 +553144,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -553535,9 +553535,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -554034,9 +554034,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.6</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -554533,9 +554533,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -555145,9 +555145,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -555554,9 +555554,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -555945,9 +555945,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.08</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -556444,9 +556444,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -557601,9 +557601,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -557980,9 +557980,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.06</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -559145,9 +559145,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -560040,9 +560040,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -560377,9 +560377,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.62</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -560732,9 +560732,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -562037,9 +562037,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -562392,9 +562392,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -563267,9 +563267,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -563954,9 +563954,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -564363,9 +564363,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -564692,9 +564692,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.09</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -565263,9 +565263,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -565654,9 +565654,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.08</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -566099,9 +566099,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.64</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -566549,9 +566549,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -567120,9 +567120,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -568245,9 +568245,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -569086,9 +569086,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.59</uro:depth>
+					<uro:depth uom="m">1.2</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -569513,9 +569513,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -569940,9 +569940,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -570848,9 +570848,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.48</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.18</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -571227,9 +571227,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.64</uro:depth>
+					<uro:depth uom="m">1.25</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -571582,9 +571582,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -572544,9 +572544,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -572971,9 +572971,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -573326,9 +573326,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -573655,9 +573655,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.56</uro:depth>
+					<uro:depth uom="m">1.18</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -574028,9 +574028,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.48</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -574563,9 +574563,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -574972,9 +574972,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -575327,9 +575327,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -575656,9 +575656,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.48</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.09</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -576038,9 +576038,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -577023,9 +577023,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -577432,9 +577432,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -577787,9 +577787,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -578376,9 +578376,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.68</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -578812,9 +578812,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -580013,9 +580013,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.64</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -580602,9 +580602,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -580993,9 +580993,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -582104,9 +582104,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -582459,9 +582459,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.05</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -583493,9 +583493,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -584136,9 +584136,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -584545,9 +584545,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -585026,9 +585026,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -585417,9 +585417,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.56</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -585844,9 +585844,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -586361,9 +586361,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.51</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -587139,9 +587139,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -587512,9 +587512,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -587823,9 +587823,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -588367,9 +588367,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -588776,9 +588776,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:depth uom="m">0.43</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -589203,9 +589203,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -589810,9 +589810,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.63</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -590584,9 +590584,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.68</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -591461,9 +591461,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.55</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -591801,9 +591801,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.55</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -592192,9 +592192,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -592658,9 +592658,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -593121,9 +593121,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -593674,9 +593674,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -594029,9 +594029,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -595009,9 +595009,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.43</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.05</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -595823,9 +595823,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -596250,9 +596250,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -597518,9 +597518,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -597945,9 +597945,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -598354,9 +598354,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.47</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.15</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -598862,9 +598862,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -599325,9 +599325,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -599779,9 +599779,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -600386,9 +600386,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -600885,9 +600885,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -601276,9 +601276,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.65</uro:depth>
+					<uro:depth uom="m">1.35</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -602665,9 +602665,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.54</uro:depth>
+					<uro:depth uom="m">1.24</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -603092,9 +603092,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.84</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -603483,9 +603483,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -603946,9 +603946,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -604304,9 +604304,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.81</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -605010,9 +605010,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.58</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -605419,9 +605419,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.57</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -605954,9 +605954,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -606381,9 +606381,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -606790,9 +606790,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.66</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -607415,9 +607415,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.51</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -607806,9 +607806,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -608359,9 +608359,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.54</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -609066,9 +609066,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -609974,9 +609974,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.66</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -610383,9 +610383,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -610738,9 +610738,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -611111,9 +611111,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -611484,9 +611484,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.63</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -611965,9 +611965,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -612590,9 +612590,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.49</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -612963,9 +612963,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -613390,9 +613390,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.44</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.14</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -613817,9 +613817,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -614406,9 +614406,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.5</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -614995,9 +614995,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -616970,9 +616970,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.96</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -617397,9 +617397,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.02</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -618004,9 +618004,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.66</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -618778,9 +618778,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.57</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -619520,9 +619520,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -620082,9 +620082,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -620627,9 +620627,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.43</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.07</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -621502,9 +621502,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.56</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -622528,9 +622528,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -622883,9 +622883,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.49</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.13</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -623256,9 +623256,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -623629,9 +623629,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -624575,9 +624575,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -625097,9 +625097,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -625596,9 +625596,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.41</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.05</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -626396,9 +626396,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -626936,9 +626936,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.07</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -627399,9 +627399,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -627772,9 +627772,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -628227,9 +628227,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.07</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -629099,9 +629099,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -629873,9 +629873,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:depth uom="m">0.26</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -630202,9 +630202,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.41</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -630557,9 +630557,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -631020,9 +631020,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -631740,9 +631740,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -632275,9 +632275,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.57</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -633080,9 +633080,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -633561,9 +633561,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -634690,9 +634690,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -635225,9 +635225,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -635616,9 +635616,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.53</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -636025,9 +636025,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -636380,9 +636380,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -636789,9 +636789,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.48</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.11</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -637288,9 +637288,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -638143,9 +638143,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.55</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -638570,9 +638570,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -639015,9 +639015,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -639424,9 +639424,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -639779,9 +639779,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -640705,9 +640705,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -641375,9 +641375,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -641730,9 +641730,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.55</uro:depth>
+					<uro:depth uom="m">1.23</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -642661,9 +642661,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -643727,9 +643727,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -644136,9 +644136,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -644617,9 +644617,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.43</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.09</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -645044,9 +645044,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:depth uom="m">0.49</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -646155,9 +646155,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -647104,9 +647104,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.45</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.13</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -647495,9 +647495,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.5</uro:depth>
+					<uro:depth uom="m">1.2</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -647958,9 +647958,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.04</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -648394,9 +648394,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.01</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -648884,9 +648884,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -649266,9 +649266,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -649801,9 +649801,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -650174,9 +650174,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.49</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -650655,9 +650655,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -651055,9 +651055,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -651698,9 +651698,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.49</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.18</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -652071,9 +652071,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -652570,9 +652570,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -654356,9 +654356,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.63</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -655159,9 +655159,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -655550,9 +655550,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.99</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -655995,9 +655995,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -656494,9 +656494,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -656975,9 +656975,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -657366,9 +657366,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -657739,9 +657739,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -658279,9 +658279,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.02</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -659046,9 +659046,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -659402,9 +659402,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.59</uro:depth>
+					<uro:depth uom="m">1.26</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -660284,9 +660284,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.9</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -661058,9 +661058,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.48</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.16</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -661886,9 +661886,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.25</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -662457,9 +662457,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -662884,9 +662884,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.04</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -663239,9 +663239,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -663612,9 +663612,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -664021,9 +664021,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.57</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -664430,9 +664430,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.28</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -665287,9 +665287,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.57</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -665642,9 +665642,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.07</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -666051,9 +666051,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -666622,9 +666622,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -666977,9 +666977,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.44</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.11</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -667404,9 +667404,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -667795,9 +667795,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -668258,9 +668258,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -668667,9 +668667,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -669076,9 +669076,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -669542,9 +669542,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.5</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -669969,9 +669969,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.94</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -670540,9 +670540,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -671039,9 +671039,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.42</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -671430,9 +671430,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -671875,9 +671875,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.48</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -672428,9 +672428,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -672819,9 +672819,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -673300,9 +673300,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.79</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -673727,9 +673727,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -674082,9 +674082,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -674455,9 +674455,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -675476,9 +675476,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -675852,9 +675852,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -676522,9 +676522,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -676913,9 +676913,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -677358,9 +677358,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.26</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -678361,9 +678361,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -678878,9 +678878,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.04</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -679233,9 +679233,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.76</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -679645,9 +679645,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -680000,9 +680000,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -680553,9 +680553,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -680980,9 +680980,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.81</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -681554,9 +681554,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:depth uom="m">0.41</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -682625,9 +682625,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.97</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -683052,9 +683052,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.23</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -683479,9 +683479,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -683858,9 +683858,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.06</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -685158,9 +685158,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -685531,9 +685531,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -686316,9 +686316,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.59</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -686689,9 +686689,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.09</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -687044,9 +687044,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -687453,9 +687453,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -688537,9 +688537,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -689465,9 +689465,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -689856,9 +689856,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -690445,9 +690445,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.51</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -690818,9 +690818,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.02</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -691317,9 +691317,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -691996,9 +691996,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -692369,9 +692369,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.12</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -692994,9 +692994,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -693503,9 +693503,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.63</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -693858,9 +693858,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -694231,9 +694231,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -694760,9 +694760,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.13</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -695403,9 +695403,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -695884,9 +695884,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.32</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -696419,9 +696419,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.02</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.67</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -696810,9 +696810,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.75</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -697880,9 +697880,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.62</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -698505,9 +698505,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.66</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -698896,9 +698896,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.66</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -700196,9 +700196,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:depth uom="m">0.43</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -700731,9 +700731,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.69</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -701500,9 +701500,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.59</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -701981,9 +701981,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.61</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -702521,9 +702521,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -702948,9 +702948,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -703668,9 +703668,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -704370,9 +704370,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.85</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -704725,9 +704725,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.58</uro:depth>
+					<uro:depth uom="m">1.2</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -705314,9 +705314,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.62</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -705705,9 +705705,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.05</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -706063,9 +706063,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.03</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.54</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -707395,9 +707395,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.38</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.03</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -708056,9 +708056,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.92</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -708429,9 +708429,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.82</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -708740,9 +708740,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.58</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -709239,9 +709239,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -709774,9 +709774,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -710291,9 +710291,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.66</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -712629,9 +712629,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -713465,9 +713465,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.36</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -713919,9 +713919,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.95</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -714742,9 +714742,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -715241,9 +715241,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.71</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -715596,9 +715596,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.72</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -716095,9 +716095,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.73</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -716594,9 +716594,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -716967,9 +716967,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.27</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.87</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -717538,9 +717538,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.35</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.98</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -717947,9 +717947,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.21</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -718824,9 +718824,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.02</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -719323,9 +719323,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.52</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -719870,9 +719870,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.14</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.77</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -720262,9 +720262,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.65</uro:depth>
+					<uro:depth uom="m">1.35</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -720743,9 +720743,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.74</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -721404,9 +721404,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.78</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -722169,9 +722169,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.29</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.91</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -722524,9 +722524,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.88</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -722969,9 +722969,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
-					<uro:depth uom="m">0.5</uro:depth>
+					<uro:depth uom="m">1.13</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -723414,9 +723414,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.65</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -724579,9 +724579,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.2</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.83</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -725124,9 +725124,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.62</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -725898,9 +725898,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.24</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.86</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -726310,9 +726310,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.04</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.7</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -726719,9 +726719,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.22</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.89</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -727326,9 +727326,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.19</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.8</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
@@ -727684,9 +727684,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">0.93</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
