@@ -1,0 +1,3 @@
+# 公式配布物とのバイト一致を保つため、データは改行コードを変換しない（Windows の core.autocrlf でも変えない）
+13106_taito-ku/** -text
+provenance/** -text
