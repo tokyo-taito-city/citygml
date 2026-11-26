@@ -133402,9 +133402,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_56fecc0f-d794-4609-9ec2-dee97d0dd4c7">
 			<core:creationDate>2024-03-15</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">7.5</bldg:measuredHeight>

@@ -210605,9 +210605,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_24dbaade-3890-44d3-a106-fd1e5dcdda01">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>3</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">9.4</bldg:measuredHeight>
@@ -273054,9 +273051,6 @@
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_6b7c3d78-7432-492c-990c-3fdaf15ca064">
 			<core:creationDate>2025-03-31</core:creationDate>
-			<gen:stringAttribute name="町・丁目コード">
-				<gen:value>1</gen:value>
-			</gen:stringAttribute>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
 			<bldg:measuredHeight uom="m">14.6</bldg:measuredHeight>
