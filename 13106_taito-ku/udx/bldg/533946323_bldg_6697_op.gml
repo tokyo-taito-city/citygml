@@ -35345,7 +35345,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_d29c5656-0d79-4bf6-b898-5c40fe6c3fe4">
-			<gml:name>浅草橋郵便局</gml:name>
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>

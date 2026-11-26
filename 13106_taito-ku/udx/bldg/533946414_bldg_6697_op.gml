@@ -223881,7 +223881,6 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_966014c9-6eba-426c-8f42-f8e3580e8062">
-			<gml:name>上野三郵便局</gml:name>
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="地区計画">
 				<gen:value>御徒町駅周辺地区</gen:value>
