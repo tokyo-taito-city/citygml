@@ -69886,7 +69886,7 @@
 				</gml:MultiSurface>
 			</bldg:lod0RoofEdge>
 			<bldg:lod1Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember>
@@ -92945,7 +92945,7 @@
 				</gml:MultiSurface>
 			</bldg:lod0RoofEdge>
 			<bldg:lod1Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember>
@@ -113882,7 +113882,7 @@
 				</gml:MultiSurface>
 			</bldg:lod0RoofEdge>
 			<bldg:lod1Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember>
@@ -125066,7 +125066,7 @@
 				</gml:MultiSurface>
 			</bldg:lod0RoofEdge>
 			<bldg:lod1Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember>
@@ -154676,7 +154676,7 @@
 				</gml:MultiSurface>
 			</bldg:lod0RoofEdge>
 			<bldg:lod1Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember>
@@ -158086,7 +158086,7 @@
 				</gml:MultiSurface>
 			</bldg:lod0RoofEdge>
 			<bldg:lod1Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember>
@@ -195484,7 +195484,7 @@
 				</gml:MultiSurface>
 			</bldg:lod0RoofEdge>
 			<bldg:lod1Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember>
@@ -206865,7 +206865,7 @@
 				</gml:MultiSurface>
 			</bldg:lod0RoofEdge>
 			<bldg:lod1Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember>
@@ -232353,7 +232353,7 @@
 				</gml:MultiSurface>
 			</bldg:lod0RoofEdge>
 			<bldg:lod1Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember>
@@ -234881,7 +234881,7 @@
 				</gml:MultiSurface>
 			</bldg:lod0RoofEdge>
 			<bldg:lod1Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember>
@@ -275239,7 +275239,7 @@
 				</gml:MultiSurface>
 			</bldg:lod0RoofEdge>
 			<bldg:lod1Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember>
@@ -282460,7 +282460,7 @@
 				</gml:MultiSurface>
 			</bldg:lod0RoofEdge>
 			<bldg:lod1Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember>
@@ -283056,7 +283056,7 @@
 				</gml:MultiSurface>
 			</bldg:lod0RoofEdge>
 			<bldg:lod1Solid>
-				<gml:Solid srsName="http://www.opengis.net/def/crs/EPSG/0/6697" srsDimension="3">
+				<gml:Solid>
 					<gml:exterior>
 						<gml:CompositeSurface>
 							<gml:surfaceMember>
