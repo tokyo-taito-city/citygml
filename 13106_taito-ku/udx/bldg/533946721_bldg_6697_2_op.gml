@@ -107,13 +107,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31163</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">213.09226</uro:buildingRoofEdgeArea>
@@ -131,17 +129,19 @@
 					<uro:duration uom="hour">15</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31163</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -299,13 +299,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31377</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">83.40770</uro:buildingRoofEdgeArea>
@@ -323,17 +321,19 @@
 					<uro:duration uom="hour">14</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31377</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -437,13 +437,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32997</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">107.14460</uro:buildingRoofEdgeArea>
@@ -470,17 +468,19 @@
 					<uro:duration uom="hour">29</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32997</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -602,13 +602,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32527</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">72.23334</uro:buildingRoofEdgeArea>
@@ -635,17 +633,19 @@
 					<uro:duration uom="hour">9</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32527</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -749,13 +749,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31452</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">109.67702</uro:buildingRoofEdgeArea>
@@ -773,17 +771,19 @@
 					<uro:duration uom="hour">15</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31452</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -887,13 +887,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31499</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">80.73620</uro:buildingRoofEdgeArea>
@@ -911,17 +909,19 @@
 					<uro:duration uom="hour">17</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31499</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -1025,13 +1025,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31392</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">55.88040</uro:buildingRoofEdgeArea>
@@ -1049,17 +1047,19 @@
 					<uro:duration uom="hour">12</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31392</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -1181,13 +1181,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32771</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">164.20851</uro:buildingRoofEdgeArea>
@@ -1214,17 +1212,19 @@
 					<uro:duration uom="hour">29</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32771</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -1409,13 +1409,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32030</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">343.30905</uro:buildingRoofEdgeArea>
@@ -1442,17 +1440,19 @@
 					<uro:duration uom="hour">16</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32030</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -1556,13 +1556,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31664</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">120.36970</uro:buildingRoofEdgeArea>
@@ -1580,17 +1578,19 @@
 					<uro:duration uom="hour">17</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31664</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -1730,13 +1730,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31220</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">267.68959</uro:buildingRoofEdgeArea>
@@ -1754,17 +1752,19 @@
 					<uro:duration uom="hour">14</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31220</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -1859,13 +1859,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31955</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
@@ -1882,17 +1880,19 @@
 					<uro:duration uom="hour">0</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31955</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -2014,13 +2014,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31221</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">76.36765</uro:buildingRoofEdgeArea>
@@ -2047,17 +2045,19 @@
 					<uro:duration uom="hour">546</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31221</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -2161,13 +2161,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32128</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">57.70345</uro:buildingRoofEdgeArea>
@@ -2185,17 +2183,19 @@
 					<uro:duration uom="hour">0</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32128</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -2317,13 +2317,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31493</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">62.22655</uro:buildingRoofEdgeArea>
@@ -2341,17 +2339,19 @@
 					<uro:duration uom="hour">12</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31493</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -2455,13 +2455,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31340</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">157.17992</uro:buildingRoofEdgeArea>
@@ -2479,17 +2477,19 @@
 					<uro:duration uom="hour">15</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31340</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -2674,13 +2674,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31496</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">311.88825</uro:buildingRoofEdgeArea>
@@ -2707,17 +2705,19 @@
 					<uro:duration uom="hour">15</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31496</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -2821,13 +2821,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31339</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">25.43400</uro:buildingRoofEdgeArea>
@@ -2845,17 +2843,19 @@
 					<uro:duration uom="hour">12</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31339</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -2959,13 +2959,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31553</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">59.52878</uro:buildingRoofEdgeArea>
@@ -2983,17 +2981,19 @@
 					<uro:duration uom="hour">16</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31553</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3097,13 +3097,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31080</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.19455</uro:buildingRoofEdgeArea>
@@ -3121,17 +3119,19 @@
 					<uro:duration uom="hour">12</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31080</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3253,13 +3253,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31542</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">83.67892</uro:buildingRoofEdgeArea>
@@ -3277,17 +3275,19 @@
 					<uro:duration uom="hour">16</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31542</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3391,13 +3391,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31176</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">82.43833</uro:buildingRoofEdgeArea>
@@ -3415,17 +3413,19 @@
 					<uro:duration uom="hour">14</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31176</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3529,13 +3529,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32737</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">183.27925</uro:buildingRoofEdgeArea>
@@ -3562,17 +3560,19 @@
 					<uro:duration uom="hour">546</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32737</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3676,13 +3676,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32451</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.00700</uro:buildingRoofEdgeArea>
@@ -3690,17 +3688,6 @@
 					<uro:surveyYear>2016</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
-			<uro:keyValuePairAttribute>
-				<uro:KeyValuePairAttribute>
-					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
-					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
-				</uro:KeyValuePairAttribute>
-			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 			<uro:buildingDisasterRiskAttribute>
 				<uro:BuildingRiverFloodingRiskAttribute>
 					<uro:description codeSpace="../../codelists/BuildingRiverFloodingRiskAttribute_description.xml">6</uro:description>
@@ -3709,6 +3696,19 @@
 					<uro:duration uom="hour">9</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32451</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
+			<uro:keyValuePairAttribute>
+				<uro:KeyValuePairAttribute>
+					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
+					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
+				</uro:KeyValuePairAttribute>
+			</uro:keyValuePairAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3821,13 +3821,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31600</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">70.17639</uro:buildingRoofEdgeArea>
@@ -3854,17 +3852,19 @@
 					<uro:duration uom="hour">33</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31600</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -3968,13 +3968,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31844</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">185.73685</uro:buildingRoofEdgeArea>
@@ -4001,17 +3999,19 @@
 					<uro:duration uom="hour">16</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31844</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -4160,13 +4160,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31125</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">164.53694</uro:buildingRoofEdgeArea>
@@ -4193,17 +4191,19 @@
 					<uro:duration uom="hour">546</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31125</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -4361,13 +4361,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31373</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">34.38860</uro:buildingRoofEdgeArea>
@@ -4385,17 +4383,19 @@
 					<uro:duration uom="hour">14</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31373</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -4490,13 +4490,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32009</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">41.48467</uro:buildingRoofEdgeArea>
@@ -4514,17 +4512,19 @@
 					<uro:duration uom="hour">0</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32009</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -4628,13 +4628,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31525</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">95.04778</uro:buildingRoofEdgeArea>
@@ -4652,17 +4650,19 @@
 					<uro:duration uom="hour">17</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31525</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -4766,13 +4766,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31222</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">31.42033</uro:buildingRoofEdgeArea>
@@ -4790,17 +4788,19 @@
 					<uro:duration uom="hour">12</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31222</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -4922,13 +4922,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31979</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">215.16024</uro:buildingRoofEdgeArea>
@@ -4946,17 +4944,19 @@
 					<uro:duration uom="hour">17</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31979</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -5060,13 +5060,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32303</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">112.28925</uro:buildingRoofEdgeArea>
@@ -5084,17 +5082,19 @@
 					<uro:duration uom="hour">24</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32303</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -5207,13 +5207,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32871</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">72.46702</uro:buildingRoofEdgeArea>
@@ -5240,17 +5238,19 @@
 					<uro:duration uom="hour">29</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32871</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -5354,13 +5354,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31357</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">65.81730</uro:buildingRoofEdgeArea>
@@ -5378,17 +5376,19 @@
 					<uro:duration uom="hour">15</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31357</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -5492,13 +5492,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31054</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">12.56688</uro:buildingRoofEdgeArea>
@@ -5516,17 +5514,19 @@
 					<uro:duration uom="hour">14</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31054</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -5630,13 +5630,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31143</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">67.27790</uro:buildingRoofEdgeArea>
@@ -5654,17 +5652,19 @@
 					<uro:duration uom="hour">12</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31143</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -5768,13 +5768,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32593</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">31.87245</uro:buildingRoofEdgeArea>
@@ -5792,17 +5790,19 @@
 					<uro:duration uom="hour">10</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32593</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -5942,13 +5942,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31257</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">95.55073</uro:buildingRoofEdgeArea>
@@ -5966,17 +5964,19 @@
 					<uro:duration uom="hour">22</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31257</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -6080,13 +6080,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31252</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">53.45340</uro:buildingRoofEdgeArea>
@@ -6104,17 +6102,19 @@
 					<uro:duration uom="hour">15</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31252</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -6236,13 +6236,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31591</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">60.15892</uro:buildingRoofEdgeArea>
@@ -6260,17 +6258,19 @@
 					<uro:duration uom="hour">16</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31591</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -6374,13 +6374,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31861</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">24.29409</uro:buildingRoofEdgeArea>
@@ -6407,17 +6405,19 @@
 					<uro:duration uom="hour">33</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31861</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -6530,13 +6530,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32379</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">87.10338</uro:buildingRoofEdgeArea>
@@ -6554,17 +6552,19 @@
 					<uro:duration uom="hour">9</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32379</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -6722,13 +6722,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31717</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">134.99038</uro:buildingRoofEdgeArea>
@@ -6746,17 +6744,19 @@
 					<uro:duration uom="hour">12</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31717</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -6938,13 +6938,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32138</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">694.82374</uro:buildingRoofEdgeArea>
@@ -6962,17 +6960,19 @@
 					<uro:duration uom="hour">16</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32138</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -7166,13 +7166,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32434</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">645.52242</uro:buildingRoofEdgeArea>
@@ -7199,17 +7197,19 @@
 					<uro:duration uom="hour">24</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32434</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -7313,13 +7313,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32573</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">57.80662</uro:buildingRoofEdgeArea>
@@ -7346,17 +7344,19 @@
 					<uro:duration uom="hour">24</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32573</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -7505,13 +7505,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32072</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">128.89609</uro:buildingRoofEdgeArea>
@@ -7529,17 +7527,19 @@
 					<uro:duration uom="hour">0</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32072</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -7643,13 +7643,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-31471</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">18.37744</uro:buildingRoofEdgeArea>
@@ -7667,17 +7665,19 @@
 					<uro:duration uom="hour">33</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-31471</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -7799,13 +7799,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32135</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">95.84668</uro:buildingRoofEdgeArea>
@@ -7823,17 +7821,19 @@
 					<uro:duration uom="hour">0</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32135</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
@@ -7937,13 +7937,11 @@
 					</core:xalAddress>
 				</core:Address>
 			</bldg:address>
-			<uro:buildingIDAttribute>
-				<uro:BuildingIDAttribute>
-					<uro:buildingID>13106-bldg-32913</uro:buildingID>
-					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
-				</uro:BuildingIDAttribute>
-			</uro:buildingIDAttribute>
+			<uro:buildingDataQualityAttribute>
+				<uro:BuildingDataQualityAttribute>
+					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
+				</uro:BuildingDataQualityAttribute>
+			</uro:buildingDataQualityAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">83.76593</uro:buildingRoofEdgeArea>
@@ -7970,17 +7968,19 @@
 					<uro:duration uom="hour">29</uro:duration>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
+			<uro:buildingIDAttribute>
+				<uro:BuildingIDAttribute>
+					<uro:buildingID>13106-bldg-32913</uro:buildingID>
+					<uro:prefecture codeSpace="../../codelists/Common_localPublicAuthorities.xml">13</uro:prefecture>
+					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
+				</uro:BuildingIDAttribute>
+			</uro:buildingIDAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
 					<uro:codeValue codeSpace="../../codelists/KeyValuePairAttribute_key106.xml">10</uro:codeValue>
 				</uro:KeyValuePairAttribute>
 			</uro:keyValuePairAttribute>
-			<uro:buildingDataQualityAttribute>
-				<uro:BuildingDataQualityAttribute>
-					<uro:lod1HeightType codeSpace="../../codelists/BuildingDataQualityAttribute_lod1HeightType.xml">2</uro:lod1HeightType>
-				</uro:BuildingDataQualityAttribute>
-			</uro:buildingDataQualityAttribute>
 		</bldg:Building>
 	</core:cityObjectMember>
 </core:CityModel>
