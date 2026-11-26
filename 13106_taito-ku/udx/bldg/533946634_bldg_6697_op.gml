@@ -97184,13 +97184,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.31</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.41</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-10804</uro:buildingID>
@@ -108292,13 +108292,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.06</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.03</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-9587</uro:buildingID>
@@ -116578,13 +116578,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.06</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-9856</uro:buildingID>
@@ -128512,13 +128512,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.31</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-10262</uro:buildingID>
@@ -131941,13 +131941,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.37</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-10565</uro:buildingID>
@@ -137004,13 +137004,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.26</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-11413</uro:buildingID>
@@ -201939,13 +201939,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.1</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.09</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-10218</uro:buildingID>
@@ -215982,13 +215982,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.3</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.22</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-11329</uro:buildingID>
@@ -220562,13 +220562,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.44</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-11376</uro:buildingID>
@@ -248820,13 +248820,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.42</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-10675</uro:buildingID>
@@ -255061,13 +255061,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.18</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.1</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-10497</uro:buildingID>
@@ -256173,13 +256173,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.11</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-9441</uro:buildingID>
@@ -285980,13 +285980,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.4</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.39</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-11424</uro:buildingID>
@@ -315202,13 +315202,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.05</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.04</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-8569</uro:buildingID>
@@ -315935,13 +315935,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.33</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.2</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-11140</uro:buildingID>
@@ -348985,13 +348985,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.11</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.01</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-9756</uro:buildingID>
@@ -353830,13 +353830,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.09</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.2</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-11102</uro:buildingID>
@@ -363532,13 +363532,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.18</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-10208</uro:buildingID>
@@ -375408,13 +375408,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.03</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-10679</uro:buildingID>
@@ -450425,13 +450425,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.16</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.18</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-11223</uro:buildingID>
@@ -478089,13 +478089,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.37</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.43</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-11006</uro:buildingID>
@@ -495906,13 +495906,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.41</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-10918</uro:buildingID>
@@ -503126,13 +503126,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.07</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.09</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-10934</uro:buildingID>
@@ -518242,13 +518242,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.25</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-7208</uro:buildingID>
@@ -553264,13 +553264,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.01</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.28</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-9746</uro:buildingID>
@@ -566396,13 +566396,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.39</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.33</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-11429</uro:buildingID>
@@ -693655,13 +693655,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.34</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.24</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-11234</uro:buildingID>
@@ -696208,13 +696208,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.15</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.03</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-11334</uro:buildingID>
@@ -701748,13 +701748,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.45</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.4</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-10899</uro:buildingID>
@@ -714025,13 +714025,13 @@
 					<uro:scale codeSpace="../../codelists/RiverFloodingRiskAttribute_scale.xml">2</uro:scale>
 				</uro:BuildingRiverFloodingRiskAttribute>
 			</uro:buildingDisasterRiskAttribute>
-			<uro:buildingDisasterRiskAttribute>
-				<uro:BuildingHighTideRiskAttribute>
+			<uro:bldgDisasterRiskAttribute>
+				<uro:HighTideRiskAttribute>
 					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
 					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.17</uro:depth>
-				</uro:BuildingHighTideRiskAttribute>
-			</uro:buildingDisasterRiskAttribute>
+					<uro:depth uom="m">0.45</uro:depth>
+				</uro:HighTideRiskAttribute>
+			</uro:bldgDisasterRiskAttribute>
 			<uro:buildingIDAttribute>
 				<uro:BuildingIDAttribute>
 					<uro:buildingID>13106-bldg-11025</uro:buildingID>
