@@ -1,6 +1,7 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_dd988bf1-5047-4c9f-9971-08088ceb17d9">
-	<gml:name>Common_localPublicAuthorities</gml:name>
+<?xml version="1.0" encoding="UTF-8"?>
+<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_51b9f3f6-8e10-11ec-b909-0242ac120002">
+	<gml:name>Common_localPublicAuthoritiesType</gml:name>
+	<!-- 政令指定都市の区追加、東京特別区追加 -->
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1">
 			<gml:description>北海道</gml:description>
@@ -13,6 +14,7 @@
 			<gml:name>01100</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
+	<!-- 政令指定都市の区 -->
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1789">
 			<gml:description>北海道札幌市中央区</gml:description>
@@ -4027,12 +4029,14 @@
 			<gml:name>13</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
+	<!-- 東京都特別区 -->
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1964">
 			<gml:description>東京都特別区</gml:description>
 			<gml:name>13100</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
+	<!-- -->
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id641">
 			<gml:description>東京都千代田区</gml:description>
@@ -10699,7 +10703,7 @@
 			<gml:name>43100</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
+		<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1959">
 			<gml:description>熊本県熊本市中央区</gml:description>
 			<gml:name>43101</gml:name>
@@ -11787,8 +11791,10 @@
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1789">
-			<gml:description>所属未定</gml:description>
+			<gml:description>東京都境界未確定地</gml:description>
 			<gml:name>13999</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 </gml:Dictionary>
+
+

@@ -1,5 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_d982931c-5ce9-4f4e-84f0-96fe0afe32ff">
+<?xml version="1.0" encoding="UTF-8"?>
+<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_0f283706-801d-11ec-a8a3-0242ac120002">
 	<gml:name>RoadStructureAttribute_widthType</gml:name>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1">
@@ -20,21 +20,9 @@
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id4">
-			<gml:description>未調査</gml:description>
-			<gml:name>9000</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id5">
-			<gml:description>対象外</gml:description>
-			<gml:name>9010</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id6">
-			<gml:description>不明</gml:description>
-			<gml:name>9020</gml:name>
+		<gml:Definition gml:id="id7">
+			<gml:description>4m未満</gml:description>
+			<gml:name>4</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 </gml:Dictionary>

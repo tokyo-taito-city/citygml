@@ -1,6 +1,7 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_121479bc-57a5-43d1-aa3d-4c7358a7dfa7">
-	<gml:name>Common_landUseType</gml:name>
+<?xml version="1.0" encoding="UTF-8"?>
+<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_583698e2-8e10-11ec-b909-0242ac120002">
+	<!-- updated on 2022-04-28  -->
+	<gml:name>Common_landUsePlanType</gml:name>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1">
 			<gml:description>田</gml:description>
@@ -128,29 +129,30 @@
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id60">
-			<gml:description>農地</gml:description>
+		<gml:Definition gml:id="i260">
+			<gml:description>農地（田、畑の区分が無い）</gml:description>
 			<gml:name>260</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id61">
-			<gml:description>宅地</gml:description>
+		<gml:Definition gml:id="i261">
+			<gml:description>宅地（住宅用地、商業用地等の区分が無い）</gml:description>
 			<gml:name>261</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id62">
-			<gml:description>道路・鉄軌道敷</gml:description>
+		<gml:Definition gml:id="i262">
+			<gml:description>道路・鉄軌道敷（道路と交通施設用地が混在）</gml:description>
 			<gml:name>262</gml:name>
 		</gml:Definition>
-	</gml:dictionaryEntry>
+	</gml:dictionaryEntry>	
 	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id63">
-			<gml:description>空地</gml:description>
+		<gml:Definition gml:id="i263">
+			<gml:description>空地（その他の空地①～④の区分が無い）</gml:description>
 			<gml:name>263</gml:name>
 		</gml:Definition>
-	</gml:dictionaryEntry>
+	</gml:dictionaryEntry>	
+	<!-- 詳細なコードを追加 -->
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id22">
 			<gml:description>畑</gml:description>

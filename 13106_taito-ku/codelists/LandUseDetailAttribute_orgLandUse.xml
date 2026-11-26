@@ -1,5 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_a189aaa4-096a-4ad0-9700-f6a7c84c906a">
+<?xml version="1.0" encoding="UTF-8"?>
+<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="LandUseDetailAttribute_orgLandUse">
 	<gml:name>LandUseDetailAttribute_orgLandUse</gml:name>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id1">
@@ -147,86 +147,80 @@
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
 		<gml:Definition gml:id="id25">
-			<gml:description>公園、運動場等</gml:description>
-			<gml:name>3000</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id26">
-			<gml:description>未利用地等</gml:description>
-			<gml:name>4000</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id27">
-			<gml:description>道路</gml:description>
-			<gml:name>5100</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id28">
-			<gml:description>鉄道・港湾等</gml:description>
-			<gml:name>5200</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id29">
-			<gml:description>田</gml:description>
-			<gml:name>6110</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id30">
-			<gml:description>畑</gml:description>
-			<gml:name>6120</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id31">
-			<gml:description>樹園地</gml:description>
-			<gml:name>6130</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id32">
-			<gml:description>採草放牧地</gml:description>
-			<gml:name>6200</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id33">
-			<gml:description>水面・河川・水路</gml:description>
-			<gml:name>7000</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id34">
-			<gml:description>原野</gml:description>
-			<gml:name>8000</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id35">
-			<gml:description>森林</gml:description>
-			<gml:name>9000</gml:name>
-		</gml:Definition>
-	</gml:dictionaryEntry>
-	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id36">
 			<gml:description>その他</gml:description>
 			<gml:name>2200</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id37">
-			<gml:description>不明</gml:description>
-			<gml:name>00</gml:name>
+		<gml:Definition gml:id="id26">
+			<gml:description>公園、運動場等</gml:description>
+			<gml:name>3000</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 	<gml:dictionaryEntry>
-		<gml:Definition gml:id="id38">
-			<gml:description>不整合</gml:description>
-			<gml:name>90</gml:name>
+		<gml:Definition gml:id="id27">
+			<gml:description>未利用地等</gml:description>
+			<gml:name>4000</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id28">
+			<gml:description>道路</gml:description>
+			<gml:name>5100</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id29">
+			<gml:description>鉄道・港湾等</gml:description>
+			<gml:name>5200</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id30">
+			<gml:description>田</gml:description>
+			<gml:name>6110</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id31">
+			<gml:description>畑</gml:description>
+			<gml:name>6120</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id32">
+			<gml:description>樹園地</gml:description>
+			<gml:name>6130</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id33">
+			<gml:description>採草放牧地</gml:description>
+			<gml:name>6200</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id34">
+			<gml:description>水面・河川・水路</gml:description>
+			<gml:name>7000</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id35">
+			<gml:description>原野</gml:description>
+			<gml:name>8000</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id36">
+			<gml:description>森林</gml:description>
+			<gml:name>9000</gml:name>
+		</gml:Definition>
+	</gml:dictionaryEntry>
+	<gml:dictionaryEntry>
+		<gml:Definition gml:id="id37">
+			<gml:description>不明</gml:description>
+			<gml:name>0</gml:name>
 		</gml:Definition>
 	</gml:dictionaryEntry>
 </gml:Dictionary>
