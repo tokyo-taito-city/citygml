@@ -1,0 +1,14 @@
+{
+ "boundary": "2023年度 → 2024年度",
+ "number": 52,
+ "title": "災害リスク（高潮浸水想定）：複合",
+ "group": "災害リスク：HighTideRiskAttribute",
+ "kind": "MIXED",
+ "description": "## 1　概要\n\n2023年度から2024年度への更新のうち、「災害リスク（高潮浸水想定）」について、複数の区分の変更が重なる建物を対象として、当該要素を2024年度の公式データの記載に置き換えるものです。\n\n## 2　変更内容\n\n同一の建物の同一の属性に、複数の区分の変更が重なる建物について、変更後の記載に置き換えます。属性は建物ごとに一括して置き換えるため、区分ごとに分けず、一件として反映しています。\n\n対象の要素：uro:buildingDisasterRiskAttribute 又は uro:bldgDisasterRiskAttribute のうち、HighTideRiskAttribute に係るもの\n\n主な変更内容（棟数の多い順）は、下表のとおりです。\n\n| 項目 | 変更前 | 変更後 | 棟数 |\n|---|---|---|---:|\n| （要素の名称） | buildingDisasterRiskAttribute/BuildingHighTideRiskAttribute | bldgDisasterRiskAttribute/HighTideRiskAttribute | 778 |\n| 東京都高潮浸水想定（平成30年3月）の浸水ランク（rank） | 1 | 2 | 31 |\n| 東京都高潮浸水想定（平成30年3月）の浸水ランク（rank） | 2 | 1 | 28 |\n| 東京都高潮浸水想定（平成30年3月）の浸水深（depth） | 0.17 | 0.16 | 5 |\n| 東京都高潮浸水想定（平成30年3月）の浸水深（depth） | 0.31 | 0.41 | 3 |\n| 東京都高潮浸水想定（平成30年3月）の浸水深（depth） | 0.37 | 0.43 | 3 |\n| 東京都高潮浸水想定（平成30年3月）の浸水深（depth） | 0.33 | 0.3 | 3 |\n| 東京都高潮浸水想定（平成30年3月）の浸水深（depth） | 0.31 | 0.37 | 3 |\n\n変更の例は、下表のとおりです。\n\n| 建物 ID | 変更内容 |\n|---|---|\n| 13106-bldg-31997 | （要素の名称）：buildingDisasterRiskAttribute/BuildingHighTideRiskAttribute → bldgDisasterRiskAttribute/HighTideRiskAttribute<br>東京都高潮浸水想定（平成30年3月）の浸水深（depth）：0.1 → 0.07 |\n| 13106-bldg-16653 | （要素の名称）：buildingDisasterRiskAttribute/BuildingHighTideRiskAttribute → bldgDisasterRiskAttribute/HighTideRiskAttribute<br>東京都高潮浸水想定（平成30年3月）の浸水深（depth）：0.26 → 0.04 |\n| 13106-bldg-1675 | （要素の名称）：buildingDisasterRiskAttribute/BuildingHighTideRiskAttribute → bldgDisasterRiskAttribute/HighTideRiskAttribute<br>東京都高潮浸水想定（平成30年3月）の浸水深（depth）：0.68 → 0.65 |\n\n## 3　経緯及び背景\n\n（1）2023年度の公式データは i-UR 3.0（標準製品仕様書第3.4版）に、2024年度の公式データは i-UR 3.1（同第4.1版）に依拠しています。\n\n（2）要素名が uro:buildingDisasterRiskAttribute から uro:bldgDisasterRiskAttribute に、その内部の要素名が uro:BuildingHighTideRiskAttribute から uro:HighTideRiskAttribute に改められています。\n\n## 4　対象件数\n\n本件の対象は、778 棟です。\n\n区分の組合せごとの棟数は、下表のとおりです。\n\n| 区分の組合せ | 棟数 |\n|---|---:|\n| 入れ物の要素名の変更＋値の変化 | 745 |\n| 入れ物の要素名の変更＋丸め | 30 |\n| 入れ物の要素名の変更＋丸め＋値の変化 | 3 |\n\n「災害リスク（高潮浸水想定）」に係る変更は、下表のとおり区分して反映しています。\n\n| 区分 | 棟数 |\n|---|---:|\n| 追加 | 38 |\n| 削除 | 33 |\n| 入れ物の要素名の変更 | 20,628 |\n| 複合（本件） | 778 |\n\n## 5　判定基準\n\n次に該当する建物を対象としています。\n\n- 複数の区分に該当するもの：同一の建物の同一の属性に、2以上の区分が該当すること。区分の組合せ及び棟数は、「4　対象件数」のとおりです。\n\n各区分の判定基準は、次のとおりです。\n\n- 入れ物の要素名の変更：属性を格納する要素（プロパティ及びクラス）の名称が異なり、その内部の項目の位置及び値がすべて同一であること。\n- 丸め：変更後の値が、変更前の値をより少ない小数桁に丸めた値（四捨五入又は偶数丸め）と等しいこと。\n- 値の変化：変更前後の値が異なり、記載方法、コードの付け替え、不明値、百分率及び丸めのいずれの区分にも該当しないこと。\n\n比較に当たっては、要素名の名前空間、codeSpace、前後の空白及び子要素の並び順の相違は、差として扱っていません。\n\n## 6　検証及び記録\n\n（1）対象建物の一覧は、本件の記録（`manifest.csv`）のとおりです。\n\n（2）2024年度に係るすべての変更を反映した状態と、2024年度の公式データとを比較し、内容に差がないことを確認しています（最後の段階の記録 `check_before_F.json`）。\n",
+ "counts": {
+  "建物": 778,
+  "内訳：入れ物の要素名の変更＋値の変化": 745,
+  "内訳：入れ物の要素名の変更＋丸め": 30,
+  "内訳：入れ物の要素名の変更＋丸め＋値の変化": 3
+ }
+}
