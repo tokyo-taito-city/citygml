@@ -11,6 +11,777 @@
 			<app:theme>rgbTexture</app:theme>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5116.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5116_p50468_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5116_p50468_0">0.0047619 0.7236842 0.0047619 0.011061 0.4792036 0.011061 0.4792036 0.7236842 0.0047619 0.7236842</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5116_p50468_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5116_p50468_4">0.4965391 1 0.174861 1 0.174861 0.7653169 0.4965391 0.7653169 0.4965391 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5116_p50468_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5116_p50468_1">0.174861 1 0 1 0 0.7653169 0.174861 0.7653169 0.174861 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5116_p50468_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5116_p50468_3">0.6714001 1 0.4965391 1 0.4965391 0.7653169 0.6714001 0.7653169 0.6714001 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5116_p50468_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5116_p50468_2">0.9930782 1 0.6714001 1 0.6714001 0.7653169 0.9930782 0.7653169 0.9930782 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5101.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5101_p50294_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5101_p50294_2">0 0.5366831 0.378739 0.5366831 0.378739 1 0 1 0 0.5366831</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5101_p50294_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5101_p50294_3">0.378739 0.5366831 0.4950641 0.5366831 0.4950641 1 0.378739 1 0.378739 0.5366831</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5101_p50294_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5101_p50294_0">0.5739139 0.0232137 0.5739139 0.452381 0.0096154 0.452381 0.0096154 0.0232137 0.5739139 0.0232137</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5101_p50294_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5101_p50294_1">0.8738031 0.5366831 0.9901283 0.5366831 0.9901283 1 0.8738031 1 0.8738031 0.5366831</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5101_p50294_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5101_p50294_4">0.4950641 0.5366831 0.8738031 0.5366831 0.8738031 1 0.4950641 1 0.4950641 0.5366831</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5457.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5457_p9371_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9371_0">0.9660835 0.8968255 0.9414062 0.8968255 0.9414062 0.7936156 0.9660835 0.7936156 0.9660835 0.8968255</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9377_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9377_3">0.9891253 0.7995975 0.9677734 0.7995975 0.9677734 0.716 0.9891253 0.716 0.9891253 0.7995975</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9322_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9322_2">0.5484095 0.4337001 0.597364 0.4337001 0.597364 0.4438928 0.5484095 0.4438928 0.5484095 0.4337001</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9301_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9301_0">0.0753016 0.5524989 0.1064265 0.5569893 0.0958804 0.8636001 0.0647555 0.8591098 0.0753016 0.5524989</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9322_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9322_3">0.5484095 0.3023 0.597364 0.3023 0.597364 0.4337001 0.5484095 0.4337001 0.5484095 0.3023</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9273_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9273_1">0.4765625 0.182 0.4765625 0.1303292 0.5802652 0.1303292 0.5802652 0.182 0.4765625 0.182</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9380_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9380_1">0.7166188 0.2931626 0.7166188 0.3621643 0.5986328 0.3621643 0.5986328 0.2931626 0.7166188 0.2931626</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9226_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9226_2">0.5088615 0.5258067 0.668031 0.5258067 0.668031 0.8338541 0.623168 0.8338541 0.623168 0.5796755 0.5189101 0.5796755 0.5189101 1 0.5088615 1 0.5088615 0.5258067</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9226_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9226_5">0.8879628 0.5258067 0.8879628 0.5809107 0.8652321 0.5809107 0.8652321 0.5258067 0.8879628 0.5258067</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9371_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9371_2">0.9660835 0.9964222 0.9414062 0.9964222 0.9414062 0.8968255 0.9660835 0.8968255 0.9660835 0.9964222</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9262_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9262_3">0.9398389 0.9969575 0.8955078 0.9969575 0.8955078 0.9191647 0.9225785 0.9191647 0.9225785 0.9053325 0.9398389 0.9053325 0.9398389 0.9969575</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9262_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9262_1">0.9398389 0.706 0.9398389 0.7973745 0.9225785 0.7973745 0.9225785 0.7209913 0.8955078 0.7209913 0.8955078 0.706 0.9398389 0.706</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9322_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9322_1">0.5484095 0.4438928 0.597364 0.4438928 0.597364 0.522 0.5484095 0.522 0.5484095 0.4438928</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9226_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9226_4">0.8652321 0.5258067 0.8652321 0.5809107 0.7986826 0.5809107 0.7986826 0.5258067 0.8652321 0.5258067</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9337_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9337_0">0.0415496 0.6625055 0.0349352 0.8548077 0.1179897 0.8667897 0.1134516 0.9987267 0 0.9987267 0.0156444 0.5438924 0.052765 0.5492477 0.0488332 0.6635563 0.0415496 0.6625055</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9377_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9377_1">0.3472664 0.865347 0.353066 0.7019676 0.3488441 0.5441284 0.4032933 0.5519835 0.4073481 0.7035795 0.4015364 0.867301 0.3890383 0.9987267 0.3345825 0.9987267 0.3472664 0.865347</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9337_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9337_2">0.3952469 0.352376 0.3952469 0.044 0.4742302 0.044 0.4742302 0.352376 0.3952469 0.352376</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9355_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9355_6">0.0455684 0.0926934 0.0455684 0.138065 0 0.138065 0 0.0926934 0.0455684 0.0926934</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9226_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9226_3">0.8937902 1 0.5892199 1 0.5892199 0.8338541 0.668031 0.8338541 0.668031 0.5258067 0.7662846 0.5258067 0.7662846 0.5809107 0.7857231 0.5809107 0.7857231 0.6264762 0.8216434 0.6264762 0.8216434 0.6821979 0.859472 0.6821979 0.859472 0.7308514 0.8937902 0.7308514 0.8937902 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9355_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9355_1">0.1400058 0.5139999 0.2017768 0.5229115 0.2010409 0.544308 0.1393692 0.532506 0.1400058 0.5139999</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9355_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9355_4">0.1008007 0.0926934 0.1008007 0.138065 0.0455684 0.138065 0.0455684 0.0926934 0.1008007 0.0926934</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9226_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9226_0">0.1972911 0.6533266 0.2725275 0.6641808 0.2724923 0.6443899 0.2763314 0.7109412 0.2661246 0.9060237 0.2548915 0.9987267 0.1134516 0.9987267 0.1295523 0.5306274 0.2010409 0.544308 0.1972911 0.6533266</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9273_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9273_0">0.1064265 0.5569893 0.1285358 0.5601789 0.1179897 0.8667897 0.0958804 0.8636001 0.1064265 0.5569893</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9262_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9262_0">0.2725275 0.6641808 0.1972911 0.6533266 0.2017768 0.5229115 0.2722946 0.5330848 0.2725275 0.6641808</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9322_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9322_4">0.5484095 0.3023 0.5484095 0.2605696 0.5004742 0.2605696 0.5004742 0.2170134 0.4755859 0.2170134 0.4755859 0.1860736 0.597364 0.1860736 0.597364 0.3023 0.5484095 0.3023</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9377_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9377_0">0.9891253 0.902087 0.9677734 0.902087 0.9677734 0.7995975 0.9891253 0.7995975 0.9891253 0.902087</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9371_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9371_1">0.3345825 0.9987267 0.2828739 0.9987267 0.2953223 0.8662399 0.3009331 0.703114 0.2985439 0.5368717 0.3488441 0.5441284 0.353066 0.7019676 0.3472664 0.865347 0.3345825 0.9987267</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9380_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9380_5">0.7166188 0.244 0.7166188 0.2931626 0.5986328 0.2931626 0.5986328 0.244 0.7166188 0.244</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9301_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9301_1">0.8964844 0.702 0.8964844 0.6030204 0.9996249 0.6030204 0.9996249 0.702 0.8964844 0.702</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9380_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9380_3">0.7166188 0.3961767 0.7166188 0.4635753 0.5986328 0.4635753 0.5986328 0.3961767 0.7166188 0.3961767</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9322_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9322_0">0.052765 0.5492477 0.0753016 0.5524989 0.0647555 0.8591098 0.0349352 0.8548077 0.0415496 0.6625055 0.0488332 0.6635563 0.052765 0.5492477</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9337_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9337_1">0.3466724 0.4039193 0.3952469 0.4039193 0.3952469 0.352376 0.4742302 0.352376 0.4742302 0.5091299 0.2744141 0.5091299 0.2744141 0.4784304 0.2991091 0.4784304 0.2991091 0.4352123 0.3466724 0.4352123 0.3466724 0.4039193</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9380_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9380_4">0.7166188 0.4635753 0.7166188 0.5200173 0.5986328 0.5200173 0.5986328 0.4635753 0.7166188 0.4635753</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9355_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9355_5">0.1569734 0.0926934 0.1569734 0.138065 0.1008007 0.138065 0.1008007 0.0926934 0.1569734 0.0926934</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9380_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9380_2">0.7166188 0.3621643 0.7166188 0.3961767 0.5986328 0.3961767 0.5986328 0.3621643 0.7166188 0.3621643</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9226_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9226_1">0.5020123 1 0.5020123 0.5809107 0.4589844 0.5809107 0.4589844 0.5258067 0.5088615 0.5258067 0.5088615 1 0.5020123 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9262_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9262_2">0.9398389 0.9053325 0.9225785 0.9053325 0.9225785 0.7973745 0.9398389 0.7973745 0.9398389 0.9053325</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9355_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9355_3">0.2669079 0.0926934 0.2731738 0.0926934 0.2731738 0.51 0.2669079 0.51 0.2669079 0.0926934</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9226_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9226_6">0.7986826 0.5258067 0.7986826 0.5809107 0.7662846 0.5809107 0.7662846 0.5258067 0.7986826 0.5258067</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9371_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9371_3">0.9660835 0.7936156 0.9414062 0.7936156 0.9414062 0.7079999 0.9660835 0.7079999 0.9660835 0.7936156</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9377_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9377_2">0.9891253 0.9968781 0.9677734 0.9968781 0.9677734 0.902087 0.9891253 0.902087 0.9891253 0.9968781</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9355_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9355_2">0.2953223 0.8662399 0.2828739 0.9987267 0.2548915 0.9987267 0.2661246 0.9060237 0.2763314 0.7109412 0.2724923 0.6443899 0.2722946 0.5330848 0.2985439 0.5368717 0.3009331 0.703114 0.2953223 0.8662399</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9380_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9380_0">0.4015364 0.867301 0.4073481 0.7035795 0.4032933 0.5519835 0.4546203 0.5593883 0.4571825 0.649738 0.4558903 0.7577759 0.4539807 0.8121725 0.4470734 0.9219052 0.4384406 0.9987267 0.3890383 0.9987267 0.4015364 0.867301</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5457_p9355_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5457_p9355_0">0.2669079 0.51 0.0487459 0.51 0.0487459 0.2419962 0.0843374 0.2419962 0.0843374 0.1935497 0.1220938 0.1935497 0.1220938 0.138065 0.1569734 0.138065 0.1569734 0.0926934 0.1751753 0.0926934 0.1751753 0.0028383 0.2240742 0.0028383 0.2240742 0.0926934 0.2669079 0.0926934 0.2669079 0.51</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5128.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5128_p50578_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5128_p50578_2">0.9844756 1 0.7877854 1 0.7877854 0.2677329 0.9844756 0.2677329 0.9844756 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5128_p50578_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5128_p50578_3">0.7877854 1 0.646084 1 0.646084 0.2677329 0.7877854 0.2677329 0.7877854 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5128_p50578_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5128_p50578_1">0.4493937 1 0.3076923 1 0.3076923 0.2677329 0.4493937 0.2677329 0.4493937 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5128_p50578_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5128_p50578_0">0.0096154 0.9565217 0.0096154 0.006349 0.3012949 0.006349 0.3012949 0.9565217 0.0096154 0.9565217</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5128_p50578_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5128_p50578_4">0.646084 1 0.4493937 1 0.4493937 0.2677329 0.646084 0.2677329 0.646084 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5127.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5127_p50576_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5127_p50576_0">0.6923077 0.9583333 0.6923077 0.0104442 0.993418 0.0104442 0.993418 0.9583333 0.6923077 0.9583333</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5127_p50576_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5127_p50576_3">0.46805 1 0.3361533 1 0.3361533 0.0693139 0.46805 0.0693139 0.46805 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5127_p50576_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5127_p50576_4">0.3361533 1 0.1318966 1 0.1318966 0.0693139 0.3361533 0.0693139 0.3361533 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5127_p50576_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5127_p50576_1">0.1318966 1 0 1 0 0.0693139 0.1318966 0.0693139 0.1318966 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5127_p50576_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5127_p50576_2">0.6723067 1 0.46805 1 0.46805 0.0693139 0.6723067 0.0693139 0.6723067 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5068.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5068_p49958_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5068_p49958_3">0.0197368 0.5216615 0.0197368 0.0990566 0.2289091 0.0990566 0.2289091 0.5216615 0.0197368 0.5216615</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5068_p49958_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5068_p49958_5">0.5052249 0.0990566 0.5052249 0.5216615 0.2960526 0.5216615 0.2960526 0.0990566 0.5052249 0.0990566</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5068_p49958_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5068_p49958_2">0.7683828 0.3091306 0.788459 0.4295892 0.7683828 0.5518868 0.5592105 0.5518868 0.5592105 0.3091306 0.7683828 0.3091306</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5068_p49958_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5068_p49958_0">0 0.7952999 0 0.5936356 0.9798045 0.5936356 0.9798045 0.7952999 0 0.7952999</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5068_p49958_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5068_p49958_4">0.5792868 0.0261117 0.788459 0.0261117 0.788459 0.2688679 0.5792868 0.2688679 0.5592105 0.1465703 0.5792868 0.0261117</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5068_p49958_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5068_p49958_1">0.9798045 0.7952999 0.9798045 1 0 1 0 0.7952999 0.9798045 0.7952999</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5132.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5132_p50598_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5132_p50598_2">0.0060484 0.7201627 0.1542494 0.4975 0.3065818 0.4975 0.4805421 0.7201627 0.0060484 0.7201627</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5132_p50598_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5132_p50598_4">0.4254032 0.4875 0.4254032 0.2629059 0.5059589 0.2629059 0.5059589 0.4875 0.4254032 0.4875</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5132_p50598_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5132_p50598_1">0.639795 0.8536806 0.7878464 0.8721551 0.8649321 0.9925 0.6149194 0.9925 0.639795 0.8536806</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5132_p50598_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5132_p50598_6">0.3323999 0.2220941 0.0060484 0.2220941 0.0060484 0.0075615 0.0240018 0 0.3323999 0 0.3323999 0.2220941</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5132_p50598_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5132_p50598_0">0.846622 0.8137955 0.6149194 0.785475 0.846622 0.5225 0.846622 0.8137955</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5132_p50598_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5132_p50598_5">0.0060484 0.2475 0.4076135 0.2475 0.4076135 0.4720942 0.0240018 0.4720942 0.0060484 0.4620327 0.0060484 0.2475</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5132_p50606_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5132_p50606_0">0.9130805 0.605 0.9130805 0.9906781 0.8830645 0.9906781 0.8830645 0.605 0.9130805 0.605</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5132_p50602_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5132_p50602_1">0.5221774 0.3525 0.5221774 0.1754202 0.673602 0.3182477 0.5221774 0.3525</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5132_p50602_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5132_p50602_3">0.7681451 0.2684055 0.8914683 0.2684055 0.8914683 0.4925 0.7681451 0.4925 0.7681451 0.2684055</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5132_p50602_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5132_p50602_0">0.5221774 0.4803323 0.5941666 0.3804641 0.7480901 0.3804641 0.670934 0.4875 0.5221774 0.4803323</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5132_p50606_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5132_p50606_1">0.9701692 0.25 0.766129 0.25 0.766129 0.0355868 0.9701692 0.0355868 0.9701692 0.25</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5132_p50598_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5132_p50598_3">0.0060484 0.7475 0.5962639 0.7475 0.4937334 0.8706416 0.385761 0.8706417 0.3065818 0.9735131 0.1542494 0.9735131 0.0060484 0.7475</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5132_p50602_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5132_p50602_2">0.9883527 0.2525 0.9883527 0.4765945 0.9133064 0.4765945 0.9133064 0.2525 0.9883527 0.2525</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5069.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5069_p49962_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5069_p49962_2">0 0.6036117 0.3806966 0.6036117 0.3806966 1 0 1 0 0.6036117</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5069_p49962_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5069_p49962_3">0.3806966 0.6036117 0.4941752 0.6036117 0.4941752 1 0.3806966 1 0.3806966 0.6036117</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5069_p49962_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5069_p49962_0">0.5844446 0.0098158 0.5844446 0.525 0.0083333 0.525 0.0083333 0.0098158 0.5844446 0.0098158</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5069_p49962_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5069_p49962_1">0.8748718 0.6036117 0.9883504 0.6036117 0.9883504 1 0.8748718 1 0.8748718 0.6036117</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5069_p49962_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5069_p49962_4">0.4941752 0.6036117 0.8748718 0.6036117 0.8748718 1 0.4941752 1 0.4941752 0.6036117</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5131.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5131_p50596_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50596_4">0.7921569 0.5378486 0.8147509 0.5378486 0.8147509 0.9937628 0.7921569 0.9937628 0.7921569 0.5378486</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50594_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50594_0">0.254902 0.4342629 0.2554857 0.4017112 0.6081128 0.2256042 0.6117929 0.2560265 0.254902 0.4342629</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50596_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50596_1">0.8409607 0.5378486 0.8563529 0.5378486 0.8563529 0.9937628 0.8409607 0.9937628 0.8409607 0.5378486</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50590_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50590_0">0.6130986 0.2231143 0.5494083 0.254922 0.5537341 0.105819 0.6162843 0.1133113 0.6130986 0.2231143</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50590_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50590_1">0.432826 0.4541832 0.432826 0.469811 0.3920721 0.469811 0.3920721 0.4541832 0.432826 0.4541832</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50586_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50586_1">0.6588235 0.4661354 0.6588235 0.1895138 0.7177152 0.1895138 0.7177152 0.1505871 0.9983817 0.1505871 0.9983817 0.4661354 0.6588235 0.4661354</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50588_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50588_1">0.9039216 0.907425 0.9392467 0.907425 0.9392467 0.9934368 0.9039216 0.9934368 0.9039216 0.907425</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50586_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50586_0">0.0637291 0.5515732 0 0.5515732 0 0.49214 0.0422999 0.49214 0.0422999 0.4450834 0.0637291 0.4450834 0.0637291 0.5152805 0.1148144 0.6797218 0.1148144 1 0.0637291 1 0.0637291 0.5515732</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50596_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50596_2">0.8563529 0.5378486 0.8951411 0.5378486 0.8951411 0.9937628 0.8563529 0.9937628 0.8563529 0.5378486</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50596_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50596_0">0.6532564 0.2223556 0.6196059 0.2198644 0.6206887 0.2193236 0.6242046 0.0232474 0.6338592 0.0239622 0.6317544 0.1413426 0.6546787 0.1430398 0.6532564 0.2223556</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50594_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50594_1">0.0101739 0.4342629 0 0.4342629 0 0.0061432 0.0101739 0.0061432 0.0101739 0.4342629</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50586_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50586_2">0.1148144 0.6797218 0.3535192 0.6797218 0.3535192 1 0.1148144 1 0.1148144 0.6797218</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50584_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50584_0">0.2623554 0.0186065 0.5611191 0.0407244 0.5603335 0.0845382 0.6230224 0.0891792 0.6206887 0.2193236 0.6130986 0.2231143 0.6162843 0.1133113 0.5537341 0.105819 0.5494083 0.254922 0.2554857 0.4017112 0.2623554 0.0186065</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50588_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50588_3">0.9039216 0.7768924 0.9276018 0.7768924 0.9276018 0.8629041 0.9039216 0.8629041 0.9039216 0.7768924</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50588_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50588_2">0.9039216 0.907425 0.9039216 0.8629041 0.9276018 0.8629041 0.9276018 0.8924897 0.9392467 0.907425 0.9039216 0.907425</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50588_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50588_0">0.5603335 0.0845382 0.5615157 0.0186065 0.6242046 0.0232474 0.6230224 0.0891792 0.5603335 0.0845382</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50594_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50594_2">0.2526826 0.4342629 0.0101739 0.4342629 0.0101739 0.0061432 0.2526826 0.0061432 0.2526826 0.4342629</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50584_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50584_1">0.5951831 0.4747284 0.7891287 0.4747284 0.7891287 0.795957 0.7306816 0.9840955 0.6057945 0.9840955 0.6057945 0.9041851 0.5951831 0.9041851 0.5951831 0.4747284</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50590_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50590_2">0.4806373 0.4541832 0.4806373 0.469811 0.432826 0.469811 0.432826 0.4541832 0.4806373 0.4541832</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50584_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50584_2">0.3654348 0.9041851 0.6057945 0.9041851 0.6057945 0.9840955 0.4054493 0.9840955 0.4054493 1 0.3620363 1 0.3620363 0.9840955 0.3568628 0.9840955 0.3568628 0.924486 0.3576008 0.924486 0.3576008 0.4747284 0.3654348 0.4747284 0.3654348 0.9041851</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50596_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50596_3">0.8951411 0.5378486 0.9016235 0.5378486 0.9016235 0.9937628 0.8951411 0.9937628 0.8951411 0.5378486</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50590_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50590_3">0.3920721 0.4541832 0.3920721 0.469811 0.3568628 0.469811 0.3568628 0.4541832 0.3920721 0.4541832</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5131_p50596_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5131_p50596_5">0.8147509 0.5378486 0.8409607 0.5378486 0.8409607 0.9937628 0.8147509 0.9937628 0.8147509 0.5378486</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5133.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5133_p50608_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5133_p50608_8">0.0336337 0.9940343 0.0336337 0.7627754 0.0537673 0.7627754 0.0537673 0.9940343 0.0336337 0.9940343</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5133_p50608_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5133_p50608_0">0.6269912 0.4754602 0.6269912 0.2575758 0.860105 0.2575758 0.860105 0.7765947 0.8489877 0.7765947 0.8489877 0.9906941 0.5490606 0.9906941 0.5490606 0.54547 0.5768394 0.54547 0.5768394 0.4754602 0.6269912 0.4754602</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5133_p50608_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5133_p50608_1">0.5462143 0.0151515 0.5462143 0.9940343 0.5275848 0.9940343 0.5275848 0.0151515 0.5462143 0.0151515</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5133_p50608_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5133_p50608_5">0.2655177 0.9940343 0.258062 0.9940343 0.258062 0.0151515 0.2655177 0.0151515 0.2655177 0.9940343</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5133_p50608_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5133_p50608_2">0.5275848 0.9940343 0.4864438 0.9940343 0.4864438 0.0151515 0.5275848 0.0151515 0.5275848 0.9940343</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5133_p50610_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5133_p50610_0">0.5768394 0.2575758 0.6269912 0.2575758 0.6269912 0.4754602 0.5768394 0.4754602 0.5768394 0.2575758</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5133_p50608_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5133_p50608_6">0.258062 0.9940343 0.2101021 0.9940343 0.2101021 0.0151515 0.258062 0.0151515 0.258062 0.9940343</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5133_p50608_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5133_p50608_7">0.0537673 0.9940343 0.0537673 0.7627754 0.0201336 0.7627754 0.0201336 0.0151515 0.2101021 0.0151515 0.2101021 0.9940343 0.0537673 0.9940343</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5133_p50610_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5133_p50610_1">0.896106 0.9654415 0.896106 0.8195913 0.8643007 0.8195913 0.8643007 0.7727273 0.9989277 0.7727273 0.9989277 0.9654415 0.896106 0.9654415</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5133_p50608_9">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5133_p50608_9">0 0.9940343 0 0.7627754 0.0336337 0.7627754 0.0336337 0.9940343 0 0.9940343</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5133_p50608_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5133_p50608_4">0.2853015 0.9940343 0.2655177 0.9940343 0.2655177 0.0151515 0.2853015 0.0151515 0.2853015 0.9940343</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5133_p50608_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5133_p50608_3">0.4864438 0.9940343 0.2853015 0.9940343 0.2853015 0.0151515 0.4864438 0.0151515 0.4864438 0.9940343</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5086.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5086_p50044_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50044_1">0.3046219 0.5527343 0.304622 0.2892562 0.4949019 0.1714374 0.4949019 0.5527344 0.3046219 0.5527343</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50050_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50050_1">0.0063025 0 0.213733 0 0.213733 0.1395302 0.1231995 0.1395302 0.0063025 0</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p1381_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p1381_1">0.8926048 0.2370074 0.8926048 0.3476562 0.8529412 0.3215982 0.8529412 0.2370074 0.8926048 0.2370074</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50044_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50044_0">0.205824 0.5527344 0.0063025 0.5527344 0.0063025 0.1714373 0.2028499 0.3233832 0.2815449 0.3233832 0.281545 0.459535 0.2058239 0.4595351 0.205824 0.5527344</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50044_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50044_3">0.5856164 0.7871094 0.4810925 0.7184397 0.4810925 0.607778 0.6938543 0.607778 0.6938543 0.7346565 0.5856164 0.7871094</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50050_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50050_4">0.7598097 0.2128906 0.7598097 0.3289911 0.6995799 0.3289911 0.6995799 0.2128906 0.7598097 0.2128906</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50040_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50040_3">0.5147059 0.5374293 0.5147059 0.4213042 0.6318763 0.3457031 0.7451724 0.4213042 0.7451724 0.5374293 0.5147059 0.5374293</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50040_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50040_5">0.7626051 0.3457031 0.8875127 0.3457031 0.8875127 0.4044281 0.7626051 0.4044281 0.7626051 0.3457031</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50050_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50050_2">0.8396416 0.2128906 0.8396416 0.3289911 0.7794118 0.3289911 0.7794118 0.2128906 0.8396416 0.2128906</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50040_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50040_1">0.0063025 0.7919121 0.4634741 0.7919121 0.4634741 0.9941406 0.3412252 0.9941406 0.1779439 0.805998 0.0063025 0.951884 0.0063025 0.7919121</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50050_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50050_3">0.6775334 0.2256964 0.6775334 0.3417969 0.5147059 0.3417969 0.5147059 0.2256964 0.5991727 0.1738023 0.6775334 0.2256964</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50050_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50050_0">0.2331933 0.1403061 0.3500903 0.0058594 0.4406237 0.0058594 0.4406237 0.1403061 0.2331933 0.1403061</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50044_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50044_4">0.8802521 0.8964844 0.9741958 0.8964844 0.9741958 0.981085 0.8802521 0.981085 0.8802521 0.8964844</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50040_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50040_2">0.7998954 0.4366093 0.7998954 0.5245731 0.8427604 0.5527344 0.7626051 0.5527344 0.7626051 0.4366093 0.7998954 0.4366093</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50044_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50044_2">0.4810925 0.7949219 0.8609977 0.7949219 0.8609977 0.9066071 0.7520334 0.9793177 0.66289 0.9218003 0.4810925 0.9218004 0.4810925 0.7949219</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50040_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50040_4">0.9883531 0.5353396 0.8634454 0.5353396 0.8634454 0.4667969 0.9883531 0.4667969 0.9883531 0.5353396</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p50040_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p50040_0">0.4634741 0.7714844 0.0063025 0.7714844 0.0063025 0.5737441 0.1187467 0.5737441 0.2382839 0.709506 0.3671359 0.5737441 0.4634741 0.5737441 0.4634741 0.7714844</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5086_p1381_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5086_p1381_0">0.9569041 0.2370074 0.9569041 0.3476562 0.8926048 0.3476562 0.8926048 0.2370074 0.9569041 0.2370074</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
 					<app:imageURI>53394651_bldg_6697_appearance/taia5094.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
 					<app:target uri="#poly_TAIA5094_p50198_2">
@@ -111,6 +882,261 @@
 					<app:target uri="#poly_TAIA5094_p50210_3">
 						<app:TexCoordList>
 							<app:textureCoordinates ring="#line_TAIA5094_p50210_3">0.5714197 0.2645503 0.606472 0.2645503 0.606472 0.4535496 0.5714197 0.4535496 0.5714197 0.2645503</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5461.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5461_p50472_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p50472_1">0.8366821 0.1007606 0.8710022 0.1578998 0.8710022 0.6377953 0.7117648 0.6377953 0.7117648 0.1578998 0.739939 0.1007606 0.7603531 0.1007606 0.8025417 0.1007606 0.8366821 0.1007606</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p50472_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p50472_0">0.6632577 0.2501045 0.6632577 0.3159124 0.6632577 0.3477555 0.2415652 0.3477555 0.2415652 0.381822 0 0.381822 0 0.1968504 0.6632577 0.1968504 0.6632577 0.2501045</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5461_p50472_0_hole0">0.3144048 0.3159124 0.3144048 0.2501045 0.2266438 0.2501045 0.2266438 0.3159124 0.3144048 0.3159124</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p9418_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p9418_0">0.5509804 0.6141732 0.5509804 0.3973809 0.6419363 0.3973809 0.6419363 0.6141732 0.5509804 0.6141732</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p9425_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p9425_0">0.427451 0.6397638 0.8114215 0.6397638 0.8114215 0.7299638 0.5086198 0.7299638 0.5086198 0.6457242 0.462973 0.6457242 0.462973 0.7299638 0.427451 0.7299638 0.427451 0.6397638</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p9418_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p9418_2">0.5453255 0.4340711 0.5453255 0.6161417 0.4570779 0.6161417 0.4570779 0.5931906 0.0612164 0.5931906 0.0612164 0.4340711 0.5453255 0.4340711</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p9425_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p9425_1">0.4792592 0.7324574 0.945168 0.7324574 0.945168 0.9980315 0.4792592 0.9980315 0.4792592 0.9734626 0.427451 0.9734626 0.427451 0.9418908 0.4792592 0.9418908 0.4792592 0.7324574</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p50474_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p50474_2">0.9490197 0.8062387 0.9744918 0.7545796 0.9744918 0.8188976 0.9490197 0.8062387</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p50476_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p50476_2">0.6431373 0.4253587 0.7064939 0.4253587 0.7064939 0.4867255 0.6431373 0.4867255 0.6431373 0.4253587</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p50472_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p50472_2">0.5741174 0.0915884 0.5741174 0.1922414 0.0628369 0.1922414 0.0019608 0.1553883 0.0019608 0.0280536 0.0661891 0 0.4815278 0 0.4815278 0.0915884 0.5741174 0.0915884</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p9413_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p9413_2">0.9003716 0.7322835 0.8117648 0.7322835 0.8117648 0.6420014 0.9003716 0.6420014 0.9003716 0.7322835</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p9418_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p9418_1">0.0612164 0.4340711 0 0.407333 0 0.3849813 0.0580213 0.4138163 0.5453255 0.4138163 0.5453255 0.4340711 0.0612164 0.4340711</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p50474_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p50474_1">0.9777679 0.7047244 0.9896174 0.728756 0.9294118 0.728756 0.9777679 0.7047244</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p9399_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p9399_0">0.8745099 0.0316529 0.9685118 0.0316529 0.9685118 0.6377953 0.8745099 0.6377953 0.8745099 0.0316529</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p50476_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p50476_0">0.2266437 0.3159124 0.2266437 0.2501045 0.3144048 0.2501045 0.3144048 0.3159124 0.2266437 0.3159124</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p50476_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p50476_4">0.6431373 0.5325612 0.7064939 0.5325612 0.7064939 0.5939281 0.6431373 0.5939281 0.6431373 0.5325612</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p50476_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p50476_1">0.6431373 0.4867255 0.7064939 0.4867255 0.7064939 0.5325612 0.6431373 0.5325612 0.6431373 0.4867255</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p9399_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p9399_1">0.4241581 0.6195134 0.4241581 0.9980315 0.0019608 0.9980315 0.0019608 0.6195134 0.4241581 0.6195134</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p9413_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p9413_1">0.9003716 0.6420014 0.923668 0.6420014 0.923668 0.7322835 0.9003716 0.7322835 0.9003716 0.6420014</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p9413_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p9413_0">0.9490197 0.8641732 0.9831307 0.8641732 0.9831307 0.9944235 0.9490197 0.9944235 0.9490197 0.8641732</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p50474_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p50474_0">0.9490197 0.8618026 0.9490197 0.8208661 0.9990201 0.8208661 0.9990201 0.8618026 0.9490197 0.8618026</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5461_p50476_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5461_p50476_3">0.6431373 0.5939281 0.7064939 0.5939281 0.7064939 0.6397638 0.6431373 0.6397638 0.6431373 0.5939281</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5135.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5135_p50616_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50616_3">0.9959016 0.9834304 0.9959016 0.8507463 0.9997855 0.8577231 0.9997855 0.9834304 0.9959016 0.9834304</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50620_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50620_0">0.4557113 0.3432785 0.4172212 0.3432785 0.4172212 0.0074627 0.4557113 0.0074627 0.4557113 0.3432785</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50618_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50618_2">0.3628298 1 0 1 0 0.462531 0.0608037 0.462531 0.3373202 0.462531 0.3373202 0.5948287 0.3628298 0.5948287 0.3628298 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50614_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50614_3">0.9344262 0.740187 0.9855072 0.740187 0.9855072 0.9849662 0.9427955 0.9849662 0.9344262 0.9849662 0.9344262 0.740187</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50616_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50616_4">0.9813973 0.5695502 0.9385245 0.5695502 0.9385245 0.4925373 0.9813973 0.5695502</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50618_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50618_0">0.6024313 0.3700674 0.7360647 0.3700674 0.7360647 0.3630662 0.7968684 0.3630662 0.7968684 1 0.4340386 1 0.4340386 0.5948287 0.4595482 0.5948287 0.4595482 0.462531 0.6024313 0.462531 0.6024313 0.3700674</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50614_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50614_2">0.9344262 0.9849662 0.9427955 0.9849662 0.9344262 1 0.9344262 0.9849662</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50616_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50616_0">0.4631147 0.2993829 0.4732197 0.1333303 0.5757173 0.1540114 0.5656124 0.3200639 0.4631147 0.2993829</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50614_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50614_1">0.9344262 0.5930233 0.9855072 0.5930233 0.9855072 0.740187 0.9344262 0.740187 0.9344262 0.5930233</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50616_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50616_1">0.680692 0.3432836 0.5656124 0.3200639 0.5757173 0.1540114 0.5838176 0.1556458 0.6013454 0.1591824 0.6907969 0.1772311 0.680692 0.3432836</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50618_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50618_1">0.4172212 0.0074627 0.4172212 0.3432785 0 0.3432785 0 0.2281981 0.2016325 0.2281981 0.2016325 0.0074627 0.4172212 0.0074627</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50618_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50618_3">0.4595482 0.462531 0.4595482 0.5948287 0.3373202 0.5948287 0.3373202 0.462531 0.4595482 0.462531</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50620_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50620_1">0.9226724 0.1119403 0.9226724 0.3338453 0.7008196 0.3338453 0.7008196 0.1119403 0.9226724 0.1119403</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50614_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50614_0">0.2016325 0.2281981 0 0.2281981 0 0.2056485 0 0.0074627 0.2016325 0.0074627 0.2016325 0.2281981</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5135_p50616_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5135_p50616_2">0.9311351 0.9925373 0.8619382 0.9925373 0.807377 0.8918275 0.807377 0.3476303 0.9311351 0.3476303 0.9311351 0.9925373</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5125.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5125_p50572_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5125_p50572_0">0.0074074 0.5623507 0.0074074 0 0.460588 0 0.460588 0.5623507 0.0074074 0.5623507</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5125_p50572_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5125_p50572_4">0.4944017 0.6129032 0.8093285 0.6129032 0.8093285 0.9981225 0.4944017 0.9981225 0.4944017 0.6129032</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5125_p50572_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5125_p50572_3">0.3149269 0.6129032 0.4944017 0.6129032 0.4944017 0.9981225 0.3149269 0.9981225 0.3149269 0.6129032</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5125_p50572_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5125_p50572_1">0.8093285 0.6129032 0.9888033 0.6129032 0.9888033 0.9981225 0.8093285 0.9981225 0.8093285 0.6129032</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5125_p50572_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5125_p50572_2">0 0.6129032 0.3149269 0.6129032 0.3149269 0.9981225 0 0.9981225 0 0.6129032</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5084.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5084_p50036_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5084_p50036_4">0.4933036 0.6707746 0.7967827 0.6707746 0.7967827 1 0.4933036 1 0.4933036 0.6707746</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5084_p50036_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5084_p50036_1">0.7967827 0.6707746 0.9866071 0.6707746 0.9866071 1 0.7967827 1 0.7967827 0.6707746</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5084_p50036_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5084_p50036_2">0 0.6707746 0.3034791 0.6707746 0.3034791 1 0 1 0 0.6707746</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5084_p50036_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5084_p50036_3">0.3034791 0.6707746 0.4933036 0.6707746 0.4933036 1 0.3034791 1 0.3034791 0.6707746</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5084_p50036_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5084_p50036_0">0.4497559 0.0104724 0.4497558 0.6037736 0.0087719 0.6037736 0.0087719 0.0104724 0.4497559 0.0104724</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -243,31 +1269,710 @@
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5084.jpg</app:imageURI>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5097.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5084_p50036_4">
+					<app:target uri="#poly_TAIA5097_p50240_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5084_p50036_4">0.4933036 0.6707746 0.7967827 0.6707746 0.7967827 1 0.4933036 1 0.4933036 0.6707746</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5097_p50240_2">0.511569 0.5570716 0.4370079 0.5570716 0.4370079 0.3461538 0.511569 0.3461538 0.511569 0.5570716</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5084_p50036_1">
+					<app:target uri="#poly_TAIA5097_p50226_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5084_p50036_1">0.7967827 0.6707746 0.9866071 0.6707746 0.9866071 1 0.7967827 1 0.7967827 0.6707746</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5097_p50226_4">0.269685 0.9868681 0.3625138 0.800486 0.3313382 0.7821912 0.3496078 0.7455094 0.3014505 0.6972561 0.269685 0.6986082 0.2732271 0.6914964 0.3503931 0.6980836 0.3957796 0.7634142 0.2811391 0.9935898 0.269685 0.9868681</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5084_p50036_2">
+					<app:target uri="#poly_TAIA5097_p50226_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5084_p50036_2">0 0.6707746 0.3034791 0.6707746 0.3034791 1 0 1 0 0.6707746</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5097_p50226_0">0.0059055 0.7455207 0.0133535 0.7455207 0.0133535 0.5789814 0.2469621 0.5789814 0.2469621 0.9935898 0.0059055 0.9935898 0.0059055 0.7455207</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5084_p50036_3">
+					<app:target uri="#poly_TAIA5097_p50230_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5084_p50036_3">0.3034791 0.6707746 0.4933036 0.6707746 0.4933036 1 0.3034791 1 0.3034791 0.6707746</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5097_p50230_0">0.1584488 0.5405778 0.0059055 0.5405778 0.0059055 0.4991185 0.0803744 0.4991185 0.0803744 0.2884615 0.1584488 0.2884615 0.1584488 0.5405778</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5084_p50036_0">
+					<app:target uri="#poly_TAIA5097_p50226_5">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5084_p50036_0">0.4497559 0.0104724 0.4497558 0.6037736 0.0087719 0.6037736 0.0087719 0.0104724 0.4497559 0.0104724</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5097_p50226_5">0.8013706 0.9774716 0.5728347 0.9774716 0.5728347 0.715812 0.8013706 0.715812 0.8013706 0.9774716</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5097_p50240_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5097_p50240_1">0.511569 0.3461538 0.5468487 0.3461538 0.5468487 0.5570716 0.511569 0.5570716 0.511569 0.3461538</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5097_p50226_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5097_p50226_2">0.0059055 0.1431624 0.346256 0.1431624 0.346256 0.2682903 0.0059055 0.2682903 0.0059055 0.1431624</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5097_p50230_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5097_p50230_2">0.9864256 0.745015 0.9864256 0.9935898 0.9389763 0.9935898 0.9389763 0.745015 0.9864256 0.745015</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5097_p50226_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5097_p50226_1">0.346256 0.1197209 0.0059055 0.1197209 0.0059055 0 0.346256 0 0.346256 0.1197209</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5097_p50226_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5097_p50226_3">0.4153543 0.6978899 0.55467 0.6978899 0.55467 0.9595496 0.4861214 0.9935898 0.4153543 0.9595496 0.4153543 0.6978899</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5097_p50230_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5097_p50230_1">0.9186878 0.745015 0.9186878 0.9935898 0.8208662 0.9935898 0.8208662 0.745015 0.9186878 0.745015</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5097_p50230_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5097_p50230_3">0.4074615 0.5403605 0.1751969 0.5403605 0.1751969 0.4423077 0.4074615 0.4423077 0.4235708 0.4718255 0.4074615 0.5403605</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5097_p50240_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5097_p50240_0">0.8188976 0.6072185 0.8708914 0.6072185 0.8708914 0.7264957 0.8188976 0.7264957 0.8188976 0.6072185</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5096.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5096_p50224_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5096_p50224_1">0.4545455 0.4201102 0.4545455 0.3596491 0.5476484 0.3596491 0.5476484 0.4201102 0.4545455 0.4201102</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5096_p50220_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5096_p50220_0">0.4498544 0.0087719 0.4498544 0.4175763 0.4026087 0.4175763 0.4026087 0.1108134 0.1227258 0.1108134 0.1227258 0.4175763 0 0.4175763 0 0.2348886 0.0489719 0.2348886 0.0489719 0.0087719 0.4498544 0.0087719</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5096_p50220_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5096_p50220_2">0.7638948 0.9357989 0.6814289 0.9357989 0.6814289 0.9961157 0.4933607 0.9961157 0.4933607 0.9357989 0.4616138 0.9357989 0.4616138 0.4385965 0.7638948 0.4385965 0.7638948 0.9357989</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5096_p50224_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5096_p50224_2">0.7361665 0.4201102 0.7361665 0.3596491 0.8292695 0.3596491 0.8292695 0.4201102 0.7361665 0.4201102</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5096_p50222_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5096_p50222_2">0.8112242 0.9266304 0.8112242 0.7980887 0.770751 0.7980887 0.770751 0.6754386 0.9945909 0.6754386 0.9945909 0.9266304 0.8112242 0.9266304</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5096_p50220_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5096_p50220_5">0.7747036 0.655295 0.7747036 0.5789474 0.8026495 0.5789474 0.8026495 0.655295 0.7747036 0.655295</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5096_p50222_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5096_p50222_1">0.9945909 0.9266304 0.9945909 0.9995966 0.8112242 0.9995966 0.8112242 0.9266304 0.9945909 0.9266304</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5096_p50222_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5096_p50222_0">0.0489719 0.0434256 0.0489719 0.2348886 0 0.2348886 0 0.0434256 0.0489719 0.0434256</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5096_p50224_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5096_p50224_0">0.4026087 0.1108134 0.4026087 0.4175763 0.1227258 0.4175763 0.1227258 0.1108134 0.4026087 0.1108134</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5096_p50224_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5096_p50224_3">0.5476484 0.4201102 0.5476484 0.3596491 0.7361665 0.3596491 0.7361665 0.4201102 0.5476484 0.4201102</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5096_p50220_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5096_p50220_4">0.3378372 0.9357989 0.068463 0.9357989 0.068463 0.4385965 0.3378372 0.4385965 0.3378372 0.9357989</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5096_p50220_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5096_p50220_3">0.4616138 0.9357989 0.3378372 0.9357989 0.3378372 0.4385965 0.4616138 0.4385965 0.4616138 0.9357989</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5096_p50220_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5096_p50220_1">0.068463 0.9357989 0 0.9357989 0 0.8458982 0.0579706 0.8458982 0.0579706 0.4385965 0.068463 0.4385965 0.068463 0.9357989</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5080.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5080_p50028_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5080_p50028_1">0.7293818 0.5409079 0.7293818 0.4576613 0.8162961 0.4576613 0.8162961 0.5409079 0.7293818 0.5409079</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5080_p50028_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5080_p50028_4">0.8162961 0.5409079 0.8162961 0.4576613 0.9118471 0.4576613 0.9118471 0.5409079 0.8162961 0.5409079</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5080_p50018_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5080_p50018_4">0.6323231 0.5412346 0.1546432 0.5412346 0.1546432 0.2701613 0.6323231 0.2701613 0.6323231 0.5412346</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5080_p50018_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5080_p50018_2">0 0.0027326 0.4677048 0.0027326 0.4677048 0.2681452 0 0.2681452 0 0.0027326</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5080_p50018_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5080_p50018_0">0 0.731075 0 0.546371 0.6889748 0.546371 0.6889748 0.731075 0.6889748 0.9983117 0 0.9983117 0 0.731075</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5080_p50018_0_hole0">0.535838 0.731075 0.3973034 0.731075 0.3973034 0.9864033 0.535838 0.9864033 0.535838 0.731075</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5080_p50018_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5080_p50018_3">0.4677048 0.0027326 0.5572371 0.0027326 0.6191186 0.0027326 0.6191186 0.2681452 0.4677048 0.2681452 0.4677048 0.0027326</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5080_p50018_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5080_p50018_1">0.1546432 0.5412346 0.0914419 0.5412346 0 0.5412346 0 0.2701613 0.1546432 0.2701613 0.1546432 0.5412346</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5080_p50028_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5080_p50028_3">0.9118471 0.5409079 0.9118471 0.4576613 0.9987614 0.4576613 0.9987614 0.5409079 0.9118471 0.5409079</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5080_p50028_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5080_p50028_2">0.6338309 0.5409079 0.6338309 0.4576613 0.7293818 0.4576613 0.7293818 0.5409079 0.6338309 0.5409079</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5080_p50028_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5080_p50028_0">0.535838 0.731075 0.535838 0.9864033 0.3973034 0.9864033 0.3973034 0.731075 0.535838 0.731075</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5134.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5134_p50612_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5134_p50612_1">0.5254237 0.3374705 0.5333853 0.2551051 0.9753945 0.3042715 0.9674329 0.3866369 0.5254237 0.3374705</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5134_p50612_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5134_p50612_0">0.5333853 0.2551051 0.5404695 0.1818182 0.9824786 0.2309845 0.9753945 0.3042715 0.5333853 0.2551051</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5134_p50612_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5134_p50612_4">0.7921514 0.5067543 0.8712136 0.5156107 0.824825 0.9921532 0.7457627 0.9832968 0.7921514 0.5067543</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5134_p50612_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5134_p50612_5">0.4826981 0.1909092 0.4826981 0.3028314 0.0254237 0.3028314 0.0254237 0.1909091 0.4826981 0.1909092</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5134_p50612_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5134_p50612_6">0.6979293 0.8085897 0.6979293 0.9727273 0.3983051 0.9727273 0.3983051 0.8085897 0.4363438 0.7784355 0.4835119 0.7516183 0.5504601 0.736382 0.6153466 0.7516183 0.661062 0.7784355 0.6979293 0.8085897</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5134_p50612_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5134_p50612_3">0.8712136 0.5156107 0.9412634 0.5234576 0.8948748 1 0.824825 0.9921532 0.8712136 0.5156107</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5134_p50612_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5134_p50612_8">0.0254237 0.736382 0.325048 0.736382 0.325048 0.9005196 0.2881807 0.9306737 0.2424653 0.9574909 0.1775788 0.9727273 0.1106306 0.9574909 0.0634625 0.9306737 0.0254237 0.9005196 0.0254237 0.736382</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5134_p50612_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5134_p50612_2">0.0254238 0.0995353 0.0254237 0 0.4826981 0 0.4826981 0.0995353 0.0254238 0.0995353</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5134_p50612_9">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5134_p50612_9">0.3983051 0.4090909 0.6982551 0.4090909 0.6982551 0.5732285 0.3983051 0.5732285 0.3983051 0.4090909</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5082.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5082_p50032_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5082_p50032_2">0.9902163 1 0.7893712 1 0.7893712 0.2133052 0.9902163 0.2133052 0.9902163 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5082_p50032_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5082_p50032_1">0.4474162 1 0.3063063 1 0.3063063 0.2133052 0.4474162 0.2133052 0.4474162 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5082_p50032_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5082_p50032_0">0.009009 0.9583333 0.009009 0.0072037 0.301715 0.0072037 0.301715 0.9583333 0.009009 0.9583333</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5082_p50032_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5082_p50032_3">0.7893712 1 0.6482613 1 0.6482613 0.2133052 0.7893712 0.2133052 0.7893712 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5082_p50032_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5082_p50032_4">0.6482613 1 0.4474162 1 0.4474162 0.2133052 0.6482613 0.2133052 0.6482613 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5129.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5129_p50580_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5129_p50580_2">0.1891445 1 0 1 0 0.6881477 0.1891445 0.6881477 0.1891445 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5129_p50580_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5129_p50580_1">0.3019531 1 0.1891445 1 0.1891445 0.6881477 0.3019531 0.6881477 0.3019531 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5129_p50580_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5129_p50580_4">0.9393413 1 0.7546983 1 0.7546983 0.6881477 0.9393413 0.6881477 0.9393413 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5129_p50580_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5129_p50580_5">0.7546983 1 0.6746917 1 0.6746917 0.6881477 0.7546983 0.6881477 0.7546983 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5129_p50580_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5129_p50580_6">0.6746917 1 0.3019531 1 0.3019531 0.6881477 0.6746917 0.6881477 0.6746917 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5129_p50580_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5129_p50580_0">0.0043478 0.6428571 0.0043478 0.2556372 0.2763262 0.2556372 0.2763262 0.0006098 0.5533904 0.0968804 0.5533904 0.6428571 0.0043478 0.6428571</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5129_p50580_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5129_p50580_3">0.9920346 1 0.9393413 1 0.9393413 0.6881477 0.9920346 0.6881477 0.9920346 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5459.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5459_p50236_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5459_p50236_2">0.4760684 0.678133 0.0971296 0.678133 0.0138889 0.5569448 0.0971296 0.4490446 0.4760684 0.4490446 0.4760684 0.678133</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5459_p50236_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5459_p50236_1">0.6880043 0 0.6880043 0.1774211 0.0138889 0.1774211 0.0138889 0 0.6880043 0</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5459_p50236_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5459_p50236_5">0.9698269 0.9708623 0.5138889 0.9708623 0.5138889 0.7101911 0.9698269 0.7101911 0.9698269 0.9708623</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5459_p50236_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5459_p50236_0">0.0138889 0.41155 0.0138889 0.2133758 0.6880043 0.2133758 0.6880043 0.41155 0.0138889 0.41155</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5459_p50236_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5459_p50236_3">0.0138889 0.7101911 0.4698269 0.7101911 0.4698269 0.9708623 0.0138889 0.9708623 0.0138889 0.7101911</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5459_p50236_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5459_p50236_4">0.9760684 0.5569448 0.8928276 0.678133 0.5138889 0.678133 0.5138889 0.4490446 0.8928276 0.4490446 0.9760684 0.5569448</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5100.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5100_p50286_9">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_9">0.2888829 0.4143897 0.2823793 0.4143897 0.2823793 0.0020577 0.2888829 0.0020577 0.2888829 0.4143897</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50286_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_3">0.2364744 0.5683538 0.243084 0.5683538 0.243084 1 0.2364744 1 0.2364744 0.5683538</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50292_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50292_1">0.6538185 0.8846146 0.6326531 0.8846146 0.6326531 0.7930218 0.6538185 0.7930218 0.6538185 0.8846146</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50288_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50288_0">0.9138604 0.3209877 0.9138604 0.9978584 0.8647809 0.9978584 0.8647809 0.841121 0.7445633 0.841121 0.7445633 0.3209877 0.9138604 0.3209877</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50286_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_4">0.243084 0.5683538 0.2489823 0.5683538 0.2489823 1 0.243084 1 0.243084 0.5683538</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50286_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_7">0.5160924 0.4143897 0.5101442 0.4143897 0.5101442 0.0020577 0.5160924 0.0020577 0.5160924 0.4143897</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50286_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_5">0.2489823 0.5683538 0.5335184 0.5683538 0.5335184 1 0.2489823 1 0.2489823 0.5683538</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50286_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_8">0.5101442 0.4143897 0.455956 0.4143897 0.455956 0.5068473 0.3745678 0.5068473 0.3745678 0.4672914 0.3413405 0.4672914 0.3413405 0.4143897 0.2888829 0.4143897 0.2888829 0.0020577 0.5101442 0.0020577 0.5101442 0.4143897</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50286_13">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_13">0 0.5683538 0.0066854 0.5683538 0.0066854 1 0 1 0 0.5683538</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50286_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_2">0.0066854 0.5683538 0.059347 0.5683538 0.059347 0.5129741 0.1793313 0.5129741 0.1793313 0.5683538 0.2364744 0.5683538 0.2364744 1 0.0066854 1 0.0066854 0.5683538</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50286_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_1">0.6639347 0.3209877 0.7445633 0.3209877 0.7445633 0.9978584 0.6645228 0.9978584 0.6645228 0.9836849 0.6556122 0.9836849 0.6556122 0.3360322 0.6639347 0.3360322 0.6639347 0.3209877</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50286_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_6">0.5335184 0.5683538 0.5398334 0.5683538 0.5398334 1 0.5335184 1 0.5335184 0.5683538</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50288_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50288_1">0.6314925 0.9945475 0.6033163 0.9945475 0.6033163 0.600823 0.6314925 0.600823 0.6314925 0.9945475</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50286_12">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_12">0.0066775 0.4143897 0 0.4143897 0 0.0020577 0.0066775 0.0020577 0.0066775 0.4143897</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50286_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_0">0.9913447 0.9978584 0.9138604 0.9978584 0.9138604 0.3209877 0.9881656 0.3209877 0.9881656 0.3362048 0.9980289 0.3362048 0.9980289 0.9823616 0.9913447 0.9823616 0.9913447 0.9978584</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50292_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50292_2">0.6538185 0.9979424 0.6326531 0.9979424 0.6326531 0.8846146 0.6538185 0.8846146 0.6538185 0.9979424</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50292_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50292_0">0.8647809 0.841121 0.8647809 0.9978584 0.7445633 0.9978584 0.7445633 0.841121 0.8647809 0.841121</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50286_11">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_11">0.2778541 0.4143897 0.0066775 0.4143897 0.0066775 0.0020577 0.2778541 0.0020577 0.2778541 0.4143897</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50286_10">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50286_10">0.2823793 0.4143897 0.2778541 0.4143897 0.2778541 0.0020577 0.2823793 0.0020577 0.2823793 0.4143897</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5100_p50288_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5100_p50288_2">0.5681452 0.9959762 0.5681452 0.6401476 0.5433673 0.6401476 0.5433673 0.5329218 0.6012829 0.5329218 0.6012829 0.9959762 0.5681452 0.9959762</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5118.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5118_p50478_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50478_2">0.8245968 0.8632982 0.8245968 0.8061354 0.8527937 0.8061354 0.8527937 0.8445538 0.9196489 0.8445538 0.9196489 0.8632982 0.8245968 0.8632982</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_8">0.3851119 0.5959933 0.3501491 0.5959933 0.3501491 0.2509152 0.3851119 0.2509152 0.3851119 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_5">0.6953558 0.5959933 0.6267161 0.5959933 0.6267161 0.2509152 0.6953558 0.2509152 0.6953558 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_38">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_38">0.2881244 0.9447803 0.2508373 0.9447803 0.2508373 0.6006534 0.2881244 0.6006534 0.2881244 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_3">0.1981369 0.9447803 0 0.9447803 0 0.6006534 0.1981369 0.6006534 0.1981369 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_20">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_20">0.7651183 0.9447803 0.7596056 0.9447803 0.7596056 0.6006534 0.7651183 0.6006534 0.7651183 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50480_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50480_3">0.9727827 0.9415693 0.9963832 0.9415693 0.9963832 0.9967707 0.9727827 0.9967707 0.9727827 0.9415693</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_33">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_33">0.451136 0.9447803 0.412767 0.9447803 0.412767 0.6006534 0.451136 0.6006534 0.451136 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_13">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_13">0.2397131 0.5959933 0.2299365 0.5959933 0.2299365 0.2509152 0.2397131 0.2509152 0.2397131 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_19">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_19">0.8217152 0.9447803 0.7651183 0.9447803 0.7651183 0.6006534 0.8217152 0.6006534 0.8217152 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50480_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50480_1">0.8266129 0.800305 0.8266129 0.7662771 0.887604 0.7662771 0.887604 0.800305 0.8266129 0.800305</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_35">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_35">0.3694117 0.9447803 0.345894 0.9447803 0.345894 0.6006534 0.3694117 0.6006534 0.3694117 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50478_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50478_0">0.8245968 0.8632982 0.9196489 0.8632982 0.9196489 0.9030677 0.8245968 0.9030677 0.8245968 0.8632982</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_37">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_37">0.296678 0.9447803 0.2881244 0.9447803 0.2881244 0.6006534 0.296678 0.6006534 0.296678 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50480_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50480_0">0.3721274 0.1021792 0.3054321 0.1018141 0.3053894 0.1071606 0.2713663 0.1069745 0.271837 0.0480096 0.3725554 0.0485609 0.3721274 0.1021792</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50478_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50478_1">0.3049757 0.1589831 0.3054321 0.1018141 0.4046681 0.1023573 0.4042117 0.1595262 0.3049757 0.1589831</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_36">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_36">0.345894 0.9447803 0.296678 0.9447803 0.296678 0.6006534 0.345894 0.6006534 0.345894 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_34">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_34">0.412767 0.9447803 0.3694117 0.9447803 0.3694117 0.6006534 0.412767 0.6006534 0.412767 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50478_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50478_4">0.8245968 0.9030677 0.9196489 0.9030677 0.9196489 0.9602305 0.8245968 0.9602305 0.8245968 0.9030677</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_14">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_14">0.2299365 0.5959933 0.1884588 0.5959933 0.1884588 0.2509152 0.2299365 0.2509152 0.2299365 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_27">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_27">0.6224694 0.9447803 0.5757959 0.9447803 0.5757959 0.6006534 0.6224694 0.6006534 0.6224694 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50480_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50480_2">0.9727827 0.9415693 0.9727827 0.9967707 0.9233871 0.9967707 0.9233871 0.9415693 0.9727827 0.9415693</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_26">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_26">0.6308532 0.9447803 0.6224694 0.9447803 0.6224694 0.6006534 0.6308532 0.6006534 0.6308532 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_2">0.2407308 0.9447803 0.1981369 0.9447803 0.1981369 0.6006534 0.2407308 0.6006534 0.2407308 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_4">0.728241 0.5959933 0.6953558 0.5959933 0.6953558 0.2509152 0.728241 0.2509152 0.728241 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50478_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50478_3">0.9196489 0.9962807 0.8527937 0.9962807 0.8527937 1 0.8245968 1 0.8245968 0.9602305 0.9196489 0.9602305 0.9196489 0.9962807</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_10">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_10">0.3402895 0.5959933 0.298888 0.5959933 0.298888 0.2509152 0.3402895 0.2509152 0.3402895 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_29">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_29">0.5718619 0.9447803 0.5056989 0.9447803 0.5056989 0.6006534 0.5718619 0.6006534 0.5718619 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_24">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_24">0.6653414 0.9447803 0.6395078 0.9447803 0.6395078 0.6006534 0.6653414 0.6006534 0.6653414 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_7">0.5956918 0.5959933 0.3851119 0.5959933 0.3851119 0.2509152 0.5956918 0.2509152 0.5956918 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_28">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_28">0.5757959 0.9447803 0.5718619 0.9447803 0.5718619 0.6006534 0.5757959 0.6006534 0.5757959 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_25">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_25">0.6395078 0.9447803 0.6308532 0.9447803 0.6308532 0.6006534 0.6395078 0.6006534 0.6395078 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_0">0.3845026 0.2097999 0.2858556 0.20926 0.2855433 0.2483947 0 0.2468318 0.0004057 0.1960032 0.0149707 0.1960829 0.0153259 0.1515869 0.002999 0.1515195 0.0034678 0.0927885 0.0373602 0.092974 0.0377732 0.0412368 0.0930682 0.0415394 0.0933541 0.0057185 0.1236375 0.0058843 0.1236712 0.0016695 0.2190214 0.0021914 0.2189839 0.0068859 0.2862471 0.0072541 0.2861672 0.0172586 0.2986397 0.0173269 0.2983936 0.048155 0.271837 0.0480096 0.2713663 0.1069745 0.3053894 0.1071606 0.3049757 0.1589831 0.4042117 0.1595262 0.4046681 0.1023573 0.3721274 0.1021792 0.3725554 0.0485609 0.3902695 0.0486578 0.3905243 0.0167394 0.3959499 0.0167692 0.3960024 0.0101907 0.4775665 0.0106372 0.4776381 0.0016695 0.6589137 0.0026616 0.6585197 0.052017 0.6776569 0.0521217 0.6772628 0.1014819 0.6913136 0.1015587 0.6908669 0.1575179 0.6734022 0.1574223 0.6730089 0.2066919 0.6871787 0.2067695 0.6868466 0.2483767 0.3842078 0.2467203 0.3845026 0.2097999</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_6">0.6267161 0.5959933 0.5956918 0.5959933 0.5956918 0.2509152 0.6267161 0.2509152 0.6267161 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_11">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_11">0.298888 0.5959933 0.2867359 0.5959933 0.2867359 0.2509152 0.298888 0.2509152 0.298888 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_22">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_22">0.7558408 0.9447803 0.7290936 0.9447803 0.7290936 0.6006534 0.7558408 0.6006534 0.7558408 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_9">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_9">0.3501491 0.5959933 0.3402895 0.5959933 0.3402895 0.2509152 0.3501491 0.2509152 0.3501491 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_1">0.2508373 0.9447803 0.2407308 0.9447803 0.2407308 0.6006534 0.2508373 0.6006534 0.2508373 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_15">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_15">0.1884588 0.5959933 0.1751429 0.5959933 0.1751429 0.2509152 0.1884588 0.2509152 0.1884588 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_17">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_17">0.1336694 0.5959933 0.0075356 0.5959933 0.0075356 0.2509152 0.1336694 0.2509152 0.1336694 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_30">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_30">0.5056989 0.9447803 0.502167 0.9447803 0.502167 0.6006534 0.5056989 0.6006534 0.5056989 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_31">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_31">0.502167 0.9447803 0.4811535 0.9447803 0.4811535 0.6006534 0.502167 0.6006534 0.502167 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_21">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_21">0.7596056 0.9447803 0.7558408 0.9447803 0.7558408 0.6006534 0.7596056 0.6006534 0.7596056 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_12">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_12">0.2867359 0.5959933 0.2397131 0.5959933 0.2397131 0.2509152 0.2867359 0.2509152 0.2867359 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_23">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_23">0.7168018 0.9447803 0.7168018 1 0.6469139 1 0.6469139 0.9447803 0.6653414 0.9447803 0.6653414 0.6006534 0.7290936 0.6006534 0.7290936 0.9447803 0.7168018 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_18">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_18">0.0075356 0.5959933 0 0.5959933 0 0.2509152 0.0075356 0.2509152 0.0075356 0.5959933</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_32">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_32">0.4811535 0.9447803 0.451136 0.9447803 0.451136 0.6006534 0.4811535 0.6006534 0.4811535 0.9447803</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5118_p50482_16">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5118_p50482_16">0.1751429 0.5959933 0.1336694 0.5959933 0.1336694 0.2509152 0.1751429 0.2509152 0.1751429 0.5959933</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -305,303 +2010,540 @@
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5138.jpg</app:imageURI>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5115.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5138_p50666_0">
+					<app:target uri="#poly_TAIA5115_p50464_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50666_0">0.1919206 0.432135 0.1919206 0.3499309 0.3208373 0.3499309 0.3208373 0.3812771 0.4031676 0.3812771 0.4031676 0.432135 0.1919206 0.432135</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5115_p50464_2">0.1392202 0.9882645 0.1301385 0.9882645 0.1301385 1 0.0098958 1 0.0098958 0.9882645 0 0.9882645 0 0.6827301 0.1392202 0.6827301 0.1392202 0.9882645</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5138_p50668_0">
+					<app:target uri="#poly_TAIA5115_p50464_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50668_0">0.4031676 0.3812771 0.371745 0.3812771 0.371745 0.0043479 0.4031676 0.0043479 0.4031676 0.3812771</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5115_p50464_1">0 0.6666667 0 0.6237112 0.3659444 0.6237112 0.3659444 0.6666667 0 0.6666667</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5138_p50658_0">
+					<app:target uri="#poly_TAIA5115_p50466_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50658_0">0 0.0043479 0.0099106 0.0043479 0.0099106 0.432135 0 0.432135 0 0.0043479</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5115_p50466_1">0.9999395 0.9830693 0.9999395 0.9937107 0.7766799 0.9937107 0.7766799 0.9830693 0.9999395 0.9830693</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5138_p50660_2">
+					<app:target uri="#poly_TAIA5115_p50464_5">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50660_2">0.5383104 0.2248521 0.5840309 0.2248521 0.5840309 0.300541 0.5383104 0.300541 0.5383104 0.2248521</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5115_p50464_5">0.385435 0.9882645 0.1392202 0.9882645 0.1392202 0.6827301 0.385435 0.6827301 0.385435 0.9882645</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5138_p50662_2">
+					<app:target uri="#poly_TAIA5115_p50466_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50662_2">0.9476012 0.4884641 0.9476012 0.552174 0.9125379 0.552174 0.9125379 0.4884641 0.9476012 0.4884641</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5115_p50466_2">0.3715415 0.6603774 0.3715415 0.6486451 0.617689 0.6486451 0.617689 0.6603774 0.3715415 0.6603774</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5138_p50656_3">
+					<app:target uri="#poly_TAIA5115_p50464_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50656_3">0.5443695 0.8986947 0.5443695 0.817679 0.6308705 0.817679 0.6308705 0.8986947 0.5443695 0.8986947</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5115_p50464_0">0.3659444 0.0081657 0.3659444 0.054972 0 0.054972 0 0.0081657 0.3659444 0.0081657</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5138_p50656_5">
+					<app:target uri="#poly_TAIA5115_p50466_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50656_5">0.4731115 0.8986947 0.4731115 0.7996756 0.4520275 0.7996756 0.4520275 0.7318053 0.5072697 0.7318053 0.5072697 0.8986947 0.4731115 0.8986947</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5115_p50466_0">0 0.6237112 0 0.054972 0.3659444 0.054972 0.3659444 0.6237112 0 0.6237112</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5138_p50656_4">
+					<app:target uri="#poly_TAIA5115_p50464_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50656_4">0.5072697 0.8986947 0.5072697 0.7318053 0.5167738 0.7318053 0.5167738 0.817679 0.5443695 0.817679 0.5443695 0.8986947 0.5072697 0.8986947</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5115_p50464_3">0.7708701 0.9882645 0.5246552 0.9882645 0.5246552 0.6827301 0.7708701 0.6827301 0.7708701 0.9882645</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5138_p50664_1">
+					<app:target uri="#poly_TAIA5115_p50464_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50664_1">0.870334 0.6130435 0.870334 0.5549234 0.9983879 0.5549234 0.9983879 0.6130435 0.870334 0.6130435</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50658_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50658_1">0.9981323 0.9913043 0.870334 0.9913043 0.870334 0.6216851 0.9981323 0.6216851 0.9981323 0.9913043</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50656_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50656_1">0.2913479 0.96285 0.2913479 1 0.2571048 1 0.2571048 0.8986947 0.129703 0.8986947 0.129703 0.8794053 0.1160434 0.8794053 0.1160434 0.8205367 0.1093935 0.8205367 0.1093935 0.4454089 0.3799125 0.4454089 0.3799125 0.7996756 0.3588284 0.7996756 0.3588284 0.8986947 0.3358252 0.8986947 0.3358252 0.96285 0.2913479 0.96285</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50656_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50656_2">0.6584662 0.817679 0.6584662 0.7318053 0.6833901 0.7318053 0.6833901 0.8986947 0.6308705 0.8986947 0.6308705 0.817679 0.6584662 0.817679</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50660_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50660_3">0.5383104 0.300541 0.5840309 0.300541 0.5840309 0.4384366 0.5383104 0.4384366 0.5383104 0.300541</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50656_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50656_0">0.2201413 0.0043479 0.2201413 0.2101119 0.2711755 0.2101119 0.2711755 0.1208022 0.3374622 0.1208022 0.3374622 0.0043479 0.371745 0.0043479 0.371745 0.3812771 0.3208373 0.3812771 0.3208373 0.2589145 0.1919206 0.2589145 0.1919206 0.432135 0.0302681 0.432135 0.0302681 0.0043479 0.2201413 0.0043479</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50656_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50656_7">0 0.8986947 0 0.8794053 0.129703 0.8794053 0.129703 0.8986947 0 0.8986947</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50664_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50664_0">0.0099106 0.0043479 0.0302681 0.0043479 0.0302681 0.432135 0.0099106 0.432135 0.0099106 0.0043479</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50656_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50656_6">0.3588284 0.8986947 0.3588284 0.7996756 0.4731115 0.7996756 0.4731115 0.8986947 0.3588284 0.8986947</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50666_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50666_1">0.8682038 0.4678422 0.8682038 0.9956522 0.7187595 0.9956522 0.7187595 0.9826777 0.6953074 0.9826777 0.6953074 0.9560264 0.6876228 0.9560264 0.6876228 0.7443978 0.7541086 0.7443978 0.7541086 0.4678422 0.8682038 0.4678422</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50668_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50668_1">0.5365127 0.4304348 0.4086444 0.4304348 0.4086444 0.1480896 0.4238462 0.1480896 0.4238462 0.0811794 0.5365127 0.0811794 0.5365127 0.4304348</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50662_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50662_1">0.9125379 0.4884641 0.9125379 0.552174 0.8683694 0.552174 0.8683694 0.4884641 0.9125379 0.4884641</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50670_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50670_0">0.1919206 0.2589145 0.3208373 0.2589145 0.3208373 0.3499309 0.1919206 0.3499309 0.1919206 0.2589145</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50660_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50660_1">0.2201413 0.0043479 0.2711755 0.0043479 0.2711755 0.2101119 0.2201413 0.2101119 0.2201413 0.0043479</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50660_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50660_0">0.5550768 0.165 0.5840309 0.165 0.5840309 0.2248521 0.5383104 0.2248521 0.5383104 0.0869566 0.5550768 0.0869566 0.5550768 0.165</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50670_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50670_1">0.589391 0.2660249 0.6235986 0.2660249 0.6235986 0.4347826 0.589391 0.4347826 0.589391 0.2660249</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5138_p50662_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5138_p50662_0">0.3374622 0.1208022 0.2711755 0.1208022 0.2711755 0.0043479 0.3374622 0.0043479 0.3374622 0.1208022</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5115_p50464_4">0.5246552 0.9882645 0.5147594 0.9882645 0.5147594 1 0.3945167 1 0.3945167 0.9882645 0.385435 0.9882645 0.385435 0.6827301 0.5246552 0.6827301 0.5246552 0.9882645</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5074.jpg</app:imageURI>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5130.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5074_p49990_3">
+					<app:target uri="#poly_TAIA5130_p50582_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49990_3">0.2937035 0.0126295 0.2723408 0.217647 0.2224384 0.0126295 0.2937035 0.0126295</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5130_p50582_1">0.1207147 1 0 1 0 0.6608347 0.1207147 0.6608347 0.1207147 1</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5074_p49990_10">
+					<app:target uri="#poly_TAIA5130_p50582_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49990_10">0.5531777 0.7235294 0.5531777 0.6575247 0.6554943 0.6575247 0.6554943 0.7235294 0.5531777 0.7235294</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5130_p50582_3">0.6174237 1 0.4967089 1 0.4967089 0.6608347 0.6174237 0.6608347 0.6174237 1</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5074_p49990_9">
+					<app:target uri="#poly_TAIA5130_p50582_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49990_9">0.4203148 0.5588235 0.4203148 0.6248282 0.3949416 0.6248282 0.3949416 0.5588235 0.4203148 0.5588235</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5130_p50582_0">0.0044444 0.6029412 0.0044444 0.0108435 0.5618109 0.0108435 0.5618109 0.6029412 0.0044444 0.6029412</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5074_p49994_2">
+					<app:target uri="#poly_TAIA5130_p50582_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49994_2">0.6963531 0.5393361 0.6963531 0.6923059 0.6588846 0.6923059 0.6588846 0.5393361 0.6963531 0.5393361</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5130_p50582_2">0.9934179 1 0.6174237 1 0.6174237 0.6608347 0.9934179 0.6608347 0.9934179 1</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5074_p49990_11">
+					<app:target uri="#poly_TAIA5130_p50582_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49990_11">0.42607 0.6248282 0.42607 0.5588235 0.4493541 0.5588235 0.4493541 0.6248282 0.42607 0.6248282</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49988_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49988_6">0.907499 0.7996392 0.9974959 0.7996392 0.9974959 1 0.907499 1 0.907499 0.7996392</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49994_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49994_0">0.6563482 0.4940377 0.6563482 0.5568627 0.5706874 0.5568627 0.5706874 0.4940377 0.6563482 0.4940377</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49988_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49988_5">0.9008754 0.7996392 0.907499 0.7996392 0.907499 1 0.9008754 1 0.9008754 0.7996392</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49994_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49994_3">0.6963531 0.6923059 0.6963531 0.7294117 0.6588846 0.7294117 0.6588846 0.6923059 0.6963531 0.6923059</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49990_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49990_2">0.1705577 0.2172895 0.1973684 0.017647 0.2167298 0.1077718 0.2167298 0.432214 0.1705577 0.2172895</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49988_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49988_8">0.3369946 0.7996392 0.3757489 0.7996392 0.3757489 1 0.3369946 1 0.3369946 0.7996392</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49988_9">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49988_9">0.3757489 0.7996392 0.3794956 0.7996392 0.3794956 0.7338776 0.4883118 0.7338776 0.4883118 0.7996392 0.4904549 0.7996392 0.4904549 1 0.3757489 1 0.3757489 0.7996392</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49990_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49990_1">0.1005875 0.7872961 0.0019455 0.6595792 0.0019455 0.187335 0.1005875 0.0568627 0.1005875 0.7872961</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49994_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49994_1">0.6588846 0.5393361 0.6588846 0.5022302 0.6963531 0.5022302 0.6963531 0.5393361 0.6588846 0.5393361</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49990_12">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49990_12">0.3339818 0.6372549 0.3339818 0.5712502 0.3891335 0.5712502 0.3891335 0.6372549 0.3339818 0.6372549</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49990_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49990_0">0.3105985 0.5910385 0.2029307 0.5910385 0.1705577 0.5267408 0.2390939 0.4490196 0.3105985 0.5910385</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49990_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49990_5">0.0448666 0.9941176 0.0019455 0.8196642 0.3283994 0.8196642 0.2864496 0.9941176 0.0448666 0.9941176</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49988_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49988_2">0.3756463 0.5568627 0.3756463 0.5267464 0.3333333 0.5267464 0.3333333 0.4118044 0.4866312 0.4118044 0.4866312 0.5172827 0.5692632 0.5172827 0.5692632 0.5343181 0.5109841 0.5343181 0.5109841 0.5568627 0.3756463 0.5568627</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49988_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49988_0">0.4904549 0.7996392 0.7035204 0.7996392 0.7035204 1 0.6256222 1 0.6256222 0.8722562 0.5685728 0.8722562 0.5685728 1 0.4904549 1 0.4904549 0.7996392</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49990_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49990_7">0.2955005 0.2344936 0.273003 0.445098 0.2224384 0.2344936 0.2955005 0.2344936</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49988_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49988_1">0.3333333 0.3980994 0.6537327 0.3980994 0.6537327 0.4078431 0.3333333 0.4078431 0.3333333 0.3980994</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49990_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49990_8">0.5478349 0.6575247 0.5478349 0.7235294 0.3339818 0.7235294 0.3339818 0.6575247 0.5478349 0.6575247</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49990_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49990_6">0.2769184 0.6098039 0.2357255 0.7880252 0.1501732 0.7880252 0.1070039 0.6098039 0.2769184 0.6098039</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49988_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49988_4">0.816561 1 0.816561 0.7338776 0.8727382 0.7338776 0.8727382 0.7996392 0.9008754 0.7996392 0.9008754 1 0.816561 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49990_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49990_4">0.1070039 0.2263309 0.1652453 0.1017829 0.1652453 0.6058823 0.1070039 0.4826148 0.1070039 0.2263309</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49988_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49988_7">0.3320363 0.7996392 0.3369946 0.7996392 0.3369946 1 0.3320363 1 0.3320363 0.7996392</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5074_p49988_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5074_p49988_3">0.7035204 0.7996392 0.7056634 0.7996392 0.7056634 0.7338776 0.816561 0.7338776 0.816561 1 0.7035204 1 0.7035204 0.7996392</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5130_p50582_4">0.4967089 1 0.1207147 1 0.1207147 0.6608347 0.4967089 0.6608347 0.4967089 1</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5082.jpg</app:imageURI>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5126.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5082_p50032_2">
+					<app:target uri="#poly_TAIA5126_p50574_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5082_p50032_2">0.9902163 1 0.7893712 1 0.7893712 0.2133052 0.9902163 0.2133052 0.9902163 1</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5126_p50574_1">0.8966669 0.5510204 0.993746 0.5510204 0.993746 0.9951716 0.8966669 0.9951716 0.8966669 0.5510204</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5082_p50032_1">
+					<app:target uri="#poly_TAIA5126_p50574_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5082_p50032_1">0.4474162 1 0.3063063 1 0.3063063 0.2133052 0.4474162 0.2133052 0.4474162 1</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5126_p50574_3">0.3997939 0.5510204 0.496873 0.5510204 0.496873 0.9951716 0.3997939 0.9951716 0.3997939 0.5510204</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5082_p50032_0">
+					<app:target uri="#poly_TAIA5126_p50574_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5082_p50032_0">0.009009 0.9583333 0.009009 0.0072037 0.301715 0.0072037 0.301715 0.9583333 0.009009 0.9583333</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5126_p50574_2">0 0.5510204 0.3997939 0.5510204 0.3997939 0.9951716 0 0.9951716 0 0.5510204</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5082_p50032_3">
+					<app:target uri="#poly_TAIA5126_p50574_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5082_p50032_3">0.7893712 1 0.6482613 1 0.6482613 0.2133052 0.7893712 0.2133052 0.7893712 1</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5126_p50574_0">0.0059524 0.4809718 0.0059524 0 0.5836719 0 0.5836719 0.4809718 0.0059524 0.4809718</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5082_p50032_4">
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5123.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5123_p50556_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5082_p50032_4">0.6482613 1 0.4474162 1 0.4474162 0.2133052 0.6482613 0.2133052 0.6482613 1</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5123_p50556_4">0.5880941 1 0.5310176 1 0.5310176 0.9276239 0.5880941 0.9276239 0.5880941 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50540_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50540_8">0.8184504 0.4283398 0.8314473 0.4554875 0.8308426 0.4574571 0.830812 0.4714765 0.6879921 0.4714765 0.7086711 0.4283399 0.8184504 0.4283398</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50548_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50548_6">0.3120079 0.0951164 0.3385466 0.0620806 0.3385466 0.3029655 0.3343524 0.3029655 0.3120079 0.2687471 0.3120079 0.0951164</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50562_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50562_5">0.2667323 0.6743141 0.3045214 0.6392617 0.3412974 0.6743141 0.3412974 0.6843452 0.3092812 0.6640576 0.2882265 0.6810766 0.2667323 0.6810766 0.2667323 0.6743141</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50526_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50526_0">0.9027434 0.6587459 0.886811 0.6862416 0.886811 0.446767 0.9884489 0.4461327 0.9884489 0.6587459 0.9027434 0.6587459</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50554_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50554_0">0.3563163 0.9182854 0.3841984 0.9194631 0.3562992 0.9194631 0.3563163 0.9182854</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50560_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50560_1">0.6773507 0.5050336 0.6773506 0.6161432 0.4793307 0.6161435 0.4793307 0.5050336 0.6773507 0.5050336</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50548_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50548_1">0.1985394 0.9060403 0.0992115 0.9060403 0.0992115 0.8071085 0.1985394 0.8071085 0.1985394 0.9060403</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50548_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50548_3">0.5688977 0.8791946 0.6355459 0.8791946 0.618873 0.8946601 0.618873 0.9003529 0.5688977 0.9003529 0.5688977 0.8791946</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50540_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50540_5">0.7139834 0.5490005 0.6860236 0.5488784 0.7011588 0.5251678 0.8505557 0.5251678 0.8691218 0.5628431 0.8320504 0.5628431 0.7414539 0.5628431 0.7139537 0.5628431 0.7139834 0.5490005</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50526_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50526_1">0.9857598 0.4312081 0.9000544 0.4312081 0.886811 0.4119934 0.9545723 0.411018 0.9857598 0.4312081</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50546_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50546_2">0.0029528 0.135906 0.0031318 0.0385934 0.039662 0.0385934 0.0548925 0.0111369 0.1225572 0.0111369 0.1232381 0.135906 0.0029528 0.135906</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50542_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50542_3">0.474086 0.1085817 0.347441 0.1085817 0.3714266 0.0755033 0.4740861 0.0755035 0.474086 0.1085817</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50524_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50524_0">0.6220472 0.8745396 0.6220472 0.8355705 0.6309501 0.8745396 0.6220472 0.8745396</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50534_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50534_1">0.6624016 0.1634621 0.7184336 0.1634621 0.7184336 0.3842282 0.6624016 0.3842282 0.6624016 0.1634621</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50540_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50540_1">0.5843055 0.8053691 0.5843055 0.8726554 0.5803103 0.8726554 0.5803103 0.8600627 0.5688977 0.8600627 0.5688977 0.8053691 0.5843055 0.8053691</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50546_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50546_0">0.347441 0.2667785 0.4344964 0.2667785 0.4344964 0.3386766 0.4798852 0.3386766 0.4798852 0.3588407 0.3857488 0.3588407 0.3857488 0.3436747 0.347441 0.3431103 0.347441 0.2667785</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50560_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50560_3">0.9701948 0.8882427 0.9341172 0.8406487 0.9125113 0.8882427 0.8966535 0.8673229 0.8973678 0.8501885 0.9392671 0.8204698 0.9778531 0.8713728 0.9701948 0.8882427</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50554_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50554_3">0.639636 0.994325 0.6082677 0.994325 0.6082677 0.9261745 0.639636 0.9261745 0.639636 0.994325</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p78772_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p78772_1">0.6574803 0.902077 0.6574803 0.8456376 0.6658779 0.8456376 0.6658779 0.8548116 0.6858776 0.8548116 0.6858776 0.902077 0.6574803 0.902077</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50530_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50530_0">0.8800882 0.9088671 0.8800882 0.942953 0.8071104 0.9426153 0.8070866 0.9088671 0.8800882 0.9088671</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50524_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50524_1">0.9873645 0.934489 0.9873645 0.9906924 0.9704725 0.9668271 0.9704725 0.909396 0.9873645 0.934489</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50546_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50546_1">0.0029528 0.1737553 0.0761418 0.17222 0.0761418 0.1426175 0.2006816 0.1426175 0.2008445 0.2178899 0.1059145 0.2178899 0.1059145 0.3027629 0.0029528 0.3027627 0.0029528 0.1737553</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p78772_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p78772_0">0.8937008 0.9814786 0.9156632 0.9814336 0.915614 0.9115931 0.9666852 0.9121376 0.9666852 0.9932886 0.8937091 0.9932886 0.8937008 0.9814786</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50556_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50556_3">0.5880941 0.9276239 0.6046388 0.9276239 0.6046388 1 0.5880941 1 0.5880941 0.9276239</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50548_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50548_0">0.1985394 0.8071085 0.2951742 0.8071085 0.2951742 0.9060403 0.1985394 0.9060403 0.1985394 0.8071085</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50562_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50562_4">0.4557087 0.7817621 0.4557087 0.6761745 0.4596756 0.6761745 0.4596756 0.6822592 0.5031393 0.6822592 0.5031393 0.7500712 0.4596756 0.7500712 0.4596756 0.7817621 0.4557087 0.7817621</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50538_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50538_0">0.3990604 0.3741611 0.3990604 0.4759571 0.2509843 0.475957 0.2509843 0.3741611 0.3990604 0.3741611</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50540_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50540_2">0.2257124 0.9157866 0.3160329 0.9157866 0.3160329 0.9248937 0.3257448 0.9359226 0.3257448 1 0.2244503 1 0.2244503 0.9144374 0.2257124 0.9144374 0.2257124 0.9157866</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50556_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50556_1">0.5310176 1 0.3719312 1 0.3719312 0.9276239 0.5310176 0.9276239 0.5310176 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50566_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50566_2">0.5869211 0.8739284 0.5869211 0.8263622 0.5866142 0.8263622 0.5866142 0.8255724 0.5991539 0.8154362 0.6197079 0.8284606 0.6197079 0.8739284 0.5869211 0.8739284</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50554_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50554_1">0.7287603 0.1712719 0.7281104 0.2056379 0.8138903 0.2103522 0.8130244 0.2561435 0.7637474 0.2534353 0.7618943 0.3514192 0.8111713 0.3541273 0.811005 0.3629193 0.8420628 0.3646262 0.8414744 0.3957375 0.726378 0.3942746 0.726378 0.1711409 0.7287603 0.1712719</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50554_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50554_6">0.3884685 0.9194631 0.3877953 0.9194631 0.3877953 0.9170781 0.3884685 0.9170781 0.3884685 0.9194631</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50546_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50546_3">0.4705016 0.2101291 0.3952826 0.2600671 0.347441 0.2310157 0.3974813 0.2310575 0.3974813 0.1337973 0.4705016 0.1337973 0.4705016 0.2101291</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50562_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50562_2">0.584562 0.1505271 0.584562 0.2567114 0.4891732 0.2567114 0.4891732 0.1505271 0.584562 0.1505271</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p78770_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p78770_2">0.8018863 0.9127517 0.8018863 0.976773 0.7866966 0.9595236 0.7866966 0.9329261 0.8018863 0.9127517</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50566_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50566_0">0.4675197 0.8884633 0.4675197 0.8104027 0.5183793 0.8104027 0.5183793 0.8884633 0.4675197 0.8884633</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50550_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50550_3">0.6778772 0.6828859 0.625 0.643625 0.7281178 0.643625 0.6778772 0.6828859</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50540_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50540_6">0.7086711 0.5218121 0.6879921 0.4874353 0.8391021 0.4874353 0.8184504 0.5218121 0.7086711 0.5218121</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50550_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50550_2">0.6309055 0.7871681 0.6309055 0.692953 0.7392582 0.692953 0.7392582 0.7871681 0.6309055 0.7871681</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50550_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50550_1">0.5656725 0.643625 0.615913 0.6828859 0.5127953 0.6828859 0.5656725 0.643625</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50540_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50540_0">0.3257448 1 0.3257448 0.9359226 0.3505952 0.936133 0.3505952 1 0.3257448 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50542_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50542_1">0.3133576 0.8142467 0.3759371 0.8142467 0.3759371 0.9058022 0.3133576 0.9058022 0.3133576 0.8142467</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50542_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50542_4">0.440593 0.0687919 0.347441 0.0687919 0.347441 0.0270858 0.4217881 0.0270979 0.440593 0.0687919</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50566_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50566_1">0.5265748 0.8104027 0.5612714 0.8104027 0.5612714 0.8884633 0.5290828 0.8884633 0.5283418 0.8423955 0.5265748 0.842463 0.5265748 0.8104027</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50540_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50540_4">0.0957374 1 0 1 0 0.9592813 0.0281727 0.9763888 0.0924338 0.934788 0.0924338 0.9144374 0.0957374 0.9144374 0.0957374 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50562_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50562_1">0.4929938 0.3842282 0.4929938 0.3274036 0.4891732 0.3194147 0.4891732 0.2758082 0.584562 0.2758082 0.584562 0.3842282 0.4929938 0.3842282</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50548_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50548_7">0.2335395 0.2870633 0.2096457 0.3137584 0.2096457 0.0661603 0.2335395 0.104618 0.2335395 0.2870633</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50556_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50556_0">0.2548973 0.797089 0.2549252 0.7939713 0.0684154 0.7891214 0.0683424 0.7972818 0.0019685 0.7951127 0.0031823 0.7515683 0.234289 0.7586595 0.238225 0.6174496 0.2622366 0.6193947 0.2572782 0.7972818 0.2548973 0.797089</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50548_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50548_4">0.2660688 0.2620357 0.2450787 0.302677 0.2450787 0.0553691 0.2660688 0.088405 0.2660688 0.2620357</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50540_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50540_7">0.7100728 0.6165779 0.6860236 0.5788591 0.8780359 0.5788591 0.8594697 0.6165779 0.7100728 0.6165779</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50538_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50538_3">0.4438976 0.5018583 0.4709112 0.4110738 0.4709112 0.59656 0.4438976 0.5018583</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50538_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50538_1">0.4354782 0.5018584 0.4084646 0.59656 0.4084646 0.4110738 0.4354782 0.5018584</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50542_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50542_0">0.3133576 0.9058022 0.2972441 0.9058022 0.2972441 0.8087248 0.3133576 0.8142467 0.3133576 0.9058022</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50534_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50534_2">0.1269685 0.488255 0.2211998 0.488255 0.2415278 0.5438209 0.221423 0.6010833 0.2194893 0.5924348 0.1812016 0.5924348 0.1812016 0.5068502 0.1269685 0.5068502 0.1269685 0.488255</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50534_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50534_4">0.0029528 0.4815436 0.0029528 0.3301889 0.097184 0.3301889 0.097184 0.4815436 0.0029528 0.4815436</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50554_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50554_4">0.6377953 0.8348492 0.6554586 0.8348492 0.6554586 0.9026846 0.6377953 0.9026846 0.6377953 0.8348492</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50538_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50538_2">0.2509843 0.6002709 0.2509843 0.4949664 0.3990604 0.4949664 0.3990604 0.6002709 0.2509843 0.6002709</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50550_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50550_0">0.6211479 0.6895973 0.6211479 0.7879161 0.5127953 0.7879161 0.5127953 0.6895973 0.6211479 0.6895973</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p78770_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p78770_3">0.7258197 0.9329261 0.7866966 0.9329261 0.7866966 0.9595236 0.7541552 0.9592481 0.7541552 0.9934493 0.7258197 0.9934493 0.7258197 0.9329261</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50542_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50542_2">0.3759371 0.8142467 0.4610172 0.8142467 0.4610172 0.9058022 0.3759371 0.9058022 0.3759371 0.8142467</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50548_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50548_2">0.0992115 0.9060403 0 0.9060403 0 0.8809808 0.0139105 0.8809808 0.0139105 0.8796324 0.0859586 0.8796324 0.0859586 0.8071085 0.0992115 0.8071085 0.0992115 0.9060403</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50554_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50554_5">0.6762254 0.9261745 0.7075937 0.9261745 0.7075937 0.994325 0.6762254 0.994325 0.6762254 0.9261745</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50560_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50560_5">0.8415354 0.7893254 0.8415354 0.7802013 0.921105 0.7802013 0.922177 0.7810676 0.922177 0.7893254 0.8415354 0.7893254</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50560_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50560_0">0.6773507 0.387584 0.6773506 0.4867982 0.4793307 0.4867982 0.4793307 0.462127 0.5260406 0.4614137 0.525878 0.4167534 0.5616342 0.4162074 0.5615301 0.3875839 0.6773507 0.387584</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50548_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50548_5">0.2978745 0.0722381 0.2978745 0.1100696 0.3022421 0.11699 0.3022421 0.3137584 0.2746063 0.2870633 0.2746063 0.104618 0.2978745 0.0722381</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50562_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50562_0">0.2974852 0.716125 0.3620087 0.716125 0.3620087 0.7969798 0.2667323 0.7969798 0.2667323 0.7261561 0.2974852 0.7261561 0.2974852 0.716125</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p78770_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p78770_1">0.8910767 0.9463087 0.8910767 0.9915969 0.8070866 0.9915969 0.8070866 0.9463087 0.8910767 0.9463087</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p78770_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p78770_0">0.7258197 0.9329261 0.7258197 0.9934493 0.7106299 0.9934493 0.7106299 0.9127517 0.7258197 0.9329261</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50554_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50554_2">0.6762254 0.994325 0.639636 0.994325 0.639636 0.9261745 0.6762254 0.9261745 0.6762254 0.994325</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50534_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50534_5">0.1308503 0.3633115 0.1308503 0.4815436 0.105315 0.4815436 0.105315 0.3722202 0.1291399 0.3722202 0.1308503 0.3633115</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50534_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50534_0">0.6512391 0.3842282 0.593504 0.3842282 0.593504 0.2117748 0.5941864 0.2099454 0.594138 0.1634621 0.6512391 0.1634621 0.6512391 0.3842282</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50534_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50534_3">0.0029528 0.5438209 0.0232808 0.488255 0.1175121 0.488255 0.1175121 0.5259874 0.0633448 0.5259874 0.0601026 0.5477071 0.0488162 0.6017192 0.0232808 0.6017192 0.0029528 0.5438209</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50560_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50560_2">0.7721795 0.7898888 0.7490157 0.7435285 0.7861592 0.6895973 0.8288297 0.7159343 0.8335941 0.7845342 0.8299063 0.7898888 0.8183036 0.7661068 0.8177546 0.766904 0.8052483 0.7418739 0.7721795 0.7898888</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50540_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50540_3">0.0957374 1 0.0957374 0.9144374 0.2244503 0.9144374 0.2244503 1 0.0957374 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50560_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50560_4">0.7490157 0.807047 0.8868896 0.807047 0.8868896 0.8902203 0.7490157 0.8902203 0.7490157 0.807047</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50556_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50556_2">0.3719312 1 0.3543307 1 0.3543307 0.9276239 0.3719312 0.9276239 0.3719312 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50530_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50530_1">0.9984379 0.9931684 0.9901575 0.9931684 0.9901575 0.9127517 0.9984379 0.9127517 0.9984379 0.9931684</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5123_p50562_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5123_p50562_3">0.4366116 0.7688321 0.380795 0.7969798 0.371063 0.7408985 0.4165452 0.7179623 0.4466951 0.7681355 0.4430762 0.7969798 0.4387582 0.772097 0.4366116 0.7688321</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5070.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5070_p49964_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5070_p49964_3">0.7084638 0.5007094 0.7042006 0.5795937 0 0.5795937 0 0.5007094 0.7084638 0.5007094</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5070_p49964_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5070_p49964_0">0.9857076 0.9844629 0.75 0.9854229 0.75 0.3368976 0.9857076 0.3359375 0.9857076 0.9844629</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5070_p49964_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5070_p49964_2">0.4465702 0.0866967 0.7084638 0.5007094 0 0.5007094 0 0.0866967 0.4465702 0.0866967</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5070_p49964_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5070_p49964_1">0.4423069 0.0078125 0.4465702 0.0866967 0 0.0866967 0 0.0078125 0.4423069 0.0078125</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5070_p49964_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5070_p49964_4">0.7042006 0.5795937 0.4423069 0.9936064 0 0.9936064 0 0.5795937 0.7042006 0.5795937</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -844,77 +2786,594 @@
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5093.jpg</app:imageURI>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5088.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5093_p50196_0">
+					<app:target uri="#poly_TAIA5088_p50056_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5093_p50196_0">0.3661251 0.0044444 0.3661251 0.1606792 0 0.1606792 0 0.0044444 0.3661251 0.0044444</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5088_p50056_3">0.7268898 0.9946838 0.4948778 0.9946838 0.4948778 0.475 0.7268898 0.475 0.7268898 0.9946838</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5093_p50194_3">
+					<app:target uri="#poly_TAIA5088_p50056_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5093_p50194_3">0.7397366 0.2190638 0.7397366 0.3591929 0 0.3591929 0 0.2190638 0.7397366 0.2190638</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5088_p50056_2">0.9897557 0.9946838 0.7268898 0.9946838 0.7268898 0.475 0.9897557 0.475 0.9897557 0.9946838</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5093_p50196_2">
+					<app:target uri="#poly_TAIA5088_p50056_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5093_p50196_2">0.9877069 0.9966283 0.8709677 0.9966283 0.8709677 0.8922315 0.9877069 0.8922315 0.9877069 0.9966283</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5088_p50056_4">0.4948778 0.9946838 0.232012 0.9946838 0.232012 0.475 0.4948778 0.475 0.4948778 0.9946838</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5093_p50194_4">
+					<app:target uri="#poly_TAIA5088_p50056_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5093_p50194_4">0.7397366 0.3591929 0.7397366 0.5077137 0.8572811 0.5077137 0.8572811 0.6095319 0 0.6095319 0 0.3591929 0.7397366 0.3591929</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5088_p50056_0">0.3956097 0 0.3956097 0.4341653 0.0098039 0.4341653 0.0098039 0 0.3956097 0</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5093_p50194_1">
+					<app:target uri="#poly_TAIA5088_p50056_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5093_p50194_1">0 0.6095319 0.8572811 0.6095319 0.8572811 0.7146488 0.7397366 0.7146488 0.7397366 0.7496611 0 0.7496611 0 0.6095319</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5093_p50194_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5093_p50194_2">0.7397366 0.7496611 0.7397366 1 0 1 0 0.7496611 0.7397366 0.7496611</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5093_p50194_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5093_p50194_0">0.9001873 0.2127177 0 0.2127177 0 0.1606792 0.3661251 0.1606792 0.3661251 0.0044444 0.9001873 0.0044444 0.9001873 0.2127177</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5093_p50196_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5093_p50196_1">0.9877069 0.8922315 0.8709677 0.8922315 0.8709677 0.7911111 0.9877069 0.7911111 0.9877069 0.8922315</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5088_p50056_1">0.232012 0.9946838 0 0.9946838 0 0.475 0.232012 0.475 0.232012 0.9946838</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5083.jpg</app:imageURI>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5087.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5083_p50034_0">
+					<app:target uri="#poly_TAIA5087_p50054_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5083_p50034_0">0.2990923 0.9441216 0.0088496 0.9441216 0.0088496 2e-7 0.2990923 0 0.2990923 0.9441216</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5087_p50054_1">0.9924015 0.9302129 0.9238769 0.9947634 0.9238769 0.4807692 0.9924015 0.4807692 0.9924015 0.9302129</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5083_p50034_4">
+					<app:target uri="#poly_TAIA5087_p50054_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5083_p50034_4">0.6445088 0.2585549 0.7883121 0.2585549 0.7883121 1 0.6445088 1 0.6445088 0.2585549</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5087_p50054_3">0.4962007 0.9947669 0.4276761 0.9302164 0.4276761 0.4807692 0.4962007 0.4807692 0.4962007 0.9947669</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5083_p50034_1">
+					<app:target uri="#poly_TAIA5087_p50054_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5083_p50034_1">0.7883121 0.2585549 0.9881327 0.2585549 0.9881327 1 0.7883121 1 0.7883121 0.2585549</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5087_p50054_4">0.4276761 0.9302164 0 0.9302129 0 0.4807692 0.4276761 0.4807692 0.4276761 0.9302164</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5083_p50034_3">
+					<app:target uri="#poly_TAIA5087_p50054_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5083_p50034_3">0.4446881 0.2585549 0.6445088 0.2585549 0.6445088 1 0.4446881 1 0.4446881 0.2585549</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5087_p50054_2">0.9238769 0.9947634 0.4962007 0.9947669 0.4962007 0.4807692 0.9238769 0.4807692 0.9238769 0.9947634</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5083_p50034_2">
+					<app:target uri="#poly_TAIA5087_p50054_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5083_p50034_2">0.300885 0.2585549 0.4446881 0.2585549 0.4446881 1 0.300885 1 0.300885 0.2585549</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5087_p50054_0">0.6652812 0 0.6652813 0.4069846 0.0051547 0.4069846 0.0051546 0 0.6652812 0</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5117.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5117_p50470_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5117_p50470_4">0.4923519 0.6 0.7921327 0.6 0.7921327 0.9981368 0.4923519 0.9981368 0.4923519 0.6</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5117_p50470_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5117_p50470_1">0.7921327 0.6 0.984704 0.6 0.984704 0.9981368 0.7921327 0.9981368 0.7921327 0.6</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5117_p50470_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5117_p50470_0">0.0106383 0.5349446 0.0106384 0 0.4535968 0 0.4535968 0.5349446 0.0106383 0.5349446</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5117_p50470_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5117_p50470_2">0 0.6 0.2997807 0.6 0.2997807 0.9981368 0 0.9981368 0 0.6</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5117_p50470_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5117_p50470_3">0.2997807 0.6 0.4923519 0.6 0.4923519 0.9981368 0.2997807 0.9981368 0.2997807 0.6</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5074.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5074_p49990_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49990_3">0.2937035 0.0126295 0.2723408 0.217647 0.2224384 0.0126295 0.2937035 0.0126295</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49990_10">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49990_10">0.5531777 0.7235294 0.5531777 0.6575247 0.6554943 0.6575247 0.6554943 0.7235294 0.5531777 0.7235294</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49990_9">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49990_9">0.4203148 0.5588235 0.4203148 0.6248282 0.3949416 0.6248282 0.3949416 0.5588235 0.4203148 0.5588235</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49994_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49994_2">0.6963531 0.5393361 0.6963531 0.6923059 0.6588846 0.6923059 0.6588846 0.5393361 0.6963531 0.5393361</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49990_11">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49990_11">0.42607 0.6248282 0.42607 0.5588235 0.4493541 0.5588235 0.4493541 0.6248282 0.42607 0.6248282</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49988_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49988_6">0.907499 0.7996392 0.9974959 0.7996392 0.9974959 1 0.907499 1 0.907499 0.7996392</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49994_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49994_0">0.6563482 0.4940377 0.6563482 0.5568627 0.5706874 0.5568627 0.5706874 0.4940377 0.6563482 0.4940377</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49988_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49988_5">0.9008754 0.7996392 0.907499 0.7996392 0.907499 1 0.9008754 1 0.9008754 0.7996392</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49994_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49994_3">0.6963531 0.6923059 0.6963531 0.7294117 0.6588846 0.7294117 0.6588846 0.6923059 0.6963531 0.6923059</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49990_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49990_2">0.1705577 0.2172895 0.1973684 0.017647 0.2167298 0.1077718 0.2167298 0.432214 0.1705577 0.2172895</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49988_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49988_8">0.3369946 0.7996392 0.3757489 0.7996392 0.3757489 1 0.3369946 1 0.3369946 0.7996392</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49988_9">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49988_9">0.3757489 0.7996392 0.3794956 0.7996392 0.3794956 0.7338776 0.4883118 0.7338776 0.4883118 0.7996392 0.4904549 0.7996392 0.4904549 1 0.3757489 1 0.3757489 0.7996392</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49990_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49990_1">0.1005875 0.7872961 0.0019455 0.6595792 0.0019455 0.187335 0.1005875 0.0568627 0.1005875 0.7872961</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49994_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49994_1">0.6588846 0.5393361 0.6588846 0.5022302 0.6963531 0.5022302 0.6963531 0.5393361 0.6588846 0.5393361</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49990_12">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49990_12">0.3339818 0.6372549 0.3339818 0.5712502 0.3891335 0.5712502 0.3891335 0.6372549 0.3339818 0.6372549</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49990_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49990_0">0.3105985 0.5910385 0.2029307 0.5910385 0.1705577 0.5267408 0.2390939 0.4490196 0.3105985 0.5910385</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49990_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49990_5">0.0448666 0.9941176 0.0019455 0.8196642 0.3283994 0.8196642 0.2864496 0.9941176 0.0448666 0.9941176</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49988_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49988_2">0.3756463 0.5568627 0.3756463 0.5267464 0.3333333 0.5267464 0.3333333 0.4118044 0.4866312 0.4118044 0.4866312 0.5172827 0.5692632 0.5172827 0.5692632 0.5343181 0.5109841 0.5343181 0.5109841 0.5568627 0.3756463 0.5568627</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49988_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49988_0">0.4904549 0.7996392 0.7035204 0.7996392 0.7035204 1 0.6256222 1 0.6256222 0.8722562 0.5685728 0.8722562 0.5685728 1 0.4904549 1 0.4904549 0.7996392</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49990_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49990_7">0.2955005 0.2344936 0.273003 0.445098 0.2224384 0.2344936 0.2955005 0.2344936</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49988_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49988_1">0.3333333 0.3980994 0.6537327 0.3980994 0.6537327 0.4078431 0.3333333 0.4078431 0.3333333 0.3980994</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49990_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49990_8">0.5478349 0.6575247 0.5478349 0.7235294 0.3339818 0.7235294 0.3339818 0.6575247 0.5478349 0.6575247</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49990_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49990_6">0.2769184 0.6098039 0.2357255 0.7880252 0.1501732 0.7880252 0.1070039 0.6098039 0.2769184 0.6098039</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49988_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49988_4">0.816561 1 0.816561 0.7338776 0.8727382 0.7338776 0.8727382 0.7996392 0.9008754 0.7996392 0.9008754 1 0.816561 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49990_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49990_4">0.1070039 0.2263309 0.1652453 0.1017829 0.1652453 0.6058823 0.1070039 0.4826148 0.1070039 0.2263309</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49988_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49988_7">0.3320363 0.7996392 0.3369946 0.7996392 0.3369946 1 0.3320363 1 0.3320363 0.7996392</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5074_p49988_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5074_p49988_3">0.7035204 0.7996392 0.7056634 0.7996392 0.7056634 0.7338776 0.816561 0.7338776 0.816561 1 0.7035204 1 0.7035204 0.7996392</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5138.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5138_p50666_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50666_0">0.1919206 0.432135 0.1919206 0.3499309 0.3208373 0.3499309 0.3208373 0.3812771 0.4031676 0.3812771 0.4031676 0.432135 0.1919206 0.432135</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50668_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50668_0">0.4031676 0.3812771 0.371745 0.3812771 0.371745 0.0043479 0.4031676 0.0043479 0.4031676 0.3812771</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50658_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50658_0">0 0.0043479 0.0099106 0.0043479 0.0099106 0.432135 0 0.432135 0 0.0043479</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50660_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50660_2">0.5383104 0.2248521 0.5840309 0.2248521 0.5840309 0.300541 0.5383104 0.300541 0.5383104 0.2248521</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50662_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50662_2">0.9476012 0.4884641 0.9476012 0.552174 0.9125379 0.552174 0.9125379 0.4884641 0.9476012 0.4884641</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50656_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50656_3">0.5443695 0.8986947 0.5443695 0.817679 0.6308705 0.817679 0.6308705 0.8986947 0.5443695 0.8986947</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50656_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50656_5">0.4731115 0.8986947 0.4731115 0.7996756 0.4520275 0.7996756 0.4520275 0.7318053 0.5072697 0.7318053 0.5072697 0.8986947 0.4731115 0.8986947</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50656_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50656_4">0.5072697 0.8986947 0.5072697 0.7318053 0.5167738 0.7318053 0.5167738 0.817679 0.5443695 0.817679 0.5443695 0.8986947 0.5072697 0.8986947</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50664_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50664_1">0.870334 0.6130435 0.870334 0.5549234 0.9983879 0.5549234 0.9983879 0.6130435 0.870334 0.6130435</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50658_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50658_1">0.9981323 0.9913043 0.870334 0.9913043 0.870334 0.6216851 0.9981323 0.6216851 0.9981323 0.9913043</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50656_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50656_1">0.2913479 0.96285 0.2913479 1 0.2571048 1 0.2571048 0.8986947 0.129703 0.8986947 0.129703 0.8794053 0.1160434 0.8794053 0.1160434 0.8205367 0.1093935 0.8205367 0.1093935 0.4454089 0.3799125 0.4454089 0.3799125 0.7996756 0.3588284 0.7996756 0.3588284 0.8986947 0.3358252 0.8986947 0.3358252 0.96285 0.2913479 0.96285</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50656_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50656_2">0.6584662 0.817679 0.6584662 0.7318053 0.6833901 0.7318053 0.6833901 0.8986947 0.6308705 0.8986947 0.6308705 0.817679 0.6584662 0.817679</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50660_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50660_3">0.5383104 0.300541 0.5840309 0.300541 0.5840309 0.4384366 0.5383104 0.4384366 0.5383104 0.300541</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50656_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50656_0">0.2201413 0.0043479 0.2201413 0.2101119 0.2711755 0.2101119 0.2711755 0.1208022 0.3374622 0.1208022 0.3374622 0.0043479 0.371745 0.0043479 0.371745 0.3812771 0.3208373 0.3812771 0.3208373 0.2589145 0.1919206 0.2589145 0.1919206 0.432135 0.0302681 0.432135 0.0302681 0.0043479 0.2201413 0.0043479</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50656_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50656_7">0 0.8986947 0 0.8794053 0.129703 0.8794053 0.129703 0.8986947 0 0.8986947</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50664_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50664_0">0.0099106 0.0043479 0.0302681 0.0043479 0.0302681 0.432135 0.0099106 0.432135 0.0099106 0.0043479</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50656_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50656_6">0.3588284 0.8986947 0.3588284 0.7996756 0.4731115 0.7996756 0.4731115 0.8986947 0.3588284 0.8986947</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50666_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50666_1">0.8682038 0.4678422 0.8682038 0.9956522 0.7187595 0.9956522 0.7187595 0.9826777 0.6953074 0.9826777 0.6953074 0.9560264 0.6876228 0.9560264 0.6876228 0.7443978 0.7541086 0.7443978 0.7541086 0.4678422 0.8682038 0.4678422</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50668_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50668_1">0.5365127 0.4304348 0.4086444 0.4304348 0.4086444 0.1480896 0.4238462 0.1480896 0.4238462 0.0811794 0.5365127 0.0811794 0.5365127 0.4304348</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50662_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50662_1">0.9125379 0.4884641 0.9125379 0.552174 0.8683694 0.552174 0.8683694 0.4884641 0.9125379 0.4884641</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50670_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50670_0">0.1919206 0.2589145 0.3208373 0.2589145 0.3208373 0.3499309 0.1919206 0.3499309 0.1919206 0.2589145</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50660_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50660_1">0.2201413 0.0043479 0.2711755 0.0043479 0.2711755 0.2101119 0.2201413 0.2101119 0.2201413 0.0043479</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50660_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50660_0">0.5550768 0.165 0.5840309 0.165 0.5840309 0.2248521 0.5383104 0.2248521 0.5383104 0.0869566 0.5550768 0.0869566 0.5550768 0.165</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50670_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50670_1">0.589391 0.2660249 0.6235986 0.2660249 0.6235986 0.4347826 0.589391 0.4347826 0.589391 0.2660249</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5138_p50662_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5138_p50662_0">0.3374622 0.1208022 0.2711755 0.1208022 0.2711755 0.0043479 0.3374622 0.0043479 0.3374622 0.1208022</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5122.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5122_p50522_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5122_p50522_1">0.1038474 1 0 1 0 0.4239781 0.1038474 0.4239781 0.1038474 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5122_p50522_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5122_p50522_3">0.5984861 1 0.4946387 1 0.4946387 0.4239781 0.5984861 0.4239781 0.5984861 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5122_p50522_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5122_p50522_2">0.9892774 1 0.5984861 1 0.5984861 0.4239781 0.9892774 0.4239781 0.9892774 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5122_p50522_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5122_p50522_4">0.4946387 1 0.1038474 1 0.1038474 0.4239781 0.4946387 0.4239781 0.4946387 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5122_p50522_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5122_p50522_0">0.009901 0.3404256 0.009901 0.0120004 0.5850257 0.0120004 0.5850257 0.3404256 0.009901 0.3404256</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5119.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5119_p50490_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50490_1">0.1930075 0.0024665 0.1930075 0.2546001 0.2406451 0.2546001 0.2406451 0.3538733 0 0.3538733 0 0.0024665 0.1930075 0.0024665</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50498_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50498_2">0.5789474 0.4576266 0.5789474 0.4077914 0.8504068 0.4077914 0.8504068 0.4576266 0.5789474 0.4576266</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50486_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50486_2">0.937438 0.9955654 0.937438 0.628866 0.9998658 0.628866 0.9998658 0.9955654 0.937438 0.9955654</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50494_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50494_1">0.5910451 0.2631295 0.6307748 0.2631295 0.6307748 0.371134 0.5910451 0.371134 0.5910451 0.2631295</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50498_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50498_0">0.5789474 0.4576266 0.8504068 0.4576266 0.8504068 0.4857259 0.5873055 0.4857259 0.5873055 0.4922222 0.5789474 0.4922222 0.5789474 0.4576266</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50492_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50492_1">0.3922072 0.4927835 0.3922072 0.445117 0.4119139 0.445117 0.4119139 0.4927835 0.3922072 0.4927835</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50484_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50484_2">0.7541822 0.799373 0.7541822 0.7569126 0.7453047 0.7569126 0.703076 0.6266822 0.703076 0.4950771 0.935436 0.4950771 0.935436 1 0.9070666 1 0.9070666 0.9196658 0.8875508 0.9196658 0.8875508 0.799373 0.7541822 0.799373</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50486_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50486_1">0.5003065 0.4082474 0.2423039 0.3355091 0.2570761 0.1096267 0.5150788 0.182365 0.5003065 0.4082474</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50490_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50490_2">0 0.3538733 0.2406451 0.3538733 0.2406451 0.4082474 0 0.4082474 0 0.3538733</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50494_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50494_0">0.2243421 0.6066716 0.2243421 0.452329 0.2659713 0.452329 0.2659713 0.461567 0.2946222 0.461567 0.2946222 0.6066716 0.2243421 0.6066716</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50484_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50484_3">0.5748622 0.799373 0.5748622 0.7569126 0.7541822 0.7569126 0.7541822 0.799373 0.5748622 0.799373</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50484_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50484_0">0 0.452329 0.1957045 0.452329 0.1957045 0.8497204 0.1672051 0.8497204 0.1672051 0.9986704 0 0.9986704 0 0.452329</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50492_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50492_2">0.3426018 0.4927835 0.3426018 0.445117 0.3922072 0.445117 0.3922072 0.4927835 0.3426018 0.4927835</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50494_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50494_2">0.5910451 0.2631295 0.5910451 0.1610177 0.5789474 0.1610177 0.5789474 0.0938981 0.6307748 0.0938981 0.6307748 0.2631295 0.5910451 0.2631295</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50490_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50490_3">0.5554122 0.2129033 0.5785102 0.2129033 0.5785102 0.4893694 0.5193645 0.4893694 0.5193645 0.1092783 0.5554122 0.1092783 0.5554122 0.2129033</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50490_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50490_0">0.1957045 0.9986704 0.1957045 0.452329 0.2243421 0.452329 0.2243421 0.6066716 0.3408183 0.6066716 0.3408183 0.9986704 0.1957045 0.9986704</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50486_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50486_0">0.2570761 0.1096267 0.2588104 0.0831067 0.5168132 0.155845 0.5150788 0.182365 0.2570761 0.1096267</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50500_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50500_0">0.2946222 0.461567 0.3001028 0.461567 0.3001028 0.452329 0.3408183 0.452329 0.3408183 0.6066716 0.2946222 0.6066716 0.2946222 0.461567</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50492_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50492_0">0.1672051 0.8497204 0.1957045 0.8497204 0.1957045 0.9986704 0.1672051 0.9986704 0.1672051 0.8497204</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50500_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50500_1">0.3435948 0.4391752 0.3435948 0.4139015 0.3928022 0.4139015 0.3928022 0.4391752 0.3435948 0.4391752</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50498_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50498_1">0.2659713 0.461567 0.2659713 0.4123711 0.3001028 0.4123711 0.3001028 0.461567 0.2659713 0.461567</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50484_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50484_1">0.3426018 0.4950771 0.6259684 0.4950771 0.6259684 0.6266822 0.5837398 0.7569126 0.5748622 0.7569126 0.5748622 0.799373 0.4609155 0.799373 0.4609155 0.8463504 0.4414937 0.8463504 0.4414937 0.9196658 0.3426018 0.9196658 0.3426018 0.4950771</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50498_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50498_4">0.4215666 0.4533574 0.4324252 0.4533574 0.4324252 0.4907216 0.4141013 0.4907216 0.4141013 0.44621 0.4215666 0.44621 0.4215666 0.4533574</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5119_p50498_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5119_p50498_3">0.8504068 0.4077914 0.5789474 0.4077914 0.5789474 0.3731958 0.5994628 0.3731958 0.5994628 0.3796922 0.8504068 0.3796922 0.8504068 0.4077914</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5081.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5081_p50030_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5081_p50030_2">0.8561643 0.5993227 0.9925028 0.5993227 0.9925028 1 0.8561643 1 0.8561643 0.5993227</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5081_p50030_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5081_p50030_3">0 0.5993227 0.1578621 0.5993227 0.1578621 1 0 1 0 0.5993227</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5081_p50030_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5081_p50030_6">0.6541135 0.5993227 0.7691007 0.5993227 0.7691007 1 0.6541135 1 0.6541135 0.5993227</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5081_p50030_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5081_p50030_5">0.4091879 0.5993227 0.6541135 0.5993227 0.6541135 1 0.4091879 1 0.4091879 0.5993227</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5081_p50030_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5081_p50030_0">0.3647692 0.0030261 0.3647692 0.5789474 0.0040161 0.5789474 0.0040161 0.2077484 0.1997165 0.2077484 0.1997165 0.0030261 0.3647692 0.0030261</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5081_p50030_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5081_p50030_4">0.1578621 0.5993227 0.4091879 0.5993227 0.4091879 1 0.1578621 1 0.1578621 0.5993227</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5081_p50030_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5081_p50030_1">0.7691007 0.5993227 0.8561643 0.5993227 0.8561643 1 0.7691007 1 0.7691007 0.5993227</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5072.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5072_p49968_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5072_p49968_4">0.8319413 0.1940058 0.1469064 0.1940058 0.1469064 0.0045045 0.8319413 0.0045045 0.8319413 0.1940058</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5072_p49968_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5072_p49968_3">0.7067522 0.2053919 0.8583159 0.2053919 0.8583159 0.4009009 0.7067522 0.4009009 0.7067522 0.2053919</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5072_p49968_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5072_p49968_0">0.9984593 0.4054054 0.9984593 0.9918242 0.001642 0.9918242 0.001642 0.4054054 0.9984593 0.4054054</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5072_p49968_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5072_p49968_2">0 0.2053919 0.7067522 0.2053919 0.7067522 0.4009009 0 0.4009009 0 0.2053919</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5072_p49968_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5072_p49968_1">0.1469064 0.1940058 0 0.1940058 0 0.0045045 0.1469064 0.0045045 0.1469064 0.1940058</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -1538,1174 +3997,31 @@
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5086.jpg</app:imageURI>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5083.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5086_p50044_1">
+					<app:target uri="#poly_TAIA5083_p50034_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50044_1">0.3046219 0.5527343 0.304622 0.2892562 0.4949019 0.1714374 0.4949019 0.5527344 0.3046219 0.5527343</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5083_p50034_0">0.2990923 0.9441216 0.0088496 0.9441216 0.0088496 2e-7 0.2990923 0 0.2990923 0.9441216</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5086_p50050_1">
+					<app:target uri="#poly_TAIA5083_p50034_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50050_1">0.0063025 0 0.213733 0 0.213733 0.1395302 0.1231995 0.1395302 0.0063025 0</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5083_p50034_4">0.6445088 0.2585549 0.7883121 0.2585549 0.7883121 1 0.6445088 1 0.6445088 0.2585549</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5086_p1381_1">
+					<app:target uri="#poly_TAIA5083_p50034_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p1381_1">0.8926048 0.2370074 0.8926048 0.3476562 0.8529412 0.3215982 0.8529412 0.2370074 0.8926048 0.2370074</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5083_p50034_1">0.7883121 0.2585549 0.9881327 0.2585549 0.9881327 1 0.7883121 1 0.7883121 0.2585549</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5086_p50044_0">
+					<app:target uri="#poly_TAIA5083_p50034_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50044_0">0.205824 0.5527344 0.0063025 0.5527344 0.0063025 0.1714373 0.2028499 0.3233832 0.2815449 0.3233832 0.281545 0.459535 0.2058239 0.4595351 0.205824 0.5527344</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5083_p50034_3">0.4446881 0.2585549 0.6445088 0.2585549 0.6445088 1 0.4446881 1 0.4446881 0.2585549</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5086_p50044_3">
+					<app:target uri="#poly_TAIA5083_p50034_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50044_3">0.5856164 0.7871094 0.4810925 0.7184397 0.4810925 0.607778 0.6938543 0.607778 0.6938543 0.7346565 0.5856164 0.7871094</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5086_p50050_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50050_4">0.7598097 0.2128906 0.7598097 0.3289911 0.6995799 0.3289911 0.6995799 0.2128906 0.7598097 0.2128906</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5086_p50040_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50040_3">0.5147059 0.5374293 0.5147059 0.4213042 0.6318763 0.3457031 0.7451724 0.4213042 0.7451724 0.5374293 0.5147059 0.5374293</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5086_p50040_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50040_5">0.7626051 0.3457031 0.8875127 0.3457031 0.8875127 0.4044281 0.7626051 0.4044281 0.7626051 0.3457031</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5086_p50050_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50050_2">0.8396416 0.2128906 0.8396416 0.3289911 0.7794118 0.3289911 0.7794118 0.2128906 0.8396416 0.2128906</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5086_p50040_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50040_1">0.0063025 0.7919121 0.4634741 0.7919121 0.4634741 0.9941406 0.3412252 0.9941406 0.1779439 0.805998 0.0063025 0.951884 0.0063025 0.7919121</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5086_p50050_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50050_3">0.6775334 0.2256964 0.6775334 0.3417969 0.5147059 0.3417969 0.5147059 0.2256964 0.5991727 0.1738023 0.6775334 0.2256964</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5086_p50050_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50050_0">0.2331933 0.1403061 0.3500903 0.0058594 0.4406237 0.0058594 0.4406237 0.1403061 0.2331933 0.1403061</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5086_p50044_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50044_4">0.8802521 0.8964844 0.9741958 0.8964844 0.9741958 0.981085 0.8802521 0.981085 0.8802521 0.8964844</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5086_p50040_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50040_2">0.7998954 0.4366093 0.7998954 0.5245731 0.8427604 0.5527344 0.7626051 0.5527344 0.7626051 0.4366093 0.7998954 0.4366093</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5086_p50044_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50044_2">0.4810925 0.7949219 0.8609977 0.7949219 0.8609977 0.9066071 0.7520334 0.9793177 0.66289 0.9218003 0.4810925 0.9218004 0.4810925 0.7949219</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5086_p50040_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50040_4">0.9883531 0.5353396 0.8634454 0.5353396 0.8634454 0.4667969 0.9883531 0.4667969 0.9883531 0.5353396</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5086_p50040_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p50040_0">0.4634741 0.7714844 0.0063025 0.7714844 0.0063025 0.5737441 0.1187467 0.5737441 0.2382839 0.709506 0.3671359 0.5737441 0.4634741 0.5737441 0.4634741 0.7714844</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5086_p1381_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5086_p1381_0">0.9569041 0.2370074 0.9569041 0.3476562 0.8926048 0.3476562 0.8926048 0.2370074 0.9569041 0.2370074</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5122.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5122_p50522_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5122_p50522_1">0.1038474 1 0 1 0 0.4239781 0.1038474 0.4239781 0.1038474 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5122_p50522_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5122_p50522_3">0.5984861 1 0.4946387 1 0.4946387 0.4239781 0.5984861 0.4239781 0.5984861 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5122_p50522_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5122_p50522_2">0.9892774 1 0.5984861 1 0.5984861 0.4239781 0.9892774 0.4239781 0.9892774 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5122_p50522_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5122_p50522_4">0.4946387 1 0.1038474 1 0.1038474 0.4239781 0.4946387 0.4239781 0.4946387 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5122_p50522_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5122_p50522_0">0.009901 0.3404256 0.009901 0.0120004 0.5850257 0.0120004 0.5850257 0.3404256 0.009901 0.3404256</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5457.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5457_p9371_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9371_0">0.9660835 0.8968255 0.9414062 0.8968255 0.9414062 0.7936156 0.9660835 0.7936156 0.9660835 0.8968255</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9377_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9377_3">0.9891253 0.7995975 0.9677734 0.7995975 0.9677734 0.716 0.9891253 0.716 0.9891253 0.7995975</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9322_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9322_2">0.5484095 0.4337001 0.597364 0.4337001 0.597364 0.4438928 0.5484095 0.4438928 0.5484095 0.4337001</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9301_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9301_0">0.0753016 0.5524989 0.1064265 0.5569893 0.0958804 0.8636001 0.0647555 0.8591098 0.0753016 0.5524989</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9322_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9322_3">0.5484095 0.3023 0.597364 0.3023 0.597364 0.4337001 0.5484095 0.4337001 0.5484095 0.3023</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9273_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9273_1">0.4765625 0.182 0.4765625 0.1303292 0.5802652 0.1303292 0.5802652 0.182 0.4765625 0.182</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9380_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9380_1">0.7166188 0.2931626 0.7166188 0.3621643 0.5986328 0.3621643 0.5986328 0.2931626 0.7166188 0.2931626</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9226_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9226_2">0.5088615 0.5258067 0.668031 0.5258067 0.668031 0.8338541 0.623168 0.8338541 0.623168 0.5796755 0.5189101 0.5796755 0.5189101 1 0.5088615 1 0.5088615 0.5258067</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9226_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9226_5">0.8879628 0.5258067 0.8879628 0.5809107 0.8652321 0.5809107 0.8652321 0.5258067 0.8879628 0.5258067</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9371_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9371_2">0.9660835 0.9964222 0.9414062 0.9964222 0.9414062 0.8968255 0.9660835 0.8968255 0.9660835 0.9964222</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9262_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9262_3">0.9398389 0.9969575 0.8955078 0.9969575 0.8955078 0.9191647 0.9225785 0.9191647 0.9225785 0.9053325 0.9398389 0.9053325 0.9398389 0.9969575</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9262_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9262_1">0.9398389 0.706 0.9398389 0.7973745 0.9225785 0.7973745 0.9225785 0.7209913 0.8955078 0.7209913 0.8955078 0.706 0.9398389 0.706</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9322_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9322_1">0.5484095 0.4438928 0.597364 0.4438928 0.597364 0.522 0.5484095 0.522 0.5484095 0.4438928</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9226_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9226_4">0.8652321 0.5258067 0.8652321 0.5809107 0.7986826 0.5809107 0.7986826 0.5258067 0.8652321 0.5258067</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9337_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9337_0">0.0415496 0.6625055 0.0349352 0.8548077 0.1179897 0.8667897 0.1134516 0.9987267 0 0.9987267 0.0156444 0.5438924 0.052765 0.5492477 0.0488332 0.6635563 0.0415496 0.6625055</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9377_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9377_1">0.3472664 0.865347 0.353066 0.7019676 0.3488441 0.5441284 0.4032933 0.5519835 0.4073481 0.7035795 0.4015364 0.867301 0.3890383 0.9987267 0.3345825 0.9987267 0.3472664 0.865347</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9337_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9337_2">0.3952469 0.352376 0.3952469 0.044 0.4742302 0.044 0.4742302 0.352376 0.3952469 0.352376</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9355_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9355_6">0.0455684 0.0926934 0.0455684 0.138065 0 0.138065 0 0.0926934 0.0455684 0.0926934</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9226_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9226_3">0.8937902 1 0.5892199 1 0.5892199 0.8338541 0.668031 0.8338541 0.668031 0.5258067 0.7662846 0.5258067 0.7662846 0.5809107 0.7857231 0.5809107 0.7857231 0.6264762 0.8216434 0.6264762 0.8216434 0.6821979 0.859472 0.6821979 0.859472 0.7308514 0.8937902 0.7308514 0.8937902 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9355_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9355_1">0.1400058 0.5139999 0.2017768 0.5229115 0.2010409 0.544308 0.1393692 0.532506 0.1400058 0.5139999</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9355_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9355_4">0.1008007 0.0926934 0.1008007 0.138065 0.0455684 0.138065 0.0455684 0.0926934 0.1008007 0.0926934</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9226_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9226_0">0.1972911 0.6533266 0.2725275 0.6641808 0.2724923 0.6443899 0.2763314 0.7109412 0.2661246 0.9060237 0.2548915 0.9987267 0.1134516 0.9987267 0.1295523 0.5306274 0.2010409 0.544308 0.1972911 0.6533266</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9273_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9273_0">0.1064265 0.5569893 0.1285358 0.5601789 0.1179897 0.8667897 0.0958804 0.8636001 0.1064265 0.5569893</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9262_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9262_0">0.2725275 0.6641808 0.1972911 0.6533266 0.2017768 0.5229115 0.2722946 0.5330848 0.2725275 0.6641808</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9322_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9322_4">0.5484095 0.3023 0.5484095 0.2605696 0.5004742 0.2605696 0.5004742 0.2170134 0.4755859 0.2170134 0.4755859 0.1860736 0.597364 0.1860736 0.597364 0.3023 0.5484095 0.3023</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9377_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9377_0">0.9891253 0.902087 0.9677734 0.902087 0.9677734 0.7995975 0.9891253 0.7995975 0.9891253 0.902087</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9371_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9371_1">0.3345825 0.9987267 0.2828739 0.9987267 0.2953223 0.8662399 0.3009331 0.703114 0.2985439 0.5368717 0.3488441 0.5441284 0.353066 0.7019676 0.3472664 0.865347 0.3345825 0.9987267</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9380_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9380_5">0.7166188 0.244 0.7166188 0.2931626 0.5986328 0.2931626 0.5986328 0.244 0.7166188 0.244</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9301_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9301_1">0.8964844 0.702 0.8964844 0.6030204 0.9996249 0.6030204 0.9996249 0.702 0.8964844 0.702</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9380_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9380_3">0.7166188 0.3961767 0.7166188 0.4635753 0.5986328 0.4635753 0.5986328 0.3961767 0.7166188 0.3961767</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9322_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9322_0">0.052765 0.5492477 0.0753016 0.5524989 0.0647555 0.8591098 0.0349352 0.8548077 0.0415496 0.6625055 0.0488332 0.6635563 0.052765 0.5492477</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9337_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9337_1">0.3466724 0.4039193 0.3952469 0.4039193 0.3952469 0.352376 0.4742302 0.352376 0.4742302 0.5091299 0.2744141 0.5091299 0.2744141 0.4784304 0.2991091 0.4784304 0.2991091 0.4352123 0.3466724 0.4352123 0.3466724 0.4039193</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9380_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9380_4">0.7166188 0.4635753 0.7166188 0.5200173 0.5986328 0.5200173 0.5986328 0.4635753 0.7166188 0.4635753</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9355_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9355_5">0.1569734 0.0926934 0.1569734 0.138065 0.1008007 0.138065 0.1008007 0.0926934 0.1569734 0.0926934</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9380_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9380_2">0.7166188 0.3621643 0.7166188 0.3961767 0.5986328 0.3961767 0.5986328 0.3621643 0.7166188 0.3621643</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9226_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9226_1">0.5020123 1 0.5020123 0.5809107 0.4589844 0.5809107 0.4589844 0.5258067 0.5088615 0.5258067 0.5088615 1 0.5020123 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9262_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9262_2">0.9398389 0.9053325 0.9225785 0.9053325 0.9225785 0.7973745 0.9398389 0.7973745 0.9398389 0.9053325</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9355_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9355_3">0.2669079 0.0926934 0.2731738 0.0926934 0.2731738 0.51 0.2669079 0.51 0.2669079 0.0926934</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9226_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9226_6">0.7986826 0.5258067 0.7986826 0.5809107 0.7662846 0.5809107 0.7662846 0.5258067 0.7986826 0.5258067</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9371_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9371_3">0.9660835 0.7936156 0.9414062 0.7936156 0.9414062 0.7079999 0.9660835 0.7079999 0.9660835 0.7936156</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9377_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9377_2">0.9891253 0.9968781 0.9677734 0.9968781 0.9677734 0.902087 0.9891253 0.902087 0.9891253 0.9968781</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9355_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9355_2">0.2953223 0.8662399 0.2828739 0.9987267 0.2548915 0.9987267 0.2661246 0.9060237 0.2763314 0.7109412 0.2724923 0.6443899 0.2722946 0.5330848 0.2985439 0.5368717 0.3009331 0.703114 0.2953223 0.8662399</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9380_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9380_0">0.4015364 0.867301 0.4073481 0.7035795 0.4032933 0.5519835 0.4546203 0.5593883 0.4571825 0.649738 0.4558903 0.7577759 0.4539807 0.8121725 0.4470734 0.9219052 0.4384406 0.9987267 0.3890383 0.9987267 0.4015364 0.867301</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5457_p9355_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5457_p9355_0">0.2669079 0.51 0.0487459 0.51 0.0487459 0.2419962 0.0843374 0.2419962 0.0843374 0.1935497 0.1220938 0.1935497 0.1220938 0.138065 0.1569734 0.138065 0.1569734 0.0926934 0.1751753 0.0926934 0.1751753 0.0028383 0.2240742 0.0028383 0.2240742 0.0926934 0.2669079 0.0926934 0.2669079 0.51</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5128.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5128_p50578_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5128_p50578_2">0.9844756 1 0.7877854 1 0.7877854 0.2677329 0.9844756 0.2677329 0.9844756 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5128_p50578_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5128_p50578_3">0.7877854 1 0.646084 1 0.646084 0.2677329 0.7877854 0.2677329 0.7877854 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5128_p50578_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5128_p50578_1">0.4493937 1 0.3076923 1 0.3076923 0.2677329 0.4493937 0.2677329 0.4493937 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5128_p50578_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5128_p50578_0">0.0096154 0.9565217 0.0096154 0.006349 0.3012949 0.006349 0.3012949 0.9565217 0.0096154 0.9565217</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5128_p50578_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5128_p50578_4">0.646084 1 0.4493937 1 0.4493937 0.2677329 0.646084 0.2677329 0.646084 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5096.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5096_p50224_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5096_p50224_1">0.4545455 0.4201102 0.4545455 0.3596491 0.5476484 0.3596491 0.5476484 0.4201102 0.4545455 0.4201102</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5096_p50220_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5096_p50220_0">0.4498544 0.0087719 0.4498544 0.4175763 0.4026087 0.4175763 0.4026087 0.1108134 0.1227258 0.1108134 0.1227258 0.4175763 0 0.4175763 0 0.2348886 0.0489719 0.2348886 0.0489719 0.0087719 0.4498544 0.0087719</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5096_p50220_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5096_p50220_2">0.7638948 0.9357989 0.6814289 0.9357989 0.6814289 0.9961157 0.4933607 0.9961157 0.4933607 0.9357989 0.4616138 0.9357989 0.4616138 0.4385965 0.7638948 0.4385965 0.7638948 0.9357989</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5096_p50224_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5096_p50224_2">0.7361665 0.4201102 0.7361665 0.3596491 0.8292695 0.3596491 0.8292695 0.4201102 0.7361665 0.4201102</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5096_p50222_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5096_p50222_2">0.8112242 0.9266304 0.8112242 0.7980887 0.770751 0.7980887 0.770751 0.6754386 0.9945909 0.6754386 0.9945909 0.9266304 0.8112242 0.9266304</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5096_p50220_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5096_p50220_5">0.7747036 0.655295 0.7747036 0.5789474 0.8026495 0.5789474 0.8026495 0.655295 0.7747036 0.655295</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5096_p50222_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5096_p50222_1">0.9945909 0.9266304 0.9945909 0.9995966 0.8112242 0.9995966 0.8112242 0.9266304 0.9945909 0.9266304</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5096_p50222_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5096_p50222_0">0.0489719 0.0434256 0.0489719 0.2348886 0 0.2348886 0 0.0434256 0.0489719 0.0434256</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5096_p50224_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5096_p50224_0">0.4026087 0.1108134 0.4026087 0.4175763 0.1227258 0.4175763 0.1227258 0.1108134 0.4026087 0.1108134</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5096_p50224_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5096_p50224_3">0.5476484 0.4201102 0.5476484 0.3596491 0.7361665 0.3596491 0.7361665 0.4201102 0.5476484 0.4201102</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5096_p50220_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5096_p50220_4">0.3378372 0.9357989 0.068463 0.9357989 0.068463 0.4385965 0.3378372 0.4385965 0.3378372 0.9357989</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5096_p50220_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5096_p50220_3">0.4616138 0.9357989 0.3378372 0.9357989 0.3378372 0.4385965 0.4616138 0.4385965 0.4616138 0.9357989</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5096_p50220_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5096_p50220_1">0.068463 0.9357989 0 0.9357989 0 0.8458982 0.0579706 0.8458982 0.0579706 0.4385965 0.068463 0.4385965 0.068463 0.9357989</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5460.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5460_p9397_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5460_p9397_1">0.1983339 0.9995009 0 0.9995009 0 0.6111111 0.1983339 0.6111111 0.1983339 0.9995009</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5460_p9397_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5460_p9397_0">0.44877 0 0.44877 0.5231689 0.015873 0.5231689 0.015873 2e-7 0.44877 0</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5460_p9397_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5460_p9397_2">0.971059 0.9995009 0.6838634 0.9995009 0.6838634 0.6111111 0.971059 0.6111111 0.971059 0.9995009</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5460_p9397_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5460_p9397_4">0.4855295 0.9995009 0.1983339 0.9995009 0.1983339 0.6111111 0.4855295 0.6111111 0.4855295 0.9995009</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5460_p9397_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5460_p9397_3">0.6838634 0.9995009 0.4855295 0.9995009 0.4855295 0.6111111 0.6838634 0.6111111 0.6838634 0.9995009</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5125.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5125_p50572_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5125_p50572_0">0.0074074 0.5623507 0.0074074 0 0.460588 0 0.460588 0.5623507 0.0074074 0.5623507</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5125_p50572_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5125_p50572_4">0.4944017 0.6129032 0.8093285 0.6129032 0.8093285 0.9981225 0.4944017 0.9981225 0.4944017 0.6129032</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5125_p50572_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5125_p50572_3">0.3149269 0.6129032 0.4944017 0.6129032 0.4944017 0.9981225 0.3149269 0.9981225 0.3149269 0.6129032</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5125_p50572_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5125_p50572_1">0.8093285 0.6129032 0.9888033 0.6129032 0.9888033 0.9981225 0.8093285 0.9981225 0.8093285 0.6129032</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5125_p50572_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5125_p50572_2">0 0.6129032 0.3149269 0.6129032 0.3149269 0.9981225 0 0.9981225 0 0.6129032</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5081.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5081_p50030_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5081_p50030_2">0.8561643 0.5993227 0.9925028 0.5993227 0.9925028 1 0.8561643 1 0.8561643 0.5993227</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5081_p50030_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5081_p50030_3">0 0.5993227 0.1578621 0.5993227 0.1578621 1 0 1 0 0.5993227</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5081_p50030_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5081_p50030_6">0.6541135 0.5993227 0.7691007 0.5993227 0.7691007 1 0.6541135 1 0.6541135 0.5993227</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5081_p50030_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5081_p50030_5">0.4091879 0.5993227 0.6541135 0.5993227 0.6541135 1 0.4091879 1 0.4091879 0.5993227</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5081_p50030_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5081_p50030_0">0.3647692 0.0030261 0.3647692 0.5789474 0.0040161 0.5789474 0.0040161 0.2077484 0.1997165 0.2077484 0.1997165 0.0030261 0.3647692 0.0030261</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5081_p50030_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5081_p50030_4">0.1578621 0.5993227 0.4091879 0.5993227 0.4091879 1 0.1578621 1 0.1578621 0.5993227</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5081_p50030_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5081_p50030_1">0.7691007 0.5993227 0.8561643 0.5993227 0.8561643 1 0.7691007 1 0.7691007 0.5993227</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5123.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5123_p50556_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50556_4">0.5880941 1 0.5310176 1 0.5310176 0.9276239 0.5880941 0.9276239 0.5880941 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50540_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50540_8">0.8184504 0.4283398 0.8314473 0.4554875 0.8308426 0.4574571 0.830812 0.4714765 0.6879921 0.4714765 0.7086711 0.4283399 0.8184504 0.4283398</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50548_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50548_6">0.3120079 0.0951164 0.3385466 0.0620806 0.3385466 0.3029655 0.3343524 0.3029655 0.3120079 0.2687471 0.3120079 0.0951164</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50562_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50562_5">0.2667323 0.6743141 0.3045214 0.6392617 0.3412974 0.6743141 0.3412974 0.6843452 0.3092812 0.6640576 0.2882265 0.6810766 0.2667323 0.6810766 0.2667323 0.6743141</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50526_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50526_0">0.9027434 0.6587459 0.886811 0.6862416 0.886811 0.446767 0.9884489 0.4461327 0.9884489 0.6587459 0.9027434 0.6587459</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50554_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50554_0">0.3563163 0.9182854 0.3841984 0.9194631 0.3562992 0.9194631 0.3563163 0.9182854</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50560_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50560_1">0.6773507 0.5050336 0.6773506 0.6161432 0.4793307 0.6161435 0.4793307 0.5050336 0.6773507 0.5050336</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50548_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50548_1">0.1985394 0.9060403 0.0992115 0.9060403 0.0992115 0.8071085 0.1985394 0.8071085 0.1985394 0.9060403</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50548_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50548_3">0.5688977 0.8791946 0.6355459 0.8791946 0.618873 0.8946601 0.618873 0.9003529 0.5688977 0.9003529 0.5688977 0.8791946</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50540_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50540_5">0.7139834 0.5490005 0.6860236 0.5488784 0.7011588 0.5251678 0.8505557 0.5251678 0.8691218 0.5628431 0.8320504 0.5628431 0.7414539 0.5628431 0.7139537 0.5628431 0.7139834 0.5490005</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50526_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50526_1">0.9857598 0.4312081 0.9000544 0.4312081 0.886811 0.4119934 0.9545723 0.411018 0.9857598 0.4312081</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50546_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50546_2">0.0029528 0.135906 0.0031318 0.0385934 0.039662 0.0385934 0.0548925 0.0111369 0.1225572 0.0111369 0.1232381 0.135906 0.0029528 0.135906</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50542_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50542_3">0.474086 0.1085817 0.347441 0.1085817 0.3714266 0.0755033 0.4740861 0.0755035 0.474086 0.1085817</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50524_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50524_0">0.6220472 0.8745396 0.6220472 0.8355705 0.6309501 0.8745396 0.6220472 0.8745396</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50534_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50534_1">0.6624016 0.1634621 0.7184336 0.1634621 0.7184336 0.3842282 0.6624016 0.3842282 0.6624016 0.1634621</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50540_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50540_1">0.5843055 0.8053691 0.5843055 0.8726554 0.5803103 0.8726554 0.5803103 0.8600627 0.5688977 0.8600627 0.5688977 0.8053691 0.5843055 0.8053691</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50546_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50546_0">0.347441 0.2667785 0.4344964 0.2667785 0.4344964 0.3386766 0.4798852 0.3386766 0.4798852 0.3588407 0.3857488 0.3588407 0.3857488 0.3436747 0.347441 0.3431103 0.347441 0.2667785</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50560_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50560_3">0.9701948 0.8882427 0.9341172 0.8406487 0.9125113 0.8882427 0.8966535 0.8673229 0.8973678 0.8501885 0.9392671 0.8204698 0.9778531 0.8713728 0.9701948 0.8882427</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50554_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50554_3">0.639636 0.994325 0.6082677 0.994325 0.6082677 0.9261745 0.639636 0.9261745 0.639636 0.994325</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p78772_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p78772_1">0.6574803 0.902077 0.6574803 0.8456376 0.6658779 0.8456376 0.6658779 0.8548116 0.6858776 0.8548116 0.6858776 0.902077 0.6574803 0.902077</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50530_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50530_0">0.8800882 0.9088671 0.8800882 0.942953 0.8071104 0.9426153 0.8070866 0.9088671 0.8800882 0.9088671</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50524_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50524_1">0.9873645 0.934489 0.9873645 0.9906924 0.9704725 0.9668271 0.9704725 0.909396 0.9873645 0.934489</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50546_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50546_1">0.0029528 0.1737553 0.0761418 0.17222 0.0761418 0.1426175 0.2006816 0.1426175 0.2008445 0.2178899 0.1059145 0.2178899 0.1059145 0.3027629 0.0029528 0.3027627 0.0029528 0.1737553</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p78772_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p78772_0">0.8937008 0.9814786 0.9156632 0.9814336 0.915614 0.9115931 0.9666852 0.9121376 0.9666852 0.9932886 0.8937091 0.9932886 0.8937008 0.9814786</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50556_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50556_3">0.5880941 0.9276239 0.6046388 0.9276239 0.6046388 1 0.5880941 1 0.5880941 0.9276239</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50548_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50548_0">0.1985394 0.8071085 0.2951742 0.8071085 0.2951742 0.9060403 0.1985394 0.9060403 0.1985394 0.8071085</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50562_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50562_4">0.4557087 0.7817621 0.4557087 0.6761745 0.4596756 0.6761745 0.4596756 0.6822592 0.5031393 0.6822592 0.5031393 0.7500712 0.4596756 0.7500712 0.4596756 0.7817621 0.4557087 0.7817621</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50538_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50538_0">0.3990604 0.3741611 0.3990604 0.4759571 0.2509843 0.475957 0.2509843 0.3741611 0.3990604 0.3741611</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50540_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50540_2">0.2257124 0.9157866 0.3160329 0.9157866 0.3160329 0.9248937 0.3257448 0.9359226 0.3257448 1 0.2244503 1 0.2244503 0.9144374 0.2257124 0.9144374 0.2257124 0.9157866</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50556_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50556_1">0.5310176 1 0.3719312 1 0.3719312 0.9276239 0.5310176 0.9276239 0.5310176 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50566_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50566_2">0.5869211 0.8739284 0.5869211 0.8263622 0.5866142 0.8263622 0.5866142 0.8255724 0.5991539 0.8154362 0.6197079 0.8284606 0.6197079 0.8739284 0.5869211 0.8739284</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50554_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50554_1">0.7287603 0.1712719 0.7281104 0.2056379 0.8138903 0.2103522 0.8130244 0.2561435 0.7637474 0.2534353 0.7618943 0.3514192 0.8111713 0.3541273 0.811005 0.3629193 0.8420628 0.3646262 0.8414744 0.3957375 0.726378 0.3942746 0.726378 0.1711409 0.7287603 0.1712719</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50554_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50554_6">0.3884685 0.9194631 0.3877953 0.9194631 0.3877953 0.9170781 0.3884685 0.9170781 0.3884685 0.9194631</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50546_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50546_3">0.4705016 0.2101291 0.3952826 0.2600671 0.347441 0.2310157 0.3974813 0.2310575 0.3974813 0.1337973 0.4705016 0.1337973 0.4705016 0.2101291</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50562_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50562_2">0.584562 0.1505271 0.584562 0.2567114 0.4891732 0.2567114 0.4891732 0.1505271 0.584562 0.1505271</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p78770_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p78770_2">0.8018863 0.9127517 0.8018863 0.976773 0.7866966 0.9595236 0.7866966 0.9329261 0.8018863 0.9127517</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50566_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50566_0">0.4675197 0.8884633 0.4675197 0.8104027 0.5183793 0.8104027 0.5183793 0.8884633 0.4675197 0.8884633</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50550_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50550_3">0.6778772 0.6828859 0.625 0.643625 0.7281178 0.643625 0.6778772 0.6828859</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50540_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50540_6">0.7086711 0.5218121 0.6879921 0.4874353 0.8391021 0.4874353 0.8184504 0.5218121 0.7086711 0.5218121</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50550_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50550_2">0.6309055 0.7871681 0.6309055 0.692953 0.7392582 0.692953 0.7392582 0.7871681 0.6309055 0.7871681</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50550_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50550_1">0.5656725 0.643625 0.615913 0.6828859 0.5127953 0.6828859 0.5656725 0.643625</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50540_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50540_0">0.3257448 1 0.3257448 0.9359226 0.3505952 0.936133 0.3505952 1 0.3257448 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50542_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50542_1">0.3133576 0.8142467 0.3759371 0.8142467 0.3759371 0.9058022 0.3133576 0.9058022 0.3133576 0.8142467</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50542_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50542_4">0.440593 0.0687919 0.347441 0.0687919 0.347441 0.0270858 0.4217881 0.0270979 0.440593 0.0687919</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50566_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50566_1">0.5265748 0.8104027 0.5612714 0.8104027 0.5612714 0.8884633 0.5290828 0.8884633 0.5283418 0.8423955 0.5265748 0.842463 0.5265748 0.8104027</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50540_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50540_4">0.0957374 1 0 1 0 0.9592813 0.0281727 0.9763888 0.0924338 0.934788 0.0924338 0.9144374 0.0957374 0.9144374 0.0957374 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50562_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50562_1">0.4929938 0.3842282 0.4929938 0.3274036 0.4891732 0.3194147 0.4891732 0.2758082 0.584562 0.2758082 0.584562 0.3842282 0.4929938 0.3842282</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50548_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50548_7">0.2335395 0.2870633 0.2096457 0.3137584 0.2096457 0.0661603 0.2335395 0.104618 0.2335395 0.2870633</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50556_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50556_0">0.2548973 0.797089 0.2549252 0.7939713 0.0684154 0.7891214 0.0683424 0.7972818 0.0019685 0.7951127 0.0031823 0.7515683 0.234289 0.7586595 0.238225 0.6174496 0.2622366 0.6193947 0.2572782 0.7972818 0.2548973 0.797089</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50548_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50548_4">0.2660688 0.2620357 0.2450787 0.302677 0.2450787 0.0553691 0.2660688 0.088405 0.2660688 0.2620357</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50540_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50540_7">0.7100728 0.6165779 0.6860236 0.5788591 0.8780359 0.5788591 0.8594697 0.6165779 0.7100728 0.6165779</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50538_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50538_3">0.4438976 0.5018583 0.4709112 0.4110738 0.4709112 0.59656 0.4438976 0.5018583</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50538_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50538_1">0.4354782 0.5018584 0.4084646 0.59656 0.4084646 0.4110738 0.4354782 0.5018584</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50542_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50542_0">0.3133576 0.9058022 0.2972441 0.9058022 0.2972441 0.8087248 0.3133576 0.8142467 0.3133576 0.9058022</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50534_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50534_2">0.1269685 0.488255 0.2211998 0.488255 0.2415278 0.5438209 0.221423 0.6010833 0.2194893 0.5924348 0.1812016 0.5924348 0.1812016 0.5068502 0.1269685 0.5068502 0.1269685 0.488255</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50534_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50534_4">0.0029528 0.4815436 0.0029528 0.3301889 0.097184 0.3301889 0.097184 0.4815436 0.0029528 0.4815436</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50554_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50554_4">0.6377953 0.8348492 0.6554586 0.8348492 0.6554586 0.9026846 0.6377953 0.9026846 0.6377953 0.8348492</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50538_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50538_2">0.2509843 0.6002709 0.2509843 0.4949664 0.3990604 0.4949664 0.3990604 0.6002709 0.2509843 0.6002709</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50550_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50550_0">0.6211479 0.6895973 0.6211479 0.7879161 0.5127953 0.7879161 0.5127953 0.6895973 0.6211479 0.6895973</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p78770_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p78770_3">0.7258197 0.9329261 0.7866966 0.9329261 0.7866966 0.9595236 0.7541552 0.9592481 0.7541552 0.9934493 0.7258197 0.9934493 0.7258197 0.9329261</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50542_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50542_2">0.3759371 0.8142467 0.4610172 0.8142467 0.4610172 0.9058022 0.3759371 0.9058022 0.3759371 0.8142467</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50548_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50548_2">0.0992115 0.9060403 0 0.9060403 0 0.8809808 0.0139105 0.8809808 0.0139105 0.8796324 0.0859586 0.8796324 0.0859586 0.8071085 0.0992115 0.8071085 0.0992115 0.9060403</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50554_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50554_5">0.6762254 0.9261745 0.7075937 0.9261745 0.7075937 0.994325 0.6762254 0.994325 0.6762254 0.9261745</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50560_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50560_5">0.8415354 0.7893254 0.8415354 0.7802013 0.921105 0.7802013 0.922177 0.7810676 0.922177 0.7893254 0.8415354 0.7893254</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50560_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50560_0">0.6773507 0.387584 0.6773506 0.4867982 0.4793307 0.4867982 0.4793307 0.462127 0.5260406 0.4614137 0.525878 0.4167534 0.5616342 0.4162074 0.5615301 0.3875839 0.6773507 0.387584</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50548_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50548_5">0.2978745 0.0722381 0.2978745 0.1100696 0.3022421 0.11699 0.3022421 0.3137584 0.2746063 0.2870633 0.2746063 0.104618 0.2978745 0.0722381</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50562_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50562_0">0.2974852 0.716125 0.3620087 0.716125 0.3620087 0.7969798 0.2667323 0.7969798 0.2667323 0.7261561 0.2974852 0.7261561 0.2974852 0.716125</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p78770_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p78770_1">0.8910767 0.9463087 0.8910767 0.9915969 0.8070866 0.9915969 0.8070866 0.9463087 0.8910767 0.9463087</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p78770_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p78770_0">0.7258197 0.9329261 0.7258197 0.9934493 0.7106299 0.9934493 0.7106299 0.9127517 0.7258197 0.9329261</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50554_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50554_2">0.6762254 0.994325 0.639636 0.994325 0.639636 0.9261745 0.6762254 0.9261745 0.6762254 0.994325</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50534_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50534_5">0.1308503 0.3633115 0.1308503 0.4815436 0.105315 0.4815436 0.105315 0.3722202 0.1291399 0.3722202 0.1308503 0.3633115</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50534_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50534_0">0.6512391 0.3842282 0.593504 0.3842282 0.593504 0.2117748 0.5941864 0.2099454 0.594138 0.1634621 0.6512391 0.1634621 0.6512391 0.3842282</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50534_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50534_3">0.0029528 0.5438209 0.0232808 0.488255 0.1175121 0.488255 0.1175121 0.5259874 0.0633448 0.5259874 0.0601026 0.5477071 0.0488162 0.6017192 0.0232808 0.6017192 0.0029528 0.5438209</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50560_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50560_2">0.7721795 0.7898888 0.7490157 0.7435285 0.7861592 0.6895973 0.8288297 0.7159343 0.8335941 0.7845342 0.8299063 0.7898888 0.8183036 0.7661068 0.8177546 0.766904 0.8052483 0.7418739 0.7721795 0.7898888</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50540_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50540_3">0.0957374 1 0.0957374 0.9144374 0.2244503 0.9144374 0.2244503 1 0.0957374 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50560_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50560_4">0.7490157 0.807047 0.8868896 0.807047 0.8868896 0.8902203 0.7490157 0.8902203 0.7490157 0.807047</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50556_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50556_2">0.3719312 1 0.3543307 1 0.3543307 0.9276239 0.3719312 0.9276239 0.3719312 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50530_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50530_1">0.9984379 0.9931684 0.9901575 0.9931684 0.9901575 0.9127517 0.9984379 0.9127517 0.9984379 0.9931684</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5123_p50562_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5123_p50562_3">0.4366116 0.7688321 0.380795 0.7969798 0.371063 0.7408985 0.4165452 0.7179623 0.4466951 0.7681355 0.4430762 0.7969798 0.4387582 0.772097 0.4366116 0.7688321</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5127.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5127_p50576_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5127_p50576_0">0.6923077 0.9583333 0.6923077 0.0104442 0.993418 0.0104442 0.993418 0.9583333 0.6923077 0.9583333</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5127_p50576_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5127_p50576_3">0.46805 1 0.3361533 1 0.3361533 0.0693139 0.46805 0.0693139 0.46805 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5127_p50576_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5127_p50576_4">0.3361533 1 0.1318966 1 0.1318966 0.0693139 0.3361533 0.0693139 0.3361533 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5127_p50576_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5127_p50576_1">0.1318966 1 0 1 0 0.0693139 0.1318966 0.0693139 0.1318966 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5127_p50576_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5127_p50576_2">0.6723067 1 0.46805 1 0.46805 0.0693139 0.6723067 0.0693139 0.6723067 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5134.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5134_p50612_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5134_p50612_1">0.5254237 0.3374705 0.5333853 0.2551051 0.9753945 0.3042715 0.9674329 0.3866369 0.5254237 0.3374705</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5134_p50612_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5134_p50612_0">0.5333853 0.2551051 0.5404695 0.1818182 0.9824786 0.2309845 0.9753945 0.3042715 0.5333853 0.2551051</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5134_p50612_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5134_p50612_4">0.7921514 0.5067543 0.8712136 0.5156107 0.824825 0.9921532 0.7457627 0.9832968 0.7921514 0.5067543</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5134_p50612_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5134_p50612_5">0.4826981 0.1909092 0.4826981 0.3028314 0.0254237 0.3028314 0.0254237 0.1909091 0.4826981 0.1909092</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5134_p50612_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5134_p50612_6">0.6979293 0.8085897 0.6979293 0.9727273 0.3983051 0.9727273 0.3983051 0.8085897 0.4363438 0.7784355 0.4835119 0.7516183 0.5504601 0.736382 0.6153466 0.7516183 0.661062 0.7784355 0.6979293 0.8085897</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5134_p50612_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5134_p50612_3">0.8712136 0.5156107 0.9412634 0.5234576 0.8948748 1 0.824825 0.9921532 0.8712136 0.5156107</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5134_p50612_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5134_p50612_8">0.0254237 0.736382 0.325048 0.736382 0.325048 0.9005196 0.2881807 0.9306737 0.2424653 0.9574909 0.1775788 0.9727273 0.1106306 0.9574909 0.0634625 0.9306737 0.0254237 0.9005196 0.0254237 0.736382</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5134_p50612_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5134_p50612_2">0.0254238 0.0995353 0.0254237 0 0.4826981 0 0.4826981 0.0995353 0.0254238 0.0995353</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5134_p50612_9">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5134_p50612_9">0.3983051 0.4090909 0.6982551 0.4090909 0.6982551 0.5732285 0.3983051 0.5732285 0.3983051 0.4090909</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5072.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5072_p49968_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5072_p49968_4">0.8319413 0.1940058 0.1469064 0.1940058 0.1469064 0.0045045 0.8319413 0.0045045 0.8319413 0.1940058</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5072_p49968_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5072_p49968_3">0.7067522 0.2053919 0.8583159 0.2053919 0.8583159 0.4009009 0.7067522 0.4009009 0.7067522 0.2053919</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5072_p49968_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5072_p49968_0">0.9984593 0.4054054 0.9984593 0.9918242 0.001642 0.9918242 0.001642 0.4054054 0.9984593 0.4054054</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5072_p49968_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5072_p49968_2">0 0.2053919 0.7067522 0.2053919 0.7067522 0.4009009 0 0.4009009 0 0.2053919</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5072_p49968_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5072_p49968_1">0.1469064 0.1940058 0 0.1940058 0 0.0045045 0.1469064 0.0045045 0.1469064 0.1940058</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5095.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5095_p50214_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5095_p50214_2">0.471784 0.2872902 0.4475064 0.5169452 0.0232516 0.1907269 0.471784 0.2872902</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5095_p50214_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5095_p50214_5">0.888842 0.7821172 0.5842627 0.7821172 0.5842627 0.5321637 0.888842 0.5321637 0.888842 0.7821172</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5095_p50214_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5095_p50214_7">0.5332136 0.9200299 0.44639 0.9200299 0.44639 0.5321637 0.5332136 0.5321637 0.5332136 0.9200299</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5095_p50214_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5095_p50214_1">0.0232516 0.1907269 0.4475064 0.5169452 0 0.4237888 0.0232516 0.1907269</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5095_p50214_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5095_p50214_3">0.0540745 0.9200299 0 0.7821172 0 0.5321637 0.0540745 0.5321637 0.0540745 0.9200299</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5095_p50214_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5095_p50214_4">0.1408981 0.9200299 0.0540745 0.9200299 0.0540745 0.5321637 0.1408981 0.5321637 0.1408981 0.9200299</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5095_p50214_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5095_p50214_0">0.471784 0.2872902 0.0232516 0.1907269 0.0421748 0.0058479 0.1766349 0.0347955 0.1687721 0.1116146 0.2683358 0.1330494 0.2761986 0.0562302 0.4907072 0.1024112 0.471784 0.2872902</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5095_p50218_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5095_p50218_2">0.9478902 0.9468003 0.8951613 0.9468003 0.8951613 0.847924 0.9478902 0.847924 0.9478902 0.9468003</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5095_p50218_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5095_p50218_1">0.9478902 0.847924 0.8951613 0.847924 0.8951613 0.7953216 0.9478902 0.7953216 0.9478902 0.847924</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5095_p50214_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5095_p50214_6">0.5842627 0.7821172 0.5332136 0.9200299 0.5332136 0.5321637 0.5842627 0.5321637 0.5842627 0.7821172</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5095_p50218_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5095_p50218_3">0.9478902 0.9994026 0.8951613 0.9994026 0.8951613 0.9468003 0.9478902 0.9468003 0.9478902 0.9994026</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5095_p50214_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5095_p50214_8">0.44639 0.9200299 0.3002899 0.9200299 0.3002899 0.9960931 0.2324779 0.9960931 0.2324779 0.9200299 0.1408981 0.9200299 0.1408981 0.5321637 0.44639 0.5321637 0.44639 0.9200299</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5095_p50218_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5095_p50218_0">0.9999501 0.7017544 0.9999501 0.7794939 0.8991935 0.7794939 0.8991935 0.7017544 0.9999501 0.7017544</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5117.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5117_p50470_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5117_p50470_4">0.4923519 0.6 0.7921327 0.6 0.7921327 0.9981368 0.4923519 0.9981368 0.4923519 0.6</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5117_p50470_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5117_p50470_1">0.7921327 0.6 0.984704 0.6 0.984704 0.9981368 0.7921327 0.9981368 0.7921327 0.6</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5117_p50470_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5117_p50470_0">0.0106383 0.5349446 0.0106384 0 0.4535968 0 0.4535968 0.5349446 0.0106383 0.5349446</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5117_p50470_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5117_p50470_2">0 0.6 0.2997807 0.6 0.2997807 0.9981368 0 0.9981368 0 0.6</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5117_p50470_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5117_p50470_3">0.2997807 0.6 0.4923519 0.6 0.4923519 0.9981368 0.2997807 0.9981368 0.2997807 0.6</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5083_p50034_2">0.300885 0.2585549 0.4446881 0.2585549 0.4446881 1 0.300885 1 0.300885 0.2585549</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -2743,126 +4059,87 @@
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5119.jpg</app:imageURI>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5075.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5119_p50490_1">
+					<app:target uri="#poly_TAIA5075_p49996_5">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50490_1">0.1930075 0.0024665 0.1930075 0.2546001 0.2406451 0.2546001 0.2406451 0.3538733 0 0.3538733 0 0.0024665 0.1930075 0.0024665</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5075_p49996_5">0.6541495 1 0.6115327 1 0.6115327 0.5436535 0.6541495 0.5436535 0.6541495 1</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50498_2">
+					<app:target uri="#poly_TAIA5075_p49996_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50498_2">0.5789474 0.4576266 0.5789474 0.4077914 0.8504068 0.4077914 0.8504068 0.4576266 0.5789474 0.4576266</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5075_p49996_0">0.0044248 0.2799999 0.0044248 0.0108139 0.3112473 0.0108139 0.3112473 0.9830508 0.0753808 0.9830508 0.0753808 0.2799999 0.0044248 0.2799999</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50486_2">
+					<app:target uri="#poly_TAIA5075_p49996_6">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50486_2">0.937438 0.9955654 0.937438 0.628866 0.9998658 0.628866 0.9998658 0.9955654 0.937438 0.9955654</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5075_p49996_6">0.6115327 1 0.5685024 1 0.5685024 0.5436535 0.6115327 0.5436535 0.6115327 1</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50494_1">
+					<app:target uri="#poly_TAIA5075_p49996_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50494_1">0.5910451 0.2631295 0.6307748 0.2631295 0.6307748 0.371134 0.5910451 0.371134 0.5910451 0.2631295</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5075_p49996_1">0.5685024 1 0.4571973 1 0.4571973 0.5436535 0.5685024 0.5436535 0.5685024 1</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50498_0">
+					<app:target uri="#poly_TAIA5075_p49996_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50498_0">0.5789474 0.4576266 0.8504068 0.4576266 0.8504068 0.4857259 0.5873055 0.4857259 0.5873055 0.4922222 0.5789474 0.4922222 0.5789474 0.4576266</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5075_p49996_3">0.9941398 1 0.8402178 1 0.8402178 0.5436535 0.9941398 0.5436535 0.9941398 1</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50492_1">
+					<app:target uri="#poly_TAIA5075_p49996_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50492_1">0.3922072 0.4927835 0.3922072 0.445117 0.4119139 0.445117 0.4119139 0.4927835 0.3922072 0.4927835</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5075_p49996_4">0.8402178 1 0.6541495 1 0.6541495 0.5436535 0.8402178 0.5436535 0.8402178 1</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50484_2">
+					<app:target uri="#poly_TAIA5075_p49996_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50484_2">0.7541822 0.799373 0.7541822 0.7569126 0.7453047 0.7569126 0.703076 0.6266822 0.703076 0.4950771 0.935436 0.4950771 0.935436 1 0.9070666 1 0.9070666 0.9196658 0.8875508 0.9196658 0.8875508 0.799373 0.7541822 0.799373</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5075_p49996_2">0.4571973 1 0.3141593 1 0.3141593 0.5436535 0.4571973 0.5436535 0.4571973 1</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50486_1">
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5093.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TAIA5093_p50196_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50486_1">0.5003065 0.4082474 0.2423039 0.3355091 0.2570761 0.1096267 0.5150788 0.182365 0.5003065 0.4082474</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5093_p50196_0">0.3661251 0.0044444 0.3661251 0.1606792 0 0.1606792 0 0.0044444 0.3661251 0.0044444</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50490_2">
+					<app:target uri="#poly_TAIA5093_p50194_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50490_2">0 0.3538733 0.2406451 0.3538733 0.2406451 0.4082474 0 0.4082474 0 0.3538733</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5093_p50194_3">0.7397366 0.2190638 0.7397366 0.3591929 0 0.3591929 0 0.2190638 0.7397366 0.2190638</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50494_0">
+					<app:target uri="#poly_TAIA5093_p50196_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50494_0">0.2243421 0.6066716 0.2243421 0.452329 0.2659713 0.452329 0.2659713 0.461567 0.2946222 0.461567 0.2946222 0.6066716 0.2243421 0.6066716</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5093_p50196_2">0.9877069 0.9966283 0.8709677 0.9966283 0.8709677 0.8922315 0.9877069 0.8922315 0.9877069 0.9966283</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50484_3">
+					<app:target uri="#poly_TAIA5093_p50194_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50484_3">0.5748622 0.799373 0.5748622 0.7569126 0.7541822 0.7569126 0.7541822 0.799373 0.5748622 0.799373</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5093_p50194_4">0.7397366 0.3591929 0.7397366 0.5077137 0.8572811 0.5077137 0.8572811 0.6095319 0 0.6095319 0 0.3591929 0.7397366 0.3591929</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50484_0">
+					<app:target uri="#poly_TAIA5093_p50194_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50484_0">0 0.452329 0.1957045 0.452329 0.1957045 0.8497204 0.1672051 0.8497204 0.1672051 0.9986704 0 0.9986704 0 0.452329</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5093_p50194_1">0 0.6095319 0.8572811 0.6095319 0.8572811 0.7146488 0.7397366 0.7146488 0.7397366 0.7496611 0 0.7496611 0 0.6095319</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50492_2">
+					<app:target uri="#poly_TAIA5093_p50194_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50492_2">0.3426018 0.4927835 0.3426018 0.445117 0.3922072 0.445117 0.3922072 0.4927835 0.3426018 0.4927835</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5093_p50194_2">0.7397366 0.7496611 0.7397366 1 0 1 0 0.7496611 0.7397366 0.7496611</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50494_2">
+					<app:target uri="#poly_TAIA5093_p50194_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50494_2">0.5910451 0.2631295 0.5910451 0.1610177 0.5789474 0.1610177 0.5789474 0.0938981 0.6307748 0.0938981 0.6307748 0.2631295 0.5910451 0.2631295</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5093_p50194_0">0.9001873 0.2127177 0 0.2127177 0 0.1606792 0.3661251 0.1606792 0.3661251 0.0044444 0.9001873 0.0044444 0.9001873 0.2127177</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5119_p50490_3">
+					<app:target uri="#poly_TAIA5093_p50196_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50490_3">0.5554122 0.2129033 0.5785102 0.2129033 0.5785102 0.4893694 0.5193645 0.4893694 0.5193645 0.1092783 0.5554122 0.1092783 0.5554122 0.2129033</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5119_p50490_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50490_0">0.1957045 0.9986704 0.1957045 0.452329 0.2243421 0.452329 0.2243421 0.6066716 0.3408183 0.6066716 0.3408183 0.9986704 0.1957045 0.9986704</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5119_p50486_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50486_0">0.2570761 0.1096267 0.2588104 0.0831067 0.5168132 0.155845 0.5150788 0.182365 0.2570761 0.1096267</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5119_p50500_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50500_0">0.2946222 0.461567 0.3001028 0.461567 0.3001028 0.452329 0.3408183 0.452329 0.3408183 0.6066716 0.2946222 0.6066716 0.2946222 0.461567</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5119_p50492_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50492_0">0.1672051 0.8497204 0.1957045 0.8497204 0.1957045 0.9986704 0.1672051 0.9986704 0.1672051 0.8497204</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5119_p50500_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50500_1">0.3435948 0.4391752 0.3435948 0.4139015 0.3928022 0.4139015 0.3928022 0.4391752 0.3435948 0.4391752</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5119_p50498_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50498_1">0.2659713 0.461567 0.2659713 0.4123711 0.3001028 0.4123711 0.3001028 0.461567 0.2659713 0.461567</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5119_p50484_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50484_1">0.3426018 0.4950771 0.6259684 0.4950771 0.6259684 0.6266822 0.5837398 0.7569126 0.5748622 0.7569126 0.5748622 0.799373 0.4609155 0.799373 0.4609155 0.8463504 0.4414937 0.8463504 0.4414937 0.9196658 0.3426018 0.9196658 0.3426018 0.4950771</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5119_p50498_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50498_4">0.4215666 0.4533574 0.4324252 0.4533574 0.4324252 0.4907216 0.4141013 0.4907216 0.4141013 0.44621 0.4215666 0.44621 0.4215666 0.4533574</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5119_p50498_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5119_p50498_3">0.8504068 0.4077914 0.5789474 0.4077914 0.5789474 0.3731958 0.5994628 0.3731958 0.5994628 0.3796922 0.8504068 0.3796922 0.8504068 0.4077914</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5093_p50196_1">0.9877069 0.8922315 0.8709677 0.8922315 0.8709677 0.7911111 0.9877069 0.7911111 0.9877069 0.8922315</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -2990,457 +4267,6 @@
 					<app:target uri="#poly_TAIA5113_p50440_0">
 						<app:TexCoordList>
 							<app:textureCoordinates ring="#line_TAIA5113_p50440_0">0.1753825 0.851147 0.1902292 0.851147 0.1902292 0.9533846 0.1753825 0.9533846 0.1753825 0.851147</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5100.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5100_p50286_9">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_9">0.2888829 0.4143897 0.2823793 0.4143897 0.2823793 0.0020577 0.2888829 0.0020577 0.2888829 0.4143897</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50286_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_3">0.2364744 0.5683538 0.243084 0.5683538 0.243084 1 0.2364744 1 0.2364744 0.5683538</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50292_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50292_1">0.6538185 0.8846146 0.6326531 0.8846146 0.6326531 0.7930218 0.6538185 0.7930218 0.6538185 0.8846146</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50288_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50288_0">0.9138604 0.3209877 0.9138604 0.9978584 0.8647809 0.9978584 0.8647809 0.841121 0.7445633 0.841121 0.7445633 0.3209877 0.9138604 0.3209877</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50286_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_4">0.243084 0.5683538 0.2489823 0.5683538 0.2489823 1 0.243084 1 0.243084 0.5683538</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50286_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_7">0.5160924 0.4143897 0.5101442 0.4143897 0.5101442 0.0020577 0.5160924 0.0020577 0.5160924 0.4143897</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50286_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_5">0.2489823 0.5683538 0.5335184 0.5683538 0.5335184 1 0.2489823 1 0.2489823 0.5683538</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50286_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_8">0.5101442 0.4143897 0.455956 0.4143897 0.455956 0.5068473 0.3745678 0.5068473 0.3745678 0.4672914 0.3413405 0.4672914 0.3413405 0.4143897 0.2888829 0.4143897 0.2888829 0.0020577 0.5101442 0.0020577 0.5101442 0.4143897</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50286_13">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_13">0 0.5683538 0.0066854 0.5683538 0.0066854 1 0 1 0 0.5683538</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50286_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_2">0.0066854 0.5683538 0.059347 0.5683538 0.059347 0.5129741 0.1793313 0.5129741 0.1793313 0.5683538 0.2364744 0.5683538 0.2364744 1 0.0066854 1 0.0066854 0.5683538</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50286_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_1">0.6639347 0.3209877 0.7445633 0.3209877 0.7445633 0.9978584 0.6645228 0.9978584 0.6645228 0.9836849 0.6556122 0.9836849 0.6556122 0.3360322 0.6639347 0.3360322 0.6639347 0.3209877</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50286_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_6">0.5335184 0.5683538 0.5398334 0.5683538 0.5398334 1 0.5335184 1 0.5335184 0.5683538</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50288_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50288_1">0.6314925 0.9945475 0.6033163 0.9945475 0.6033163 0.600823 0.6314925 0.600823 0.6314925 0.9945475</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50286_12">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_12">0.0066775 0.4143897 0 0.4143897 0 0.0020577 0.0066775 0.0020577 0.0066775 0.4143897</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50286_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_0">0.9913447 0.9978584 0.9138604 0.9978584 0.9138604 0.3209877 0.9881656 0.3209877 0.9881656 0.3362048 0.9980289 0.3362048 0.9980289 0.9823616 0.9913447 0.9823616 0.9913447 0.9978584</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50292_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50292_2">0.6538185 0.9979424 0.6326531 0.9979424 0.6326531 0.8846146 0.6538185 0.8846146 0.6538185 0.9979424</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50292_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50292_0">0.8647809 0.841121 0.8647809 0.9978584 0.7445633 0.9978584 0.7445633 0.841121 0.8647809 0.841121</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50286_11">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_11">0.2778541 0.4143897 0.0066775 0.4143897 0.0066775 0.0020577 0.2778541 0.0020577 0.2778541 0.4143897</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50286_10">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50286_10">0.2823793 0.4143897 0.2778541 0.4143897 0.2778541 0.0020577 0.2823793 0.0020577 0.2823793 0.4143897</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5100_p50288_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5100_p50288_2">0.5681452 0.9959762 0.5681452 0.6401476 0.5433673 0.6401476 0.5433673 0.5329218 0.6012829 0.5329218 0.6012829 0.9959762 0.5681452 0.9959762</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5133.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5133_p50608_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5133_p50608_8">0.0336337 0.9940343 0.0336337 0.7627754 0.0537673 0.7627754 0.0537673 0.9940343 0.0336337 0.9940343</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5133_p50608_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5133_p50608_0">0.6269912 0.4754602 0.6269912 0.2575758 0.860105 0.2575758 0.860105 0.7765947 0.8489877 0.7765947 0.8489877 0.9906941 0.5490606 0.9906941 0.5490606 0.54547 0.5768394 0.54547 0.5768394 0.4754602 0.6269912 0.4754602</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5133_p50608_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5133_p50608_1">0.5462143 0.0151515 0.5462143 0.9940343 0.5275848 0.9940343 0.5275848 0.0151515 0.5462143 0.0151515</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5133_p50608_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5133_p50608_5">0.2655177 0.9940343 0.258062 0.9940343 0.258062 0.0151515 0.2655177 0.0151515 0.2655177 0.9940343</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5133_p50608_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5133_p50608_2">0.5275848 0.9940343 0.4864438 0.9940343 0.4864438 0.0151515 0.5275848 0.0151515 0.5275848 0.9940343</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5133_p50610_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5133_p50610_0">0.5768394 0.2575758 0.6269912 0.2575758 0.6269912 0.4754602 0.5768394 0.4754602 0.5768394 0.2575758</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5133_p50608_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5133_p50608_6">0.258062 0.9940343 0.2101021 0.9940343 0.2101021 0.0151515 0.258062 0.0151515 0.258062 0.9940343</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5133_p50608_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5133_p50608_7">0.0537673 0.9940343 0.0537673 0.7627754 0.0201336 0.7627754 0.0201336 0.0151515 0.2101021 0.0151515 0.2101021 0.9940343 0.0537673 0.9940343</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5133_p50610_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5133_p50610_1">0.896106 0.9654415 0.896106 0.8195913 0.8643007 0.8195913 0.8643007 0.7727273 0.9989277 0.7727273 0.9989277 0.9654415 0.896106 0.9654415</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5133_p50608_9">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5133_p50608_9">0 0.9940343 0 0.7627754 0.0336337 0.7627754 0.0336337 0.9940343 0 0.9940343</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5133_p50608_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5133_p50608_4">0.2853015 0.9940343 0.2655177 0.9940343 0.2655177 0.0151515 0.2853015 0.0151515 0.2853015 0.9940343</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5133_p50608_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5133_p50608_3">0.4864438 0.9940343 0.2853015 0.9940343 0.2853015 0.0151515 0.4864438 0.0151515 0.4864438 0.9940343</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5129.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5129_p50580_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5129_p50580_2">0.1891445 1 0 1 0 0.6881477 0.1891445 0.6881477 0.1891445 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5129_p50580_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5129_p50580_1">0.3019531 1 0.1891445 1 0.1891445 0.6881477 0.3019531 0.6881477 0.3019531 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5129_p50580_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5129_p50580_4">0.9393413 1 0.7546983 1 0.7546983 0.6881477 0.9393413 0.6881477 0.9393413 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5129_p50580_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5129_p50580_5">0.7546983 1 0.6746917 1 0.6746917 0.6881477 0.7546983 0.6881477 0.7546983 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5129_p50580_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5129_p50580_6">0.6746917 1 0.3019531 1 0.3019531 0.6881477 0.6746917 0.6881477 0.6746917 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5129_p50580_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5129_p50580_0">0.0043478 0.6428571 0.0043478 0.2556372 0.2763262 0.2556372 0.2763262 0.0006098 0.5533904 0.0968804 0.5533904 0.6428571 0.0043478 0.6428571</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5129_p50580_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5129_p50580_3">0.9920346 1 0.9393413 1 0.9393413 0.6881477 0.9920346 0.6881477 0.9920346 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5131.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5131_p50596_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50596_4">0.7921569 0.5378486 0.8147509 0.5378486 0.8147509 0.9937628 0.7921569 0.9937628 0.7921569 0.5378486</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50594_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50594_0">0.254902 0.4342629 0.2554857 0.4017112 0.6081128 0.2256042 0.6117929 0.2560265 0.254902 0.4342629</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50596_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50596_1">0.8409607 0.5378486 0.8563529 0.5378486 0.8563529 0.9937628 0.8409607 0.9937628 0.8409607 0.5378486</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50590_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50590_0">0.6130986 0.2231143 0.5494083 0.254922 0.5537341 0.105819 0.6162843 0.1133113 0.6130986 0.2231143</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50590_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50590_1">0.432826 0.4541832 0.432826 0.469811 0.3920721 0.469811 0.3920721 0.4541832 0.432826 0.4541832</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50586_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50586_1">0.6588235 0.4661354 0.6588235 0.1895138 0.7177152 0.1895138 0.7177152 0.1505871 0.9983817 0.1505871 0.9983817 0.4661354 0.6588235 0.4661354</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50588_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50588_1">0.9039216 0.907425 0.9392467 0.907425 0.9392467 0.9934368 0.9039216 0.9934368 0.9039216 0.907425</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50586_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50586_0">0.0637291 0.5515732 0 0.5515732 0 0.49214 0.0422999 0.49214 0.0422999 0.4450834 0.0637291 0.4450834 0.0637291 0.5152805 0.1148144 0.6797218 0.1148144 1 0.0637291 1 0.0637291 0.5515732</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50596_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50596_2">0.8563529 0.5378486 0.8951411 0.5378486 0.8951411 0.9937628 0.8563529 0.9937628 0.8563529 0.5378486</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50596_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50596_0">0.6532564 0.2223556 0.6196059 0.2198644 0.6206887 0.2193236 0.6242046 0.0232474 0.6338592 0.0239622 0.6317544 0.1413426 0.6546787 0.1430398 0.6532564 0.2223556</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50594_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50594_1">0.0101739 0.4342629 0 0.4342629 0 0.0061432 0.0101739 0.0061432 0.0101739 0.4342629</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50586_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50586_2">0.1148144 0.6797218 0.3535192 0.6797218 0.3535192 1 0.1148144 1 0.1148144 0.6797218</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50584_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50584_0">0.2623554 0.0186065 0.5611191 0.0407244 0.5603335 0.0845382 0.6230224 0.0891792 0.6206887 0.2193236 0.6130986 0.2231143 0.6162843 0.1133113 0.5537341 0.105819 0.5494083 0.254922 0.2554857 0.4017112 0.2623554 0.0186065</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50588_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50588_3">0.9039216 0.7768924 0.9276018 0.7768924 0.9276018 0.8629041 0.9039216 0.8629041 0.9039216 0.7768924</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50588_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50588_2">0.9039216 0.907425 0.9039216 0.8629041 0.9276018 0.8629041 0.9276018 0.8924897 0.9392467 0.907425 0.9039216 0.907425</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50588_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50588_0">0.5603335 0.0845382 0.5615157 0.0186065 0.6242046 0.0232474 0.6230224 0.0891792 0.5603335 0.0845382</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50594_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50594_2">0.2526826 0.4342629 0.0101739 0.4342629 0.0101739 0.0061432 0.2526826 0.0061432 0.2526826 0.4342629</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50584_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50584_1">0.5951831 0.4747284 0.7891287 0.4747284 0.7891287 0.795957 0.7306816 0.9840955 0.6057945 0.9840955 0.6057945 0.9041851 0.5951831 0.9041851 0.5951831 0.4747284</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50590_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50590_2">0.4806373 0.4541832 0.4806373 0.469811 0.432826 0.469811 0.432826 0.4541832 0.4806373 0.4541832</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50584_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50584_2">0.3654348 0.9041851 0.6057945 0.9041851 0.6057945 0.9840955 0.4054493 0.9840955 0.4054493 1 0.3620363 1 0.3620363 0.9840955 0.3568628 0.9840955 0.3568628 0.924486 0.3576008 0.924486 0.3576008 0.4747284 0.3654348 0.4747284 0.3654348 0.9041851</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50596_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50596_3">0.8951411 0.5378486 0.9016235 0.5378486 0.9016235 0.9937628 0.8951411 0.9937628 0.8951411 0.5378486</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50590_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50590_3">0.3920721 0.4541832 0.3920721 0.469811 0.3568628 0.469811 0.3568628 0.4541832 0.3920721 0.4541832</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5131_p50596_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5131_p50596_5">0.8147509 0.5378486 0.8409607 0.5378486 0.8409607 0.9937628 0.8147509 0.9937628 0.8147509 0.5378486</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5135.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5135_p50616_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50616_3">0.9959016 0.9834304 0.9959016 0.8507463 0.9997855 0.8577231 0.9997855 0.9834304 0.9959016 0.9834304</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50620_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50620_0">0.4557113 0.3432785 0.4172212 0.3432785 0.4172212 0.0074627 0.4557113 0.0074627 0.4557113 0.3432785</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50618_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50618_2">0.3628298 1 0 1 0 0.462531 0.0608037 0.462531 0.3373202 0.462531 0.3373202 0.5948287 0.3628298 0.5948287 0.3628298 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50614_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50614_3">0.9344262 0.740187 0.9855072 0.740187 0.9855072 0.9849662 0.9427955 0.9849662 0.9344262 0.9849662 0.9344262 0.740187</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50616_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50616_4">0.9813973 0.5695502 0.9385245 0.5695502 0.9385245 0.4925373 0.9813973 0.5695502</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50618_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50618_0">0.6024313 0.3700674 0.7360647 0.3700674 0.7360647 0.3630662 0.7968684 0.3630662 0.7968684 1 0.4340386 1 0.4340386 0.5948287 0.4595482 0.5948287 0.4595482 0.462531 0.6024313 0.462531 0.6024313 0.3700674</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50614_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50614_2">0.9344262 0.9849662 0.9427955 0.9849662 0.9344262 1 0.9344262 0.9849662</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50616_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50616_0">0.4631147 0.2993829 0.4732197 0.1333303 0.5757173 0.1540114 0.5656124 0.3200639 0.4631147 0.2993829</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50614_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50614_1">0.9344262 0.5930233 0.9855072 0.5930233 0.9855072 0.740187 0.9344262 0.740187 0.9344262 0.5930233</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50616_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50616_1">0.680692 0.3432836 0.5656124 0.3200639 0.5757173 0.1540114 0.5838176 0.1556458 0.6013454 0.1591824 0.6907969 0.1772311 0.680692 0.3432836</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50618_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50618_1">0.4172212 0.0074627 0.4172212 0.3432785 0 0.3432785 0 0.2281981 0.2016325 0.2281981 0.2016325 0.0074627 0.4172212 0.0074627</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50618_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50618_3">0.4595482 0.462531 0.4595482 0.5948287 0.3373202 0.5948287 0.3373202 0.462531 0.4595482 0.462531</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50620_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50620_1">0.9226724 0.1119403 0.9226724 0.3338453 0.7008196 0.3338453 0.7008196 0.1119403 0.9226724 0.1119403</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50614_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50614_0">0.2016325 0.2281981 0 0.2281981 0 0.2056485 0 0.0074627 0.2016325 0.0074627 0.2016325 0.2281981</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5135_p50616_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5135_p50616_2">0.9311351 0.9925373 0.8619382 0.9925373 0.807377 0.8918275 0.807377 0.3476303 0.9311351 0.3476303 0.9311351 0.9925373</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5068.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5068_p49958_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5068_p49958_3">0.0197368 0.5216615 0.0197368 0.0990566 0.2289091 0.0990566 0.2289091 0.5216615 0.0197368 0.5216615</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5068_p49958_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5068_p49958_5">0.5052249 0.0990566 0.5052249 0.5216615 0.2960526 0.5216615 0.2960526 0.0990566 0.5052249 0.0990566</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5068_p49958_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5068_p49958_2">0.7683828 0.3091306 0.788459 0.4295892 0.7683828 0.5518868 0.5592105 0.5518868 0.5592105 0.3091306 0.7683828 0.3091306</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5068_p49958_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5068_p49958_0">0 0.7952999 0 0.5936356 0.9798045 0.5936356 0.9798045 0.7952999 0 0.7952999</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5068_p49958_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5068_p49958_4">0.5792868 0.0261117 0.788459 0.0261117 0.788459 0.2688679 0.5792868 0.2688679 0.5592105 0.1465703 0.5792868 0.0261117</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5068_p49958_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5068_p49958_1">0.9798045 0.7952999 0.9798045 1 0 1 0 0.7952999 0.9798045 0.7952999</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -3678,437 +4504,71 @@
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5136.jpg</app:imageURI>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5095.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5136_p4342_3">
+					<app:target uri="#poly_TAIA5095_p50214_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5136_p4342_3">0.2777433 0.7849462 0.4958411 0.7849462 0.4958411 0.9892767 0.2777433 0.9892767 0.2777433 0.7849462</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5095_p50214_2">0.471784 0.2872902 0.4475064 0.5169452 0.0232516 0.1907269 0.471784 0.2872902</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5136_p4342_2">
+					<app:target uri="#poly_TAIA5095_p50214_5">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5136_p4342_2">0 0.7849462 0.2777433 0.7849462 0.2777433 0.9892767 0 0.9892767 0 0.7849462</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5095_p50214_5">0.888842 0.7821172 0.5842627 0.7821172 0.5842627 0.5321637 0.888842 0.5321637 0.888842 0.7821172</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5136_p4342_4">
+					<app:target uri="#poly_TAIA5095_p50214_7">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5136_p4342_4">0.4958411 0.7849462 0.7735844 0.7849462 0.7735844 0.9892767 0.4958411 0.9892767 0.4958411 0.7849462</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5095_p50214_7">0.5332136 0.9200299 0.44639 0.9200299 0.44639 0.5321637 0.5332136 0.5321637 0.5332136 0.9200299</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5136_p4342_1">
+					<app:target uri="#poly_TAIA5095_p50214_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5136_p4342_1">0.7735844 0.7849462 0.9916816 0.7849462 0.9916816 0.9892767 0.7735844 0.9892767 0.7735844 0.7849462</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5095_p50214_1">0.0232516 0.1907269 0.4475064 0.5169452 0 0.4237888 0.0232516 0.1907269</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5136_p4342_0">
+					<app:target uri="#poly_TAIA5095_p50214_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5136_p4342_0">0.0046729 0.7492924 0.0046729 0 0.4193523 4e-7 0.4193523 0.7492905 0.0046729 0.7492924</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5095_p50214_3">0.0540745 0.9200299 0 0.7821172 0 0.5321637 0.0540745 0.5321637 0.0540745 0.9200299</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5098.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5098_p50244_7">
+					<app:target uri="#poly_TAIA5095_p50214_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50244_7">0.9761354 0.4717867 0.9545455 0.4717867 0.9545455 0.4428809 0.9761354 0.4428809 0.9761354 0.4717867</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5095_p50214_4">0.1408981 0.9200299 0.0540745 0.9200299 0.0540745 0.5321637 0.1408981 0.5321637 0.1408981 0.9200299</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_18">
+					<app:target uri="#poly_TAIA5095_p50214_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_18">0.34149 0.255355 0.3494947 0.255355 0.3494947 1 0.34149 1 0.34149 0.255355</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5095_p50214_0">0.471784 0.2872902 0.0232516 0.1907269 0.0421748 0.0058479 0.1766349 0.0347955 0.1687721 0.1116146 0.2683358 0.1330494 0.2761986 0.0562302 0.4907072 0.1024112 0.471784 0.2872902</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5098_p50246_1">
+					<app:target uri="#poly_TAIA5095_p50218_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50246_1">0.3185099 0.0767678 0.3185099 0.1315079 0.2522661 0.1315079 0.2522661 0.1455079 0.0808676 0.1455079 0.0808676 0.0767678 0.3185099 0.0767678</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5095_p50218_2">0.9478902 0.9468003 0.8951613 0.9468003 0.8951613 0.847924 0.9478902 0.847924 0.9478902 0.9468003</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_9">
+					<app:target uri="#poly_TAIA5095_p50218_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_9">0.6689284 0.255355 0.6737985 0.255355 0.6737985 1 0.6689284 1 0.6689284 0.255355</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5095_p50218_1">0.9478902 0.847924 0.8951613 0.847924 0.8951613 0.7953216 0.9478902 0.7953216 0.9478902 0.847924</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_3">
+					<app:target uri="#poly_TAIA5095_p50214_6">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_3">0.5849655 0.255355 0.5893543 0.255355 0.5893543 1 0.5849655 1 0.5849655 0.255355</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5095_p50214_6">0.5842627 0.7821172 0.5332136 0.9200299 0.5332136 0.5321637 0.5842627 0.5321637 0.5842627 0.7821172</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5098_p50246_5">
+					<app:target uri="#poly_TAIA5095_p50218_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50246_5">0.9956061 0.6590841 0.976298 0.6590841 0.976298 0.6212766 0.9956061 0.6212766 0.9956061 0.6590841</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5095_p50218_3">0.9478902 0.9994026 0.8951613 0.9994026 0.8951613 0.9468003 0.9478902 0.9468003 0.9478902 0.9994026</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5098_p50244_1">
+					<app:target uri="#poly_TAIA5095_p50214_8">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50244_1">0.3361786 0.0399324 0.3531454 0.05383 0.3478885 0.163056 0.3210841 0.1983418 0.2783202 0.1981984 0.2786218 0.1315079 0.3185099 0.1315079 0.3185099 0.0767678 0.3136714 0.0767678 0.3138382 0.0398574 0.3361786 0.0399324</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5095_p50214_8">0.44639 0.9200299 0.3002899 0.9200299 0.3002899 0.9960931 0.2324779 0.9960931 0.2324779 0.9200299 0.1408981 0.9200299 0.1408981 0.5321637 0.44639 0.5321637 0.44639 0.9200299</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_17">
+					<app:target uri="#poly_TAIA5095_p50218_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_17">0.1322342 0.255355 0.34149 0.255355 0.34149 1 0.1322342 1 0.1322342 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_15">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_15">0.1094503 0.255355 0.1205853 0.255355 0.1205853 1 0.1094503 1 0.1094503 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50246_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50246_3">0.9956061 0.9595525 0.9545455 0.9595525 0.9545455 0.949883 0.9956061 0.949883 0.9956061 0.9595525</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_19">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_19">0.3494947 0.255355 0.3953255 0.255355 0.3953255 1 0.3494947 1 0.3494947 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_16">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_16">0.1205853 0.255355 0.1322342 0.255355 0.1322342 1 0.1205853 1 0.1205853 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_12">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_12">0.8414912 0.255355 0.8414912 0.9507494 0.8780099 0.9507494 0.8780099 1 0.8298424 1 0.8298424 0.255355 0.8414912 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_10">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_10">0.6737985 0.255355 0.8164039 0.255355 0.8164039 1 0.6737985 1 0.6737985 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_4">0.5893543 0.255355 0.6331606 0.255355 0.6331606 1 0.5893543 1 0.5893543 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50244_10">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50244_10">0.9761354 0.573741 0.9545455 0.573741 0.9545455 0.5605508 0.9761354 0.5605508 0.9761354 0.573741</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_11">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_11">0.8164039 0.255355 0.8298424 0.255355 0.8298424 1 0.8164039 1 0.8164039 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50248_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50248_0">0.0495479 0.1824186 0.0495479 0.1004888 0.0808676 0.1004888 0.0808676 0.1455079 0.1188126 0.1455079 0.1188126 0.1957062 0.0613866 0.1957062 0.0495479 0.1824186</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_6">0.6396025 0.255355 0.6427903 0.255355 0.6427903 1 0.6396025 1 0.6396025 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_14">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_14">0 0.255355 0.0071105 0.255355 0.0615704 0.255355 0.1094503 0.255355 0.1094503 1 0 1 0 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_21">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_21">0.4002932 0.255355 0.411549 0.255355 0.411549 1 0.4002932 1 0.4002932 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50246_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50246_6">0.9545455 0.6826647 0.976298 0.6826647 0.976298 0.6619624 0.976298 0.6590841 0.9956061 0.6590841 0.9956061 0.8004481 0.9545455 0.8004481 0.9545455 0.6826647</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_5">0.6331606 0.255355 0.6396025 0.255355 0.6396025 1 0.6331606 1 0.6331606 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50246_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50246_0">0.9956061 0.8004481 0.9956061 0.8479249 0.9756957 0.8479249 0.9756957 0.8168315 0.9545455 0.8168315 0.9545455 0.8004481 0.9956061 0.8004481</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_1">0.411549 0.255355 0.5748706 0.255355 0.5748706 1 0.411549 1 0.411549 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_20">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_20">0.3953255 0.255355 0.4002932 0.255355 0.4002932 1 0.3953255 1 0.3953255 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_7">0.6427903 0.255355 0.6504344 0.255355 0.6504344 1 0.6427903 1 0.6427903 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50244_9">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50244_9">0.9761354 0.5605508 0.9545455 0.5605508 0.9545455 0.5467265 0.9761354 0.5467265 0.9761354 0.5605508</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50248_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50248_5">0.9772727 0.4840255 0.9772727 0.4655319 0.9982672 0.4655319 0.9982672 0.4840255 0.9772727 0.4840255</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50246_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50246_2">0.9545455 0.8704969 0.9756957 0.8704969 0.9756957 0.8479249 0.9956061 0.8479249 0.9956061 0.949883 0.9545455 0.949883 0.9545455 0.8704969</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50244_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50244_4">0.9545455 0.4176323 0.9545455 0.3719149 0.9761354 0.3719149 0.9761354 0.4176323 0.9545455 0.4176323</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50244_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50244_0">0.2788698 0.076651 0.3136714 0.0767678 0.2788693 0.0767678 0.2788698 0.076651</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50248_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50248_4">0.9982672 0.5855865 0.9982672 0.6200016 0.9772727 0.6200016 0.9772727 0.5855865 0.9982672 0.5855865</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_22">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_22">0.9435765 0.3617021 0.9435765 0.9563783 0.8913044 0.9563783 0.8913044 0.3617021 0.9435765 0.3617021</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50244_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50244_2">0.9761354 0.5990436 0.9545455 0.5990436 0.9545455 0.573741 0.9761354 0.573741 0.9761354 0.5990436</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p9389_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p9389_0">0.3914297 0.1757131 0.3903408 0.2375762 0.3368283 0.2368776 0.3914297 0.1757131</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_13">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_13">0.8906671 0.3444006 0.8906671 0.999149 0.8804348 0.999149 0.8804348 0.3444006 0.8906671 0.3444006</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50248_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50248_1">0.9982672 0.540195 0.9772727 0.540195 0.9772727 0.4840255 0.9982672 0.4840255 0.9982672 0.540195</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50248_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50248_3">0.9982672 0.5855865 0.9772727 0.5855865 0.9772727 0.5516779 0.9982672 0.5516779 0.9982672 0.5855865</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_8">0.6504344 0.255355 0.6689284 0.255355 0.6689284 1 0.6504344 1 0.6504344 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_0">0.4066479 0.0767678 0.4066479 0.1455079 0.4066479 0.1544829 0.3916794 0.1615222 0.3914297 0.1757131 0.3368283 0.2368776 0.3197587 0.2366548 0.3197587 0.253617 0.110768 0.253617 0.110768 0.24747 0.0836647 0.24747 0.0836647 0.2378215 0.0789929 0.2378215 0.0789929 0.2296904 0.0147942 0.2296904 0.0147942 0.2241507 0 0.2241507 0 0.0180036 0.0164955 0.0180036 0.0164955 0.0117333 0.0836614 0.0117333 0.0836614 0.0016297 0.3903294 0.0016297 0.3903294 0.016333 0.4066479 0.016333 0.4066479 0.0767678</app:textureCoordinates>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_0_hole0">0.3487331 0.1455079 0.3520414 0.0767678 0.3531454 0.05383 0.3361786 0.0399323 0.3138382 0.0398574 0.3136714 0.0767678 0.2788698 0.076651 0.2788693 0.0767678 0.0808676 0.0767678 0.0808676 0.1004888 0.0495479 0.1004888 0.0495479 0.1824186 0.0613866 0.1957062 0.1188126 0.1957062 0.1188126 0.1455079 0.2522661 0.1455079 0.2522661 0.1315079 0.2786218 0.1315079 0.2783202 0.1981984 0.3210841 0.1983418 0.3478885 0.1630561 0.3487331 0.1455079</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50248_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50248_2">0.9982672 0.5516779 0.9772727 0.5516779 0.9772727 0.540195 0.9982672 0.540195 0.9982672 0.5516779</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50246_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50246_4">0.9956061 0.9595525 0.9956061 0.9989583 0.976298 0.9989583 0.976298 0.9752304 0.9545455 0.9752304 0.9545455 0.9595525 0.9956061 0.9595525</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50244_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50244_3">0.9761354 0.6195911 0.9545455 0.6195911 0.9545455 0.5990436 0.9761354 0.5990436 0.9761354 0.6195911</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50244_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50244_6">0.9761354 0.4428809 0.9545455 0.4428809 0.9545455 0.4176323 0.9761354 0.4176323 0.9761354 0.4428809</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_2">0.5748706 0.255355 0.5849655 0.255355 0.5849655 1 0.5748706 1 0.5748706 0.255355</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50244_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50244_8">0.9761354 0.5467265 0.9545455 0.5467265 0.9545455 0.5309889 0.9545455 0.4838265 0.9545455 0.4717867 0.9761354 0.4717867 0.9761354 0.5467265</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5098_p50242_23">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5098_p50242_23">0.9531921 0.3617021 0.9531921 0.9984956 0.9016588 0.9984956 0.9016588 0.9563783 0.9435765 0.9563783 0.9435765 0.3617021 0.9531921 0.3617021</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5069.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5069_p49962_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5069_p49962_2">0 0.6036117 0.3806966 0.6036117 0.3806966 1 0 1 0 0.6036117</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5069_p49962_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5069_p49962_3">0.3806966 0.6036117 0.4941752 0.6036117 0.4941752 1 0.3806966 1 0.3806966 0.6036117</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5069_p49962_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5069_p49962_0">0.5844446 0.0098158 0.5844446 0.525 0.0083333 0.525 0.0083333 0.0098158 0.5844446 0.0098158</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5069_p49962_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5069_p49962_1">0.8748718 0.6036117 0.9883504 0.6036117 0.9883504 1 0.8748718 1 0.8748718 0.6036117</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5069_p49962_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5069_p49962_4">0.4941752 0.6036117 0.8748718 0.6036117 0.8748718 1 0.4941752 1 0.4941752 0.6036117</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5080.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5080_p50028_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5080_p50028_1">0.7293818 0.5409079 0.7293818 0.4576613 0.8162961 0.4576613 0.8162961 0.5409079 0.7293818 0.5409079</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5080_p50028_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5080_p50028_4">0.8162961 0.5409079 0.8162961 0.4576613 0.9118471 0.4576613 0.9118471 0.5409079 0.8162961 0.5409079</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5080_p50018_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5080_p50018_4">0.6323231 0.5412346 0.1546432 0.5412346 0.1546432 0.2701613 0.6323231 0.2701613 0.6323231 0.5412346</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5080_p50018_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5080_p50018_2">0 0.0027326 0.4677048 0.0027326 0.4677048 0.2681452 0 0.2681452 0 0.0027326</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5080_p50018_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5080_p50018_0">0 0.731075 0 0.546371 0.6889748 0.546371 0.6889748 0.731075 0.6889748 0.9983117 0 0.9983117 0 0.731075</app:textureCoordinates>
-							<app:textureCoordinates ring="#line_TAIA5080_p50018_0_hole0">0.535838 0.731075 0.3973034 0.731075 0.3973034 0.9864033 0.535838 0.9864033 0.535838 0.731075</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5080_p50018_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5080_p50018_3">0.4677048 0.0027326 0.5572371 0.0027326 0.6191186 0.0027326 0.6191186 0.2681452 0.4677048 0.2681452 0.4677048 0.0027326</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5080_p50018_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5080_p50018_1">0.1546432 0.5412346 0.0914419 0.5412346 0 0.5412346 0 0.2701613 0.1546432 0.2701613 0.1546432 0.5412346</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5080_p50028_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5080_p50028_3">0.9118471 0.5409079 0.9118471 0.4576613 0.9987614 0.4576613 0.9987614 0.5409079 0.9118471 0.5409079</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5080_p50028_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5080_p50028_2">0.6338309 0.5409079 0.6338309 0.4576613 0.7293818 0.4576613 0.7293818 0.5409079 0.6338309 0.5409079</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5080_p50028_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5080_p50028_0">0.535838 0.731075 0.535838 0.9864033 0.3973034 0.9864033 0.3973034 0.731075 0.535838 0.731075</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5097.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5097_p50240_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5097_p50240_2">0.511569 0.5570716 0.4370079 0.5570716 0.4370079 0.3461538 0.511569 0.3461538 0.511569 0.5570716</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5097_p50226_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5097_p50226_4">0.269685 0.9868681 0.3625138 0.800486 0.3313382 0.7821912 0.3496078 0.7455094 0.3014505 0.6972561 0.269685 0.6986082 0.2732271 0.6914964 0.3503931 0.6980836 0.3957796 0.7634142 0.2811391 0.9935898 0.269685 0.9868681</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5097_p50226_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5097_p50226_0">0.0059055 0.7455207 0.0133535 0.7455207 0.0133535 0.5789814 0.2469621 0.5789814 0.2469621 0.9935898 0.0059055 0.9935898 0.0059055 0.7455207</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5097_p50230_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5097_p50230_0">0.1584488 0.5405778 0.0059055 0.5405778 0.0059055 0.4991185 0.0803744 0.4991185 0.0803744 0.2884615 0.1584488 0.2884615 0.1584488 0.5405778</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5097_p50226_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5097_p50226_5">0.8013706 0.9774716 0.5728347 0.9774716 0.5728347 0.715812 0.8013706 0.715812 0.8013706 0.9774716</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5097_p50240_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5097_p50240_1">0.511569 0.3461538 0.5468487 0.3461538 0.5468487 0.5570716 0.511569 0.5570716 0.511569 0.3461538</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5097_p50226_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5097_p50226_2">0.0059055 0.1431624 0.346256 0.1431624 0.346256 0.2682903 0.0059055 0.2682903 0.0059055 0.1431624</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5097_p50230_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5097_p50230_2">0.9864256 0.745015 0.9864256 0.9935898 0.9389763 0.9935898 0.9389763 0.745015 0.9864256 0.745015</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5097_p50226_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5097_p50226_1">0.346256 0.1197209 0.0059055 0.1197209 0.0059055 0 0.346256 0 0.346256 0.1197209</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5097_p50226_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5097_p50226_3">0.4153543 0.6978899 0.55467 0.6978899 0.55467 0.9595496 0.4861214 0.9935898 0.4153543 0.9595496 0.4153543 0.6978899</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5097_p50230_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5097_p50230_1">0.9186878 0.745015 0.9186878 0.9935898 0.8208662 0.9935898 0.8208662 0.745015 0.9186878 0.745015</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5097_p50230_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5097_p50230_3">0.4074615 0.5403605 0.1751969 0.5403605 0.1751969 0.4423077 0.4074615 0.4423077 0.4235708 0.4718255 0.4074615 0.5403605</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5097_p50240_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5097_p50240_0">0.8188976 0.6072185 0.8708914 0.6072185 0.8708914 0.7264957 0.8188976 0.7264957 0.8188976 0.6072185</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5095_p50218_0">0.9999501 0.7017544 0.9999501 0.7794939 0.8991935 0.7794939 0.8991935 0.7017544 0.9999501 0.7017544</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -4367,574 +4827,62 @@
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5461.jpg</app:imageURI>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5460.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5461_p50472_1">
+					<app:target uri="#poly_TAIA5460_p9397_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p50472_1">0.8366821 0.1007606 0.8710022 0.1578998 0.8710022 0.6377953 0.7117648 0.6377953 0.7117648 0.1578998 0.739939 0.1007606 0.7603531 0.1007606 0.8025417 0.1007606 0.8366821 0.1007606</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5460_p9397_1">0.1983339 0.9995009 0 0.9995009 0 0.6111111 0.1983339 0.6111111 0.1983339 0.9995009</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5461_p50472_0">
+					<app:target uri="#poly_TAIA5460_p9397_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p50472_0">0.6632577 0.2501045 0.6632577 0.3159124 0.6632577 0.3477555 0.2415652 0.3477555 0.2415652 0.381822 0 0.381822 0 0.1968504 0.6632577 0.1968504 0.6632577 0.2501045</app:textureCoordinates>
-							<app:textureCoordinates ring="#line_TAIA5461_p50472_0_hole0">0.3144048 0.3159124 0.3144048 0.2501045 0.2266438 0.2501045 0.2266438 0.3159124 0.3144048 0.3159124</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5460_p9397_0">0.44877 0 0.44877 0.5231689 0.015873 0.5231689 0.015873 2e-7 0.44877 0</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5461_p9418_0">
+					<app:target uri="#poly_TAIA5460_p9397_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p9418_0">0.5509804 0.6141732 0.5509804 0.3973809 0.6419363 0.3973809 0.6419363 0.6141732 0.5509804 0.6141732</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5460_p9397_2">0.971059 0.9995009 0.6838634 0.9995009 0.6838634 0.6111111 0.971059 0.6111111 0.971059 0.9995009</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5461_p9425_0">
+					<app:target uri="#poly_TAIA5460_p9397_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p9425_0">0.427451 0.6397638 0.8114215 0.6397638 0.8114215 0.7299638 0.5086198 0.7299638 0.5086198 0.6457242 0.462973 0.6457242 0.462973 0.7299638 0.427451 0.7299638 0.427451 0.6397638</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5460_p9397_4">0.4855295 0.9995009 0.1983339 0.9995009 0.1983339 0.6111111 0.4855295 0.6111111 0.4855295 0.9995009</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5461_p9418_2">
+					<app:target uri="#poly_TAIA5460_p9397_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p9418_2">0.5453255 0.4340711 0.5453255 0.6161417 0.4570779 0.6161417 0.4570779 0.5931906 0.0612164 0.5931906 0.0612164 0.4340711 0.5453255 0.4340711</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p9425_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p9425_1">0.4792592 0.7324574 0.945168 0.7324574 0.945168 0.9980315 0.4792592 0.9980315 0.4792592 0.9734626 0.427451 0.9734626 0.427451 0.9418908 0.4792592 0.9418908 0.4792592 0.7324574</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p50474_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p50474_2">0.9490197 0.8062387 0.9744918 0.7545796 0.9744918 0.8188976 0.9490197 0.8062387</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p50476_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p50476_2">0.6431373 0.4253587 0.7064939 0.4253587 0.7064939 0.4867255 0.6431373 0.4867255 0.6431373 0.4253587</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p50472_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p50472_2">0.5741174 0.0915884 0.5741174 0.1922414 0.0628369 0.1922414 0.0019608 0.1553883 0.0019608 0.0280536 0.0661891 0 0.4815278 0 0.4815278 0.0915884 0.5741174 0.0915884</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p9413_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p9413_2">0.9003716 0.7322835 0.8117648 0.7322835 0.8117648 0.6420014 0.9003716 0.6420014 0.9003716 0.7322835</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p9418_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p9418_1">0.0612164 0.4340711 0 0.407333 0 0.3849813 0.0580213 0.4138163 0.5453255 0.4138163 0.5453255 0.4340711 0.0612164 0.4340711</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p50474_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p50474_1">0.9777679 0.7047244 0.9896174 0.728756 0.9294118 0.728756 0.9777679 0.7047244</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p9399_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p9399_0">0.8745099 0.0316529 0.9685118 0.0316529 0.9685118 0.6377953 0.8745099 0.6377953 0.8745099 0.0316529</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p50476_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p50476_0">0.2266437 0.3159124 0.2266437 0.2501045 0.3144048 0.2501045 0.3144048 0.3159124 0.2266437 0.3159124</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p50476_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p50476_4">0.6431373 0.5325612 0.7064939 0.5325612 0.7064939 0.5939281 0.6431373 0.5939281 0.6431373 0.5325612</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p50476_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p50476_1">0.6431373 0.4867255 0.7064939 0.4867255 0.7064939 0.5325612 0.6431373 0.5325612 0.6431373 0.4867255</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p9399_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p9399_1">0.4241581 0.6195134 0.4241581 0.9980315 0.0019608 0.9980315 0.0019608 0.6195134 0.4241581 0.6195134</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p9413_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p9413_1">0.9003716 0.6420014 0.923668 0.6420014 0.923668 0.7322835 0.9003716 0.7322835 0.9003716 0.6420014</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p9413_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p9413_0">0.9490197 0.8641732 0.9831307 0.8641732 0.9831307 0.9944235 0.9490197 0.9944235 0.9490197 0.8641732</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p50474_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p50474_0">0.9490197 0.8618026 0.9490197 0.8208661 0.9990201 0.8208661 0.9990201 0.8618026 0.9490197 0.8618026</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5461_p50476_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5461_p50476_3">0.6431373 0.5939281 0.7064939 0.5939281 0.7064939 0.6397638 0.6431373 0.6397638 0.6431373 0.5939281</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5460_p9397_3">0.6838634 0.9995009 0.4855295 0.9995009 0.4855295 0.6111111 0.6838634 0.6111111 0.6838634 0.9995009</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5459.jpg</app:imageURI>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5136.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5459_p50236_2">
+					<app:target uri="#poly_TAIA5136_p4342_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5459_p50236_2">0.4760684 0.678133 0.0971296 0.678133 0.0138889 0.5569448 0.0971296 0.4490446 0.4760684 0.4490446 0.4760684 0.678133</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5136_p4342_3">0.2777433 0.7849462 0.4958411 0.7849462 0.4958411 0.9892767 0.2777433 0.9892767 0.2777433 0.7849462</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5459_p50236_1">
+					<app:target uri="#poly_TAIA5136_p4342_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5459_p50236_1">0.6880043 0 0.6880043 0.1774211 0.0138889 0.1774211 0.0138889 0 0.6880043 0</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5136_p4342_2">0 0.7849462 0.2777433 0.7849462 0.2777433 0.9892767 0 0.9892767 0 0.7849462</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5459_p50236_5">
+					<app:target uri="#poly_TAIA5136_p4342_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5459_p50236_5">0.9698269 0.9708623 0.5138889 0.9708623 0.5138889 0.7101911 0.9698269 0.7101911 0.9698269 0.9708623</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5136_p4342_4">0.4958411 0.7849462 0.7735844 0.7849462 0.7735844 0.9892767 0.4958411 0.9892767 0.4958411 0.7849462</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5459_p50236_0">
+					<app:target uri="#poly_TAIA5136_p4342_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5459_p50236_0">0.0138889 0.41155 0.0138889 0.2133758 0.6880043 0.2133758 0.6880043 0.41155 0.0138889 0.41155</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5136_p4342_1">0.7735844 0.7849462 0.9916816 0.7849462 0.9916816 0.9892767 0.7735844 0.9892767 0.7735844 0.7849462</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5459_p50236_3">
+					<app:target uri="#poly_TAIA5136_p4342_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5459_p50236_3">0.0138889 0.7101911 0.4698269 0.7101911 0.4698269 0.9708623 0.0138889 0.9708623 0.0138889 0.7101911</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5459_p50236_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5459_p50236_4">0.9760684 0.5569448 0.8928276 0.678133 0.5138889 0.678133 0.5138889 0.4490446 0.8928276 0.4490446 0.9760684 0.5569448</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5075.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5075_p49996_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5075_p49996_5">0.6541495 1 0.6115327 1 0.6115327 0.5436535 0.6541495 0.5436535 0.6541495 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5075_p49996_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5075_p49996_0">0.0044248 0.2799999 0.0044248 0.0108139 0.3112473 0.0108139 0.3112473 0.9830508 0.0753808 0.9830508 0.0753808 0.2799999 0.0044248 0.2799999</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5075_p49996_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5075_p49996_6">0.6115327 1 0.5685024 1 0.5685024 0.5436535 0.6115327 0.5436535 0.6115327 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5075_p49996_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5075_p49996_1">0.5685024 1 0.4571973 1 0.4571973 0.5436535 0.5685024 0.5436535 0.5685024 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5075_p49996_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5075_p49996_3">0.9941398 1 0.8402178 1 0.8402178 0.5436535 0.9941398 0.5436535 0.9941398 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5075_p49996_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5075_p49996_4">0.8402178 1 0.6541495 1 0.6541495 0.5436535 0.8402178 0.5436535 0.8402178 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5075_p49996_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5075_p49996_2">0.4571973 1 0.3141593 1 0.3141593 0.5436535 0.4571973 0.5436535 0.4571973 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5126.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5126_p50574_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5126_p50574_1">0.8966669 0.5510204 0.993746 0.5510204 0.993746 0.9951716 0.8966669 0.9951716 0.8966669 0.5510204</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5126_p50574_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5126_p50574_3">0.3997939 0.5510204 0.496873 0.5510204 0.496873 0.9951716 0.3997939 0.9951716 0.3997939 0.5510204</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5126_p50574_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5126_p50574_2">0 0.5510204 0.3997939 0.5510204 0.3997939 0.9951716 0 0.9951716 0 0.5510204</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5126_p50574_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5126_p50574_0">0.0059524 0.4809718 0.0059524 0 0.5836719 0 0.5836719 0.4809718 0.0059524 0.4809718</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5087.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5087_p50054_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5087_p50054_1">0.9924015 0.9302129 0.9238769 0.9947634 0.9238769 0.4807692 0.9924015 0.4807692 0.9924015 0.9302129</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5087_p50054_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5087_p50054_3">0.4962007 0.9947669 0.4276761 0.9302164 0.4276761 0.4807692 0.4962007 0.4807692 0.4962007 0.9947669</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5087_p50054_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5087_p50054_4">0.4276761 0.9302164 0 0.9302129 0 0.4807692 0.4276761 0.4807692 0.4276761 0.9302164</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5087_p50054_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5087_p50054_2">0.9238769 0.9947634 0.4962007 0.9947669 0.4962007 0.4807692 0.9238769 0.4807692 0.9238769 0.9947634</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5087_p50054_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5087_p50054_0">0.6652812 0 0.6652813 0.4069846 0.0051547 0.4069846 0.0051546 0 0.6652812 0</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5115.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5115_p50464_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5115_p50464_2">0.1392202 0.9882645 0.1301385 0.9882645 0.1301385 1 0.0098958 1 0.0098958 0.9882645 0 0.9882645 0 0.6827301 0.1392202 0.6827301 0.1392202 0.9882645</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5115_p50464_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5115_p50464_1">0 0.6666667 0 0.6237112 0.3659444 0.6237112 0.3659444 0.6666667 0 0.6666667</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5115_p50466_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5115_p50466_1">0.9999395 0.9830693 0.9999395 0.9937107 0.7766799 0.9937107 0.7766799 0.9830693 0.9999395 0.9830693</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5115_p50464_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5115_p50464_5">0.385435 0.9882645 0.1392202 0.9882645 0.1392202 0.6827301 0.385435 0.6827301 0.385435 0.9882645</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5115_p50466_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5115_p50466_2">0.3715415 0.6603774 0.3715415 0.6486451 0.617689 0.6486451 0.617689 0.6603774 0.3715415 0.6603774</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5115_p50464_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5115_p50464_0">0.3659444 0.0081657 0.3659444 0.054972 0 0.054972 0 0.0081657 0.3659444 0.0081657</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5115_p50466_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5115_p50466_0">0 0.6237112 0 0.054972 0.3659444 0.054972 0.3659444 0.6237112 0 0.6237112</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5115_p50464_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5115_p50464_3">0.7708701 0.9882645 0.5246552 0.9882645 0.5246552 0.6827301 0.7708701 0.6827301 0.7708701 0.9882645</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5115_p50464_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5115_p50464_4">0.5246552 0.9882645 0.5147594 0.9882645 0.5147594 1 0.3945167 1 0.3945167 0.9882645 0.385435 0.9882645 0.385435 0.6827301 0.5246552 0.6827301 0.5246552 0.9882645</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5070.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5070_p49964_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5070_p49964_3">0.7084638 0.5007094 0.7042006 0.5795937 0 0.5795937 0 0.5007094 0.7084638 0.5007094</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5070_p49964_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5070_p49964_0">0.9857076 0.9844629 0.75 0.9854229 0.75 0.3368976 0.9857076 0.3359375 0.9857076 0.9844629</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5070_p49964_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5070_p49964_2">0.4465702 0.0866967 0.7084638 0.5007094 0 0.5007094 0 0.0866967 0.4465702 0.0866967</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5070_p49964_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5070_p49964_1">0.4423069 0.0078125 0.4465702 0.0866967 0 0.0866967 0 0.0078125 0.4423069 0.0078125</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5070_p49964_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5070_p49964_4">0.7042006 0.5795937 0.4423069 0.9936064 0 0.9936064 0 0.5795937 0.7042006 0.5795937</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5118.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5118_p50478_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50478_2">0.8245968 0.8632982 0.8245968 0.8061354 0.8527937 0.8061354 0.8527937 0.8445538 0.9196489 0.8445538 0.9196489 0.8632982 0.8245968 0.8632982</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_8">0.3851119 0.5959933 0.3501491 0.5959933 0.3501491 0.2509152 0.3851119 0.2509152 0.3851119 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_5">0.6953558 0.5959933 0.6267161 0.5959933 0.6267161 0.2509152 0.6953558 0.2509152 0.6953558 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_38">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_38">0.2881244 0.9447803 0.2508373 0.9447803 0.2508373 0.6006534 0.2881244 0.6006534 0.2881244 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_3">0.1981369 0.9447803 0 0.9447803 0 0.6006534 0.1981369 0.6006534 0.1981369 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_20">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_20">0.7651183 0.9447803 0.7596056 0.9447803 0.7596056 0.6006534 0.7651183 0.6006534 0.7651183 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50480_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50480_3">0.9727827 0.9415693 0.9963832 0.9415693 0.9963832 0.9967707 0.9727827 0.9967707 0.9727827 0.9415693</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_33">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_33">0.451136 0.9447803 0.412767 0.9447803 0.412767 0.6006534 0.451136 0.6006534 0.451136 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_13">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_13">0.2397131 0.5959933 0.2299365 0.5959933 0.2299365 0.2509152 0.2397131 0.2509152 0.2397131 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_19">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_19">0.8217152 0.9447803 0.7651183 0.9447803 0.7651183 0.6006534 0.8217152 0.6006534 0.8217152 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50480_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50480_1">0.8266129 0.800305 0.8266129 0.7662771 0.887604 0.7662771 0.887604 0.800305 0.8266129 0.800305</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_35">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_35">0.3694117 0.9447803 0.345894 0.9447803 0.345894 0.6006534 0.3694117 0.6006534 0.3694117 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50478_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50478_0">0.8245968 0.8632982 0.9196489 0.8632982 0.9196489 0.9030677 0.8245968 0.9030677 0.8245968 0.8632982</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_37">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_37">0.296678 0.9447803 0.2881244 0.9447803 0.2881244 0.6006534 0.296678 0.6006534 0.296678 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50480_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50480_0">0.3721274 0.1021792 0.3054321 0.1018141 0.3053894 0.1071606 0.2713663 0.1069745 0.271837 0.0480096 0.3725554 0.0485609 0.3721274 0.1021792</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50478_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50478_1">0.3049757 0.1589831 0.3054321 0.1018141 0.4046681 0.1023573 0.4042117 0.1595262 0.3049757 0.1589831</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_36">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_36">0.345894 0.9447803 0.296678 0.9447803 0.296678 0.6006534 0.345894 0.6006534 0.345894 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_34">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_34">0.412767 0.9447803 0.3694117 0.9447803 0.3694117 0.6006534 0.412767 0.6006534 0.412767 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50478_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50478_4">0.8245968 0.9030677 0.9196489 0.9030677 0.9196489 0.9602305 0.8245968 0.9602305 0.8245968 0.9030677</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_14">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_14">0.2299365 0.5959933 0.1884588 0.5959933 0.1884588 0.2509152 0.2299365 0.2509152 0.2299365 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_27">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_27">0.6224694 0.9447803 0.5757959 0.9447803 0.5757959 0.6006534 0.6224694 0.6006534 0.6224694 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50480_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50480_2">0.9727827 0.9415693 0.9727827 0.9967707 0.9233871 0.9967707 0.9233871 0.9415693 0.9727827 0.9415693</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_26">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_26">0.6308532 0.9447803 0.6224694 0.9447803 0.6224694 0.6006534 0.6308532 0.6006534 0.6308532 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_2">0.2407308 0.9447803 0.1981369 0.9447803 0.1981369 0.6006534 0.2407308 0.6006534 0.2407308 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_4">0.728241 0.5959933 0.6953558 0.5959933 0.6953558 0.2509152 0.728241 0.2509152 0.728241 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50478_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50478_3">0.9196489 0.9962807 0.8527937 0.9962807 0.8527937 1 0.8245968 1 0.8245968 0.9602305 0.9196489 0.9602305 0.9196489 0.9962807</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_10">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_10">0.3402895 0.5959933 0.298888 0.5959933 0.298888 0.2509152 0.3402895 0.2509152 0.3402895 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_29">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_29">0.5718619 0.9447803 0.5056989 0.9447803 0.5056989 0.6006534 0.5718619 0.6006534 0.5718619 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_24">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_24">0.6653414 0.9447803 0.6395078 0.9447803 0.6395078 0.6006534 0.6653414 0.6006534 0.6653414 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_7">0.5956918 0.5959933 0.3851119 0.5959933 0.3851119 0.2509152 0.5956918 0.2509152 0.5956918 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_28">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_28">0.5757959 0.9447803 0.5718619 0.9447803 0.5718619 0.6006534 0.5757959 0.6006534 0.5757959 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_25">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_25">0.6395078 0.9447803 0.6308532 0.9447803 0.6308532 0.6006534 0.6395078 0.6006534 0.6395078 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_0">0.3845026 0.2097999 0.2858556 0.20926 0.2855433 0.2483947 0 0.2468318 0.0004057 0.1960032 0.0149707 0.1960829 0.0153259 0.1515869 0.002999 0.1515195 0.0034678 0.0927885 0.0373602 0.092974 0.0377732 0.0412368 0.0930682 0.0415394 0.0933541 0.0057185 0.1236375 0.0058843 0.1236712 0.0016695 0.2190214 0.0021914 0.2189839 0.0068859 0.2862471 0.0072541 0.2861672 0.0172586 0.2986397 0.0173269 0.2983936 0.048155 0.271837 0.0480096 0.2713663 0.1069745 0.3053894 0.1071606 0.3049757 0.1589831 0.4042117 0.1595262 0.4046681 0.1023573 0.3721274 0.1021792 0.3725554 0.0485609 0.3902695 0.0486578 0.3905243 0.0167394 0.3959499 0.0167692 0.3960024 0.0101907 0.4775665 0.0106372 0.4776381 0.0016695 0.6589137 0.0026616 0.6585197 0.052017 0.6776569 0.0521217 0.6772628 0.1014819 0.6913136 0.1015587 0.6908669 0.1575179 0.6734022 0.1574223 0.6730089 0.2066919 0.6871787 0.2067695 0.6868466 0.2483767 0.3842078 0.2467203 0.3845026 0.2097999</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_6">0.6267161 0.5959933 0.5956918 0.5959933 0.5956918 0.2509152 0.6267161 0.2509152 0.6267161 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_11">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_11">0.298888 0.5959933 0.2867359 0.5959933 0.2867359 0.2509152 0.298888 0.2509152 0.298888 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_22">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_22">0.7558408 0.9447803 0.7290936 0.9447803 0.7290936 0.6006534 0.7558408 0.6006534 0.7558408 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_9">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_9">0.3501491 0.5959933 0.3402895 0.5959933 0.3402895 0.2509152 0.3501491 0.2509152 0.3501491 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_1">0.2508373 0.9447803 0.2407308 0.9447803 0.2407308 0.6006534 0.2508373 0.6006534 0.2508373 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_15">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_15">0.1884588 0.5959933 0.1751429 0.5959933 0.1751429 0.2509152 0.1884588 0.2509152 0.1884588 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_17">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_17">0.1336694 0.5959933 0.0075356 0.5959933 0.0075356 0.2509152 0.1336694 0.2509152 0.1336694 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_30">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_30">0.5056989 0.9447803 0.502167 0.9447803 0.502167 0.6006534 0.5056989 0.6006534 0.5056989 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_31">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_31">0.502167 0.9447803 0.4811535 0.9447803 0.4811535 0.6006534 0.502167 0.6006534 0.502167 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_21">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_21">0.7596056 0.9447803 0.7558408 0.9447803 0.7558408 0.6006534 0.7596056 0.6006534 0.7596056 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_12">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_12">0.2867359 0.5959933 0.2397131 0.5959933 0.2397131 0.2509152 0.2867359 0.2509152 0.2867359 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_23">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_23">0.7168018 0.9447803 0.7168018 1 0.6469139 1 0.6469139 0.9447803 0.6653414 0.9447803 0.6653414 0.6006534 0.7290936 0.6006534 0.7290936 0.9447803 0.7168018 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_18">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_18">0.0075356 0.5959933 0 0.5959933 0 0.2509152 0.0075356 0.2509152 0.0075356 0.5959933</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_32">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_32">0.4811535 0.9447803 0.451136 0.9447803 0.451136 0.6006534 0.4811535 0.6006534 0.4811535 0.9447803</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TAIA5118_p50482_16">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5118_p50482_16">0.1751429 0.5959933 0.1336694 0.5959933 0.1336694 0.2509152 0.1751429 0.2509152 0.1751429 0.5959933</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5136_p4342_0">0.0046729 0.7492924 0.0046729 0 0.4193523 4e-7 0.4193523 0.7492905 0.0046729 0.7492924</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -4972,195 +4920,247 @@
 			</app:surfaceDataMember>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5101.jpg</app:imageURI>
+					<app:imageURI>53394651_bldg_6697_appearance/taia5098.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5101_p50294_2">
+					<app:target uri="#poly_TAIA5098_p50244_7">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5101_p50294_2">0 0.5366831 0.378739 0.5366831 0.378739 1 0 1 0 0.5366831</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50244_7">0.9761354 0.4717867 0.9545455 0.4717867 0.9545455 0.4428809 0.9761354 0.4428809 0.9761354 0.4717867</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5101_p50294_3">
+					<app:target uri="#poly_TAIA5098_p50242_18">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5101_p50294_3">0.378739 0.5366831 0.4950641 0.5366831 0.4950641 1 0.378739 1 0.378739 0.5366831</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_18">0.34149 0.255355 0.3494947 0.255355 0.3494947 1 0.34149 1 0.34149 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5101_p50294_0">
+					<app:target uri="#poly_TAIA5098_p50246_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5101_p50294_0">0.5739139 0.0232137 0.5739139 0.452381 0.0096154 0.452381 0.0096154 0.0232137 0.5739139 0.0232137</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50246_1">0.3185099 0.0767678 0.3185099 0.1315079 0.2522661 0.1315079 0.2522661 0.1455079 0.0808676 0.1455079 0.0808676 0.0767678 0.3185099 0.0767678</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5101_p50294_4">
+					<app:target uri="#poly_TAIA5098_p50242_9">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5101_p50294_4">0.4950641 0.5366831 0.8738031 0.5366831 0.8738031 1 0.4950641 1 0.4950641 0.5366831</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_9">0.6689284 0.255355 0.6737985 0.255355 0.6737985 1 0.6689284 1 0.6689284 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5101_p50294_1">
+					<app:target uri="#poly_TAIA5098_p50242_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5101_p50294_1">0.8738031 0.5366831 0.9901283 0.5366831 0.9901283 1 0.8738031 1 0.8738031 0.5366831</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_3">0.5849655 0.255355 0.5893543 0.255355 0.5893543 1 0.5849655 1 0.5849655 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5116.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5116_p50468_0">
+					<app:target uri="#poly_TAIA5098_p50246_5">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5116_p50468_0">0.0047619 0.7236842 0.0047619 0.011061 0.4792036 0.011061 0.4792036 0.7236842 0.0047619 0.7236842</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50246_5">0.9956061 0.6590841 0.976298 0.6590841 0.976298 0.6212766 0.9956061 0.6212766 0.9956061 0.6590841</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5116_p50468_4">
+					<app:target uri="#poly_TAIA5098_p50244_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5116_p50468_4">0.4965391 1 0.174861 1 0.174861 0.7653169 0.4965391 0.7653169 0.4965391 1</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50244_1">0.3361786 0.0399324 0.3531454 0.05383 0.3478885 0.163056 0.3210841 0.1983418 0.2783202 0.1981984 0.2786218 0.1315079 0.3185099 0.1315079 0.3185099 0.0767678 0.3136714 0.0767678 0.3138382 0.0398574 0.3361786 0.0399324</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5116_p50468_1">
+					<app:target uri="#poly_TAIA5098_p50242_17">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5116_p50468_1">0.174861 1 0 1 0 0.7653169 0.174861 0.7653169 0.174861 1</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_17">0.1322342 0.255355 0.34149 0.255355 0.34149 1 0.1322342 1 0.1322342 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5116_p50468_3">
+					<app:target uri="#poly_TAIA5098_p50242_15">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5116_p50468_3">0.6714001 1 0.4965391 1 0.4965391 0.7653169 0.6714001 0.7653169 0.6714001 1</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_15">0.1094503 0.255355 0.1205853 0.255355 0.1205853 1 0.1094503 1 0.1094503 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5116_p50468_2">
+					<app:target uri="#poly_TAIA5098_p50246_3">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5116_p50468_2">0.9930782 1 0.6714001 1 0.6714001 0.7653169 0.9930782 0.7653169 0.9930782 1</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50246_3">0.9956061 0.9595525 0.9545455 0.9595525 0.9545455 0.949883 0.9956061 0.949883 0.9956061 0.9595525</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5130.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5130_p50582_1">
+					<app:target uri="#poly_TAIA5098_p50242_19">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5130_p50582_1">0.1207147 1 0 1 0 0.6608347 0.1207147 0.6608347 0.1207147 1</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_19">0.3494947 0.255355 0.3953255 0.255355 0.3953255 1 0.3494947 1 0.3494947 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5130_p50582_3">
+					<app:target uri="#poly_TAIA5098_p50242_16">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5130_p50582_3">0.6174237 1 0.4967089 1 0.4967089 0.6608347 0.6174237 0.6608347 0.6174237 1</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_16">0.1205853 0.255355 0.1322342 0.255355 0.1322342 1 0.1205853 1 0.1205853 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5130_p50582_0">
+					<app:target uri="#poly_TAIA5098_p50242_12">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5130_p50582_0">0.0044444 0.6029412 0.0044444 0.0108435 0.5618109 0.0108435 0.5618109 0.6029412 0.0044444 0.6029412</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_12">0.8414912 0.255355 0.8414912 0.9507494 0.8780099 0.9507494 0.8780099 1 0.8298424 1 0.8298424 0.255355 0.8414912 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5130_p50582_2">
+					<app:target uri="#poly_TAIA5098_p50242_10">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5130_p50582_2">0.9934179 1 0.6174237 1 0.6174237 0.6608347 0.9934179 0.6608347 0.9934179 1</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_10">0.6737985 0.255355 0.8164039 0.255355 0.8164039 1 0.6737985 1 0.6737985 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5130_p50582_4">
+					<app:target uri="#poly_TAIA5098_p50242_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5130_p50582_4">0.4967089 1 0.1207147 1 0.1207147 0.6608347 0.4967089 0.6608347 0.4967089 1</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_4">0.5893543 0.255355 0.6331606 0.255355 0.6331606 1 0.5893543 1 0.5893543 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5088.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5088_p50056_3">
+					<app:target uri="#poly_TAIA5098_p50244_10">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5088_p50056_3">0.7268898 0.9946838 0.4948778 0.9946838 0.4948778 0.475 0.7268898 0.475 0.7268898 0.9946838</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50244_10">0.9761354 0.573741 0.9545455 0.573741 0.9545455 0.5605508 0.9761354 0.5605508 0.9761354 0.573741</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5088_p50056_2">
+					<app:target uri="#poly_TAIA5098_p50242_11">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5088_p50056_2">0.9897557 0.9946838 0.7268898 0.9946838 0.7268898 0.475 0.9897557 0.475 0.9897557 0.9946838</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_11">0.8164039 0.255355 0.8298424 0.255355 0.8298424 1 0.8164039 1 0.8164039 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5088_p50056_4">
+					<app:target uri="#poly_TAIA5098_p50248_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5088_p50056_4">0.4948778 0.9946838 0.232012 0.9946838 0.232012 0.475 0.4948778 0.475 0.4948778 0.9946838</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50248_0">0.0495479 0.1824186 0.0495479 0.1004888 0.0808676 0.1004888 0.0808676 0.1455079 0.1188126 0.1455079 0.1188126 0.1957062 0.0613866 0.1957062 0.0495479 0.1824186</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5088_p50056_0">
+					<app:target uri="#poly_TAIA5098_p50242_6">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5088_p50056_0">0.3956097 0 0.3956097 0.4341653 0.0098039 0.4341653 0.0098039 0 0.3956097 0</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_6">0.6396025 0.255355 0.6427903 0.255355 0.6427903 1 0.6396025 1 0.6396025 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5088_p50056_1">
+					<app:target uri="#poly_TAIA5098_p50242_14">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5088_p50056_1">0.232012 0.9946838 0 0.9946838 0 0.475 0.232012 0.475 0.232012 0.9946838</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_14">0 0.255355 0.0071105 0.255355 0.0615704 0.255355 0.1094503 0.255355 0.1094503 1 0 1 0 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394651_bldg_6697_appearance/taia5132.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TAIA5132_p50598_2">
+					<app:target uri="#poly_TAIA5098_p50242_21">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5132_p50598_2">0.0060484 0.7201627 0.1542494 0.4975 0.3065818 0.4975 0.4805421 0.7201627 0.0060484 0.7201627</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_21">0.4002932 0.255355 0.411549 0.255355 0.411549 1 0.4002932 1 0.4002932 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5132_p50598_4">
+					<app:target uri="#poly_TAIA5098_p50246_6">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5132_p50598_4">0.4254032 0.4875 0.4254032 0.2629059 0.5059589 0.2629059 0.5059589 0.4875 0.4254032 0.4875</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50246_6">0.9545455 0.6826647 0.976298 0.6826647 0.976298 0.6619624 0.976298 0.6590841 0.9956061 0.6590841 0.9956061 0.8004481 0.9545455 0.8004481 0.9545455 0.6826647</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5132_p50598_1">
+					<app:target uri="#poly_TAIA5098_p50242_5">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5132_p50598_1">0.639795 0.8536806 0.7878464 0.8721551 0.8649321 0.9925 0.6149194 0.9925 0.639795 0.8536806</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_5">0.6331606 0.255355 0.6396025 0.255355 0.6396025 1 0.6331606 1 0.6331606 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5132_p50598_6">
+					<app:target uri="#poly_TAIA5098_p50246_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5132_p50598_6">0.3323999 0.2220941 0.0060484 0.2220941 0.0060484 0.0075615 0.0240018 0 0.3323999 0 0.3323999 0.2220941</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50246_0">0.9956061 0.8004481 0.9956061 0.8479249 0.9756957 0.8479249 0.9756957 0.8168315 0.9545455 0.8168315 0.9545455 0.8004481 0.9956061 0.8004481</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5132_p50598_0">
+					<app:target uri="#poly_TAIA5098_p50242_1">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5132_p50598_0">0.846622 0.8137955 0.6149194 0.785475 0.846622 0.5225 0.846622 0.8137955</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_1">0.411549 0.255355 0.5748706 0.255355 0.5748706 1 0.411549 1 0.411549 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5132_p50598_5">
+					<app:target uri="#poly_TAIA5098_p50242_20">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5132_p50598_5">0.0060484 0.2475 0.4076135 0.2475 0.4076135 0.4720942 0.0240018 0.4720942 0.0060484 0.4620327 0.0060484 0.2475</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_20">0.3953255 0.255355 0.4002932 0.255355 0.4002932 1 0.3953255 1 0.3953255 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5132_p50606_0">
+					<app:target uri="#poly_TAIA5098_p50242_7">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5132_p50606_0">0.9130805 0.605 0.9130805 0.9906781 0.8830645 0.9906781 0.8830645 0.605 0.9130805 0.605</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_7">0.6427903 0.255355 0.6504344 0.255355 0.6504344 1 0.6427903 1 0.6427903 0.255355</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5132_p50602_1">
+					<app:target uri="#poly_TAIA5098_p50244_9">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5132_p50602_1">0.5221774 0.3525 0.5221774 0.1754202 0.673602 0.3182477 0.5221774 0.3525</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50244_9">0.9761354 0.5605508 0.9545455 0.5605508 0.9545455 0.5467265 0.9761354 0.5467265 0.9761354 0.5605508</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5132_p50602_3">
+					<app:target uri="#poly_TAIA5098_p50248_5">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5132_p50602_3">0.7681451 0.2684055 0.8914683 0.2684055 0.8914683 0.4925 0.7681451 0.4925 0.7681451 0.2684055</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50248_5">0.9772727 0.4840255 0.9772727 0.4655319 0.9982672 0.4655319 0.9982672 0.4840255 0.9772727 0.4840255</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5132_p50602_0">
+					<app:target uri="#poly_TAIA5098_p50246_2">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5132_p50602_0">0.5221774 0.4803323 0.5941666 0.3804641 0.7480901 0.3804641 0.670934 0.4875 0.5221774 0.4803323</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50246_2">0.9545455 0.8704969 0.9756957 0.8704969 0.9756957 0.8479249 0.9956061 0.8479249 0.9956061 0.949883 0.9545455 0.949883 0.9545455 0.8704969</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5132_p50606_1">
+					<app:target uri="#poly_TAIA5098_p50244_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5132_p50606_1">0.9701692 0.25 0.766129 0.25 0.766129 0.0355868 0.9701692 0.0355868 0.9701692 0.25</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50244_4">0.9545455 0.4176323 0.9545455 0.3719149 0.9761354 0.3719149 0.9761354 0.4176323 0.9545455 0.4176323</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5132_p50598_3">
+					<app:target uri="#poly_TAIA5098_p50244_0">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5132_p50598_3">0.0060484 0.7475 0.5962639 0.7475 0.4937334 0.8706416 0.385761 0.8706417 0.3065818 0.9735131 0.1542494 0.9735131 0.0060484 0.7475</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50244_0">0.2788698 0.076651 0.3136714 0.0767678 0.2788693 0.0767678 0.2788698 0.076651</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
-					<app:target uri="#poly_TAIA5132_p50602_2">
+					<app:target uri="#poly_TAIA5098_p50248_4">
 						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TAIA5132_p50602_2">0.9883527 0.2525 0.9883527 0.4765945 0.9133064 0.4765945 0.9133064 0.2525 0.9883527 0.2525</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50248_4">0.9982672 0.5855865 0.9982672 0.6200016 0.9772727 0.6200016 0.9772727 0.5855865 0.9982672 0.5855865</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50242_22">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_22">0.9435765 0.3617021 0.9435765 0.9563783 0.8913044 0.9563783 0.8913044 0.3617021 0.9435765 0.3617021</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50244_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50244_2">0.9761354 0.5990436 0.9545455 0.5990436 0.9545455 0.573741 0.9761354 0.573741 0.9761354 0.5990436</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p9389_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p9389_0">0.3914297 0.1757131 0.3903408 0.2375762 0.3368283 0.2368776 0.3914297 0.1757131</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50242_13">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_13">0.8906671 0.3444006 0.8906671 0.999149 0.8804348 0.999149 0.8804348 0.3444006 0.8906671 0.3444006</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50248_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50248_1">0.9982672 0.540195 0.9772727 0.540195 0.9772727 0.4840255 0.9982672 0.4840255 0.9982672 0.540195</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50248_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50248_3">0.9982672 0.5855865 0.9772727 0.5855865 0.9772727 0.5516779 0.9982672 0.5516779 0.9982672 0.5855865</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50242_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_8">0.6504344 0.255355 0.6689284 0.255355 0.6689284 1 0.6504344 1 0.6504344 0.255355</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50242_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_0">0.4066479 0.0767678 0.4066479 0.1455079 0.4066479 0.1544829 0.3916794 0.1615222 0.3914297 0.1757131 0.3368283 0.2368776 0.3197587 0.2366548 0.3197587 0.253617 0.110768 0.253617 0.110768 0.24747 0.0836647 0.24747 0.0836647 0.2378215 0.0789929 0.2378215 0.0789929 0.2296904 0.0147942 0.2296904 0.0147942 0.2241507 0 0.2241507 0 0.0180036 0.0164955 0.0180036 0.0164955 0.0117333 0.0836614 0.0117333 0.0836614 0.0016297 0.3903294 0.0016297 0.3903294 0.016333 0.4066479 0.016333 0.4066479 0.0767678</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_0_hole0">0.3487331 0.1455079 0.3520414 0.0767678 0.3531454 0.05383 0.3361786 0.0399323 0.3138382 0.0398574 0.3136714 0.0767678 0.2788698 0.076651 0.2788693 0.0767678 0.0808676 0.0767678 0.0808676 0.1004888 0.0495479 0.1004888 0.0495479 0.1824186 0.0613866 0.1957062 0.1188126 0.1957062 0.1188126 0.1455079 0.2522661 0.1455079 0.2522661 0.1315079 0.2786218 0.1315079 0.2783202 0.1981984 0.3210841 0.1983418 0.3478885 0.1630561 0.3487331 0.1455079</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50248_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50248_2">0.9982672 0.5516779 0.9772727 0.5516779 0.9772727 0.540195 0.9982672 0.540195 0.9982672 0.5516779</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50246_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50246_4">0.9956061 0.9595525 0.9956061 0.9989583 0.976298 0.9989583 0.976298 0.9752304 0.9545455 0.9752304 0.9545455 0.9595525 0.9956061 0.9595525</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50244_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50244_3">0.9761354 0.6195911 0.9545455 0.6195911 0.9545455 0.5990436 0.9761354 0.5990436 0.9761354 0.6195911</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50244_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50244_6">0.9761354 0.4428809 0.9545455 0.4428809 0.9545455 0.4176323 0.9761354 0.4176323 0.9761354 0.4428809</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50242_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_2">0.5748706 0.255355 0.5849655 0.255355 0.5849655 1 0.5748706 1 0.5748706 0.255355</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50244_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50244_8">0.9761354 0.5467265 0.9545455 0.5467265 0.9545455 0.5309889 0.9545455 0.4838265 0.9545455 0.4717867 0.9761354 0.4717867 0.9761354 0.5467265</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TAIA5098_p50242_23">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TAIA5098_p50242_23">0.9531921 0.3617021 0.9531921 0.9984956 0.9016588 0.9984956 0.9016588 0.9563783 0.9435765 0.9563783 0.9435765 0.3617021 0.9531921 0.3617021</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
@@ -8279,14 +8279,14 @@
 				</bldg:WallSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TAIA5094_p50210_1">
+				<bldg:WallSurface gml:id="wall_TAIA5094_p50210_2">
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
 							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TAIA5094_p50210_1">
+								<gml:Polygon gml:id="poly_TAIA5094_p50210_2">
 									<gml:exterior>
-										<gml:LinearRing gml:id="line_TAIA5094_p50210_1">
-											<gml:posList>35.7114796568337 139.76763643106963 7.05221155 35.71148060766751 139.76764451784197 7.0522112 35.7114806076595 139.76764451787048 12.90885366 35.71147965682661 139.76763643110544 12.90885401 35.7114796568337 139.76763643106963 7.05221155</gml:posList>
+										<gml:LinearRing gml:id="line_TAIA5094_p50210_2">
+											<gml:posList>35.71147965682661 139.76763643110544 12.90885401 35.71151174830572 139.76762317306867 12.90885627 35.711511748342375 139.76762317302055 7.05221381 35.7114796568337 139.76763643106963 7.05221155 35.71147965682661 139.76763643110544 12.90885401</gml:posList>
 										</gml:LinearRing>
 									</gml:exterior>
 								</gml:Polygon>
@@ -8296,14 +8296,14 @@
 				</bldg:WallSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TAIA5094_p50210_2">
+				<bldg:WallSurface gml:id="wall_TAIA5094_p50210_1">
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
 							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TAIA5094_p50210_2">
+								<gml:Polygon gml:id="poly_TAIA5094_p50210_1">
 									<gml:exterior>
-										<gml:LinearRing gml:id="line_TAIA5094_p50210_2">
-											<gml:posList>35.71147965682661 139.76763643110544 12.90885401 35.71151174830572 139.76762317306867 12.90885627 35.711511748342375 139.76762317302055 7.05221381 35.7114796568337 139.76763643106963 7.05221155 35.71147965682661 139.76763643110544 12.90885401</gml:posList>
+										<gml:LinearRing gml:id="line_TAIA5094_p50210_1">
+											<gml:posList>35.7114796568337 139.76763643106963 7.05221155 35.71148060766751 139.76764451784197 7.0522112 35.7114806076595 139.76764451787048 12.90885366 35.71147965682661 139.76763643110544 12.90885401 35.7114796568337 139.76763643106963 7.05221155</gml:posList>
 										</gml:LinearRing>
 									</gml:exterior>
 								</gml:Polygon>
@@ -37122,40 +37122,6 @@
 				</bldg:RoofSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TAIA5101_p50294_2">
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface>
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TAIA5101_p50294_2">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TAIA5101_p50294_2">
-											<gml:posList>35.709697526160255 139.76843597462016 9.65878277 35.70974973285828 139.76841696078068 9.65878448 35.709749732877825 139.7684169607737 6.67351505 35.709697526155395 139.76843597462215 6.67351334 35.709697526160255 139.76843597462016 9.65878277</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:WallSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
-				<bldg:WallSurface gml:id="wall_TAIA5101_p50294_4">
-					<bldg:lod2MultiSurface>
-						<gml:MultiSurface>
-							<gml:surfaceMember>
-								<gml:Polygon gml:id="poly_TAIA5101_p50294_4">
-									<gml:exterior>
-										<gml:LinearRing gml:id="line_TAIA5101_p50294_4">
-											<gml:posList>35.709754495815176 139.76843662092742 9.65878476 35.709702289114176 139.76845563475533 9.65878305 35.709702289111476 139.7684556347665 6.67351362 35.70975449583699 139.7684366209297 6.67351533 35.709754495815176 139.76843662092742 9.65878476</gml:posList>
-										</gml:LinearRing>
-									</gml:exterior>
-								</gml:Polygon>
-							</gml:surfaceMember>
-						</gml:MultiSurface>
-					</bldg:lod2MultiSurface>
-				</bldg:WallSurface>
-			</bldg:boundedBy>
-			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TAIA5101_p50294_3">
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
@@ -37173,6 +37139,23 @@
 				</bldg:WallSurface>
 			</bldg:boundedBy>
 			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIA5101_p50294_2">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIA5101_p50294_2">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIA5101_p50294_2">
+											<gml:posList>35.709697526160255 139.76843597462016 9.65878277 35.70974973285828 139.76841696078068 9.65878448 35.709749732877825 139.7684169607737 6.67351505 35.709697526155395 139.76843597462215 6.67351334 35.709697526160255 139.76843597462016 9.65878277</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
 				<bldg:WallSurface gml:id="wall_TAIA5101_p50294_1">
 					<bldg:lod2MultiSurface>
 						<gml:MultiSurface>
@@ -37181,6 +37164,23 @@
 									<gml:exterior>
 										<gml:LinearRing gml:id="line_TAIA5101_p50294_1">
 											<gml:posList>35.709702289114176 139.76845563475533 9.65878305 35.709697526160255 139.76843597462016 9.65878277 35.709697526155395 139.76843597462215 6.67351334 35.709702289111476 139.7684556347665 6.67351362 35.709702289114176 139.76845563475533 9.65878305</gml:posList>
+										</gml:LinearRing>
+									</gml:exterior>
+								</gml:Polygon>
+							</gml:surfaceMember>
+						</gml:MultiSurface>
+					</bldg:lod2MultiSurface>
+				</bldg:WallSurface>
+			</bldg:boundedBy>
+			<bldg:boundedBy>
+				<bldg:WallSurface gml:id="wall_TAIA5101_p50294_4">
+					<bldg:lod2MultiSurface>
+						<gml:MultiSurface>
+							<gml:surfaceMember>
+								<gml:Polygon gml:id="poly_TAIA5101_p50294_4">
+									<gml:exterior>
+										<gml:LinearRing gml:id="line_TAIA5101_p50294_4">
+											<gml:posList>35.709754495815176 139.76843662092742 9.65878476 35.709702289114176 139.76845563475533 9.65878305 35.709702289111476 139.7684556347665 6.67351362 35.70975449583699 139.7684366209297 6.67351533 35.709754495815176 139.76843662092742 9.65878476</gml:posList>
 										</gml:LinearRing>
 									</gml:exterior>
 								</gml:Polygon>

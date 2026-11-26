@@ -11,511 +11,6 @@
 			<app:theme>rgbTexture</app:theme>
 			<app:surfaceDataMember>
 				<app:ParameterizedTexture>
-					<app:imageURI>53394633_bldg_6697_appearance/tk3014206.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014206_p61930_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61930_2">0.532 0.6347317 0.507122 0.6347317 0.507122 1 0.4750209 1 0.4750209 0.6347317 0.3903209 0.6347317 0.3903209 0.0087247 0.5460463 0.0087247 0.5460463 0.5872552 0.532 0.5872552 0.532 0.6347317</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61929_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61929_2">0.807892 0.5955428 0.8790289 0.5955428 0.8790289 0.7649424 0.807892 0.7649424 0.807892 0.5955428</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61930_9">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61930_9">0.532 0.5872552 0.5430908 0.5872552 0.5549854 0.6347317 0.532 0.6347317 0.532 0.5872552</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61930_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61930_7">0.0304562 0.6347317 0.0199075 0.6347317 0.0199075 0.5060791 0.0266101 0.506079 0.0266101 0.42861 0.0304562 0.42861 0.0304562 0.6347317</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61933_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61933_6">0.9214793 0.3783784 0.9388622 0.3783784 0.9388622 0.8178056 0.9214793 0.8178056 0.9214793 0.3783784</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61930_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61930_5">0.1154081 0.6347317 0.0304562 0.6347317 0.0304562 0.42861 0.0307133 0.42861 0.0307133 0.0087247 0.1154081 0.0087247 0.1154081 0.6347317</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61931_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61931_3">0.8805816 0.8852561 0.911321 0.8852561 0.911321 0.9897812 0.8963105 0.9897812 0.8805816 0.8852561</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61929_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61929_0">0.8089305 0 0.8596913 2e-7 0.8596913 0.3555979 0.8089305 0.3555971 0.8089305 0</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61931_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61931_1">0.9979604 0.8216215 0.9805343 0.8216216 0.9805343 0.7583369 0.9805342 0.7067379 0.9979604 0.7067379 0.9979604 0.8216215</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61931_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61931_2">0.9805343 0.7583369 0.9805343 0.8216216 0.94081 0.8167056 0.94081 0.7618849 0.9409617 0.7618849 0.9567897 0.7618849 0.9805343 0.7583369</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61933_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61933_4">0.9075511 0.3783784 0.9146504 0.3783784 0.9146504 0.8178056 0.9075511 0.8178056 0.9075511 0.3783784</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61931_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61931_0">0.9926791 0.858252 0.911321 0.858252 0.911321 0.8852561 0.8805816 0.8852561 0.8805816 0.827027 0.9926791 0.827027 0.9926791 0.858252</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61929_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61929_1">0.807892 0.7649424 0.8790289 0.7649424 0.8790289 0.992918 0.807892 0.992918 0.807892 0.7649424</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61933_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61933_3">0.9001695 0.3783784 0.9075511 0.3783784 0.9075511 0.8178056 0.9001695 0.8178056 0.9001695 0.3783784</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61929_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61929_3">0.807892 0.3675675 0.8790289 0.3675675 0.8790289 0.5955428 0.807892 0.5955428 0.807892 0.3675675</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61930_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61930_3">0.3903209 0.6347317 0.2743786 0.6347317 0.2743786 0.0087247 0.3903209 0.0087247 0.3903209 0.6347317</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61933_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61933_5">0.9146504 0.3783784 0.9214793 0.3783784 0.9214793 0.8178056 0.9146504 0.8178056 0.9146504 0.3783784</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61933_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61933_2">0.8945671 0.3783784 0.9001695 0.3783784 0.9001695 0.8178056 0.8945671 0.8178056 0.8945671 0.3783784</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61930_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61930_0">0.583783 0.9321868 0.5738631 0.9321869 0.573181 0.8095024 0.583783 0.8095024 0.583783 0.9321868</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61930_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61930_8">0.0119025 0.5387336 0.0198315 0.5063889 0.0199075 0.5060791 0.0199075 0.6347317 0.0119025 0.6347317 0.0119025 0.5387336</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61933_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61933_0">0.88162 0.2445282 0.8820228 0.2444779 0.8818782 0.2131069 0.9130828 0.2141139 0.9211423 0.2131069 0.9217672 0.3485891 0.9118712 0.3620389 0.9012916 0.3675675 0.8902537 0.3643147 0.8821226 0.3535312 0.88162 0.2445282</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61930_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61930_1">0.8065604 0.997638 0.6733775 0.997638 0.6733773 0.6440347 0.6229012 0.6440352 0.6229014 0.997638 0.583783 0.997638 0.583783 0.8095024 0.573181 0.8095024 0.573181 0.7439818 0.5565941 0.7439818 0.556594 0.0486486 0.8065603 0.0486488 0.8065604 0.997638</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61933_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61933_1">0.8945671 0.8178056 0.8805816 0.8178056 0.8805816 0.3783784 0.8945671 0.3783784 0.8945671 0.8178056</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61930_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61930_4">0.2743786 0.6347317 0.1154081 0.6347317 0.1154081 0.0087247 0.2743786 0.0087247 0.2743786 0.6347317</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014206_p61930_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014206_p61930_6">0.0119025 0.6347317 0 0.5872552 0.0119025 0.5387336 0.0119025 0.6347317</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394633_bldg_6697_appearance/tk3014215.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014215_p61979_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61979_0">0.2169375 0.3207165 0.3374 0.3207165 0.3374 1 0.3293941 1 0.3293941 0.4211293 0.2317819 0.4211293 0.2317819 1 0.1723146 1 0.1723146 0.4407631 0.1767722 0.4407631 0.2169375 0.3207165</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61980_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61980_2">0.8103141 0.9933178 0.7130761 0.9933178 0.7130761 0.4166667 0.8103141 0.4166667 0.8103141 0.9933178</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61975_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61975_1">0.4144517 0.5273448 0.4144513 0.9011047 0.3408629 0.9011049 0.3408625 0.5273449 0.4144517 0.5273448</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61979_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61979_1">0.3909553 0.9553961 0.39947 0.9553958 0.39947 0.9816312 0.6121616 0.9816325 0.6357663 0.9816326 0.6357663 0.9962156 0.3909553 0.996214 0.3909553 0.9553961</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61980_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61980_3">0.7130761 0.9933178 0.6837783 0.9933178 0.6837783 0.4166667 0.7130761 0.4166667 0.7130761 0.9933178</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61980_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61980_1">0.8103141 0.9933178 0.8103141 0.4166667 0.8396118 0.4166667 0.8396118 0.9933178 0.8103141 0.9933178</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61980_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61980_0">0.6808119 0.8016689 0.6357661 0.8016689 0.6357657 0.4823315 0.6808116 0.4823315 0.6808119 0.8016689</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61976_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61976_1">0.3503641 0.3552632 0.3429158 0.3330016 0.3503641 0.3330016 0.3503641 0.3552632</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61976_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61976_0">0.663087 0.3646174 0.663087 0.2080879 0.663087 0.1929824 0.8731017 0.1929824 0.8731019 0.4074364 0.8507024 0.4074364 0.6488706 0.407436 0.6488706 0.3646181 0.663087 0.3646174</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61975_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61975_2">0.5406685 0.3099858 0.440488 0.3099858 0.440488 0.1149495 0.5270327 0.1149495 0.5295135 0.1075349 0.5552203 0.0307018 0.5552203 0.0371072 0.5406685 0.0990859 0.5406685 0.3099858</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61977_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61977_0">0.0995602 0.3052266 0.0995602 0.2616948 0.0020534 0.2616948 0.0020534 0.0331923 0.1074911 0.0331923 0.1384769 0 0.3973481 0 0.3973481 0.3052266 0.0995602 0.3052266</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61974_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61974_1">0.9994425 0.9871937 0.8439425 0.9871937 0.8439425 0.4385965 0.9994425 0.4385965 0.9994425 0.9871937</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61978_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61978_1">0.6454099 0.3377193 0.6454099 0.4469223 0.5790555 0.446923 0.5790555 0.3377193 0.6454099 0.3377193</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61979_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61979_2">0.0124769 1 0 1 0 0.4407631 0.0124769 0.4407631 0.0124769 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61975_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61975_3">0.3983573 0.3099858 0.3983573 0.1149495 0.440488 0.1149495 0.440488 0.3099858 0.3983573 0.3099858</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61978_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61978_0">0.3429158 0.4473684 0.3429158 0.3611045 0.3457906 0.3611045 0.3457907 0.3786663 0.3552232 0.3786663 0.3552232 0.3886476 0.5753028 0.3886476 0.5753028 0.4473684 0.3429158 0.4473684</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61979_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61979_3">0.0124769 1 0.0124769 0.4407631 0.1723146 0.4407631 0.1723146 1 0.0124769 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61974_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61974_0">0.6357661 0.8502321 0.4144514 0.8502315 0.4144517 0.5273448 0.3408625 0.5273449 0.3408624 0.4561403 0.6357657 0.4561403 0.6357661 0.8502321</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014215_p61975_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014215_p61975_0">0.5406685 0.3099858 0.5406685 0.0990859 0.5827987 0.0990859 0.5827987 0.3099858 0.5406685 0.3099858</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394633_bldg_6697_appearance/tk3014207.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014207_p61939_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61939_3">0.9161151 0.660678 0.9304315 0.660678 0.9304315 0.9998118 0.9161151 0.9998118 0.9161151 0.660678</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61934_9">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61934_9">0.3820252 1 0.3752138 1 0.3752138 0.3907453 0.3820252 0.3907453 0.3820252 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61934_10">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61934_10">0.6891981 1 0.6891981 0.8719305 0.8200041 0.8719305 0.8200041 1 0.6891981 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61937_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61937_2">0.9607073 0.6533996 0.9780051 0.6533996 0.9780051 0.9927273 0.9607073 0.9927273 0.9607073 0.6533996</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61940_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61940_2">0.8231828 0.6370792 0.8231828 0.48 0.8571997 0.48 0.8571997 0.6370792 0.8231828 0.6370792</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61937_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61937_1">0.41864 0.1931656 0.4186409 0.3788051 0.3182711 0.3788058 0.318272 0.0036364 0.3870588 0.0036368 0.3870596 0.1931661 0.41864 0.1931656</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61934_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61934_0">0.0294172 0.381225 0 0.381225 1e-7 0.0036404 0.0294169 0.0036399 0.3060817 0.0036364 0.3157593 0.0141454 0.3157593 0.0682822 0.3064133 0.0776277 0.3064133 0.3105218 0.3146642 0.3209993 0.3146642 0.369968 0.3069084 0.381225 0.0294172 0.381225</app:textureCoordinates>
-							<app:textureCoordinates ring="#line_TK3014207_p61934_0_hole0">0.029417 0.1001903 0.0294171 0.2335804 0.0820855 0.2335804 0.0820854 0.1001903 0.029417 0.1001903</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61939_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61939_4">0.9304315 0.9998118 0.9304315 0.660678 0.9565165 0.660678 0.9565165 0.9998118 0.9304315 0.9998118</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61935_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61935_1">0.9292731 0.4727273 0.9292731 0.3994851 0.9931111 0.3994851 0.9931111 0.4727273 0.9292731 0.4727273</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61938_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61938_0">0.5736741 0.1963636 0.665556 0.196367 0.665556 0.381515 0.6631765 0.3815149 0.5736739 0.2230348 0.5736741 0.1963636</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61937_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61937_4">0.6660118 0.2290804 0.7387449 0.3194045 0.7387449 0.3222335 0.7294311 0.3222335 0.7294311 0.3194045 0.6896026 0.3194045 0.6896026 0.2665271 0.6660118 0.2665271 0.6660118 0.2290804</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61940_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61940_3">0.9377626 0.6370792 0.9377626 0.48 0.9843087 0.48 0.9843087 0.6370792 0.9377626 0.6370792</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61940_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61940_1">0.8571997 0.6370792 0.8571997 0.48 0.9037457 0.48 0.9037457 0.6370792 0.8571997 0.6370792</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61939_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61939_1">0.8495745 0.9998118 0.8231828 0.9998118 0.8231828 0.6436363 0.8323327 0.6436363 0.8323327 0.660678 0.8495745 0.660678 0.8495745 0.9998118</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61934_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61934_2">0.3564593 1 0.3492649 1 0.3492649 0.3907453 0.3564593 0.3907453 0.3564593 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61940_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61940_0">0.0820854 0.1001903 0.0820855 0.2335804 0.0294171 0.2335804 0.029417 0.1001903 0.0820854 0.1001903</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61934_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61934_7">0.4691223 1 0.4627063 1 0.4627063 0.3907453 0.4691223 0.3907453 0.4691223 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61934_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61934_6">0.4860864 1 0.4691223 1 0.4691223 0.3907453 0.4860864 0.3907453 0.4860864 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61938_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61938_1">0.9901769 0.8501583 0.9991938 0.8501583 0.9991938 0.9927273 0.9901769 0.9927273 0.9901769 0.8501583</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61937_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61937_3">0.6660118 0.2665271 0.6896026 0.2665271 0.6896026 0.3854545 0.6660118 0.3854545 0.6660118 0.2665271</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61939_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61939_2">0.8495745 0.660678 0.9161151 0.660678 0.9161151 0.9998118 0.8495745 0.9998118 0.8495745 0.660678</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61934_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61934_4">0.4924062 0.3907453 0.7827454 0.3907453 0.7827454 0.7363209 0.7335886 0.8719305 0.6891981 0.8719305 0.6891981 1 0.6703356 1 0.4924062 1 0.4924062 0.3907453</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61939_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61939_0">0.5555648 0.3781818 0.5304459 0.1537783 0.5284873 0.1512806 0.5709635 0.0371615 0.5639836 0.1120601 0.5511987 0.1464128 0.5709635 0.3368116 0.5555648 0.3781818</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61940_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61940_4">0.9037457 0.6370792 0.9037457 0.48 0.9377626 0.48 0.9377626 0.6370792 0.9037457 0.6370792</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61934_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61934_3">0.3492649 0.3907453 0.3492649 1 0.1718654 1 0.1530031 1 0.1530031 0.8719305 0.088231 0.8719305 0.088231 0.8279459 0.0594522 0.8279459 0.0594522 0.7536862 0 0.7536862 0 0.3907453 0.3492649 0.3907453</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61934_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61934_8">0.4627063 1 0.3820252 1 0.3820252 0.3907453 0.4627063 0.3907453 0.4627063 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61934_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61934_5">0.4924062 1 0.4860864 1 0.4860864 0.3907453 0.4924062 0.3907453 0.4924062 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61934_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61934_1">0.3752138 1 0.3564593 1 0.3564593 0.3907453 0.3752138 0.3907453 0.3752138 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61935_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61935_0">0.8251476 0.3902672 0.9253449 0.3902672 0.9253449 0.4727245 0.8251474 0.4727273 0.8251476 0.3902672</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014207_p61937_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014207_p61937_0">0.5237788 0.193164 0.3870596 0.1931661 0.3870588 0.0036368 0.5237771 0.0036364 0.5237775 0.0541621 0.5237788 0.193164</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
-					<app:imageURI>53394633_bldg_6697_appearance/tk3014209.jpg</app:imageURI>
-					<app:mimeType>image/jpg</app:mimeType>
-					<app:target uri="#poly_TK3014209_p61950_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61950_1">0.0884038 0.4819672 0.088404 0.2960259 0.2685212 0.2960259 0.2685211 0.4819672 0.0884038 0.4819672</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61949_10">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61949_10">0.972639 0.963161 0.9472656 0.9967213 0.9472656 0.5866711 0.972639 0.5866711 0.972639 0.963161</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61950_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61950_2">0.4774348 0.4253084 0.4774348 0.3349822 0.5900131 0.3349822 0.5900131 0.4253084 0.4774348 0.4253084</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61952_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61952_0">0.9981048 0.9916265 0.9765625 0.9916263 0.9765625 0.8688525 0.9974185 0.8688526 0.9981048 0.9916265</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61949_6">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61949_6">0.6640625 0.4218194 0.6640625 0.1606557 0.6947342 0.1606558 0.6947342 0.3881881 0.6640625 0.4218194</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61950_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61950_3">0.4082031 0.3114754 0.421641 0.3349822 0.4774348 0.3349822 0.4774348 0.4253084 0.4082031 0.4253084 0.4082031 0.3114754</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61949_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61949_3">0.8967209 0.6036751 0.8967209 0.6928802 0.8967209 1 0.6758094 1 0.6758094 0.6036751 0.8967209 0.6036751</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61949_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61949_2">0.4864098 0.6036751 0.6758094 0.6036751 0.6758094 1 0.4864098 1 0.4864098 0.6036751</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61949_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61949_0">0.2138246 1 0.0260355 1 0.0260355 0.6340029 0.0516745 0.6340029 0.0516745 0.6036751 0.2138246 0.6036751 0.2138246 1</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61950_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61950_0">0.6592449 0.4253084 0.5900131 0.4253084 0.5900131 0.3349822 0.645807 0.3349822 0.6592449 0.3114754 0.6592449 0.4253084</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61949_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61949_1">0.2138246 0.6036751 0.2780081 0.6036751 0.2780081 0.4912549 0.3891892 0.4912549 0.3891892 0.6036751 0.4864098 0.6036751 0.4864098 1 0.2138246 1 0.2138246 0.6036751</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61949_8">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61949_8">0.9160156 0.5273695 0.9456827 0.4910825 0.9456827 0.9967213 0.9160156 0.9612916 0.9160156 0.5273695</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61951_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61951_0">0 0.0409946 0.0681378 0.0409941 0.0681378 0.003853 0.4057399 0.003853 0.4057396 0.445876 0.2685211 0.445876 0.2685212 0.2960259 0.088404 0.2960259 0.0884039 0.445876 1e-6 0.445876 0 0.0409946</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61952_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61952_1">0.4882812 0.1016393 0.5216544 0.1547321 0.4882812 0.2131147 0.4882812 0.1016393</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61953_0">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61953_0">0.4502745 0.0344651 0.4495717 0.0832778 0.429537 0.0824648 0.4082031 0.0815991 0.4089058 0.0327869 0.4502745 0.0344651</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61949_7">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61949_7">0.485778 0.0651969 0.485778 0.2119191 0.4550781 0.2119191 0.4550781 0.0393443 0.485778 0.0651969</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61953_1">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61953_1">0.4495717 0.0832778 0.4502745 0.2150397 0.4283435 0.2141498 0.429537 0.0824648 0.4495717 0.0832778</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61953_2">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61953_2">0.4082031 0.2196721 0.5902941 0.2196721 0.6252024 0.2759637 0.4082031 0.2759637 0.4082031 0.2196721</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61953_3">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61953_3">0.6252024 0.2759637 0.6252024 0.3060737 0.4082031 0.3060737 0.4082031 0.2759637 0.6252024 0.2759637</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61949_9">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61949_9">0.7411941 0.4819672 0.4082031 0.4819672 0.4082032 0.429954 0.7611994 0.429954 0.7411941 0.4819672</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61949_5">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61949_5">0 0.58046 0.0420595 0.58046 0.0516745 0.6036751 0.0516745 0.6340029 0.0336531 0.6340029 0 0.58046</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-					<app:target uri="#poly_TK3014209_p61949_4">
-						<app:TexCoordList>
-							<app:textureCoordinates ring="#line_TK3014209_p61949_4">0.8967209 0.6036751 0.9103131 0.58046 0.9103131 0.6928802 0.8967209 0.6928802 0.8967209 0.6036751</app:textureCoordinates>
-						</app:TexCoordList>
-					</app:target>
-				</app:ParameterizedTexture>
-			</app:surfaceDataMember>
-			<app:surfaceDataMember>
-				<app:ParameterizedTexture>
 					<app:imageURI>53394633_bldg_6697_appearance/tk3014210.jpg</app:imageURI>
 					<app:mimeType>image/jpg</app:mimeType>
 					<app:target uri="#poly_TK3014210_p61958_2">
@@ -1002,6 +497,511 @@
 					<app:target uri="#poly_TK3014208_p61943_2">
 						<app:TexCoordList>
 							<app:textureCoordinates ring="#line_TK3014208_p61943_2">0.854902 0.5835962 0.854902 0.5692562 0.9236474 0.5692562 0.9236474 0.5835962 0.854902 0.5835962</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394633_bldg_6697_appearance/tk3014209.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014209_p61950_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61950_1">0.0884038 0.4819672 0.088404 0.2960259 0.2685212 0.2960259 0.2685211 0.4819672 0.0884038 0.4819672</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61949_10">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61949_10">0.972639 0.963161 0.9472656 0.9967213 0.9472656 0.5866711 0.972639 0.5866711 0.972639 0.963161</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61950_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61950_2">0.4774348 0.4253084 0.4774348 0.3349822 0.5900131 0.3349822 0.5900131 0.4253084 0.4774348 0.4253084</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61952_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61952_0">0.9981048 0.9916265 0.9765625 0.9916263 0.9765625 0.8688525 0.9974185 0.8688526 0.9981048 0.9916265</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61949_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61949_6">0.6640625 0.4218194 0.6640625 0.1606557 0.6947342 0.1606558 0.6947342 0.3881881 0.6640625 0.4218194</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61950_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61950_3">0.4082031 0.3114754 0.421641 0.3349822 0.4774348 0.3349822 0.4774348 0.4253084 0.4082031 0.4253084 0.4082031 0.3114754</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61949_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61949_3">0.8967209 0.6036751 0.8967209 0.6928802 0.8967209 1 0.6758094 1 0.6758094 0.6036751 0.8967209 0.6036751</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61949_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61949_2">0.4864098 0.6036751 0.6758094 0.6036751 0.6758094 1 0.4864098 1 0.4864098 0.6036751</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61949_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61949_0">0.2138246 1 0.0260355 1 0.0260355 0.6340029 0.0516745 0.6340029 0.0516745 0.6036751 0.2138246 0.6036751 0.2138246 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61950_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61950_0">0.6592449 0.4253084 0.5900131 0.4253084 0.5900131 0.3349822 0.645807 0.3349822 0.6592449 0.3114754 0.6592449 0.4253084</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61949_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61949_1">0.2138246 0.6036751 0.2780081 0.6036751 0.2780081 0.4912549 0.3891892 0.4912549 0.3891892 0.6036751 0.4864098 0.6036751 0.4864098 1 0.2138246 1 0.2138246 0.6036751</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61949_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61949_8">0.9160156 0.5273695 0.9456827 0.4910825 0.9456827 0.9967213 0.9160156 0.9612916 0.9160156 0.5273695</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61951_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61951_0">0 0.0409946 0.0681378 0.0409941 0.0681378 0.003853 0.4057399 0.003853 0.4057396 0.445876 0.2685211 0.445876 0.2685212 0.2960259 0.088404 0.2960259 0.0884039 0.445876 1e-6 0.445876 0 0.0409946</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61952_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61952_1">0.4882812 0.1016393 0.5216544 0.1547321 0.4882812 0.2131147 0.4882812 0.1016393</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61953_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61953_0">0.4502745 0.0344651 0.4495717 0.0832778 0.429537 0.0824648 0.4082031 0.0815991 0.4089058 0.0327869 0.4502745 0.0344651</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61949_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61949_7">0.485778 0.0651969 0.485778 0.2119191 0.4550781 0.2119191 0.4550781 0.0393443 0.485778 0.0651969</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61953_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61953_1">0.4495717 0.0832778 0.4502745 0.2150397 0.4283435 0.2141498 0.429537 0.0824648 0.4495717 0.0832778</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61953_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61953_2">0.4082031 0.2196721 0.5902941 0.2196721 0.6252024 0.2759637 0.4082031 0.2759637 0.4082031 0.2196721</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61953_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61953_3">0.6252024 0.2759637 0.6252024 0.3060737 0.4082031 0.3060737 0.4082031 0.2759637 0.6252024 0.2759637</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61949_9">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61949_9">0.7411941 0.4819672 0.4082031 0.4819672 0.4082032 0.429954 0.7611994 0.429954 0.7411941 0.4819672</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61949_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61949_5">0 0.58046 0.0420595 0.58046 0.0516745 0.6036751 0.0516745 0.6340029 0.0336531 0.6340029 0 0.58046</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014209_p61949_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014209_p61949_4">0.8967209 0.6036751 0.9103131 0.58046 0.9103131 0.6928802 0.8967209 0.6928802 0.8967209 0.6036751</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394633_bldg_6697_appearance/tk3014215.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014215_p61979_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61979_0">0.2169375 0.3207165 0.3374 0.3207165 0.3374 1 0.3293941 1 0.3293941 0.4211293 0.2317819 0.4211293 0.2317819 1 0.1723146 1 0.1723146 0.4407631 0.1767722 0.4407631 0.2169375 0.3207165</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61980_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61980_2">0.8103141 0.9933178 0.7130761 0.9933178 0.7130761 0.4166667 0.8103141 0.4166667 0.8103141 0.9933178</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61975_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61975_1">0.4144517 0.5273448 0.4144513 0.9011047 0.3408629 0.9011049 0.3408625 0.5273449 0.4144517 0.5273448</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61979_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61979_1">0.3909553 0.9553961 0.39947 0.9553958 0.39947 0.9816312 0.6121616 0.9816325 0.6357663 0.9816326 0.6357663 0.9962156 0.3909553 0.996214 0.3909553 0.9553961</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61980_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61980_3">0.7130761 0.9933178 0.6837783 0.9933178 0.6837783 0.4166667 0.7130761 0.4166667 0.7130761 0.9933178</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61980_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61980_1">0.8103141 0.9933178 0.8103141 0.4166667 0.8396118 0.4166667 0.8396118 0.9933178 0.8103141 0.9933178</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61980_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61980_0">0.6808119 0.8016689 0.6357661 0.8016689 0.6357657 0.4823315 0.6808116 0.4823315 0.6808119 0.8016689</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61976_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61976_1">0.3503641 0.3552632 0.3429158 0.3330016 0.3503641 0.3330016 0.3503641 0.3552632</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61976_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61976_0">0.663087 0.3646174 0.663087 0.2080879 0.663087 0.1929824 0.8731017 0.1929824 0.8731019 0.4074364 0.8507024 0.4074364 0.6488706 0.407436 0.6488706 0.3646181 0.663087 0.3646174</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61975_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61975_2">0.5406685 0.3099858 0.440488 0.3099858 0.440488 0.1149495 0.5270327 0.1149495 0.5295135 0.1075349 0.5552203 0.0307018 0.5552203 0.0371072 0.5406685 0.0990859 0.5406685 0.3099858</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61977_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61977_0">0.0995602 0.3052266 0.0995602 0.2616948 0.0020534 0.2616948 0.0020534 0.0331923 0.1074911 0.0331923 0.1384769 0 0.3973481 0 0.3973481 0.3052266 0.0995602 0.3052266</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61974_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61974_1">0.9994425 0.9871937 0.8439425 0.9871937 0.8439425 0.4385965 0.9994425 0.4385965 0.9994425 0.9871937</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61978_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61978_1">0.6454099 0.3377193 0.6454099 0.4469223 0.5790555 0.446923 0.5790555 0.3377193 0.6454099 0.3377193</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61979_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61979_2">0.0124769 1 0 1 0 0.4407631 0.0124769 0.4407631 0.0124769 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61975_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61975_3">0.3983573 0.3099858 0.3983573 0.1149495 0.440488 0.1149495 0.440488 0.3099858 0.3983573 0.3099858</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61978_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61978_0">0.3429158 0.4473684 0.3429158 0.3611045 0.3457906 0.3611045 0.3457907 0.3786663 0.3552232 0.3786663 0.3552232 0.3886476 0.5753028 0.3886476 0.5753028 0.4473684 0.3429158 0.4473684</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61979_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61979_3">0.0124769 1 0.0124769 0.4407631 0.1723146 0.4407631 0.1723146 1 0.0124769 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61974_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61974_0">0.6357661 0.8502321 0.4144514 0.8502315 0.4144517 0.5273448 0.3408625 0.5273449 0.3408624 0.4561403 0.6357657 0.4561403 0.6357661 0.8502321</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014215_p61975_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014215_p61975_0">0.5406685 0.3099858 0.5406685 0.0990859 0.5827987 0.0990859 0.5827987 0.3099858 0.5406685 0.3099858</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394633_bldg_6697_appearance/tk3014206.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014206_p61930_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61930_2">0.532 0.6347317 0.507122 0.6347317 0.507122 1 0.4750209 1 0.4750209 0.6347317 0.3903209 0.6347317 0.3903209 0.0087247 0.5460463 0.0087247 0.5460463 0.5872552 0.532 0.5872552 0.532 0.6347317</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61929_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61929_2">0.807892 0.5955428 0.8790289 0.5955428 0.8790289 0.7649424 0.807892 0.7649424 0.807892 0.5955428</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61930_9">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61930_9">0.532 0.5872552 0.5430908 0.5872552 0.5549854 0.6347317 0.532 0.6347317 0.532 0.5872552</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61930_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61930_7">0.0304562 0.6347317 0.0199075 0.6347317 0.0199075 0.5060791 0.0266101 0.506079 0.0266101 0.42861 0.0304562 0.42861 0.0304562 0.6347317</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61933_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61933_6">0.9214793 0.3783784 0.9388622 0.3783784 0.9388622 0.8178056 0.9214793 0.8178056 0.9214793 0.3783784</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61930_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61930_5">0.1154081 0.6347317 0.0304562 0.6347317 0.0304562 0.42861 0.0307133 0.42861 0.0307133 0.0087247 0.1154081 0.0087247 0.1154081 0.6347317</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61931_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61931_3">0.8805816 0.8852561 0.911321 0.8852561 0.911321 0.9897812 0.8963105 0.9897812 0.8805816 0.8852561</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61929_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61929_0">0.8089305 0 0.8596913 2e-7 0.8596913 0.3555979 0.8089305 0.3555971 0.8089305 0</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61931_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61931_1">0.9979604 0.8216215 0.9805343 0.8216216 0.9805343 0.7583369 0.9805342 0.7067379 0.9979604 0.7067379 0.9979604 0.8216215</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61931_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61931_2">0.9805343 0.7583369 0.9805343 0.8216216 0.94081 0.8167056 0.94081 0.7618849 0.9409617 0.7618849 0.9567897 0.7618849 0.9805343 0.7583369</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61933_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61933_4">0.9075511 0.3783784 0.9146504 0.3783784 0.9146504 0.8178056 0.9075511 0.8178056 0.9075511 0.3783784</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61931_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61931_0">0.9926791 0.858252 0.911321 0.858252 0.911321 0.8852561 0.8805816 0.8852561 0.8805816 0.827027 0.9926791 0.827027 0.9926791 0.858252</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61929_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61929_1">0.807892 0.7649424 0.8790289 0.7649424 0.8790289 0.992918 0.807892 0.992918 0.807892 0.7649424</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61933_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61933_3">0.9001695 0.3783784 0.9075511 0.3783784 0.9075511 0.8178056 0.9001695 0.8178056 0.9001695 0.3783784</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61929_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61929_3">0.807892 0.3675675 0.8790289 0.3675675 0.8790289 0.5955428 0.807892 0.5955428 0.807892 0.3675675</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61930_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61930_3">0.3903209 0.6347317 0.2743786 0.6347317 0.2743786 0.0087247 0.3903209 0.0087247 0.3903209 0.6347317</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61933_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61933_5">0.9146504 0.3783784 0.9214793 0.3783784 0.9214793 0.8178056 0.9146504 0.8178056 0.9146504 0.3783784</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61933_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61933_2">0.8945671 0.3783784 0.9001695 0.3783784 0.9001695 0.8178056 0.8945671 0.8178056 0.8945671 0.3783784</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61930_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61930_0">0.583783 0.9321868 0.5738631 0.9321869 0.573181 0.8095024 0.583783 0.8095024 0.583783 0.9321868</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61930_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61930_8">0.0119025 0.5387336 0.0198315 0.5063889 0.0199075 0.5060791 0.0199075 0.6347317 0.0119025 0.6347317 0.0119025 0.5387336</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61933_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61933_0">0.88162 0.2445282 0.8820228 0.2444779 0.8818782 0.2131069 0.9130828 0.2141139 0.9211423 0.2131069 0.9217672 0.3485891 0.9118712 0.3620389 0.9012916 0.3675675 0.8902537 0.3643147 0.8821226 0.3535312 0.88162 0.2445282</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61930_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61930_1">0.8065604 0.997638 0.6733775 0.997638 0.6733773 0.6440347 0.6229012 0.6440352 0.6229014 0.997638 0.583783 0.997638 0.583783 0.8095024 0.573181 0.8095024 0.573181 0.7439818 0.5565941 0.7439818 0.556594 0.0486486 0.8065603 0.0486488 0.8065604 0.997638</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61933_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61933_1">0.8945671 0.8178056 0.8805816 0.8178056 0.8805816 0.3783784 0.8945671 0.3783784 0.8945671 0.8178056</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61930_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61930_4">0.2743786 0.6347317 0.1154081 0.6347317 0.1154081 0.0087247 0.2743786 0.0087247 0.2743786 0.6347317</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014206_p61930_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014206_p61930_6">0.0119025 0.6347317 0 0.5872552 0.0119025 0.5387336 0.0119025 0.6347317</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+				</app:ParameterizedTexture>
+			</app:surfaceDataMember>
+			<app:surfaceDataMember>
+				<app:ParameterizedTexture>
+					<app:imageURI>53394633_bldg_6697_appearance/tk3014207.jpg</app:imageURI>
+					<app:mimeType>image/jpg</app:mimeType>
+					<app:target uri="#poly_TK3014207_p61939_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61939_3">0.9161151 0.660678 0.9304315 0.660678 0.9304315 0.9998118 0.9161151 0.9998118 0.9161151 0.660678</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61934_9">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61934_9">0.3820252 1 0.3752138 1 0.3752138 0.3907453 0.3820252 0.3907453 0.3820252 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61934_10">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61934_10">0.6891981 1 0.6891981 0.8719305 0.8200041 0.8719305 0.8200041 1 0.6891981 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61937_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61937_2">0.9607073 0.6533996 0.9780051 0.6533996 0.9780051 0.9927273 0.9607073 0.9927273 0.9607073 0.6533996</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61940_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61940_2">0.8231828 0.6370792 0.8231828 0.48 0.8571997 0.48 0.8571997 0.6370792 0.8231828 0.6370792</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61937_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61937_1">0.41864 0.1931656 0.4186409 0.3788051 0.3182711 0.3788058 0.318272 0.0036364 0.3870588 0.0036368 0.3870596 0.1931661 0.41864 0.1931656</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61934_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61934_0">0.0294172 0.381225 0 0.381225 1e-7 0.0036404 0.0294169 0.0036399 0.3060817 0.0036364 0.3157593 0.0141454 0.3157593 0.0682822 0.3064133 0.0776277 0.3064133 0.3105218 0.3146642 0.3209993 0.3146642 0.369968 0.3069084 0.381225 0.0294172 0.381225</app:textureCoordinates>
+							<app:textureCoordinates ring="#line_TK3014207_p61934_0_hole0">0.029417 0.1001903 0.0294171 0.2335804 0.0820855 0.2335804 0.0820854 0.1001903 0.029417 0.1001903</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61939_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61939_4">0.9304315 0.9998118 0.9304315 0.660678 0.9565165 0.660678 0.9565165 0.9998118 0.9304315 0.9998118</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61935_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61935_1">0.9292731 0.4727273 0.9292731 0.3994851 0.9931111 0.3994851 0.9931111 0.4727273 0.9292731 0.4727273</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61938_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61938_0">0.5736741 0.1963636 0.665556 0.196367 0.665556 0.381515 0.6631765 0.3815149 0.5736739 0.2230348 0.5736741 0.1963636</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61937_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61937_4">0.6660118 0.2290804 0.7387449 0.3194045 0.7387449 0.3222335 0.7294311 0.3222335 0.7294311 0.3194045 0.6896026 0.3194045 0.6896026 0.2665271 0.6660118 0.2665271 0.6660118 0.2290804</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61940_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61940_3">0.9377626 0.6370792 0.9377626 0.48 0.9843087 0.48 0.9843087 0.6370792 0.9377626 0.6370792</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61940_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61940_1">0.8571997 0.6370792 0.8571997 0.48 0.9037457 0.48 0.9037457 0.6370792 0.8571997 0.6370792</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61939_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61939_1">0.8495745 0.9998118 0.8231828 0.9998118 0.8231828 0.6436363 0.8323327 0.6436363 0.8323327 0.660678 0.8495745 0.660678 0.8495745 0.9998118</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61934_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61934_2">0.3564593 1 0.3492649 1 0.3492649 0.3907453 0.3564593 0.3907453 0.3564593 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61940_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61940_0">0.0820854 0.1001903 0.0820855 0.2335804 0.0294171 0.2335804 0.029417 0.1001903 0.0820854 0.1001903</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61934_7">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61934_7">0.4691223 1 0.4627063 1 0.4627063 0.3907453 0.4691223 0.3907453 0.4691223 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61934_6">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61934_6">0.4860864 1 0.4691223 1 0.4691223 0.3907453 0.4860864 0.3907453 0.4860864 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61938_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61938_1">0.9901769 0.8501583 0.9991938 0.8501583 0.9991938 0.9927273 0.9901769 0.9927273 0.9901769 0.8501583</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61937_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61937_3">0.6660118 0.2665271 0.6896026 0.2665271 0.6896026 0.3854545 0.6660118 0.3854545 0.6660118 0.2665271</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61939_2">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61939_2">0.8495745 0.660678 0.9161151 0.660678 0.9161151 0.9998118 0.8495745 0.9998118 0.8495745 0.660678</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61934_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61934_4">0.4924062 0.3907453 0.7827454 0.3907453 0.7827454 0.7363209 0.7335886 0.8719305 0.6891981 0.8719305 0.6891981 1 0.6703356 1 0.4924062 1 0.4924062 0.3907453</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61939_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61939_0">0.5555648 0.3781818 0.5304459 0.1537783 0.5284873 0.1512806 0.5709635 0.0371615 0.5639836 0.1120601 0.5511987 0.1464128 0.5709635 0.3368116 0.5555648 0.3781818</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61940_4">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61940_4">0.9037457 0.6370792 0.9037457 0.48 0.9377626 0.48 0.9377626 0.6370792 0.9037457 0.6370792</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61934_3">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61934_3">0.3492649 0.3907453 0.3492649 1 0.1718654 1 0.1530031 1 0.1530031 0.8719305 0.088231 0.8719305 0.088231 0.8279459 0.0594522 0.8279459 0.0594522 0.7536862 0 0.7536862 0 0.3907453 0.3492649 0.3907453</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61934_8">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61934_8">0.4627063 1 0.3820252 1 0.3820252 0.3907453 0.4627063 0.3907453 0.4627063 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61934_5">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61934_5">0.4924062 1 0.4860864 1 0.4860864 0.3907453 0.4924062 0.3907453 0.4924062 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61934_1">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61934_1">0.3752138 1 0.3564593 1 0.3564593 0.3907453 0.3752138 0.3907453 0.3752138 1</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61935_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61935_0">0.8251476 0.3902672 0.9253449 0.3902672 0.9253449 0.4727245 0.8251474 0.4727273 0.8251476 0.3902672</app:textureCoordinates>
+						</app:TexCoordList>
+					</app:target>
+					<app:target uri="#poly_TK3014207_p61937_0">
+						<app:TexCoordList>
+							<app:textureCoordinates ring="#line_TK3014207_p61937_0">0.5237788 0.193164 0.3870596 0.1931661 0.3870588 0.0036368 0.5237771 0.0036364 0.5237775 0.0541621 0.5237788 0.193164</app:textureCoordinates>
 						</app:TexCoordList>
 					</app:target>
 				</app:ParameterizedTexture>
