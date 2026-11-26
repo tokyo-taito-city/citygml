@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_d2ee6e31-6090-4a97-97b2-d6197cdeb499">
+<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_378291f7-3fc6-4444-82d0-4c89ed52a9eb">
 <gml:name>IfcBuildingElement_shapeType</gml:name>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="IfcBuildingElement_shapeType_1">
@@ -9,25 +9,25 @@
 </gml:dictionaryEntry>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="IfcBuildingElement_shapeType_2">
-<gml:description>IfcRamp：TWO_STRAIGHT_RUN_RAMP （1ヵ所の踊り場のある直線的なスロープ）</gml:description>
+<gml:description>IfcRamp：TWO_STRAIGHT_RUN_RAMP（1ヵ所の踊り場のある直線的なスロープ）</gml:description>
 <gml:name>02</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="IfcBuildingElement_shapeType_3">
-<gml:description>IfcRamp：QUARTER_TURN_RAMP （1ヵ所の踊り場で90度転回するスロープ）</gml:description>
+<gml:description>IfcRamp：QUARTER_TURN_RAMP（1ヵ所の踊り場で90度転回するスロープ）</gml:description>
 <gml:name>03</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="IfcBuildingElement_shapeType_4">
-<gml:description>IfcRamp：TWO_QUARTER_TURN_RAMP （2ヵ所の踊り場で各90度転回するスロープ）</gml:description>
+<gml:description>IfcRamp：TWO_QUARTER_TURN_RAMP（2ヵ所の踊り場で各90度転回するスロープ）</gml:description>
 <gml:name>04</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="IfcBuildingElement_shapeType_5">
-<gml:description>IfcRamp：HALF_TURN_RAMP （1ヵ所の踊り場で180度転回するスロープ）</gml:description>
+<gml:description>IfcRamp：HALF_TURN_RAMP（1ヵ所の踊り場で180度転回するスロープ）</gml:description>
 <gml:name>05</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>

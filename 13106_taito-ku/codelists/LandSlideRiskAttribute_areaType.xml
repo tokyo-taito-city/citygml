@@ -3,13 +3,13 @@
 <gml:name>LandSlideRiskAttribute_areaType</gml:name>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="LandSlideRiskAttribute_areaType_1">
-<gml:description>土砂災害警戒区域（指定済）　</gml:description>
+<gml:description>土砂災害警戒区域（指定済）</gml:description>
 <gml:name>1</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="LandSlideRiskAttribute_areaType_2">
-<gml:description>土砂災害特別警戒区域（指定済）　</gml:description>
+<gml:description>土砂災害特別警戒区域（指定済）</gml:description>
 <gml:name>2</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>
@@ -21,7 +21,7 @@
 </gml:dictionaryEntry>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="LandSlideRiskAttribute_areaType_4">
-<gml:description>土砂災害特別警戒区域（指定前）　</gml:description>
+<gml:description>土砂災害特別警戒区域（指定前）</gml:description>
 <gml:name>4</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>

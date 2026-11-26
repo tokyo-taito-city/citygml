@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_0202c6c1-f137-4ee8-be3b-c857de98887f">
+<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_87758614-514a-4683-9572-46830fce2097">
 <gml:name>LargeCustomerFacilityAttribute_class</gml:name>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="LargeCustomerFacilityAttribute_class_1">
@@ -27,7 +27,7 @@
 </gml:dictionaryEntry>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="LargeCustomerFacilityAttribute_class_5">
-<gml:description>大規模集客施設（ 床面積１万㎡超の店舗、映画館、アミューズメント施設、展示場等）</gml:description>
+<gml:description>大規模集客施設（床面積１万㎡超の店舗、映画館、アミューズメント施設、展示場等）</gml:description>
 <gml:name>5</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>

@@ -13,4 +13,10 @@
    <gml:name>1</gml:name>
   </gml:Definition>
  </gml:dictionaryEntry>
+ <gml:dictionaryEntry>
+  <gml:Definition gml:id="KeyValuePairAttribute_key103_9">
+   <gml:description>不明</gml:description>
+   <gml:name>9</gml:name>
+  </gml:Definition>
+ </gml:dictionaryEntry>
 </gml:Dictionary>

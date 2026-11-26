@@ -25,4 +25,10 @@
    <gml:name>22</gml:name>
   </gml:Definition>
  </gml:dictionaryEntry>
+ <gml:dictionaryEntry>
+  <gml:Definition gml:id="KeyValuePairAttribute_key100_99">
+   <gml:description>不明</gml:description>
+   <gml:name>99</gml:name>
+  </gml:Definition>
+ </gml:dictionaryEntry>
 </gml:Dictionary>

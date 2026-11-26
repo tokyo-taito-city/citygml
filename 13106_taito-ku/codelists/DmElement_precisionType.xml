@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_65e4b2b1-a9d0-4a08-888f-e9f590f80794">
+<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_6b8ec9f7-0bb1-47cf-969b-6ce426385f70">
 <gml:name>DmElement_precisionType</gml:name>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="DmElement_precisionType_1">
@@ -377,72 +377,6 @@
 <gml:Definition gml:id="DmElement_precisionType_63">
 <gml:description>数値図化区分="その他"_"地図情報レベル="その他"</gml:description>
 <gml:name>99</gml:name>
-</gml:Definition>
-</gml:dictionaryEntry>
-<gml:dictionaryEntry>
-<gml:Definition gml:id="DmElement_precisionType_64">
-<gml:description>説明</gml:description>
-<gml:name>コード</gml:name>
-</gml:Definition>
-</gml:dictionaryEntry>
-<gml:dictionaryEntry>
-<gml:Definition gml:id="DmElement_precisionType_65">
-<gml:description>間断しない</gml:description>
-<gml:name>0</gml:name>
-</gml:Definition>
-</gml:dictionaryEntry>
-<gml:dictionaryEntry>
-<gml:Definition gml:id="DmElement_precisionType_66">
-<gml:description>間断する（1）</gml:description>
-<gml:name>1</gml:name>
-</gml:Definition>
-</gml:dictionaryEntry>
-<gml:dictionaryEntry>
-<gml:Definition gml:id="DmElement_precisionType_67">
-<gml:description>間断する（2）</gml:description>
-<gml:name>2</gml:name>
-</gml:Definition>
-</gml:dictionaryEntry>
-<gml:dictionaryEntry>
-<gml:Definition gml:id="DmElement_precisionType_68">
-<gml:description>間断する（3）</gml:description>
-<gml:name>3</gml:name>
-</gml:Definition>
-</gml:dictionaryEntry>
-<gml:dictionaryEntry>
-<gml:Definition gml:id="DmElement_precisionType_69">
-<gml:description>間断する（4）</gml:description>
-<gml:name>4</gml:name>
-</gml:Definition>
-</gml:dictionaryEntry>
-<gml:dictionaryEntry>
-<gml:Definition gml:id="DmElement_precisionType_70">
-<gml:description>間断する（5）</gml:description>
-<gml:name>5</gml:name>
-</gml:Definition>
-</gml:dictionaryEntry>
-<gml:dictionaryEntry>
-<gml:Definition gml:id="DmElement_precisionType_71">
-<gml:description>間断する（6）</gml:description>
-<gml:name>6</gml:name>
-</gml:Definition>
-</gml:dictionaryEntry>
-<gml:dictionaryEntry>
-<gml:Definition gml:id="DmElement_precisionType_72">
-<gml:description>間断する（7）</gml:description>
-<gml:name>7</gml:name>
-</gml:Definition>
-</gml:dictionaryEntry>
-<gml:dictionaryEntry>
-<gml:Definition gml:id="DmElement_precisionType_73">
-<gml:description>間断する（8）</gml:description>
-<gml:name>8</gml:name>
-</gml:Definition>
-</gml:dictionaryEntry>
-<gml:dictionaryEntry>
-<gml:Definition gml:id="DmElement_precisionType_74">
-<gml:description>間断する（9）</gml:description>
-<gml:name>9</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>
 </gml:Dictionary>

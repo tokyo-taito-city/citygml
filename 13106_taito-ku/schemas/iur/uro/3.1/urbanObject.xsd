@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xs:schema xmlns:uro="https://www.geospatial.jp/iur/uro/3.0" xmlns:core="http://www.opengis.net/citygml/2.0" xmlns:luse="http://www.opengis.net/citygml/landuse/2.0" xmlns:bldg="http://www.opengis.net/citygml/building/2.0" xmlns:brid="http://www.opengis.net/citygml/bridge/2.0" xmlns:tran="http://www.opengis.net/citygml/transportation/2.0" xmlns:tun="http://www.opengis.net/citygml/tunnel/2.0" xmlns:grp="http://www.opengis.net/citygml/cityobjectgroup/2.0" xmlns:frn="http://www.opengis.net/citygml/cityfurniture/2.0" xmlns:veg="http://www.opengis.net/citygml/vegetation/2.0" xmlns:wtr="http://www.opengis.net/citygml/waterbody/2.0" xmlns:dem="http://www.opengis.net/citygml/relief/2.0" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:gml="http://www.opengis.net/gml" targetNamespace="https://www.geospatial.jp/iur/uro/3.0" elementFormDefault="qualified" attributeFormDefault="unqualified" version="3.0.4">
+<xs:schema xmlns:uro="https://www.geospatial.jp/iur/uro/3.1" xmlns:core="http://www.opengis.net/citygml/2.0" xmlns:luse="http://www.opengis.net/citygml/landuse/2.0" xmlns:bldg="http://www.opengis.net/citygml/building/2.0" xmlns:brid="http://www.opengis.net/citygml/bridge/2.0" xmlns:tran="http://www.opengis.net/citygml/transportation/2.0" xmlns:tun="http://www.opengis.net/citygml/tunnel/2.0" xmlns:grp="http://www.opengis.net/citygml/cityobjectgroup/2.0" xmlns:frn="http://www.opengis.net/citygml/cityfurniture/2.0" xmlns:veg="http://www.opengis.net/citygml/vegetation/2.0" xmlns:wtr="http://www.opengis.net/citygml/waterbody/2.0" xmlns:dem="http://www.opengis.net/citygml/relief/2.0" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:gml="http://www.opengis.net/gml" targetNamespace="https://www.geospatial.jp/iur/uro/3.1" elementFormDefault="qualified" attributeFormDefault="unqualified" version="3.1.2">
 	<xs:annotation>
 		<xs:documentation>XML Schema for Urban Object module</xs:documentation>
+		<xs:documentation>3D都市モデル標準製品仕様書第4.1版に対応</xs:documentation>
+		<xs:documentation>都市計画データ標準製品仕様書第1.2版に対応</xs:documentation>
 	</xs:annotation>
 	<xs:import namespace="http://www.opengis.net/gml" schemaLocation="http://schemas.opengis.net/gml/3.1.1/base/gml.xsd"/>
 	<xs:import namespace="http://www.opengis.net/citygml/2.0" schemaLocation="http://schemas.opengis.net/citygml/2.0/cityGMLBase.xsd"/>
@@ -16,6 +18,7 @@
 	<xs:import namespace="http://www.opengis.net/citygml/waterbody/2.0" schemaLocation="http://schemas.opengis.net/citygml/waterbody/2.0/waterBody.xsd"/>
 	<xs:import namespace="http://www.opengis.net/citygml/relief/2.0" schemaLocation="http://schemas.opengis.net/citygml/relief/2.0/relief.xsd"/>
 	<!-- =================== 3D city model ================ -->
+	<!-- =================== Bridge model ================ -->
 	<xs:element name="bridBaseAttribute" type="uro:ConstructionBaseAttributePropertyType" substitutionGroup="brid:_GenericApplicationPropertyOfAbstractBridge"/>
 	<xs:element name="bridFacilityIdAttribute" type="uro:FacilityIdAttributePropertyType" substitutionGroup="brid:_GenericApplicationPropertyOfAbstractBridge"/>
 	<xs:element name="bridFacilityTypeAttribute" type="uro:FacilityTypeAttributePropertyType" substitutionGroup="brid:_GenericApplicationPropertyOfAbstractBridge"/>
@@ -25,53 +28,354 @@
 	<xs:element name="bridRiskAssessmentAttribute" type="uro:ConstructionRiskAssessmentAttributePropertyType" substitutionGroup="brid:_GenericApplicationPropertyOfAbstractBridge"/>
 	<xs:element name="bridDisasterRiskAttribute" type="uro:DisasterRiskAttributePropertyType" substitutionGroup="brid:_GenericApplicationPropertyOfAbstractBridge"/>
 	<xs:element name="bridDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="brid:_GenericApplicationPropertyOfAbstractBridge"/>
-	<xs:element name="bridDataQualityAttribute" type="uro:ConstructionDataQualityAttributePropertyType" substitutionGroup="brid:_GenericApplicationPropertyOfAbstractBridge"/>
-	<!-- ==================================================== -->
+	<xs:element name="bridDataQualityAttribute" type="uro:DataQualityAttributePropertyType" substitutionGroup="brid:_GenericApplicationPropertyOfAbstractBridge">
+		<xs:annotation>
+			<xs:documentation>第4.0版</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:element name="bridKeyValuePairAttribute" type="uro:KeyValuePairAttributePropertyType" substitutionGroup="brid:_GenericApplicationPropertyOfAbstractBridge">
+		<xs:annotation>
+			<xs:documentation>第4.0版追加</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<!-- =================== Building model ================ -->
+	<xs:element name="buildingIDAttribute" type="uro:BuildingIDAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
+	<xs:element name="buildingDetailAttribute" type="uro:BuildingDetailAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
+	<xs:element name="largeCustomerFacilityAttribute" type="uro:LargeCustomerFacilityAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
+	<xs:element name="bldgDisasterRiskAttribute" type="uro:DisasterRiskAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding">
+		<xs:annotation>
+			<xs:documentation>第4.0版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:element name="bldgKeyValuePairAttribute" type="uro:KeyValuePairAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding">
+		<xs:annotation>
+			<xs:documentation>第4.0版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:element name="bldgDataQualityAttribute" type="uro:DataQualityAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding">
+		<xs:annotation>
+			<xs:documentation>第4.0版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:element name="bldgFacilityIdAttribute" type="uro:FacilityIdAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
+	<xs:element name="bldgFacilityTypeAttribute" type="uro:FacilityTypeAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
+	<xs:element name="bldgFacilityAttribute" type="uro:FacilityAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
+	<xs:element name="bldgDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
+	<xs:element name="bldgRealEstateIDAttribute" type="uro:RealEstateIDAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
+	<xs:element name="bldgUsecaseAttribute" type="uro:BuildingUsecaseAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding">
+		<xs:annotation>
+			<xs:documentation>第4.0版追加</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<!-- =================== LOD4 =====================-->
+	<!-- =================== Extended attribute for ifc ================== -->
+	<xs:element name="ifcBuildingAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
+	<xs:element name="ifcBuildingStoreyAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="grp:_GenericApplicationPropertyOfCityObjectGroup"/>
+	<xs:element name="ifcLandUseAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse"/>
+	<xs:element name="ifcRoomAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfRoom"/>
+	<xs:element name="ifcOpeningAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfOpening"/>
+	<xs:element name="ifcBoundarySurfaceAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfBoundarySurface"/>
+	<xs:element name="ifcBuildingInstallationAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfBuildingInstallation"/>
+	<xs:element name="ifcIntBuildingInstallationAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfIntBuildingInstallation"/>
+	<xs:element name="ifcBuildingFurnitureAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfBuildingFurniture"/>
+	<!--  3次元屋内地理空間情報データ仕様書（案）に定義されたデータ型 -->
+	<xs:element name="indoorBuildingAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
+	<xs:element name="indoorBoundarySurfaceAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfBoundarySurface"/>
+	<xs:element name="indoorIntInstallationAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfIntBuildingInstallation"/>
+	<xs:element name="indoorOpeningAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfOpening"/>
+	<xs:element name="indoorFurnitureAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfBuildingFurniture">
+		<xs:annotation>
+			<xs:documentation>第4.1版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:element name="indoorRoomAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfRoom"/>
+	<xs:element name="indoorStoreyAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="grp:_GenericApplicationPropertyOfCityObjectGroup"/>
+	<!-- =================== CityFurniture model ================ -->
 	<xs:element name="frnFacilityIdAttribute" type="uro:FacilityIdAttributePropertyType" substitutionGroup="frn:_GenericApplicationPropertyOfCityFurniture"/>
 	<xs:element name="frnFacilityTypeAttribute" type="uro:FacilityTypeAttributePropertyType" substitutionGroup="frn:_GenericApplicationPropertyOfCityFurniture"/>
 	<xs:element name="frnFacilityAttribute" type="uro:FacilityAttributePropertyType" substitutionGroup="frn:_GenericApplicationPropertyOfCityFurniture"/>
 	<xs:element name="frnDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="frn:_GenericApplicationPropertyOfCityFurniture"/>
-	<!-- ==================================================== -->
+	<xs:element name="cityFurnitureDetailAttribute" type="uro:CityFurnitureDetailAttributePropertyType" substitutionGroup="frn:_GenericApplicationPropertyOfCityFurniture"/>
+	<xs:element name="frnDataQualityAttribute" type="uro:DataQualityAttributePropertyType" substitutionGroup="frn:_GenericApplicationPropertyOfCityFurniture">
+		<xs:annotation>
+			<xs:documentation>第4.0版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:element name="frnKeyValuePairAttribute" type="uro:KeyValuePairAttributePropertyType" substitutionGroup="frn:_GenericApplicationPropertyOfCityFurniture">
+		<xs:annotation>
+			<xs:documentation>第4.0版追加</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<!-- =================== CityObjectGroup model ================ -->
+	<xs:element name="fiscalYearOfPublication" type="xs:gYear" substitutionGroup="grp:_GenericApplicationPropertyOfCityObjectGroup"/>
+	<xs:element name="language" type="gml:CodeType" substitutionGroup="grp:_GenericApplicationPropertyOfCityObjectGroup"/>
+	<!-- =================== LandUse model ================ -->
+	<xs:element name="landUseDetailAttribute" type="uro:LandUseDetailAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse"/>
+	<xs:element name="luseFacilityIdAttribute" type="uro:FacilityIdAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse"/>
+	<xs:element name="luseFacilityTypeAttribute" type="uro:FacilityTypeAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse"/>
+	<xs:element name="luseFacilityAttribute" type="uro:FacilityAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse"/>
+	<xs:element name="luseDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse"/>
+	<xs:element name="luseDataQualityAttribute" type="uro:DataQualityAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse">
+		<xs:annotation>
+			<xs:documentation>第4.0版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:element name="luseKeyValuePairAttribute" type="uro:KeyValuePairAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse">
+		<xs:annotation>
+			<xs:documentation>第4.0版追加</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<!-- =================== Relief model ================ -->
+	<xs:element name="demDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="dem:_GenericApplicationPropertyOfReliefComponent"/>
+	<xs:element name="demDataQualityAttribute" type="uro:DataQualityAttributePropertyType" substitutionGroup="dem:_GenericApplicationPropertyOfReliefFeature">
+		<xs:annotation>
+			<xs:documentation>第4.0版</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:element name="demKeyValuePairAttribute" type="uro:KeyValuePairAttributePropertyType" substitutionGroup="dem:_GenericApplicationPropertyOfReliefFeature">
+		<xs:annotation>
+			<xs:documentation>第4.0版追加</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<!-- =================== Transportation model ================ -->
+	<!-- =================== Transportation complex ================ -->
 	<xs:element name="tranFacilityIdAttribute" type="uro:FacilityIdAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTransportationComplex"/>
 	<xs:element name="tranFacilityTypeAttribute" type="uro:FacilityTypeAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTransportationComplex"/>
 	<xs:element name="tranFacilityAttribute" type="uro:FacilityAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTransportationComplex"/>
-	<xs:element name="tranDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTransportationObject"/>
-	<xs:element name="tranDataQualityAttribute" type="uro:TransportationDataQualityAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTransportationComplex"/>
-	<!-- ==================================================== -->
-	<xs:element name="vegFacilityIdAttribute" type="uro:FacilityIdAttributePropertyType" substitutionGroup="veg:_GenericApplicationPropertyOfVegetationObject"/>
-	<xs:element name="vegFacilityTypeAttribute" type="uro:FacilityTypeAttributePropertyType" substitutionGroup="veg:_GenericApplicationPropertyOfVegetationObject"/>
-	<xs:element name="vegFacilityAttribute" type="uro:FacilityAttributePropertyType" substitutionGroup="veg:_GenericApplicationPropertyOfVegetationObject"/>
-	<xs:element name="vegDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="veg:_GenericApplicationPropertyOfVegetationObject"/>
-	<!-- ==================================================== -->
+	<xs:element name="tranDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTransportationComplex"/>
+	<xs:element name="tranUsecaseAttribute" type="uro:TrafficObjectUsecaseAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTransportationComplex">
+		<xs:annotation>
+			<xs:documentation>第4.0版追加</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:element name="tranKeyValuePairAttribute" type="uro:KeyValuePairAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTransportationComplex">
+		<xs:annotation>
+			<xs:documentation>第4.0版追加</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:element name="tranDataQualityAttribute" type="uro:DataQualityAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTransportationComplex">
+		<xs:annotation>
+			<xs:documentation>第4.0版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<!-- =================== Road ================ -->
+	<xs:element name="trafficVolumeAttribute" type="uro:TrafficVolumeAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfRoad"/>
+	<xs:element name="roadStructureAttribute" type="uro:RoadStructureAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfRoad"/>
+	<xs:element name="roadStatus" type="uro:RoadTypePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfRoad"/>
+	<!-- =================== Railway ================ -->
+	<xs:element name="railwayRouteAttribute" type="uro:RailwayRouteAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfRailway"/>
+	<!-- =================== Track ================ -->
+	<xs:element name="trackAttribute" type="uro:TrackAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTrack"/>
+	<!-- =================== Square ================ -->
+	<xs:element name="squareUrbanPlanAttribute" type="uro:SquareUrbanPlanAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfSquare"/>
+	<!-- =================== TrafficArea ================ -->
+	<xs:element name="railwayTrackAttribute" type="uro:RailwayTrackAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTrafficArea"/>
+	<xs:element name="trafficAreaStructureAttribute" type="uro:TrafficAreaStructureAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTrafficArea"/>
+	<!-- =================== Tunnel model ================ -->
 	<xs:element name="tunBaseAttribute" type="uro:ConstructionBaseAttributePropertyType" substitutionGroup="tun:_GenericApplicationPropertyOfAbstractTunnel"/>
 	<xs:element name="tunStructureAttribute" type="uro:TunnelStructureAttributePropertyType" substitutionGroup="tun:_GenericApplicationPropertyOfAbstractTunnel"/>
 	<xs:element name="tunFunctionalAttribute" type="uro:TunnelFunctionalAttributePropertyType" substitutionGroup="tun:_GenericApplicationPropertyOfAbstractTunnel"/>
 	<xs:element name="tunRiskAssessmentAttribute" type="uro:ConstructionRiskAssessmentAttributePropertyType" substitutionGroup="tun:_GenericApplicationPropertyOfAbstractTunnel"/>
 	<xs:element name="tunDisasterRiskAttribute" type="uro:DisasterRiskAttributePropertyType" substitutionGroup="tun:_GenericApplicationPropertyOfAbstractTunnel"/>
 	<xs:element name="tunDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="tun:_GenericApplicationPropertyOfAbstractTunnel"/>
-	<xs:element name="tunDataQualityAttribute" type="uro:ConstructionDataQualityAttributePropertyType" substitutionGroup="tun:_GenericApplicationPropertyOfAbstractTunnel"/>
+	<xs:element name="tunDataQualityAttribute" type="uro:DataQualityAttributePropertyType" substitutionGroup="tun:_GenericApplicationPropertyOfAbstractTunnel">
+		<xs:annotation>
+			<xs:documentation>第4.0版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
 	<xs:element name="tunFacilityIdAttribute" type="uro:FacilityIdAttributePropertyType" substitutionGroup="tun:_GenericApplicationPropertyOfAbstractTunnel"/>
 	<xs:element name="tunFacilityTypeAttribute" type="uro:FacilityTypeAttributePropertyType" substitutionGroup="tun:_GenericApplicationPropertyOfAbstractTunnel"/>
 	<xs:element name="tunFacilityAttribute" type="uro:FacilityAttributePropertyType" substitutionGroup="tun:_GenericApplicationPropertyOfAbstractTunnel"/>
-	<!-- ==================================================== -->
-	<xs:element name="bldgFacilityIdAttribute" type="uro:FacilityIdAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
-	<xs:element name="bldgFacilityTypeAttribute" type="uro:FacilityTypeAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
-	<xs:element name="bldgFacilityAttribute" type="uro:FacilityAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
-	<xs:element name="bldgDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
-	<xs:element name="bldgRealEstateIDAttribute" type="uro:RealEstateIDAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
-	<!-- ==================================================== -->
-	<xs:element name="luseFacilityIdAttribute" type="uro:FacilityIdAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse"/>
-	<xs:element name="luseFacilityTypeAttribute" type="uro:FacilityTypeAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse"/>
-	<xs:element name="luseFacilityAttribute" type="uro:FacilityAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse"/>
-	<xs:element name="luseDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse"/>
-	<!-- ==================================================== -->
+	<xs:element name="tunKeyValuePairAttribute" type="uro:KeyValuePairAttributePropertyType" substitutionGroup="tun:_GenericApplicationPropertyOfAbstractTunnel">
+		<xs:annotation>
+			<xs:documentation>第4.0版追加</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<!-- =================== Vegetation model ================ -->
+	<xs:element name="vegFacilityIdAttribute" type="uro:FacilityIdAttributePropertyType" substitutionGroup="veg:_GenericApplicationPropertyOfVegetationObject"/>
+	<xs:element name="vegFacilityTypeAttribute" type="uro:FacilityTypeAttributePropertyType" substitutionGroup="veg:_GenericApplicationPropertyOfVegetationObject"/>
+	<xs:element name="vegFacilityAttribute" type="uro:FacilityAttributePropertyType" substitutionGroup="veg:_GenericApplicationPropertyOfVegetationObject"/>
+	<xs:element name="vegDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="veg:_GenericApplicationPropertyOfVegetationObject"/>
+	<xs:element name="vegDataQualityAttribute" type="uro:DataQualityAttributePropertyType" substitutionGroup="veg:_GenericApplicationPropertyOfVegetationObject">
+		<xs:annotation>
+			<xs:documentation>第4.0版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:element name="vegKeyValuePairAttribute" type="uro:KeyValuePairAttributePropertyType" substitutionGroup="veg:_GenericApplicationPropertyOfVegetationObject">
+		<xs:annotation>
+			<xs:documentation>第4.0版追加</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<!-- =================== WaterBody model ================ -->
+	<xs:element name="floodingRiskAttribute" type="uro:FloodingRiskAttributePropertyType" substitutionGroup="wtr:_GenericApplicationPropertyOfWaterBody">
+		<xs:annotation>
+			<xs:documentation>第4.0版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
 	<xs:element name="wtrFacilityIdAttribute" type="uro:FacilityIdAttributePropertyType" substitutionGroup="wtr:_GenericApplicationPropertyOfWaterBody"/>
 	<xs:element name="wtrFacilityTypeAttribute" type="uro:FacilityTypeAttributePropertyType" substitutionGroup="wtr:_GenericApplicationPropertyOfWaterBody"/>
 	<xs:element name="wtrFacilityAttribute" type="uro:FacilityAttributePropertyType" substitutionGroup="wtr:_GenericApplicationPropertyOfWaterBody"/>
 	<xs:element name="wtrDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="wtr:_GenericApplicationPropertyOfWaterBody"/>
+	<xs:element name="waterBodyDetailAttribute" type="uro:WaterBodyDetailAttributePropertyType" substitutionGroup="wtr:_GenericApplicationPropertyOfWaterBody">
+		<xs:annotation>
+			<xs:documentation>第3.1版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:element name="wtrDataQualityAttribute" type="uro:DataQualityAttributePropertyType" substitutionGroup="wtr:_GenericApplicationPropertyOfWaterBody">
+		<xs:annotation>
+			<xs:documentation>第4.0版追加</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:element name="wtrKeyValuePairAttribute" type="uro:KeyValuePairAttributePropertyType" substitutionGroup="wtr:_GenericApplicationPropertyOfWaterBody">
+		<xs:annotation>
+			<xs:documentation>第4.0版追加</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<!-- ==================== ADE feature/dataType ================= -->
+	<!-- ==================== 第3.5版　公園施設長寿命化計画属性　追加 ==================== -->
+	<xs:element name="ParkFacilityLongevityPlanAttribute" type="uro:ParkFacilityLongevityPlanAttributeType" substitutionGroup="uro:FacilityAttribute">
+		<xs:annotation>
+			<xs:documentation>第3.5版追加</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:complexType name="ParkFacilityLongevityPlanAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:ParkFacilityLongevityPlanAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ParkFacilityLongevityPlanAttributeType">
+		<xs:complexContent>
+			<xs:extension base="uro:FacilityAttributeType">
+				<xs:sequence>
+					<xs:element name="parkCode" type="gml:CodeType">
+						<xs:annotation>
+							<xs:documentation>Common_parkCode.xml</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="parkName" type="gml:CodeType">
+						<xs:annotation>
+							<xs:documentation>Common_parkName.xml</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="parkType" type="gml:CodeType">
+						<xs:annotation>
+							<xs:documentation>Common_parkType.xml</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="facilityName" type="gml:CodeType" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>Common_parkFacilityName.xml</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="facilityNameOptional" type="xs:string" minOccurs="0"/>
+					<xs:element name="specificFacilityName" type="xs:string"/>
+					<xs:element name="numberOfFacilities" type="uro:NumberOfFacilitiesPropertyType" minOccurs="0"/>
+					<xs:element name="size" type="xs:string" minOccurs="0"/>
+					<xs:element name="mainMaterial" type="gml:CodeType" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>Common_parkFacilityMainMaterial.xml</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="mainMaterialOptional" type="xs:string" minOccurs="0"/>
+					<xs:element name="installationYear" type="xs:gYear"/>
+					<xs:element name="disposalLimitPeriod" type="xs:integer" minOccurs="0"/>
+					<xs:element name="expectedUsagePeriod" type="xs:integer" minOccurs="0"/>
+					<xs:element name="repairsBeforeParkHealthAssessment" type="uro:RepairsBeforeParkHealthAssessmentPropertyType" minOccurs="0"/>
+					<xs:element name="parkHealthAssessment" type="uro:ParkHealthAssessmentPropertyType" minOccurs="0" maxOccurs="unbounded"/>
+					<xs:element name="managementType" type="gml:CodeType" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>Common_parkFacilityManagementType.xml</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="expectedRenewalYearWithMeasures" type="xs:gYear" minOccurs="0"/>
+					<xs:element name="longevityMeasures" type="uro:LongevityMeasuresPropertyType" minOccurs="0" maxOccurs="unbounded"/>
+					<xs:element name="noteForLongevity" type="xs:string" minOccurs="0"/>
+				</xs:sequence>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<!-- 施設数量 -->
+	<xs:element name="NumberOfFacilities" type="uro:NumberOfFacilitiesType"/>
+	<xs:complexType name="NumberOfFacilitiesPropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:NumberOfFacilities"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="NumberOfFacilitiesType">
+		<xs:sequence>
+			<xs:element name="quantity" type="xs:integer"/>
+			<xs:element name="quantityUnit" type="gml:CodeType">
+				<xs:annotation>
+					<xs:documentation>Common_unitOfNumberOfParkFacilities.xml</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<!-- 健全度調査以前に実施した補修 -->
+	<xs:element name="RepairsBeforeParkHealthAssessment" type="uro:RepairsBeforeParkHealthAssessmentType"/>
+	<xs:complexType name="RepairsBeforeParkHealthAssessmentPropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:RepairsBeforeParkHealthAssessment"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="RepairsBeforeParkHealthAssessmentType">
+		<xs:sequence>
+			<xs:element name="repair" type="gml:CodeType"/>
+			<xs:element name="repairFiscalYear" type="xs:gYear" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<!-- 健全度調査結果 -->
+	<xs:element name="ParkHealthAssessment" type="uro:ParkHealthAssessmentType"/>
+	<xs:complexType name="ParkHealthAssessmentPropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:ParkHealthAssessment"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ParkHealthAssessmentType">
+		<xs:sequence>
+			<xs:element name="assessmentFiscalYear" type="xs:gYear"/>
+			<xs:element name="deteriorationStatus" type="xs:string" minOccurs="0"/>
+			<xs:element name="condition" type="gml:CodeType" minOccurs="0">
+				<xs:annotation>
+					<xs:documentation>Common_parkHealthAssessmentCondition.xml</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="urgency" type="gml:CodeType" minOccurs="0">
+				<xs:annotation>
+					<xs:documentation>Common_parkHealthAssessmentUrgency.xml</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<!-- 長寿命化対策 -->
+	<xs:element name="LongevityMeasures" type="uro:LongevityMeasuresType"/>
+	<xs:complexType name="LongevityMeasuresPropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:LongevityMeasures"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="LongevityMeasuresType">
+		<xs:sequence>
+			<xs:element name="fiscalYearForCountermeasures" type="xs:gYear"/>
+			<xs:element name="countermeasuresCost" type="uro:CountermeasuresCostPropertyType" minOccurs="0"/>
+			<xs:element name="description" type="xs:string" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<!-- 対策費用 -->
+	<xs:element name="CountermeasuresCost" type="uro:CountermeasuresCostType"/>
+	<xs:complexType name="CountermeasuresCostPropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:CountermeasuresCost"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="CountermeasuresCostType">
+		<xs:sequence>
+			<xs:element name="cost" type="xs:integer" minOccurs="0"/>
+			<xs:element name="costUnit" type="xs:string"/>
+		</xs:sequence>
+	</xs:complexType>
 	<!-- ==================================================== -->
-	<xs:element name="demDmAttribute" type="uro:DmAttributePropertyType" substitutionGroup="dem:_GenericApplicationPropertyOfReliefComponent"/>
-	<!-- ==================================================== -->
+	<!-- ====================== 不動産ID ========================= -->
 	<xs:element name="RealEstateIDAttribute" type="uro:RealEstateIDAttributeType" substitutionGroup="uro:BuildingAttribute">
 		<xs:annotation>
 			<xs:documentation>不動産ID</xs:documentation>
@@ -97,6 +401,8 @@
 			<xs:element ref="uro:RealEstateIDAttribute"/>
 		</xs:sequence>
 	</xs:complexType>
+	<!-- ==================================================== -->
+	<!-- ====================== 施設管理属性/港湾施設/漁港施設/河川施設管理ID ========================= -->
 	<xs:element name="FacilityTypeAttribute" type="uro:FacilityTypeAttributeType"/>
 	<xs:complexType name="FacilityTypeAttributePropertyType">
 		<xs:sequence>
@@ -182,9 +488,9 @@
 							<xs:documentation>第3.2版修正</xs:documentation>
 						</xs:annotation>
 					</xs:element>
-					<xs:element name="lefEndDistance" type="gml:LengthType" minOccurs="0">
+					<xs:element name="leftEndDistance" type="gml:LengthType" minOccurs="0">
 						<xs:annotation>
-							<xs:documentation>第3.2版修正</xs:documentation>
+							<xs:documentation>第4.1版修正</xs:documentation>
 						</xs:annotation>
 					</xs:element>
 					<xs:element name="rightStartPost" type="gml:LengthType" minOccurs="0">
@@ -210,202 +516,6 @@
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
-	</xs:complexType>
-	<xs:element name="ConstructionBaseAttribute" type="uro:ConstructionBaseAttributeType"/>
-	<xs:complexType name="ConstructionBaseAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:ConstructionBaseAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:complexType name="ConstructionBaseAttributeType">
-		<xs:sequence>
-			<xs:element name="adminType" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="administorator" type="xs:string" minOccurs="0"/>
-			<xs:element name="adminOffice" type="xs:string" minOccurs="0"/>
-			<xs:element name="operatorType" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="installerType" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="installer" type="xs:string" minOccurs="0"/>
-			<xs:element name="structureOrdinance" type="xs:string" minOccurs="0"/>
-			<xs:element name="specification" type="xs:string" minOccurs="0"/>
-			<xs:element name="kana" type="xs:string" minOccurs="0"/>
-			<xs:element name="constructionStartYear" type="xs:gYear" minOccurs="0"/>
-			<xs:element name="completionYear" type="xs:gYear" minOccurs="0"/>
-			<xs:element name="facilityAge" type="xs:integer" minOccurs="0"/>
-			<xs:element name="update" type="xs:date" minOccurs="0"/>
-			<xs:element name="purpose" type="gml:CodeType" minOccurs="0"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:element name="ConstructionStructureAttribute" type="uro:ConstructionStructureAttributeType"/>
-	<xs:complexType name="ConstructionStructureAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:ConstructionStructureAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:complexType name="ConstructionStructureAttributeType">
-		<xs:sequence>
-			<xs:element name="structureType" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="length" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="width" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="depth" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="volume" type="gml:MeasureType" minOccurs="0"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:element name="EmbankmentAttribute" type="uro:EmbankmentAttributeType" substitutionGroup="uro:ConstructionStructureAttribute"/>
-	<xs:complexType name="EmbankmentAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:EmbankmentAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:complexType name="EmbankmentAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:ConstructionStructureAttributeType">
-				<xs:sequence>
-					<xs:element name="mainPartLength" type="gml:LengthType" minOccurs="0"/>
-					<xs:element name="ceilingHeight" type="gml:LengthType" minOccurs="0"/>
-					<xs:element name="waveDissipatorLength" type="gml:LengthType" minOccurs="0"/>
-				</xs:sequence>
-			</xs:extension>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:element name="DamAttribute" type="uro:DamAttributeType" substitutionGroup="uro:ConstructionStructureAttribute"/>
-	<xs:complexType name="DamAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:DamAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:complexType name="DamAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:ConstructionStructureAttributeType">
-				<xs:sequence>
-					<xs:element name="damCode" type="gml:CodeType" minOccurs="0"/>
-					<xs:element name="totalWaterStorage" type="gml:MeasureType" minOccurs="0"/>
-				</xs:sequence>
-			</xs:extension>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:element name="ConstructionDataQualityAttribute" type="uro:ConstructionDataQualityAttributeType"/>
-	<xs:complexType name="ConstructionDataQualityAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:ConstructionDataQualityAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:complexType name="ConstructionDataQualityAttributeType">
-		<xs:sequence>
-			<xs:element name="srcScale" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded">
-				<xs:annotation>
-					<xs:documentation>第3.2版修正</xs:documentation>
-				</xs:annotation>
-			</xs:element>
-			<xs:element name="geometrySrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-			<xs:element name="thematicSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-			<xs:element name="appearanceSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-			<xs:element name="dataAcquisition" type="xs:string" minOccurs="0"/>
-			<xs:element name="photoScale" type="xs:integer" minOccurs="0"/>
-			<xs:element name="lod1HeightType" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="lodType" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded">
-				<xs:annotation>
-					<xs:documentation>第3.2版修正</xs:documentation>
-				</xs:annotation>
-			</xs:element>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:element name="ConstructionRiskAssessmentAttribute" type="uro:ConstructionRiskAssessmentAttributeType"/>
-	<xs:complexType name="ConstructionRiskAssessmentAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:ConstructionRiskAssessmentAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:complexType name="ConstructionRiskAssessmentAttributeType">
-		<xs:sequence>
-			<xs:element name="surveyYear" type="xs:gYear" minOccurs="0">
-				<xs:annotation>
-					<xs:documentation>第3.2版修正</xs:documentation>
-				</xs:annotation>
-			</xs:element>
-			<xs:element name="riskType" type="gml:CodeType">
-				<xs:annotation>
-					<xs:documentation>第3.2版修正</xs:documentation>
-				</xs:annotation>
-			</xs:element>
-			<xs:element name="status" type="gml:CodeType" minOccurs="0">
-				<xs:annotation>
-					<xs:documentation>第3.2版修正</xs:documentation>
-				</xs:annotation>
-			</xs:element>
-			<xs:element name="referenceDate" type="xs:date">
-				<xs:annotation>
-					<xs:documentation>第3.2版修正</xs:documentation>
-				</xs:annotation>
-			</xs:element>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:element name="BridgeStructureAttribute" type="uro:BridgeStructureAttributeType"/>
-	<xs:complexType name="BridgeStructureAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:BridgeStructureAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:complexType name="BridgeStructureAttributeType">
-		<xs:sequence>
-			<xs:element name="material" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="bridgeType" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="length" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="width" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="area" type="gml:MeasureType" minOccurs="0"/>
-			<xs:element name="weightRestriction" type="gml:MeasureType" minOccurs="0"/>
-			<xs:element name="heightRestriction" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="widthRestriction" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="underGirderHeight" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="slopeType" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="escalator" type="xs:boolean" minOccurs="0"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:element name="BridgeFunctionalAttribute" type="uro:BridgeFunctionalAttributeType"/>
-	<xs:complexType name="BridgeFunctionalAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:BridgeFunctionalAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:complexType name="BridgeFunctionalAttributeType">
-		<xs:sequence>
-			<xs:element name="directionType" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="userType" type="gml:CodeType" minOccurs="0"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:element name="TunnelStructureAttribute" type="uro:TunnelStructureAttributeType"/>
-	<xs:complexType name="TunnelStructureAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:TunnelStructureAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:complexType name="TunnelStructureAttributeType">
-		<xs:sequence>
-			<xs:element name="tunnelType" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="tunnelSubtype" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="mouthType" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded">
-				<xs:annotation>
-					<xs:documentation>第3.2版修正</xs:documentation>
-				</xs:annotation>
-			</xs:element>
-			<xs:element name="length" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="width" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="area" type="gml:MeasureType" minOccurs="0"/>
-			<xs:element name="innerHeight" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="effectiveHeight" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="slopeType" type="gml:CodeType" minOccurs="0"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:element name="TunnelFunctionalAttribute" type="uro:TunnelFunctionalAttributeType"/>
-	<xs:complexType name="TunnelFunctionalAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:TunnelFunctionalAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:complexType name="TunnelFunctionalAttributeType">
-		<xs:sequence>
-			<xs:element name="directionType" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="userType" type="gml:CodeType" minOccurs="0"/>
-		</xs:sequence>
 	</xs:complexType>
 	<xs:element name="FacilityAttribute" type="uro:FacilityAttributeType" abstract="true"/>
 	<xs:complexType name="FacilityAttributePropertyType">
@@ -962,6 +1072,272 @@
 			</xs:extension>
 		</xs:complexContent>
 	</xs:complexType>
+	<!-- ==================================================== -->
+	<!-- ====================== 橋梁/トンネル/構造物諸元属性 ========================= -->
+	<xs:element name="ConstructionBaseAttribute" type="uro:ConstructionBaseAttributeType"/>
+	<xs:complexType name="ConstructionBaseAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:ConstructionBaseAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ConstructionBaseAttributeType">
+		<xs:sequence>
+			<xs:element name="adminType" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="administorator" type="xs:string" minOccurs="0"/>
+			<xs:element name="adminOffice" type="xs:string" minOccurs="0"/>
+			<xs:element name="operatorType" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="installerType" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="installer" type="xs:string" minOccurs="0"/>
+			<xs:element name="structureOrdinance" type="xs:string" minOccurs="0"/>
+			<xs:element name="specification" type="xs:string" minOccurs="0"/>
+			<xs:element name="kana" type="xs:string" minOccurs="0"/>
+			<xs:element name="constructionStartYear" type="xs:gYear" minOccurs="0"/>
+			<xs:element name="completionYear" type="xs:gYear" minOccurs="0"/>
+			<xs:element name="facilityAge" type="xs:integer" minOccurs="0"/>
+			<xs:element name="update" type="xs:date" minOccurs="0"/>
+			<xs:element name="purpose" type="gml:CodeType" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:element name="ConstructionStructureAttribute" type="uro:ConstructionStructureAttributeType"/>
+	<xs:complexType name="ConstructionStructureAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:ConstructionStructureAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ConstructionStructureAttributeType">
+		<xs:sequence>
+			<xs:element name="structureType" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="length" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="width" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="depth" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="volume" type="gml:MeasureType" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:element name="EmbankmentAttribute" type="uro:EmbankmentAttributeType" substitutionGroup="uro:ConstructionStructureAttribute"/>
+	<xs:complexType name="EmbankmentAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:EmbankmentAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="EmbankmentAttributeType">
+		<xs:complexContent>
+			<xs:extension base="uro:ConstructionStructureAttributeType">
+				<xs:sequence>
+					<xs:element name="mainPartLength" type="gml:LengthType" minOccurs="0"/>
+					<xs:element name="ceilingHeight" type="gml:LengthType" minOccurs="0"/>
+					<xs:element name="waveDissipatorLength" type="gml:LengthType" minOccurs="0"/>
+				</xs:sequence>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:element name="DamAttribute" type="uro:DamAttributeType" substitutionGroup="uro:ConstructionStructureAttribute"/>
+	<xs:complexType name="DamAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:DamAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DamAttributeType">
+		<xs:complexContent>
+			<xs:extension base="uro:ConstructionStructureAttributeType">
+				<xs:sequence>
+					<xs:element name="damCode" type="gml:CodeType" minOccurs="0"/>
+					<xs:element name="totalWaterStorage" type="gml:MeasureType" minOccurs="0"/>
+				</xs:sequence>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:element name="ConstructionRiskAssessmentAttribute" type="uro:ConstructionRiskAssessmentAttributeType"/>
+	<xs:complexType name="ConstructionRiskAssessmentAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:ConstructionRiskAssessmentAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ConstructionRiskAssessmentAttributeType">
+		<xs:sequence>
+			<xs:element name="surveyYear" type="xs:gYear" minOccurs="0">
+				<xs:annotation>
+					<xs:documentation>第3.2版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="riskType" type="gml:CodeType">
+				<xs:annotation>
+					<xs:documentation>第3.2版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="status" type="gml:CodeType" minOccurs="0">
+				<xs:annotation>
+					<xs:documentation>第3.2版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="referenceDate" type="xs:date">
+				<xs:annotation>
+					<xs:documentation>第3.2版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:element name="BridgeStructureAttribute" type="uro:BridgeStructureAttributeType"/>
+	<xs:complexType name="BridgeStructureAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:BridgeStructureAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="BridgeStructureAttributeType">
+		<xs:sequence>
+			<xs:element name="material" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="bridgeType" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="length" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="width" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="area" type="gml:MeasureType" minOccurs="0"/>
+			<xs:element name="weightRestriction" type="gml:MeasureType" minOccurs="0"/>
+			<xs:element name="heightRestriction" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="widthRestriction" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="underGirderHeight" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="slopeType" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="escalator" type="xs:boolean" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:element name="BridgeFunctionalAttribute" type="uro:BridgeFunctionalAttributeType"/>
+	<xs:complexType name="BridgeFunctionalAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:BridgeFunctionalAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="BridgeFunctionalAttributeType">
+		<xs:sequence>
+			<xs:element name="directionType" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="userType" type="gml:CodeType" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:element name="TunnelStructureAttribute" type="uro:TunnelStructureAttributeType"/>
+	<xs:complexType name="TunnelStructureAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:TunnelStructureAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TunnelStructureAttributeType">
+		<xs:sequence>
+			<xs:element name="tunnelType" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="tunnelSubtype" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="mouthType" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded">
+				<xs:annotation>
+					<xs:documentation>第3.2版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="length" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="width" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="area" type="gml:MeasureType" minOccurs="0"/>
+			<xs:element name="innerHeight" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="effectiveHeight" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="slopeType" type="gml:CodeType" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:element name="TunnelFunctionalAttribute" type="uro:TunnelFunctionalAttributeType"/>
+	<xs:complexType name="TunnelFunctionalAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:TunnelFunctionalAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TunnelFunctionalAttributeType">
+		<xs:sequence>
+			<xs:element name="directionType" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="userType" type="gml:CodeType" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<!-- ==================================================== -->
+	<!-- ====================== データ品質属性 ========================= -->
+	<xs:element name="DataQualityAttribute" type="uro:DataQualityAttributeType">
+		<xs:annotation>
+			<xs:documentation>第4.0版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:complexType name="DataQualityAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:DataQualityAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="DataQualityAttributeType">
+		<xs:annotation>
+			<xs:documentation>第4.0版修正</xs:documentation>
+			<xs:documentation>全ての都市オブジェクトに共通するデータ品質属性として定義</xs:documentation>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="geometrySrcDescLod0" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded">
+				<xs:annotation>
+					<xs:documentation>第4.1版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="geometrySrcDescLod1" type="gml:CodeType" minOccurs="1" maxOccurs="unbounded">
+				<xs:annotation>
+					<xs:documentation>第4.1版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="geometrySrcDescLod2" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded">
+				<xs:annotation>
+					<xs:documentation>第4.1版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="geometrySrcDescLod3" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded">
+				<xs:annotation>
+					<xs:documentation>第4.1版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="geometrySrcDescLod4" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded">
+				<xs:annotation>
+					<xs:documentation>第4.1版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="thematicSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="appearanceSrcDescLod0" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="appearanceSrcDescLod1" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="appearanceSrcDescLod2" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="appearanceSrcDescLod3" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="appearanceSrcDescLod4" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="lodType" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded">
+				<xs:annotation>
+					<xs:documentation>第3.2版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="lod1HeightType" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="tranDataAcquisition" type="xs:string" minOccurs="0">
+				<xs:annotation>
+					<xs:documentation>第4.0版</xs:documentation>
+					<xs:documentation>道路基盤地図情報との整合性確保</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="publicSurveyDataQualityAttribute" type="uro:PublicSurveyDataQualityAttributePropertyType" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:element name="PublicSurveyDataQualityAttribute" type="uro:PublicSurveyDataQualityAttributeType">
+		<xs:annotation>
+			<xs:documentation>第4.0版</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:complexType name="PublicSurveyDataQualityAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:PublicSurveyDataQualityAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="PublicSurveyDataQualityAttributeType">
+		<xs:annotation>
+			<xs:documentation>第4.0版修正</xs:documentation>
+			<xs:documentation>公共測量成果となる全ての都市オブジェクトに共通するデータ品質属性として定義</xs:documentation>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="srcScaleLod0" type="gml:CodeType" minOccurs="0" maxOccurs="1"/>
+			<xs:element name="srcScaleLod1" type="gml:CodeType" minOccurs="0" maxOccurs="1"/>
+			<xs:element name="srcScaleLod2" type="gml:CodeType" minOccurs="0" maxOccurs="1"/>
+			<xs:element name="srcScaleLod3" type="gml:CodeType" minOccurs="0" maxOccurs="1"/>
+			<xs:element name="srcScaleLod4" type="gml:CodeType" minOccurs="0" maxOccurs="1"/>
+			<xs:element name="publicSurveySrcDescLod0" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="publicSurveySrcDescLod1" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="publicSurveySrcDescLod2" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="publicSurveySrcDescLod3" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="publicSurveySrcDescLod4" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<!-- ==================================================== -->
+	<!-- ====================== 地物型の追加 ========================= -->
 	<xs:element name="Waterway" type="uro:WaterwayType" substitutionGroup="tran:TransportationComplex"/>
 	<xs:complexType name="WaterwayPropertyType">
 		<xs:sequence minOccurs="0">
@@ -1030,7 +1406,12 @@
 					<xs:element name="consStructureAttribute" type="uro:ConstructionStructureAttributePropertyType" minOccurs="0"/>
 					<xs:element name="consDisasterRiskAttribute" type="uro:DisasterRiskAttributePropertyType" minOccurs="0" maxOccurs="unbounded"/>
 					<xs:element name="consDmAttribute" type="uro:DmAttributePropertyType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="consDataQualityAttribute" type="uro:ConstructionDataQualityAttributePropertyType" minOccurs="0"/>
+					<xs:element name="consDataQualityAttribute" type="uro:DataQualityAttributePropertyType" minOccurs="0"/>
+					<xs:element name="consKeyValuePairAttribute" type="uro:KeyValuePairAttributePropertyType" minOccurs="0" maxOccurs="unbounded">
+						<xs:annotation>
+							<xs:documentation>第4.1版追加</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 					<xs:element name="lod0Geometry" type="gml:GeometryPropertyType" minOccurs="0"/>
 					<xs:element name="lod1Geometry" type="gml:GeometryPropertyType" minOccurs="0"/>
 					<xs:element name="lod2Geometry" type="gml:GeometryPropertyType" minOccurs="0"/>
@@ -1260,7 +1641,11 @@
 				<xs:documentation>第3.2版修正</xs:documentation>
 			</xs:annotation>
 			<xs:element name="interval" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="numberofOccupants" type="xs:integer"/>
+			<xs:element name="numberOfOccupants" type="xs:integer">
+				<xs:annotation>
+					<xs:documentation>第4.1版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
 			<xs:element name="occupantType" type="gml:CodeType" minOccurs="0"/>
 		</xs:sequence>
 	</xs:complexType>
@@ -1278,30 +1663,6 @@
 			</xs:extension>
 		</xs:complexContent>
 	</xs:complexType>
-	<xs:element name="TransportationDataQualityAttribute" type="uro:TransportationDataQualityAttributeType"/>
-	<xs:complexType name="TransportationDataQualityAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:TransportationDataQualityAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:complexType name="TransportationDataQualityAttributeType">
-		<xs:sequence>
-			<xs:element name="srcScale" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded">
-				<xs:annotation>
-					<xs:documentation>第3.2版修正</xs:documentation>
-				</xs:annotation>
-			</xs:element>
-			<xs:element name="geometrySrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-			<xs:element name="thematicSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-			<xs:element name="appearanceSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-			<xs:element name="lodType" type="gml:CodeType" minOccurs="0">
-				<xs:annotation>
-					<xs:documentation>第3.2版修正</xs:documentation>
-				</xs:annotation>
-			</xs:element>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:element name="railwayRouteAttribute" type="uro:RailwayRouteAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfRailway"/>
 	<xs:element name="RailwayRouteAttribute" type="uro:RailwayRouteAttributeType"/>
 	<xs:complexType name="RailwayRouteAttributePropertyType">
 		<xs:sequence>
@@ -1338,7 +1699,8 @@
 			</xs:element>
 		</xs:sequence>
 	</xs:complexType>
-	<xs:element name="railwayTrackAttribute" type="uro:RailwayTrackAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTrafficArea"/>
+	<!-- ==================================================== -->
+	<!-- ====================== 鉄道線形 ========================= -->
 	<xs:element name="RailwayTrackAttribute" type="uro:RailwayTrackAttributeType"/>
 	<xs:complexType name="RailwayTrackAttributePropertyType">
 		<xs:sequence>
@@ -1372,7 +1734,11 @@
 			<xs:element name="startPost" type="xs:string" minOccurs="0"/>
 			<xs:element name="endPost" type="xs:string" minOccurs="0"/>
 			<xs:element name="function" type="gml:CodeType"/>
-			<xs:element name="parameter" type="uro:ControlPointType"/>
+			<xs:element name="parameter" type="uro:ControlPointTypePropertyType">
+				<xs:annotation>
+					<xs:documentation>第4.1版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
 			<xs:element name="startPoint" type="gml:PointPropertyType" minOccurs="0"/>
 			<xs:element name="endPoint" type="gml:PointPropertyType" minOccurs="0"/>
 		</xs:sequence>
@@ -1454,7 +1820,6 @@
 			<xs:element name="elevation" type="gml:LengthType"/>
 		</xs:sequence>
 	</xs:complexType>
-	<xs:element name="trackAttribute" type="uro:TrackAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTrack"/>
 	<xs:element name="TrackAttribute" type="uro:TrackAttributeType"/>
 	<xs:complexType name="TrackAttributePropertyType">
 		<xs:sequence>
@@ -1472,7 +1837,6 @@
 			<xs:element name="separator" type="gml:LengthType" minOccurs="0"/>
 		</xs:sequence>
 	</xs:complexType>
-	<xs:element name="squareUrbanPlanAttribute" type="uro:SquareUrbanPlanAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfSquare"/>
 	<xs:element name="SquareUrbanPlanAttribute" type="uro:SquareUrbanPlanAttributeType"/>
 	<xs:complexType name="SquareUrbanPlanAttributePropertyType">
 		<xs:sequence>
@@ -1541,7 +1905,8 @@
 			</xs:extension>
 		</xs:complexContent>
 	</xs:complexType>
-	<!-- === Utility Network Start=== -->
+	<!-- ==================================================== -->
+	<!-- ====================== 地下埋設物 ========================= -->
 	<xs:element name="UtilityNetworkElement" type="uro:UtilityNetworkElementType" abstract="true" substitutionGroup="frn:CityFurniture"/>
 	<xs:complexType name="UtilityNetworkElementPropertyType">
 		<xs:sequence minOccurs="0">
@@ -1653,7 +2018,11 @@
 		</xs:annotation>
 		<xs:sequence>
 			<xs:element name="length" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="mesureType" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="measureType" type="gml:CodeType" minOccurs="0">
+				<xs:annotation>
+					<xs:documentation>第4.1版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
 			<xs:element name="phaseType" type="gml:CodeType" minOccurs="0"/>
 		</xs:sequence>
 	</xs:complexType>
@@ -1721,10 +2090,10 @@
 			<xs:extension base="uro:UtilityNetworkElementType">
 				<xs:sequence>
 					<xs:element name="containerType" type="gml:CodeType" minOccurs="0"/>
-					<xs:element name="innerDiamiterLong" type="gml:LengthType" minOccurs="0"/>
-					<xs:element name="outerDiamiterLong" type="gml:LengthType" minOccurs="0"/>
-					<xs:element name="innerDiamiterShort" type="gml:LengthType" minOccurs="0"/>
-					<xs:element name="outerDiamiterShort" type="gml:LengthType" minOccurs="0"/>
+					<xs:element name="innerDiameterLong" type="gml:LengthType" minOccurs="0"/>
+					<xs:element name="outerDiameterLong" type="gml:LengthType" minOccurs="0"/>
+					<xs:element name="innerDiameterShort" type="gml:LengthType" minOccurs="0"/>
+					<xs:element name="outerDiameterShort" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="depth" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="appurtenance" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
 					<xs:element name="rotationAngle" type="xs:double" minOccurs="0"/>
@@ -1742,7 +2111,13 @@
 	<xs:complexType name="ManholeType">
 		<xs:complexContent>
 			<xs:extension base="uro:UtilityNodeContainerType">
-				<xs:sequence/>
+				<xs:sequence>
+					<xs:element name="elevation" type="gml:LengthType" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第3.5版追加</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
 	</xs:complexType>
@@ -1771,8 +2146,8 @@
 		<xs:complexContent>
 			<xs:extension base="uro:UtilityLinkType">
 				<xs:sequence>
-					<xs:element name="innerDiamiter" type="gml:LengthType" minOccurs="0"/>
-					<xs:element name="outerDiamiter" type="gml:LengthType" minOccurs="0"/>
+					<xs:element name="innerDiameter" type="gml:LengthType" minOccurs="0"/>
+					<xs:element name="outerDiameter" type="gml:LengthType" minOccurs="0"/>
 					<xs:element name="sleeveType" type="gml:CodeType" minOccurs="0"/>
 				</xs:sequence>
 			</xs:extension>
@@ -1792,6 +2167,21 @@
 					<xs:element name="slope" type="gml:MeasureType" minOccurs="0">
 						<xs:annotation>
 							<xs:documentation>第3.2版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="invertElevationUpstream" type="gml:LengthType" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版追加</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="invertElevationDownstream" type="gml:LengthType" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版追加</xs:documentation>
+						</xs:annotation>
+					</xs:element>
+					<xs:element name="flowDirection" type="xs:boolean" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.0版追加</xs:documentation>
 						</xs:annotation>
 					</xs:element>
 				</xs:sequence>
@@ -1952,19 +2342,6 @@
 			</xs:extension>
 		</xs:complexContent>
 	</xs:complexType>
-	<!-- =================== LOD4 =====================-->
-	<!-- =================== Extended attribute for ifc ================== -->
-	<xs:element name="ifcBuildingAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
-	<xs:element name="ifcBuildingStoreyAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="grp:_GenericApplicationPropertyOfCityObjectGroup"/>
-	<xs:element name="ifcLandUseAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse"/>
-	<xs:element name="ifcRoomAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfRoom"/>
-	<xs:element name="ifcOpeningAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfOpening"/>
-	<xs:element name="ifcBoundarySurfaceAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfBoundarySurface"/>
-	<xs:element name="ifcBuildingInstallationAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfBuildingInstallation"/>
-	<xs:element name="ifcIntBuildingInstallationAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfIntBuildingInstallation"/>
-	<xs:element name="ifcBuildingFurnitureAttribute" type="uro:IfcAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfBuildingFurniture"/>
-	<!-- =================== data quality attribute for detailed LOD ================== -->
-	<xs:element name="roomDataQualityAttribute" type="uro:RoomDataQualityAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfRoom"/>
 	<!-- =================== Ifcのエンティティやプロパティセットに対応するデータ型を作成し、Building等の属性にする===================== -->
 	<xs:element name="IfcAttribute" type="uro:IfcAttributeType" abstract="true"/>
 	<xs:complexType name="IfcAttributeType" abstract="true">
@@ -2221,7 +2598,11 @@
 		<xs:sequence>
 			<xs:element name="dimensions" type="xs:integer" minOccurs="0"/>
 			<xs:element name="unitType" type="uro:IfcUnitEnum" minOccurs="0"/>
-			<xs:element name="perfix" type="xs:string" minOccurs="0"/>
+			<xs:element name="prefix" type="xs:string" minOccurs="0">
+				<xs:annotation>
+					<xs:documentation>第4.1版修正</xs:documentation>
+				</xs:annotation>
+			</xs:element>
 			<xs:element name="name" type="xs:string" minOccurs="0"/>
 		</xs:sequence>
 	</xs:complexType>
@@ -2364,7 +2745,11 @@
 							<xs:documentation>第3.2版修正</xs:documentation>
 						</xs:annotation>
 					</xs:element>
-					<xs:element name="referenceSource" type="uro:IfcClassificationPropertyType" minOccurs="0"/>
+					<xs:element name="referencedSource" type="uro:IfcClassificationPropertyType" minOccurs="0">
+						<xs:annotation>
+							<xs:documentation>第4.1版修正</xs:documentation>
+						</xs:annotation>
+					</xs:element>
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
@@ -2817,14 +3202,6 @@
 			<xs:element ref="uro:IfcZone"/>
 		</xs:sequence>
 	</xs:complexType>
-	<!--  3次元屋内地理空間情報データ仕様書（案）に定義されたデータ型 -->
-	<xs:element name="indoorBuildingAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
-	<xs:element name="indoorBoundarySurfaceAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfBoundarySurface"/>
-	<xs:element name="indoorIntInstallationAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfIntBuildingInstallation"/>
-	<xs:element name="indoorOpeningAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfOpening"/>
-	<xs:element name="indoorFutnitureAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfBuildingFurniture"/>
-	<xs:element name="indoorRoomAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfRoom"/>
-	<xs:element name="indoorStoreyAttribute" type="uro:IndoorAttributePropertyType" substitutionGroup="grp:_GenericApplicationPropertyOfCityObjectGroup"/>
 	<xs:element name="IndoorAttribute" type="uro:IndoorAttributeType" abstract="true"/>
 	<xs:complexType name="IndoorAttributePropertyType">
 		<xs:sequence>
@@ -2938,13 +3315,17 @@
 			</xs:extension>
 		</xs:complexContent>
 	</xs:complexType>
-	<xs:element name="IndoorTacatileTileAttribute" type="uro:IndoorTacatileTileAttributeType" substitutionGroup="uro:IndoorAttribute"/>
-	<xs:complexType name="IndoorTacatileTileAttributePropertyType">
+	<xs:element name="IndoorTactileTileAttribute" type="uro:IndoorTactileTileAttributeType" substitutionGroup="uro:IndoorAttribute">
+		<xs:annotation>
+			<xs:documentation>第4.1版修正</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:complexType name="IndoorTactileTileAttributePropertyType">
 		<xs:sequence>
-			<xs:element ref="uro:IndoorTacatileTileAttribute"/>
+			<xs:element ref="uro:IndoorTactileTileAttribute"/>
 		</xs:sequence>
 	</xs:complexType>
-	<xs:complexType name="IndoorTacatileTileAttributeType">
+	<xs:complexType name="IndoorTactileTileAttributeType">
 		<xs:complexContent>
 			<xs:extension base="uro:IndoorAttributeType">
 				<xs:sequence>
@@ -3077,30 +3458,6 @@
 	<xs:complexType name="RoomAttributePropertyType">
 		<xs:sequence>
 			<xs:element ref="uro:RoomAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<!-- ==================== Data Quality Attribute ==================== -->
-	<xs:element name="RoomDataQualityAttribute" type="uro:RoomDataQualityAttributeType" substitutionGroup="uro:RoomAttribute"/>
-	<xs:complexType name="RoomDataQualityAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:RoomAttributeType">
-				<xs:sequence>
-					<xs:element name="srcScale" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="geometrySrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="thematicSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="appearanceSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="lodType" type="uro:BuildingLODType" minOccurs="0" maxOccurs="1">
-						<xs:annotation>
-							<xs:documentation>第3.2版修正</xs:documentation>
-						</xs:annotation>
-					</xs:element>
-				</xs:sequence>
-			</xs:extension>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:complexType name="RoomDataQualityAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:RoomDataQualityAttribute"/>
 		</xs:sequence>
 	</xs:complexType>
 	<!-- =================== DM Attribute ===================-->
@@ -3247,32 +3604,6 @@
 			</xs:extension>
 		</xs:complexContent>
 	</xs:complexType>
-	<xs:element name="LandUseDataQualityAttribute" type="uro:LandUseDataQualityAttributeType"/>
-	<xs:complexType name="LandUseDataQualityAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:LandUseDataQualityAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:complexType name="LandUseDataQualityAttributeType">
-		<xs:sequence>
-			<xs:element name="srcScale" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded">
-				<xs:annotation>
-					<xs:documentation>第3.2版修正</xs:documentation>
-				</xs:annotation>
-			</xs:element>
-			<xs:element name="geometrySrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded">
-				<xs:annotation>
-					<xs:documentation>第3.2版修正</xs:documentation>
-				</xs:annotation>
-			</xs:element>
-			<xs:element name="thematicSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded">
-				<xs:annotation>
-					<xs:documentation>第3.2版修正</xs:documentation>
-				</xs:annotation>
-			</xs:element>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:element name="luseDataQualityAttribute" type="uro:LandUseDataQualityAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse"/>
 	<xs:element name="PublicLand" type="uro:PublicLandType" substitutionGroup="luse:LandUse"/>
 	<xs:complexType name="PublicLandPropertyType">
 		<xs:sequence minOccurs="0">
@@ -3295,7 +3626,6 @@
 			</xs:extension>
 		</xs:complexContent>
 	</xs:complexType>
-	<xs:element name="roadStatus" type="uro:RoadTypePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfRoad"/>
 	<xs:element name="RoadType" type="uro:RoadTypeType"/>
 	<xs:complexType name="RoadTypePropertyType">
 		<xs:sequence>
@@ -3316,12 +3646,6 @@
 	</xs:complexType>
 	<!-- =================== i-UR ver2.0 ==================== -->
 	<!-- =================== Extended attribute for Building ================== -->
-	<xs:element name="buildingIDAttribute" type="uro:BuildingIDAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
-	<xs:element name="buildingDetailAttribute" type="uro:BuildingDetailAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
-	<xs:element name="largeCustomerFacilityAttribute" type="uro:LargeCustomerFacilityAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
-	<xs:element name="buildingDisasterRiskAttribute" type="uro:BuildingDisasterRiskAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
-	<xs:element name="keyValuePairAttribute" type="uro:KeyValuePairAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
-	<xs:element name="buildingDataQualityAttribute" type="uro:BuildingDataQualityAttributePropertyType" substitutionGroup="bldg:_GenericApplicationPropertyOfAbstractBuilding"/>
 	<!-- ====================================================================== -->
 	<xs:element name="BuildingAttribute" type="uro:BuildingAttributeType" abstract="true"/>
 	<xs:complexType name="BuildingAttributeType" abstract="true">
@@ -3456,120 +3780,38 @@
 			<xs:element ref="uro:LargeCustomerFacilityAttribute"/>
 		</xs:sequence>
 	</xs:complexType>
-	<!-- ==================== Building Disaster Risk Attribute ==================== -->
-	<xs:element name="BuildingDisasterRiskAttribute" type="uro:BuildingDisasterRiskAttributeType" abstract="true" substitutionGroup="uro:BuildingAttribute">
+	<xs:element name="BuildingUsecaseAttribute" type="uro:BuildingUsecaseAttributeType" substitutionGroup="uro:BuildingAttribute">
 		<xs:annotation>
-			<xs:documentation>災害リスク属性</xs:documentation>
+			<xs:documentation>R6 i-都市再生</xs:documentation>
 		</xs:annotation>
 	</xs:element>
-	<xs:complexType name="BuildingDisasterRiskAttributeType" abstract="true">
+	<xs:complexType name="BuildingUsecaseAttributeType">
 		<xs:complexContent>
 			<xs:extension base="uro:BuildingAttributeType">
 				<xs:sequence>
-					<xs:element name="description" type="gml:CodeType"/>
+					<xs:element name="isTemporal" type="gml:CodeType" minOccurs="0"/>
+					<xs:element name="floorHeight" type="gml:LengthType" minOccurs="0"/>
+					<xs:element name="isGroundFloorOpen" type="xs:boolean" minOccurs="0"/>
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
 	</xs:complexType>
-	<xs:complexType name="BuildingDisasterRiskAttributePropertyType">
+	<xs:complexType name="BuildingUsecaseAttributePropertyType">
 		<xs:sequence>
-			<xs:element ref="uro:BuildingDisasterRiskAttribute"/>
+			<xs:element ref="uro:BuildingUsecaseAttribute"/>
 		</xs:sequence>
-	</xs:complexType>
-	<xs:element name="BuildingFloodingRiskAttribute" type="uro:BuildingFloodingRiskAttributeType" abstract="true" substitutionGroup="uro:BuildingDisasterRiskAttribute">
-		<xs:annotation>
-			<xs:documentation>浸水想定属性</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:complexType name="BuildingFloodingRiskAttributeType" abstract="true">
-		<xs:complexContent>
-			<xs:extension base="uro:BuildingDisasterRiskAttributeType">
-				<xs:sequence>
-					<xs:element name="rank" type="gml:CodeType" minOccurs="0"/>
-					<xs:element name="rankOrg" type="gml:CodeType" minOccurs="0"/>
-					<xs:element name="depth" type="gml:LengthType" minOccurs="0"/>
-				</xs:sequence>
-			</xs:extension>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:element name="BuildingRiverFloodingRiskAttribute" type="uro:BuildingRiverFloodingRiskAttributeType" substitutionGroup="uro:BuildingFloodingRiskAttribute">
-		<xs:annotation>
-			<xs:documentation>建築物洪水浸水想定リスク属性</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:complexType name="BuildingRiverFloodingRiskAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:BuildingFloodingRiskAttributeType">
-				<xs:sequence>
-					<xs:element name="adminType" type="gml:CodeType"/>
-					<xs:element name="scale" type="gml:CodeType"/>
-					<xs:element name="duration" type="gml:MeasureType" minOccurs="0"/>
-				</xs:sequence>
-			</xs:extension>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:element name="BuildingTsunamiRiskAttribute" type="uro:BuildingTsunamiRiskAttributeType" substitutionGroup="uro:BuildingFloodingRiskAttribute">
-		<xs:annotation>
-			<xs:documentation>建築物津波浸水想定リスク属性</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:complexType name="BuildingTsunamiRiskAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:BuildingFloodingRiskAttributeType"/>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:element name="BuildingInlandFloodingRiskAttribute" type="uro:BuildingInlandFloodingRiskAttributeType" substitutionGroup="uro:BuildingFloodingRiskAttribute">
-		<xs:annotation>
-			<xs:documentation>建築物内水浸水想定リスク属性</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:complexType name="BuildingInlandFloodingRiskAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:BuildingFloodingRiskAttributeType"/>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:element name="BuildingHighTideRiskAttribute" type="uro:BuildingHighTideRiskAttributeType" substitutionGroup="uro:BuildingFloodingRiskAttribute">
-		<xs:annotation>
-			<xs:documentation>建築物高潮浸水想定リスク属性</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:complexType name="BuildingHighTideRiskAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:BuildingFloodingRiskAttributeType"/>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:element name="BuildingLandSlideRiskAttribute" type="uro:BuildingLandSlideRiskAttributeType" substitutionGroup="uro:BuildingDisasterRiskAttribute">
-		<xs:annotation>
-			<xs:documentation>建築物土砂災害リスク属性</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:complexType name="BuildingLandSlideRiskAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:BuildingDisasterRiskAttributeType">
-				<xs:sequence>
-					<xs:element name="areaType" type="gml:CodeType"/>
-				</xs:sequence>
-			</xs:extension>
-		</xs:complexContent>
 	</xs:complexType>
 	<!-- ==================== Attribute type for further extension ==================== -->
 	<xs:element name="KeyValuePairAttribute" type="uro:KeyValuePairAttributeType">
 		<xs:annotation>
 			<xs:documentation>拡張属性</xs:documentation>
+			<xs:documentation>第4.0版修正</xs:documentation>
 		</xs:annotation>
 	</xs:element>
 	<xs:complexType name="KeyValuePairAttributeType">
 		<xs:sequence>
 			<xs:element name="key" type="gml:CodeType"/>
-			<xs:choice>
-				<xs:element name="codeValue" type="gml:CodeType"/>
-				<xs:element name="stringValue" type="xs:string"/>
-				<xs:element name="intValue" type="xs:integer"/>
-				<xs:element name="doubleValue" type="xs:double"/>
-				<xs:element name="measuredValue" type="gml:MeasureType"/>
-				<xs:element name="dateValue" type="xs:date"/>
-				<xs:element name="uriValue" type="xs:anyURI"/>
-			</xs:choice>
+			<xs:element name="codeValue" type="gml:CodeType"/>
 		</xs:sequence>
 	</xs:complexType>
 	<xs:complexType name="KeyValuePairAttributePropertyType">
@@ -3577,37 +3819,7 @@
 			<xs:element ref="uro:KeyValuePairAttribute"/>
 		</xs:sequence>
 	</xs:complexType>
-	<!-- ==================== Data Quality Attribute ==================== -->
-	<xs:element name="BuildingDataQualityAttribute" type="uro:BuildingDataQualityAttributeType" substitutionGroup="uro:BuildingAttribute"/>
-	<xs:complexType name="BuildingDataQualityAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:BuildingAttributeType">
-				<xs:sequence>
-					<xs:element name="srcScale" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="geometrySrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="thematicSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="appearanceSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="lod1HeightType" type="gml:CodeType">
-						<xs:annotation>
-							<xs:documentation>3D都市モデルでは必須</xs:documentation>
-						</xs:annotation>
-					</xs:element>
-					<xs:element name="lodType" type="uro:BuildingLODType" minOccurs="0" maxOccurs="3">
-						<xs:annotation>
-							<xs:documentation>第3.2版修正</xs:documentation>
-						</xs:annotation>
-					</xs:element>
-				</xs:sequence>
-			</xs:extension>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:complexType name="BuildingDataQualityAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:BuildingDataQualityAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
 	<!-- ==================== Extended attribute for Land Use =============== -->
-	<xs:element name="landUseDetailAttribute" type="uro:LandUseDetailAttributePropertyType" substitutionGroup="luse:_GenericApplicationPropertyOfLandUse"/>
 	<!-- ====================================================================== -->
 	<xs:element name="LandUseAttribute" type="uro:LandUseAttributeType" abstract="true"/>
 	<xs:complexType name="LandUseAttributeType" abstract="true">
@@ -3658,9 +3870,6 @@
 		</xs:complexContent>
 	</xs:complexType>
 	<!-- ===================== Extended attribute for Road  ================= -->
-	<xs:element name="trafficVolumeAttribute" type="uro:TrafficVolumeAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfRoad"/>
-	<xs:element name="roadStructureAttribute" type="uro:RoadStructureAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfRoad"/>
-	<xs:element name="trafficAreaStructureAttribute" type="uro:TrafficAreaStructureAttributePropertyType" substitutionGroup="tran:_GenericApplicationPropertyOfTrafficArea"/>
 	<!-- ===================================================================== -->
 	<xs:element name="RoadAttribute" type="uro:RoadAttributeType" abstract="true"/>
 	<xs:complexType name="RoadAttributeType" abstract="true">
@@ -3755,9 +3964,23 @@
 			<xs:element ref="uro:TrafficAreaStructureAttribute"/>
 		</xs:sequence>
 	</xs:complexType>
+	<xs:element name="TrafficObjectUsecaseAttribute" type="uro:TrafficObjectUsecaseAttributeType">
+		<xs:annotation>
+			<xs:documentation>R6 i-都市再生</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:complexType name="TrafficObjectUsecaseAttributeType">
+		<xs:sequence>
+			<xs:element name="minWidth" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="maxWidth" type="gml:LengthType" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="TrafficObjectUsecaseAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:TrafficObjectUsecaseAttribute"/>
+		</xs:sequence>
+	</xs:complexType>
 	<!-- ==================== CityFurniture Attribute ==================== -->
-	<xs:element name="cityFurnitureDetailAttribute" type="uro:CityFurnitureDetailAttributePropertyType" substitutionGroup="frn:_GenericApplicationPropertyOfCityFurniture"/>
-	<xs:element name="cityFurnitureDataQualityAttribute" type="uro:CityFurnitureDataQualityAttributePropertyType" substitutionGroup="frn:_GenericApplicationPropertyOfCityFurniture"/>
 	<!-- ===================================================================== -->
 	<xs:element name="CityFurnitureAttribute" type="uro:CityFurnitureAttributeType" abstract="true"/>
 	<xs:complexType name="CityFurnitureAttributeType" abstract="true">
@@ -3793,175 +4016,29 @@
 			<xs:element ref="uro:CityFurnitureDetailAttribute"/>
 		</xs:sequence>
 	</xs:complexType>
-	<!-- ==================== Data Quality Attribute ==================== -->
-	<xs:element name="CityFurnitureDataQualityAttribute" type="uro:CityFurnitureDataQualityAttributeType" substitutionGroup="uro:CityFurnitureAttribute">
-		<xs:annotation>
-			<xs:documentation>都市設備データ品質属性</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:complexType name="CityFurnitureDataQualityAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:CityFurnitureAttributeType">
-				<xs:sequence>
-					<xs:element name="srcScale" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="geometrySrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="thematicSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="appearanceSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="lodType" type="uro:CityFurnitureLODType" minOccurs="0"/>
-				</xs:sequence>
-			</xs:extension>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:complexType name="CityFurnitureDataQualityAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:CityFurnitureDataQualityAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<!-- ==================== Vegetation Attribute ==================== -->
-	<xs:element name="vegetationDataQualityAttribute" type="uro:VegetationDataQualityAttributePropertyType" substitutionGroup="veg:_GenericApplicationPropertyOfVegetationObject"/>
-	<!-- ============================================================== -->
-	<xs:element name="VegetationAttribute" type="uro:VegetationAttributeType" abstract="true"/>
-	<xs:complexType name="VegetationAttributeType" abstract="true">
-		<xs:sequence/>
-	</xs:complexType>
-	<xs:complexType name="VegetationAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:VegetationAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<!-- =================== Subtypes of Extended attribute for CityFurniture ================== -->
-	<!-- ==================== Data Quality Attribute ==================== -->
-	<xs:element name="VegetationDataQualityAttribute" type="uro:VegetationDataQualityAttributeType" substitutionGroup="uro:VegetationAttribute">
-		<xs:annotation>
-			<xs:documentation>植生データ品質属性</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:complexType name="VegetationDataQualityAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:VegetationAttributeType">
-				<xs:sequence>
-					<xs:element name="srcScale" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="geometrySrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="thematicSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-					<xs:element name="appearanceSrcDesc" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-				</xs:sequence>
-			</xs:extension>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:complexType name="VegetationDataQualityAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:VegetationDataQualityAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
 	<!-- ==================== WaterBody Attribute ==================== -->
-	<xs:element name="floodingRiskAttribute" type="uro:WaterBodyFloodingRiskAttributePropertyType" substitutionGroup="wtr:_GenericApplicationPropertyOfWaterBody"/>
-	<!-- ============================================================= -->
-	<xs:element name="WaterBodyAttribute" type="uro:WaterBodyAttributeType" abstract="true"/>
-	<xs:complexType name="WaterBodyAttributeType" abstract="true">
-		<xs:sequence/>
-	</xs:complexType>
-	<xs:complexType name="WaterBodyAttributePropertyType">
+	<xs:element name="WaterBodyDetailAttribute" type="uro:WaterBodyDetailAttributeType"/>
+	<xs:complexType name="WaterBodyDetailAttributePropertyType">
 		<xs:sequence>
-			<xs:element ref="uro:WaterBodyAttribute"/>
+			<xs:element ref="uro:WaterBodyDetailAttribute"/>
 		</xs:sequence>
 	</xs:complexType>
-	<xs:complexType name="WaterBodyFloodingRiskAttributePropertyType">
+	<xs:complexType name="WaterBodyDetailAttributeType">
 		<xs:sequence>
-			<xs:element ref="uro:WaterBodyFloodingRiskAttribute"/>
+			<xs:element name="kana" type="xs:string" minOccurs="0"/>
+			<xs:element name="waterSystemCode" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="riverCode" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="adminType" type="gml:CodeType" minOccurs="0"/>
+			<xs:element name="flowDirection" type="xs:boolean" minOccurs="0"/>
+			<xs:element name="maximumDepth" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="waterSurfaceElevation" type="gml:LengthType" minOccurs="0"/>
+			<xs:element name="area" type="gml:MeasureType" minOccurs="0"/>
+			<xs:element name="measurementYearMonth" type="xs:gYearMonth" minOccurs="0"/>
+			<xs:element name="prefecture" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="city" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
 		</xs:sequence>
 	</xs:complexType>
-	<!-- =================== Subtypes of Extended attribute for WaterBody ================== -->
-	<xs:element name="WaterBodyFloodingRiskAttribute" type="uro:WaterBodyFloodingRiskAttributeType" abstract="true" substitutionGroup="uro:WaterBodyAttribute">
-		<xs:annotation>
-			<xs:documentation>水部浸水想定リスク属性</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:complexType name="WaterBodyFloodingRiskAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:WaterBodyAttributeType">
-				<xs:sequence>
-					<xs:element name="description" type="gml:CodeType"/>
-					<xs:element name="rank" type="gml:CodeType" minOccurs="0"/>
-					<xs:element name="rankOrg" type="gml:CodeType" minOccurs="0"/>
-					<xs:element name="depth" type="gml:LengthType" minOccurs="0"/>
-				</xs:sequence>
-			</xs:extension>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:element name="WaterBodyRiverFloodingRiskAttribute" type="uro:WaterBodyRiverFloodingRiskAttributeType" substitutionGroup="uro:WaterBodyFloodingRiskAttribute">
-		<xs:annotation>
-			<xs:documentation>水部洪水浸水想定リスク属性</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:complexType name="WaterBodyRiverFloodingRiskAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:WaterBodyFloodingRiskAttributeType">
-				<xs:sequence>
-					<xs:element name="adminType" type="gml:CodeType"/>
-					<xs:element name="scale" type="gml:CodeType"/>
-					<xs:element name="duration" type="gml:MeasureType" minOccurs="0"/>
-				</xs:sequence>
-			</xs:extension>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:element name="WaterBodyTsunamiRiskAttribute" type="uro:WaterBodyTsunamiRiskAttributeType" substitutionGroup="uro:WaterBodyFloodingRiskAttribute">
-		<xs:annotation>
-			<xs:documentation>水部津波浸水想定リスク属性</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:complexType name="WaterBodyTsunamiRiskAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:WaterBodyFloodingRiskAttributeType"/>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:element name="WaterBodyHighTideRiskAttribute" type="uro:WaterBodyHighTideRiskAttributeType" substitutionGroup="uro:WaterBodyFloodingRiskAttribute">
-		<xs:annotation>
-			<xs:documentation>水部高潮浸水想定リスク属性</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:complexType name="WaterBodyHighTideRiskAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:WaterBodyFloodingRiskAttributeType"/>
-		</xs:complexContent>
-	</xs:complexType>
-	<xs:element name="WaterBodyInlandFloodingRiskAttribute" type="uro:WaterBodyInlandFloodingRiskAttributeType" substitutionGroup="uro:WaterBodyFloodingRiskAttribute">
-		<xs:annotation>
-			<xs:documentation>水部内水浸水想定リスク属性</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:complexType name="WaterBodyInlandFloodingRiskAttributeType">
-		<xs:complexContent>
-			<xs:extension base="uro:WaterBodyFloodingRiskAttributeType"/>
-		</xs:complexContent>
-	</xs:complexType>
-	<!-- ==================              Enumeration             ==================== -->
-	<xs:simpleType name="BuildingLODType">
-		<xs:annotation>
-			<xs:documentation>建築物詳細LOD</xs:documentation>
-		</xs:annotation>
-		<xs:restriction base="xs:string">
-			<xs:enumeration value="2.0"/>
-			<xs:enumeration value="2.1"/>
-			<xs:enumeration value="2.2"/>
-			<xs:enumeration value="3.0"/>
-			<xs:enumeration value="3.1"/>
-			<xs:enumeration value="3.2"/>
-			<xs:enumeration value="3.3"/>
-			<xs:enumeration value="4.0"/>
-			<xs:enumeration value="4.1"/>
-			<xs:enumeration value="4.2"/>
-		</xs:restriction>
-	</xs:simpleType>
-	<xs:simpleType name="CityFurnitureLODType">
-		<xs:annotation>
-			<xs:documentation>都市設備詳細LOD</xs:documentation>
-		</xs:annotation>
-		<xs:restriction base="xs:string">
-			<xs:enumeration value="3.0"/>
-			<xs:enumeration value="3.1"/>
-		</xs:restriction>
-	</xs:simpleType>
-	<!-- ================================================================= -->
+	<!-- ====================== 災害リスク属性  ============================== -->
 	<xs:element name="DisasterRiskAttribute" type="uro:DisasterRiskAttributeType" abstract="true">
 		<xs:annotation>
 			<xs:documentation>災害リスク属性</xs:documentation>
@@ -3992,6 +4069,11 @@
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="FloodingRiskAttributePropertyType">
+		<xs:sequence>
+			<xs:element ref="uro:FloodingRiskAttribute"/>
+		</xs:sequence>
 	</xs:complexType>
 	<xs:element name="RiverFloodingRiskAttribute" type="uro:RiverFloodingRiskAttributeType" substitutionGroup="uro:FloodingRiskAttribute">
 		<xs:annotation>
@@ -4039,6 +4121,17 @@
 			<xs:extension base="uro:FloodingRiskAttributeType"/>
 		</xs:complexContent>
 	</xs:complexType>
+	<xs:element name="ReservoirFloodingRiskAttribute" type="uro:ReservoirFloodingRiskAttributeType" substitutionGroup="uro:FloodingRiskAttribute">
+		<xs:annotation>
+			<xs:documentation>ため池ハザードマップ属性</xs:documentation>
+			<xs:documentation>第4.0版追加</xs:documentation>
+		</xs:annotation>
+	</xs:element>
+	<xs:complexType name="ReservoirFloodingRiskAttributeType">
+		<xs:complexContent>
+			<xs:extension base="uro:FloodingRiskAttributeType"/>
+		</xs:complexContent>
+	</xs:complexType>
 	<xs:element name="LandSlideRiskAttribute" type="uro:LandSlideRiskAttributeType" substitutionGroup="uro:DisasterRiskAttribute">
 		<xs:annotation>
 			<xs:documentation>土砂災害リスク属性</xs:documentation>
@@ -4052,34 +4145,5 @@
 				</xs:sequence>
 			</xs:extension>
 		</xs:complexContent>
-	</xs:complexType>
-	<!-- =================== Extended attribute for CityObjectGroup ================= -->
-	<xs:element name="fiscalYearOfPublication" type="xs:gYear" substitutionGroup="grp:_GenericApplicationPropertyOfCityObjectGroup"/>
-	<xs:element name="language" type="gml:CodeType" substitutionGroup="grp:_GenericApplicationPropertyOfCityObjectGroup"/>
-	<xs:element name="waterBodyDetailAttribute" type="uro:WaterBodyDetailAttributePropertyType" substitutionGroup="wtr:_GenericApplicationPropertyOfWaterBody">
-		<xs:annotation>
-			<xs:documentation>第3.1版修正</xs:documentation>
-		</xs:annotation>
-	</xs:element>
-	<xs:element name="WaterBodyDetailAttribute" type="uro:WaterBodyDetailAttributeType"/>
-	<xs:complexType name="WaterBodyDetailAttributePropertyType">
-		<xs:sequence>
-			<xs:element ref="uro:WaterBodyDetailAttribute"/>
-		</xs:sequence>
-	</xs:complexType>
-	<xs:complexType name="WaterBodyDetailAttributeType">
-		<xs:sequence>
-			<xs:element name="kana" type="xs:string" minOccurs="0"/>
-			<xs:element name="waterSystemCode" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="riverCode" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="adminType" type="gml:CodeType" minOccurs="0"/>
-			<xs:element name="flowDirection" type="xs:boolean" minOccurs="0"/>
-			<xs:element name="maximumDepth" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="waterSurfaceElevation" type="gml:LengthType" minOccurs="0"/>
-			<xs:element name="area" type="gml:MeasureType" minOccurs="0"/>
-			<xs:element name="measurementYearMonth" type="xs:gYearMonth" minOccurs="0"/>
-			<xs:element name="prefecture" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-			<xs:element name="city" type="gml:CodeType" minOccurs="0" maxOccurs="unbounded"/>
-		</xs:sequence>
 	</xs:complexType>
 </xs:schema>

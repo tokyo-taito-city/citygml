@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_96d8e33d-e9b5-43ae-a684-612b42f77ff7">
+<gml:Dictionary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:gml="http://www.opengis.net/gml" xsi:schemaLocation="http://www.opengis.net/gml http://schemas.opengis.net/gml/3.1.1/profiles/SimpleDictionary/1.0.0/gmlSimpleDictionaryProfile.xsd" gml:id="cl_f40d47a9-d55f-4821-8b8c-e7dbdeb5f744">
 <gml:name>C0401_floorArea</gml:name>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="C0401_floorArea_1">
@@ -9,25 +9,25 @@
 </gml:dictionaryEntry>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="C0401_floorArea_2">
-<gml:description>75 m2以下</gml:description>
+<gml:description>75m2以下</gml:description>
 <gml:name>802</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="C0401_floorArea_3">
-<gml:description>150 m2以下</gml:description>
+<gml:description>150m2以下</gml:description>
 <gml:name>803</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="C0401_floorArea_4">
-<gml:description>500 m2以下</gml:description>
+<gml:description>500m2以下</gml:description>
 <gml:name>804</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="C0401_floorArea_5">
-<gml:description>1500 m2以下</gml:description>
+<gml:description>1500m2以下</gml:description>
 <gml:name>805</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>
@@ -39,7 +39,7 @@
 </gml:dictionaryEntry>
 <gml:dictionaryEntry>
 <gml:Definition gml:id="C0401_floorArea_7">
-<gml:description>3000 m2超</gml:description>
+<gml:description>3000m2超</gml:description>
 <gml:name>807</gml:name>
 </gml:Definition>
 </gml:dictionaryEntry>
