@@ -190,9 +190,6 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">6.0</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -338,9 +335,6 @@
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">7.7</bldg:measuredHeight>
@@ -524,9 +518,6 @@
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">29.7</bldg:measuredHeight>
@@ -748,9 +739,6 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">21.8</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -943,9 +931,6 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">21.3</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -1093,9 +1078,6 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">13.2</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -1241,9 +1223,6 @@
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">6.3</bldg:measuredHeight>
@@ -1602,9 +1581,6 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">10.0</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -1750,9 +1726,6 @@
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">6.9</bldg:measuredHeight>
@@ -1902,9 +1875,6 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">25.8</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -2050,9 +2020,6 @@
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">20.8</bldg:measuredHeight>
@@ -2202,9 +2169,6 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">15.8</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -2350,9 +2314,6 @@
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">15.1</bldg:measuredHeight>
@@ -2502,9 +2463,6 @@
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">15.0</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -2650,9 +2608,6 @@
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">27.6</bldg:measuredHeight>
@@ -2899,9 +2854,6 @@
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
-				<gen:value>13106033001</gen:value>
-			</gen:stringAttribute>
-			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106033001</gen:value>
 			</gen:stringAttribute>
 			<bldg:measuredHeight uom="m">17.5</bldg:measuredHeight>
