@@ -81096,7 +81096,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -81494,7 +81498,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -82847,7 +82855,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -83382,7 +83394,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -83708,7 +83724,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -85081,7 +85101,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -86136,7 +86160,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -87242,7 +87270,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -87658,7 +87690,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -89120,7 +89156,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -89457,7 +89497,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -90010,7 +90054,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -90736,7 +90784,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -91088,7 +91140,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -91594,7 +91650,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -92245,7 +92305,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -92654,7 +92718,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -93723,7 +93791,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -94276,7 +94348,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -95432,7 +95508,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -95841,7 +95921,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -97056,7 +97140,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -97375,7 +97463,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -97710,7 +97802,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -98947,7 +99043,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -99262,7 +99362,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -99563,7 +99667,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -99879,7 +99987,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -100249,7 +100361,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -100629,7 +100745,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -101334,7 +101454,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -101644,7 +101768,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -103038,7 +103166,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -103364,7 +103496,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -103782,7 +103918,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -104453,7 +104593,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -104772,7 +104916,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -105206,7 +105354,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -105552,7 +105704,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -105907,7 +106063,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -106395,7 +106555,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -106959,7 +107123,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -107634,7 +107802,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -108404,7 +108576,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -108819,7 +108995,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -109180,7 +109360,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -109578,7 +109762,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -109933,7 +110121,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -110234,7 +110426,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -110661,7 +110857,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -111178,7 +111378,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -111839,7 +112043,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -112158,7 +112366,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -112531,7 +112743,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -112857,7 +113073,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -113201,7 +113421,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -113520,7 +113744,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -113821,7 +114049,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -114212,7 +114444,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -114711,7 +114947,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -115620,7 +115860,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -115982,7 +116226,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -116409,7 +116657,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -116755,7 +117007,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -117393,7 +117649,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -118416,7 +118676,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -118832,7 +119096,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -119284,7 +119552,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -119600,7 +119872,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -120595,7 +120871,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -121812,7 +122092,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -122113,7 +122397,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -122486,7 +122774,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -123245,7 +123537,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -124005,7 +124301,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -124348,7 +124648,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -124658,7 +124962,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -125013,7 +125321,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -125575,7 +125887,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -125948,7 +126264,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -126274,7 +126594,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -126843,7 +127167,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -127655,7 +127983,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -128064,7 +128396,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -129182,7 +129518,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -129878,7 +130218,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -130840,7 +131184,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -131722,7 +132070,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -132030,7 +132382,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -132367,7 +132723,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -133316,7 +133676,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -133731,7 +134095,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -134218,7 +134586,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -134510,7 +134882,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -135179,7 +135555,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -135498,7 +135878,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -135871,7 +136255,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -136232,7 +136620,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -136801,7 +137193,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -137171,7 +137567,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -137544,7 +137944,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -138102,7 +138506,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -138457,7 +138865,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -138776,7 +139188,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -139095,7 +139511,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -139441,7 +139861,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -139837,7 +140261,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -140414,7 +140842,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -141129,7 +141561,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -141431,7 +141867,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -143771,7 +144211,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -144063,7 +144507,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -144769,7 +145217,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -145479,7 +145931,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -147310,7 +147766,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -147719,7 +148179,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -148029,7 +148493,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -148429,7 +148897,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -149061,7 +149533,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -150257,7 +150733,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -150987,7 +151467,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -151295,7 +151779,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -151650,7 +152138,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -152023,7 +152515,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -152342,7 +152838,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -152686,7 +153186,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -153552,7 +154056,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -154218,7 +154726,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -154561,7 +155073,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -155195,7 +155711,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -156142,7 +156662,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -156445,7 +156969,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -156914,7 +157442,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -158383,7 +158915,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -158709,7 +159245,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -159073,7 +159613,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -159435,7 +159979,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -160136,7 +160684,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -160714,7 +161266,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -161213,7 +161769,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -161676,7 +162236,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -162001,7 +162565,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -162419,7 +162987,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -162979,7 +163551,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -163899,7 +164475,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -164308,7 +164888,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -164616,7 +165200,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -165638,7 +166226,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -166845,7 +167437,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -167461,7 +168057,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -167780,7 +168380,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -168232,7 +168836,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -168864,7 +169472,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -169370,7 +169982,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -169716,7 +170332,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -170430,7 +171050,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -171079,7 +171703,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -171416,7 +172044,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -171796,7 +172428,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -172555,7 +173191,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -172892,7 +173532,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -173468,7 +174112,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -173769,7 +174417,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -174088,7 +174740,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -174838,7 +175494,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -175436,7 +176096,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -176202,7 +176866,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -176719,7 +177387,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -177353,7 +178025,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -177804,7 +178480,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -178283,7 +178963,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -178584,7 +179268,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -179360,7 +180048,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -180335,7 +181027,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -180825,7 +181521,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -181412,7 +182112,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -181773,7 +182477,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -183166,7 +183874,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -184088,7 +184800,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -185661,7 +186377,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -186005,7 +186725,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -186770,7 +187494,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -187071,7 +187799,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -187450,7 +188182,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -188448,7 +189184,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -189601,7 +190341,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -190443,7 +191187,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -190768,7 +191516,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -191355,7 +192107,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -191771,7 +192527,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -193393,7 +194153,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -194632,7 +195396,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -194940,7 +195708,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -195320,7 +196092,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -195621,7 +196397,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -195958,7 +196738,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -196697,7 +197481,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -198104,7 +198892,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -198720,7 +199512,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -199054,7 +199850,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -199445,7 +200245,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -200016,7 +200820,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -200335,7 +201143,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -200961,7 +201773,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -201864,7 +202680,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -202174,7 +202994,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -202556,7 +203380,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -202920,7 +203748,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -203896,7 +204728,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -204592,7 +205428,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -205171,7 +206011,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -205589,7 +206433,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -205998,7 +206846,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -206389,7 +207241,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -206859,7 +207715,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -207268,7 +208128,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -207702,7 +208566,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -208560,7 +209428,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -208908,7 +209780,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -209269,7 +210145,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -210209,7 +211089,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -210708,7 +211592,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -211225,7 +212113,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -212054,7 +212946,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -212553,7 +213449,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -213384,7 +214284,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -213956,7 +214860,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -214329,7 +215237,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -215615,7 +216527,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -215988,7 +216904,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -216952,7 +217872,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -217386,7 +218310,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -217712,7 +218640,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -218073,7 +219005,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -218489,7 +219425,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -218905,7 +219845,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -219440,7 +220384,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -219747,7 +220695,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -220423,7 +221375,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -220733,7 +221689,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -221034,7 +221994,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -221461,7 +222425,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -221918,7 +222886,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -222490,7 +223462,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -222917,7 +223893,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -223681,7 +224661,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -224253,7 +225237,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -224903,7 +225891,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -225339,7 +226331,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -225631,7 +226627,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -226394,7 +227394,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -226882,7 +227886,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -227291,7 +228299,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -227598,7 +228610,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -228179,7 +229195,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -228505,7 +229525,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -229184,7 +230208,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -230337,7 +231365,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -230699,7 +231731,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -231386,7 +232422,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -231765,7 +232805,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -232607,7 +233651,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -233899,7 +234947,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -234670,7 +235722,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -235049,7 +236105,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -235352,7 +236412,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -235787,7 +236851,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -236131,7 +237199,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -237024,7 +238096,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -237403,7 +238479,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -237782,7 +238862,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -238125,7 +239209,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -238654,7 +239742,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -238980,7 +240072,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -239299,7 +240395,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -239643,7 +240743,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -240095,7 +241199,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -240414,7 +241522,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -240739,7 +241851,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -241040,7 +242156,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -241853,7 +242973,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -242161,7 +243285,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -242722,7 +243850,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -243101,7 +244233,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -243517,7 +244653,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -243843,7 +244983,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -244324,7 +245468,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -244895,7 +246043,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -245286,7 +246438,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -245587,7 +246743,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -245967,7 +247127,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -247065,7 +248229,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -247736,7 +248904,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -248145,7 +249317,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -248515,7 +249691,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -249065,7 +250245,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -249498,7 +250682,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -250049,7 +251237,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -251860,7 +253052,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -252431,7 +253627,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -252851,7 +254051,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -253257,7 +254461,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -254114,7 +255322,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -255546,7 +256758,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -255892,7 +257108,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -256409,7 +257629,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -256764,7 +257988,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -257566,7 +258794,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -258180,7 +259412,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -258488,7 +259724,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -258904,7 +260144,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -260113,7 +261357,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -260492,7 +261740,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -260847,7 +262099,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -261310,7 +262566,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -261726,7 +262986,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -262703,7 +263967,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -263046,7 +264314,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -263715,7 +264987,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -264016,7 +265292,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -265154,7 +266434,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -265497,7 +266781,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -265877,7 +267165,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -266690,7 +267982,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -267142,7 +268438,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -267494,7 +268794,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -267804,7 +269108,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -268777,7 +270085,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -269138,7 +270450,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -270788,7 +272104,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -271720,7 +273040,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -272244,7 +273568,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -272888,7 +274216,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -273243,7 +274575,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -273551,7 +274887,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -273949,7 +275289,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -274268,7 +275612,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -274857,7 +276205,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -276924,7 +278276,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -277500,7 +278856,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -278966,7 +280326,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -279535,7 +280899,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -280088,7 +281456,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -280895,7 +282267,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -281349,7 +282725,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -282151,7 +283531,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -282494,7 +283878,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -283250,7 +284638,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -283558,7 +284950,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -283974,7 +285370,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -284392,7 +285792,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -285329,7 +286733,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -285708,7 +287116,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -286359,7 +287771,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -286703,7 +288119,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -287602,7 +289022,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -287918,7 +289342,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -288280,7 +289708,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -289108,7 +290540,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -289416,7 +290852,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -289924,7 +291364,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -290315,7 +291759,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -290972,7 +292420,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -292148,7 +293600,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -292503,7 +293959,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -294047,7 +295507,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -294357,7 +295821,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -294773,7 +296241,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -295225,7 +296697,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -295949,7 +297425,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -296564,7 +298044,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -296978,7 +298462,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -297707,7 +299195,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -298923,7 +300415,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -299772,7 +301268,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -300466,7 +301966,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -300821,7 +302325,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -301158,7 +302666,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -301520,7 +303032,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -302497,7 +304013,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -302788,7 +304308,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -303197,7 +304721,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -303820,7 +305348,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -304146,7 +305678,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -304663,7 +306199,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -304970,7 +306510,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -305324,7 +306868,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -305632,7 +307180,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -305957,7 +307509,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -308209,7 +309765,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -309074,7 +310634,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -309669,7 +311233,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -310114,7 +311682,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -310619,7 +312191,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -312556,7 +314132,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -312857,7 +314437,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -313627,7 +315211,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -313946,7 +315534,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -314788,7 +316380,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -315186,7 +316782,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -315582,7 +317182,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -316298,7 +317902,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -316761,7 +318369,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -317820,7 +319432,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -318274,7 +319890,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -319023,7 +320643,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -319710,7 +321334,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -320846,7 +322474,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -321485,7 +323117,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -322151,7 +323787,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -322675,7 +324315,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -323066,7 +324710,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -323681,7 +325329,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -324061,7 +325713,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -324524,7 +326180,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -325005,7 +326665,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -325637,7 +327301,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -326035,7 +327703,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -326450,7 +328122,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -326925,7 +328601,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -327713,7 +329393,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -328651,7 +330335,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -329354,7 +331042,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -331741,7 +333433,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -333481,7 +335177,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -333890,7 +335590,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -335395,7 +337099,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -335793,7 +337501,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -336137,7 +337849,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -336463,7 +338179,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -337141,7 +338861,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -337476,7 +339200,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -337876,7 +339604,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -338210,7 +339942,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -338554,7 +340290,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -338864,7 +340604,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -339244,7 +340988,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -339992,7 +341740,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -340587,7 +342339,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -341065,7 +342821,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -342317,7 +344077,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -343102,7 +344866,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -344751,7 +346519,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -345491,7 +347263,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -345907,7 +347683,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -346759,7 +348539,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -347066,7 +348850,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -347374,7 +349162,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -348061,7 +349853,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -348407,7 +350203,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -348993,7 +350793,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -349998,7 +351802,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -350901,7 +352709,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -351632,7 +353444,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -352041,7 +353857,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -352441,7 +354261,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -353650,7 +355474,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -354185,7 +356013,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -354567,7 +356399,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -355651,7 +357487,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -356328,7 +358168,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -356980,7 +358824,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -357732,7 +359580,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -358670,7 +360522,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -359023,7 +360879,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -359800,7 +361660,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -361105,7 +362969,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -361433,7 +363301,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -361788,7 +363660,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -362125,7 +364001,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -362444,7 +364324,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -363335,7 +365219,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -364066,7 +365954,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -364469,7 +366361,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -364813,7 +366709,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -366312,7 +368212,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -366701,7 +368605,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -367027,7 +368935,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -367400,7 +369312,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -368758,7 +370674,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -369379,7 +371299,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -369705,7 +371629,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -370013,7 +371941,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -370420,7 +372352,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -370739,7 +372675,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -371443,7 +373383,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -371867,7 +373811,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -373470,7 +375418,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -373870,7 +375822,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -374189,7 +376145,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -374688,7 +376648,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -375004,7 +376968,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -375467,7 +377435,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -375792,7 +377764,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -376694,7 +378670,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -377056,7 +379036,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -377621,7 +379605,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -378972,7 +380960,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -379280,7 +381272,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -379707,7 +381703,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -380116,7 +382116,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -380435,7 +382439,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -380779,7 +382787,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -382066,7 +384078,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -383143,7 +385159,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -384102,7 +386122,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -384473,7 +386497,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -384948,7 +386976,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -387137,7 +389169,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -387480,7 +389516,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -388446,7 +390486,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -389267,7 +391311,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -389981,7 +392029,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -390469,7 +392521,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -390848,7 +392904,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -391354,7 +393414,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -391817,7 +393881,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -392259,7 +394327,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -392614,7 +394686,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -392949,7 +395025,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -394075,7 +396155,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -394782,7 +396866,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -395101,7 +397189,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -397763,7 +399855,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -398422,7 +400518,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -399039,7 +401139,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -399865,7 +401969,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -400191,7 +402299,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -400697,7 +402809,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -400998,7 +403114,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -401414,7 +403534,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -401733,7 +403857,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -402488,7 +404616,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -402832,7 +404964,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -403158,7 +405294,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -403502,7 +405642,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -403911,7 +406055,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -404309,7 +406457,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -406034,7 +408186,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -406450,7 +408606,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -407680,7 +409840,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -408293,7 +410457,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -409070,7 +411238,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -409389,7 +411561,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -410146,7 +412322,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -410687,7 +412867,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -410979,7 +413163,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -412815,7 +415003,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -413134,7 +415326,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -413838,7 +416034,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -414605,7 +416805,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -415388,7 +417592,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -415758,7 +417966,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -416138,7 +418350,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -416475,7 +418691,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -417225,7 +419445,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -418166,7 +420390,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -418557,7 +420785,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -418876,7 +421108,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -419237,7 +421473,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -420105,7 +422345,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -420478,7 +422722,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -421557,7 +423805,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -422029,7 +424281,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -422391,7 +424647,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -422769,7 +425029,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -423124,7 +425388,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -423461,7 +425729,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -424616,7 +426888,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -424978,7 +427254,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -425303,7 +427583,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -426183,7 +428467,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -427476,7 +429764,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -429080,7 +431372,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -429471,7 +431767,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -429851,7 +432151,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -430170,7 +432474,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -430532,7 +432840,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -431945,7 +434257,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -432760,7 +435076,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -433332,7 +435652,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -433795,7 +436119,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -434156,7 +436484,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -434466,7 +436798,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -435080,7 +437416,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -435597,7 +437937,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -436794,7 +439138,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -437120,7 +439468,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -437475,7 +439827,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -438607,7 +440963,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -438915,7 +441275,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -439313,7 +441677,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -439635,7 +442003,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -440436,7 +442808,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -440981,7 +443357,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -441408,7 +443788,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -441718,7 +444102,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -442019,7 +444407,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -442374,7 +444766,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -442774,7 +445170,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -443255,7 +445655,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -443847,7 +446251,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -444352,7 +446760,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -445093,7 +447505,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -445448,7 +447864,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -445828,7 +448248,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -446848,7 +449272,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -447140,7 +449568,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -447576,7 +450008,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -448345,7 +450781,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -448826,7 +451266,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -449682,7 +452126,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -450008,7 +452456,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -450819,7 +453271,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -451821,7 +454277,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -452436,7 +454896,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -452791,7 +455255,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -453597,7 +456065,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -455283,7 +457755,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -455609,7 +458085,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -455989,7 +458469,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -457298,7 +459782,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -458796,7 +461284,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -459176,7 +461668,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -459646,7 +462142,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -460206,7 +462706,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -461042,7 +463546,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -461475,7 +463983,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -462109,7 +464621,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -462416,7 +464932,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -462753,7 +465273,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -463090,7 +465614,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -464630,7 +467158,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -465010,7 +467542,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -465311,7 +467847,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -466194,7 +468734,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -466925,7 +469469,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -467271,7 +469819,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -467768,7 +470320,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -468202,7 +470758,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -469406,7 +471966,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -471277,7 +473841,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -471704,7 +474272,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -473446,7 +476018,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -473963,7 +476539,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -474351,7 +476931,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -474695,7 +477279,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -475014,7 +477602,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -475567,7 +478159,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -476443,7 +479039,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -476840,7 +479440,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -478074,7 +480678,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -479086,7 +481694,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -479411,7 +482023,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -479820,7 +482436,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -480157,7 +482777,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -480560,7 +483184,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -481199,7 +483827,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -481596,7 +484228,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -481915,7 +484551,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -482288,7 +484928,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -482598,7 +485242,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -482925,7 +485573,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -483307,7 +485959,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -483650,7 +486306,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -484113,7 +486773,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -484906,7 +487570,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -485214,7 +487882,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -486293,7 +488965,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -486881,7 +489557,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -487700,7 +490380,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -488008,7 +490692,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -488315,7 +491003,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -489031,7 +491723,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -489332,7 +492028,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -489639,7 +492339,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -490073,7 +492777,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -490560,7 +493268,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -490930,7 +493642,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -492272,7 +494988,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -492762,7 +495482,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -493162,7 +495886,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -493833,7 +496561,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -494152,7 +496884,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -495288,7 +498024,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -495850,7 +498590,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -497806,7 +500550,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -498134,7 +500882,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -499081,7 +501833,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -500416,7 +503172,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -500798,7 +503558,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -501232,7 +503996,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -501551,7 +504319,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -502320,7 +505092,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -502639,7 +505415,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -503861,7 +506641,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -504180,7 +506964,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -504949,7 +507737,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -505257,7 +508049,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -505583,7 +508379,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -506209,7 +509009,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -506600,7 +509404,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -507520,7 +510328,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -508037,7 +510849,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -508380,7 +511196,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -509132,7 +511952,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -509476,7 +512300,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -510228,7 +513056,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -510529,7 +513361,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -511277,7 +514113,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -512585,7 +515425,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -513077,7 +515921,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -513378,7 +516226,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -513697,7 +516549,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -514260,7 +517116,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -514613,7 +517473,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -515137,7 +518001,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -516847,7 +519715,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -518075,7 +520947,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -518448,7 +521324,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -519109,7 +521989,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -519825,7 +522709,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -521248,7 +524136,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -521573,7 +524465,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -522124,7 +525020,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -523118,7 +526018,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -523479,7 +526383,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -524093,7 +527001,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -524419,7 +527331,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -525612,7 +528528,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -526129,7 +529049,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -526680,7 +529604,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -527989,7 +530917,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -528314,7 +531246,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -528669,7 +531605,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -529777,7 +532717,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -530078,7 +533022,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -530451,7 +533399,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -531124,7 +534076,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -531554,7 +534510,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -531996,7 +534956,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -532294,7 +535258,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -532688,7 +535656,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -533004,7 +535976,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -533562,7 +536538,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -534329,7 +537309,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -534681,7 +537665,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -535063,7 +538051,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -535499,7 +538491,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -536266,7 +539262,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -537017,7 +540017,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -537683,7 +540687,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -538135,7 +541143,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -539796,7 +542808,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -540140,7 +543156,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -540502,7 +543522,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -540881,7 +543905,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -541398,7 +544426,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -541825,7 +544857,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -542532,7 +545568,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -542851,7 +545891,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -543600,7 +546644,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -544177,7 +547225,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -545101,7 +548153,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -545633,7 +548689,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -546229,7 +549289,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -546554,7 +549618,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -547755,7 +550823,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -548449,7 +551521,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -548768,7 +551844,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -549150,7 +552230,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -549891,7 +552975,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -550553,7 +553641,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -551070,7 +554162,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -551720,7 +554816,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -553365,7 +556465,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -553684,7 +556788,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -554549,7 +557657,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -555739,7 +558851,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -556978,7 +560094,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -558162,7 +561282,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -558488,7 +561612,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -559303,7 +562431,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -559611,7 +562743,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -560111,7 +563247,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -560520,7 +563660,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -561308,7 +564452,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -561753,7 +564901,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -562072,7 +565224,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -562380,7 +565536,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -562850,7 +566010,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -563508,7 +566672,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -563942,7 +567110,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -565307,7 +568479,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -565680,7 +568856,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -565981,7 +569161,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -566424,7 +569608,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -566732,7 +569920,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -567033,7 +570225,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -567478,7 +570674,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -567821,7 +571021,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -568140,7 +571344,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -569805,7 +573013,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -570167,7 +573379,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -570504,7 +573720,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -571166,7 +574386,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -571503,7 +574727,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -572344,7 +575572,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -572706,7 +575938,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -573147,7 +576383,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -573586,7 +576826,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -573905,7 +577149,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -574341,7 +577589,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -574678,7 +577930,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -575237,7 +578493,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -575664,7 +578924,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -575980,7 +579244,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -578090,7 +581358,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -578625,7 +581897,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -579720,7 +582996,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -580134,7 +583414,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -580758,7 +584042,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -581347,7 +584635,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -581672,7 +584964,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -581991,7 +585287,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -582298,7 +585598,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -582624,7 +585928,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -583015,7 +586323,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -583413,7 +586725,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -583721,7 +587037,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -584029,7 +587349,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -584364,7 +587688,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -584672,7 +588000,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -587362,7 +590694,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -588020,7 +591356,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -589355,7 +592695,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -589710,7 +593054,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -590289,7 +593637,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -590608,7 +593960,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -591078,7 +594434,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -591638,7 +594998,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -592409,7 +595773,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -592951,7 +596319,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -594050,7 +597422,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -594468,7 +597844,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -595012,7 +598392,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -595975,7 +599359,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -597037,7 +600425,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -597340,7 +600732,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -597702,7 +601098,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -598136,7 +601536,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -598480,7 +601884,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -599145,7 +602553,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -599464,7 +602876,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -599844,7 +603260,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -600442,7 +603862,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -601235,7 +604659,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -601599,7 +605027,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -603154,7 +606586,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -603491,7 +606927,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -603810,7 +607250,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -604147,7 +607591,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -604628,7 +608076,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -605319,7 +608771,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -605793,7 +609249,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -606399,7 +609859,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -606796,7 +610260,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -607193,7 +610661,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -607591,7 +611063,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -608150,7 +611626,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -608496,7 +611976,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -609446,7 +612930,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -609826,7 +613314,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -610242,7 +613734,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -610904,7 +614400,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -611517,7 +615017,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -612463,7 +615967,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区竜泉一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>竜泉一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -612771,7 +616279,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -613234,7 +616746,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -613912,7 +617428,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -614285,7 +617805,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -614937,7 +618461,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷二丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷二丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -616782,7 +620310,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -617143,7 +620675,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -617579,7 +621115,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -618361,7 +621901,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区下谷三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>下谷三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -618734,7 +622278,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -619511,7 +623059,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -620082,7 +623634,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -621361,7 +624917,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -621680,7 +625240,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区入谷一丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>入谷一丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -622006,7 +625570,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸四丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸四丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -622316,7 +625884,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
@@ -622857,7 +626429,11 @@
 							<xAL:Country>
 								<xAL:CountryName>日本</xAL:CountryName>
 								<xAL:Locality>
-									<xAL:LocalityName Type="Town">東京都台東区根岸三丁目</xAL:LocalityName>
+									<xAL:LocalityName Type="prefecture">東京都</xAL:LocalityName>
+									<xAL:LocalityName Type="city">台東区</xAL:LocalityName>
+									<xAL:DependentLocality Type="district">
+										<xAL:DependentLocalityName>根岸三丁目</xAL:DependentLocalityName>
+									</xAL:DependentLocality>
 								</xAL:Locality>
 							</xAL:Country>
 						</xAL:AddressDetails>
