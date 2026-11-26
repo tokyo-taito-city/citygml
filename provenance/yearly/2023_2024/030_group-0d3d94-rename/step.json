@@ -1,0 +1,12 @@
+{
+ "boundary": "2023年度 → 2024年度",
+ "number": 30,
+ "title": "拡張属性（キーと値の組）：入れ物の要素名の変更",
+ "group": "キーと値",
+ "kind": "RENAME",
+ "description": "## 1　概要\n\n2023年度から2024年度への更新のうち、「拡張属性（キーと値の組）」について、要素名のみが改められた建物を対象として、当該要素を2024年度の公式データの記載に置き換えるものです。\n\n## 2　変更内容\n\n属性を格納する要素の名称のみが改められ、その内部の項目及び値に変更がない建物について、変更後の記載に置き換えます。\n\n対象の要素：uro:extendedAttribute、uro:keyValuePairAttribute 又は uro:bldgKeyValuePairAttribute\n\n主な変更内容（棟数の多い順）は、下表のとおりです。\n\n| 項目 | 変更前 | 変更後 | 棟数 |\n|---|---|---|---:|\n| （要素の名称） | keyValuePairAttribute/KeyValuePairAttribute | bldgKeyValuePairAttribute/KeyValuePairAttribute | 4,957 |\n\n変更の例は、下表のとおりです。\n\n| 建物 ID | 変更内容 |\n|---|---|\n| 13106-bldg-34780 | （要素の名称）：keyValuePairAttribute/KeyValuePairAttribute → bldgKeyValuePairAttribute/KeyValuePairAttribute |\n| 13106-bldg-34898 | （要素の名称）：keyValuePairAttribute/KeyValuePairAttribute → bldgKeyValuePairAttribute/KeyValuePairAttribute |\n| 13106-bldg-34891 | （要素の名称）：keyValuePairAttribute/KeyValuePairAttribute → bldgKeyValuePairAttribute/KeyValuePairAttribute |\n\n## 3　経緯及び背景\n\n（1）2023年度の公式データは i-UR 3.0（標準製品仕様書第3.4版）に、2024年度の公式データは i-UR 3.1（同第4.1版）に依拠しています。\n\n（2）要素名が uro:keyValuePairAttribute から uro:bldgKeyValuePairAttribute に改められています。\n\n（3）2024年度の公式データでは、値が不明又は未作成であることを示すコードが、新たに記載されている項目があります。\n\n## 4　対象件数\n\n本件の対象は、4,957 棟です。\n\n「拡張属性（キーと値の組）」に係る変更は、下表のとおり区分して反映しています。\n\n| 区分 | 棟数 |\n|---|---:|\n| 追加 | 2 |\n| 入れ物の要素名の変更（本件） | 4,957 |\n| 複合 | 34,118 |\n\n## 5　判定基準\n\n次に該当する建物を対象としています。\n\n- 入れ物の要素名の変更：属性を格納する要素（プロパティ及びクラス）の名称が異なり、その内部の項目の位置及び値がすべて同一であること。\n\n比較に当たっては、要素名の名前空間、codeSpace、前後の空白及び子要素の並び順の相違は、差として扱っていません。\n\n## 6　検証及び記録\n\n（1）対象建物の一覧は、本件の記録（`manifest.csv`）のとおりです。\n\n（2）2024年度に係るすべての変更を反映した状態と、2024年度の公式データとを比較し、内容に差がないことを確認しています（最後の段階の記録 `check_before_F.json`）。\n",
+ "counts": {
+  "建物": 4957,
+  "内訳：入れ物の要素名の変更": 4957
+ }
+}
