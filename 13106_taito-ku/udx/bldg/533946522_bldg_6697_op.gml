@@ -244256,7 +244256,7 @@
 		<bldg:Building gml:id="bldg_9cec7b1a-2e6c-41ff-9e81-d4ec9ae8a715">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
-				<gen:value>0.85</gen:value>
+				<gen:value>0.9</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>31</gen:value>
