@@ -98538,16 +98538,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">53.75328012</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -99290,16 +99290,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">34.450748</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -100568,16 +100568,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">80.35136466</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -103023,16 +103023,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">44.52863167</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -103811,16 +103811,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">55.51659836</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -104478,16 +104478,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">167.64757651</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -106854,16 +106854,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">918.14901984</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -108195,16 +108195,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">131.71059556</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -110161,16 +110161,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">34.91624125</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -112532,16 +112532,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">370.974805</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -113037,16 +113037,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">68.83702239</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -115352,16 +115352,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">34.30655399</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -115731,16 +115731,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">54.08303919</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -116074,16 +116074,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">31.72814545</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -117195,16 +117195,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">102.1121872</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -120443,16 +120443,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">19.0906</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">216</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1431</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -121119,16 +121119,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">198.31648661</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">216</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1432</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -121480,16 +121480,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">89.49565948</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -121814,10 +121814,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -122145,16 +122145,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">39.5795</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -126005,10 +126005,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -126842,16 +126842,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">31.33668897</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -130002,16 +130002,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">66.85236192</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -130417,16 +130417,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">31.05034725</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -132160,16 +132160,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">67.080567</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -133308,16 +133308,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">80.21704349</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -136802,16 +136802,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">106.7468256</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -137466,10 +137466,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -139076,16 +139076,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">70.09827951</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -140646,16 +140646,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">20.759</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">216</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1432</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -142095,16 +142095,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">25.71905</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -142906,16 +142906,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">63.630903</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -143748,16 +143748,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">94.96536135</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -148675,16 +148675,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">303.02624699</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -149501,16 +149501,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">46.11909537</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -149916,16 +149916,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">33.6969615</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -156156,16 +156156,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">26.99385</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -156607,16 +156607,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">31.34703335</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -157343,10 +157343,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -160752,16 +160752,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">16.14085203</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -161095,16 +161095,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">53.25989568</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -163034,16 +163034,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">51.686229</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -166389,16 +166389,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">100.84940561</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -170017,16 +170017,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">17.89535</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -170486,16 +170486,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">46.9835</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -171641,16 +171641,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">33.18031884</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -174408,16 +174408,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">64.26768906</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -177514,16 +177514,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">600.48431844</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -178001,16 +178001,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">22.76355</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -178416,16 +178416,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">48.408743</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -179134,10 +179134,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">217</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -180897,16 +180897,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">62.03477686</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -182515,10 +182515,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -184507,10 +184507,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -185265,16 +185265,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">191.52434744</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -186107,10 +186107,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -186445,16 +186445,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">92.254701</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -187154,16 +187154,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">7.4972</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -188266,16 +188266,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">918.14901984</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -188717,16 +188717,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">36.49069001</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -189456,16 +189456,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">48.132549</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -191346,16 +191346,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">78.397676</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -193366,16 +193366,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">49.70413967</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -199473,16 +199473,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">63.869</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -199888,16 +199888,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">67.416221</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -201292,10 +201292,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -202513,16 +202513,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">170.77706614</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -202928,16 +202928,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">65.78773303</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -204575,16 +204575,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">214.22739645</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -206938,10 +206938,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">222</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -209679,16 +209679,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">67.45016891</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>700</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -212068,16 +212068,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">149.96477601</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -213445,16 +213445,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">69.93401199</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -214160,16 +214160,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">80.35136466</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -215801,16 +215801,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">78.31498713</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -217158,10 +217158,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -217995,16 +217995,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">66.206599</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -218446,16 +218446,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">113.25939999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -218969,16 +218969,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">32.33716134</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -220265,16 +220265,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">94.29957314</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -221597,16 +221597,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">66.85970894</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -223012,16 +223012,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">39.53081824</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -223481,16 +223481,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">52.65642534</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -225285,16 +225285,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">99.369288</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -226803,16 +226803,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">20.110437</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -227263,10 +227263,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -227655,16 +227655,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">39.21423194</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -229157,16 +229157,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">252.87541495</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -231038,16 +231038,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">149.96477601</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -235362,16 +235362,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">84.478</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1132</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -237010,16 +237010,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">37.53015</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -237744,16 +237744,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">83.7725095</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -238188,16 +238188,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">171.28396222</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -239448,16 +239448,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">99.57525123</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -239809,16 +239809,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">43.20146506</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -241428,16 +241428,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">171.28396222</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -243248,16 +243248,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">38.19880001</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -246173,16 +246173,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">160.166124</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -247573,16 +247573,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">14.80644</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -249995,16 +249995,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">106.91742371</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -250392,16 +250392,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">16.98960165</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -251697,16 +251697,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">70.19215875</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -253011,16 +253011,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">37.9544</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -253372,16 +253372,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">78.31498713</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -254952,16 +254952,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">155.29485868</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -258830,16 +258830,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">122.81944542</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -259476,10 +259476,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -259832,16 +259832,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">23.38415644</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -261776,16 +261776,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">146.00094215</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -262609,10 +262609,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -264528,16 +264528,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">100.84940561</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -265995,16 +265995,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">76.246569</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -274012,16 +274012,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">155.29485868</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -274418,10 +274418,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -274741,16 +274741,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">670.48442058</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -275111,16 +275111,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">60.27085</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -276952,16 +276952,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">48.4192242</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -277394,16 +277394,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">68.75766295</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -278421,16 +278421,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">56.7326869</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -280027,16 +280027,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">92.254701</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -282905,16 +282905,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">30.4002495</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -283223,10 +283223,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">217</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -283588,16 +283588,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">24.69235</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -283967,16 +283967,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">21.34086741</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -285072,16 +285072,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">75.21514</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -285806,16 +285806,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">65.78773303</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -287453,16 +287453,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">131.71059556</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -288720,16 +288720,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">93.43538501</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -290108,16 +290108,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">124.02258597</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -290487,16 +290487,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">48.21615</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -292042,16 +292042,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">48.55249</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -292385,16 +292385,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">918.14901984</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -293575,16 +293575,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">58.40432451</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -295173,16 +295173,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">42.654741</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -299174,16 +299174,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">52.13070001</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -300533,16 +300533,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">243.57857006</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -300930,16 +300930,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">104.51375001</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -305907,16 +305907,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">670.48442058</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -307822,16 +307822,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">121.15985</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -310420,16 +310420,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">8.3549855</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -311893,16 +311893,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">50.60569999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -312933,16 +312933,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">62.03477686</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -314283,16 +314283,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">198.31648661</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">216</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1432</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -314619,16 +314619,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">58.71335261</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>700</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -316279,16 +316279,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">145.94922832</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -317940,10 +317940,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -318269,10 +318269,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -318679,16 +318679,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">38.506344</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -319040,16 +319040,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">46.927577</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -319356,10 +319356,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -320523,16 +320523,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">38.01371768</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -322754,16 +322754,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">52.87881553</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -324095,16 +324095,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">44.49053</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -324867,16 +324867,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">55.77990924</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -326213,10 +326213,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -326720,16 +326720,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">82.60219649</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -328769,16 +328769,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">47.6949005</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -331270,16 +331270,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">122.81944542</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -331982,16 +331982,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">472.66708037</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -332361,16 +332361,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">27.63725</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -334078,16 +334078,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">84.46934055</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -334619,16 +334619,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">40.23815</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -335301,10 +335301,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -337326,16 +337326,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">354.44484537</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -339278,16 +339278,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">58.71335261</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>700</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -342926,16 +342926,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">61.18202235</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -344234,16 +344234,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">34.69733299</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">213</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1410</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -346419,16 +346419,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">30.3003</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>700</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -347396,10 +347396,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -349204,16 +349204,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">85.0014115</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -351055,16 +351055,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">43.2749175</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -354728,10 +354728,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">222</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -355787,16 +355787,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">106.4989036</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -356890,16 +356890,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">74.173</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -357788,16 +357788,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">177.07615208</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -359589,16 +359589,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">920.68674205</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -360130,16 +360130,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">41.92455151</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -362490,16 +362490,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">410.54491101</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>700</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -362833,16 +362833,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">77.40996402</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -363338,16 +363338,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">85.76995701</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -364338,16 +364338,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">541.619951</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -365056,10 +365056,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -365882,16 +365882,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">53.13603501</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -366654,16 +366654,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">27.04106808</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -369828,16 +369828,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">24.6819288</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -372129,16 +372129,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">84.1843525</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -372895,16 +372895,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">132.25583214</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -373207,10 +373207,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">222</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -374118,10 +374118,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -376866,16 +376866,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">65.68057455</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -377389,16 +377389,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">600.48431844</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -380489,10 +380489,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -387285,16 +387285,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">84.81060851</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -390069,16 +390069,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">154.44166436</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -392193,16 +392193,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">39.4066</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -393562,10 +393562,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -394810,10 +394810,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -395845,16 +395845,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">90.97487451</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -396603,16 +396603,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">46.23239402</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -396964,16 +396964,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">34.94611662</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -397815,16 +397815,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">40.71509739</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -398753,16 +398753,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">89.49565948</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -399150,16 +399150,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">45.98035001</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -399475,16 +399475,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">59.38004801</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -400262,16 +400262,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">52.69211632</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>700</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -400713,16 +400713,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">44.31646344</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -402171,16 +402171,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">92.062964</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -402759,16 +402759,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">119.96881105</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -412858,16 +412858,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">40.820814</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -415620,16 +415620,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">42.389842</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -416318,16 +416318,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">42.72230001</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -419379,10 +419379,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">222</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -419717,16 +419717,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">61.9605191</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -420060,16 +420060,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">39.02525233</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -423930,16 +423930,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">35.35357245</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -426359,16 +426359,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">49.70413967</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -430249,16 +430249,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">101.67985496</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -436090,16 +436090,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">252.87541495</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -437067,16 +437067,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">15.3838215</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -437410,16 +437410,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">31.72814545</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -437753,16 +437753,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">94.29957314</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -438186,16 +438186,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">122.51704134</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -438637,16 +438637,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">51.53678751</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -442420,16 +442420,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">89.49565948</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -444585,16 +444585,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">491.90731402</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -445000,16 +445000,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">56.45149551</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -445719,16 +445719,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">28.86400342</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">222</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">2102</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -446206,16 +446206,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">106.7468256</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -446644,16 +446644,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">35.58531749</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -448049,16 +448049,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">278.2116045</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -449707,16 +449707,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">150.1395</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -451066,16 +451066,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">53.25989568</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -451428,16 +451428,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">28.431848</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -451787,16 +451787,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">162.97025924</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -452820,16 +452820,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">44.53835152</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -453154,10 +453154,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -454695,16 +454695,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">195.893682</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -455937,16 +455937,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">34.61091019</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -458358,16 +458358,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">390.65209695</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">222</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">2102</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -463698,10 +463698,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -465260,16 +465260,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">36.27782301</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -466764,16 +466764,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">68.1474235</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -468051,16 +468051,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">39.34455</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -470677,16 +470677,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">47.31585973</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -471128,16 +471128,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">49.6401345</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -471934,16 +471934,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">29.49032341</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -473401,16 +473401,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">51.951</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -475912,16 +475912,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">20.90515</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -479092,10 +479092,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1222</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -479848,10 +479848,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">217</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -480420,16 +480420,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">55.1923065</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -481320,16 +481320,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">28.95387385</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -485215,16 +485215,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">94.96536135</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -485540,16 +485540,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">21.70663746</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -486865,10 +486865,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -487446,16 +487446,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">63.28589999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -488617,16 +488617,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">37.6226556</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -488933,10 +488933,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -490344,10 +490344,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -491840,16 +491840,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">18.597138</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">222</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">2102</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -493797,16 +493797,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">61.483709</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -494140,16 +494140,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">70.6953764</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">222</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">2102</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -496106,16 +496106,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">99.50030164</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -498397,16 +498397,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">57.6574235</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -500197,10 +500197,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -501779,16 +501779,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">29.8427</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -502567,16 +502567,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">41.00605994</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -502885,16 +502885,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">13.07027865</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -503302,10 +503302,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">222</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">2102</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -504615,16 +504615,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">89.28606509</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -505456,16 +505456,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">130.25906728</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>700</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -505817,16 +505817,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">72.415808</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -509165,10 +509165,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -510733,16 +510733,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">122.51704134</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -511130,16 +511130,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">32.0149</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -511905,10 +511905,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -512225,16 +512225,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">600.48431844</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -512568,16 +512568,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">42.01971746</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -512893,16 +512893,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">4.0493</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -513259,10 +513259,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -514134,10 +514134,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">222</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">2102</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -514896,10 +514896,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -516333,16 +516333,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">150.41691498</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -520117,16 +520117,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">81.69307335</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -520514,16 +520514,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">37.93625</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -524195,16 +524195,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">22.56732531</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -524983,16 +524983,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">25.29495</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -525344,16 +525344,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">58.23621438</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -526317,16 +526317,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">462.52268779</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -527465,16 +527465,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">20.21594757</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -527862,16 +527862,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">252.87541495</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -530475,10 +530475,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -530921,16 +530921,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">55.60635</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -533997,16 +533997,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">233.78211738</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -534502,16 +534502,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">52.0206743</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -535488,16 +535488,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">41.82105</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -535813,16 +535813,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">14.234009</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -541962,16 +541962,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">142.83276327</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -542359,16 +542359,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">64.1451755</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -542810,16 +542810,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">53.495169</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -543225,16 +543225,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">31.8674</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -543829,16 +543829,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">71.932001</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -545789,16 +545789,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">94.17243953</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -546420,16 +546420,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">36.26132158</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -548918,10 +548918,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -549755,16 +549755,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">50.1308</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -550188,16 +550188,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">42.33638786</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -550504,10 +550504,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -555623,16 +555623,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">26.90309999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -556861,16 +556861,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">243.57857006</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -557543,10 +557543,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1222</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -558358,16 +558358,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">72.66359085</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -560018,16 +560018,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">164.57740225</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -561166,16 +561166,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">252.87541495</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -561475,10 +561475,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -561795,16 +561795,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">17.5476</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -565880,16 +565880,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">325.43948049</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -566552,16 +566552,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">28.19113158</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -569206,10 +569206,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -569544,16 +569544,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">43.20146506</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -572535,16 +572535,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">16.648983</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -574809,16 +574809,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">35.8548</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -575687,16 +575687,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">73.01931112</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -577472,10 +577472,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -577810,16 +577810,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">39.4066</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -578441,16 +578441,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">101.97344387</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -582859,16 +582859,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">94.17243953</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -584825,16 +584825,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">50.06451801</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -588426,16 +588426,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">119.96881105</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -588805,16 +588805,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">41.08014801</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -589177,16 +589177,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">52.69211632</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>7</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>700</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -589902,10 +589902,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -591186,16 +591186,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">65.066744</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -592311,16 +592311,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">72.33959538</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -592645,16 +592645,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">72.33959538</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -596125,16 +596125,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">170.77706614</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -596441,10 +596441,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -597152,16 +597152,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">25.848894</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -599483,16 +599483,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">16.7341515</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -602035,16 +602035,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">68.7292455</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -603098,16 +603098,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">257.72735345</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -604048,16 +604048,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">38.049501</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -604639,16 +604639,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">124.02258597</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -616307,16 +616307,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">3663.50146945</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1121</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -617208,16 +617208,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">57.8266985</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -617533,16 +617533,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">67.51008371</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -620607,16 +620607,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">110.95174</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -622065,10 +622065,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -622439,16 +622439,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">25.49263321</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -625717,16 +625717,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">103.048929</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -626991,16 +626991,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">60.7475466</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -627860,16 +627860,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">26.3962</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -628419,16 +628419,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">55.74956053</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -629077,16 +629077,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">87.17199999</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -631683,16 +631683,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">122.62775499</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -632489,16 +632489,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">47.414581</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -634041,16 +634041,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">35.3864266</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -635182,16 +635182,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">199.03567041</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -636698,16 +636698,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">41.00605994</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -637432,16 +637432,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">122.81944542</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -638286,15 +638286,15 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">48.17560001</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">33.3742305</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
 					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -638602,10 +638602,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -639918,16 +639918,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">202.59825601</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -640261,16 +640261,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">32.6619304</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -641521,16 +641521,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">27.71793061</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -642541,16 +642541,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">56.17011749</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -643656,15 +643656,15 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">51.9424955</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">45.60123</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -644603,16 +644603,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">31.821545</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -646532,10 +646532,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -646906,16 +646906,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">45.3225</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -648817,10 +648817,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -649510,16 +649510,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">106.91742371</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -649889,16 +649889,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">55.51659836</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -652018,16 +652018,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">43.9778</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -654085,16 +654085,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">54.137</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -657490,16 +657490,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">18.92729216</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -660016,10 +660016,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -663612,16 +663612,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">89.1551224</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -663931,10 +663931,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">222</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -664323,16 +664323,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">45.49211124</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -665282,10 +665282,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -665941,10 +665941,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -666945,16 +666945,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">171.46559662</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -667649,16 +667649,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">118.36908164</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -669080,16 +669080,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">45.4010535</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -670066,16 +670066,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">31.368858</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -672602,16 +672602,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">31.78612519</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -673266,10 +673266,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -674321,10 +674321,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -675338,16 +675338,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">52.72122177</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -676203,16 +676203,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">132.01470874</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -677348,10 +677348,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -678978,10 +678978,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -680766,16 +680766,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">191.52434744</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -681139,10 +681139,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -682413,16 +682413,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">54.90557687</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -684088,16 +684088,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">920.68674205</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -686461,16 +686461,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">491.90731402</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -687964,16 +687964,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">33.4013</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -690812,16 +690812,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">161.2402229</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -691173,16 +691173,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">81.69307335</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -691671,16 +691671,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">34.174472</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -694417,16 +694417,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">29.23946846</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -695171,10 +695171,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">223</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">2103</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -697325,16 +697325,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">24.51661451</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -698531,16 +698531,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">83.7725095</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -700498,16 +700498,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">149.7728281</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -700931,16 +700931,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">52.46822745</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -702744,10 +702744,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -704248,16 +704248,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">24.77843049</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -706467,16 +706467,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">56.58972351</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1002</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -706929,16 +706929,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">47.4080625</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -707825,16 +707825,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">79.3203225</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -710285,10 +710285,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -711230,16 +711230,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">29.74428249</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -711924,16 +711924,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">541.619951</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -713018,16 +713018,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">45.49211124</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -713361,16 +713361,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">132.01470874</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1210</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -713697,10 +713697,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -714509,16 +714509,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">36.09826534</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -718025,16 +718025,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">253.126898</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1123</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -718494,16 +718494,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">147.7412683</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -719572,16 +719572,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">45.10291041</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -721454,16 +721454,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">251.85373984</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -723445,16 +723445,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">54.08303919</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -724840,10 +724840,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -726129,10 +726129,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -728917,16 +728917,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">99.50030164</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -730119,16 +730119,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">39.743927</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -730462,16 +730462,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">38.01371768</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -732067,16 +732067,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">154.44166436</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1320</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -733192,16 +733192,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">51.9424955</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -735513,16 +735513,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">191.52434744</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1420</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -736495,16 +736495,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">246.56059831</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">214</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1132</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -737312,16 +737312,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">48.38383858</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -738529,10 +738529,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">212</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -741332,10 +741332,10 @@
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">217</uro:landUseType>
 					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
 					<uro:surveyYear>0001</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
@@ -741706,16 +741706,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">48.17560001</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -742849,16 +742849,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">22.5615</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -744637,16 +744637,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">47.6949005</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -745124,16 +745124,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">52.49876409</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -745449,16 +745449,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">61.9605191</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -745900,16 +745900,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">28.00484507</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>5</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1310</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>500</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -747067,16 +747067,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">73.0432565</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -748246,16 +748246,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">60.81152674</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1003</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
@@ -748625,16 +748625,16 @@
 			</uro:bldgKeyValuePairAttribute>
 			<uro:buildingDetailAttribute>
 				<uro:BuildingDetailAttribute>
-					<uro:buildingRoofEdgeArea uom="m2">-9999</uro:buildingRoofEdgeArea>
-					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1011</uro:fireproofStructureType>
+					<uro:buildingRoofEdgeArea uom="m2">33.41186605</uro:buildingRoofEdgeArea>
+					<uro:fireproofStructureType codeSpace="../../codelists/BuildingDetailAttribute_fireproofStructureType.xml">1001</uro:fireproofStructureType>
 					<uro:urbanPlanType codeSpace="../../codelists/Common_urbanPlanType.xml">21</uro:urbanPlanType>
 					<uro:areaClassificationType codeSpace="../../codelists/Common_areaClassificationType.xml">22</uro:areaClassificationType>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">231</uro:landUseType>
-					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">0</uro:detailedUsage>
-					<uro:specifiedBuildingCoverageRate>0.8</uro:specifiedBuildingCoverageRate>
-					<uro:specifiedFloorAreaRate>6</uro:specifiedFloorAreaRate>
-					<uro:surveyYear>0001</uro:surveyYear>
+					<uro:landUseType codeSpace="../../codelists/Common_landUseType.xml">211</uro:landUseType>
+					<uro:detailedUsage codeSpace="../../codelists/BuildingDetailAttribute_detailedUsage.xml">1230</uro:detailedUsage>
+					<uro:specifiedBuildingCoverageRate>80</uro:specifiedBuildingCoverageRate>
+					<uro:specifiedFloorAreaRate>600</uro:specifiedFloorAreaRate>
+					<uro:surveyYear>2021</uro:surveyYear>
 				</uro:BuildingDetailAttribute>
 			</uro:buildingDetailAttribute>
 			<uro:buildingIDAttribute>
