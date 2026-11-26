@@ -410926,7 +410926,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6f3d8e0b-5552-4a5c-8c16-c6d3bc79a92a">
+		<bldg:Building gml:id="bldg_c3781ee4-55cd-44fa-8070-45083d4d00a2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">461</bldg:usage>
