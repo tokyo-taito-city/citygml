@@ -11,6 +11,9 @@
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106001000</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106001000</gen:value>
 			</gen:stringAttribute>
@@ -169,6 +172,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -344,6 +350,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -499,6 +508,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -656,6 +668,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -811,6 +826,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -968,6 +986,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -1123,6 +1144,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -1289,6 +1313,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -1445,6 +1472,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -1600,6 +1630,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
@@ -1847,6 +1880,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -2039,6 +2075,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -2194,6 +2233,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
@@ -2375,6 +2417,9 @@
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106001000</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106001000</gen:value>
 			</gen:stringAttribute>
@@ -2534,6 +2579,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -2689,6 +2737,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -2864,6 +2915,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -3037,6 +3091,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -3221,6 +3278,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -3376,6 +3436,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
@@ -3557,6 +3620,9 @@
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106001000</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106001000</gen:value>
 			</gen:stringAttribute>
@@ -3716,6 +3782,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -3871,6 +3940,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -4097,6 +4169,9 @@
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106001000</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106001000</gen:value>
 			</gen:stringAttribute>
@@ -4256,6 +4331,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -4411,6 +4489,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -4604,6 +4685,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -4769,6 +4853,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -4924,6 +5011,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -5081,6 +5171,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -5236,6 +5329,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -5410,6 +5506,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -5611,6 +5710,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -5950,6 +6052,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -6139,6 +6244,9 @@
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106001000</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106001000</gen:value>
 			</gen:stringAttribute>
@@ -6297,6 +6405,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -6490,6 +6601,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -6679,6 +6793,9 @@
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106001000</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106001000</gen:value>
 			</gen:stringAttribute>
@@ -6838,6 +6955,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -6993,6 +7113,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
@@ -7291,6 +7414,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -7446,6 +7572,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
@@ -7621,6 +7750,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -7773,6 +7905,9 @@
 		<bldg:Building gml:id="bldg_75272b5e-7ddd-4ff7-bd66-2f43e1c9e976">
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106001000</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106001000</gen:value>
@@ -7969,6 +8104,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -8160,6 +8298,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -8538,6 +8679,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -8690,6 +8834,9 @@
 		<bldg:Building gml:id="bldg_823ff64d-55ad-4e2e-9a3d-615992fb1bfe">
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106001000</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106001000</gen:value>
@@ -8850,6 +8997,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -9002,6 +9152,9 @@
 		<bldg:Building gml:id="bldg_96d34698-b8e3-42b2-8ba3-a16949da8161">
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106001000</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106001000</gen:value>
@@ -9162,6 +9315,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -9317,6 +9473,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -9483,6 +9642,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -9638,6 +9800,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
@@ -9804,6 +9969,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -9959,6 +10127,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -10133,6 +10304,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -10344,6 +10518,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -10500,6 +10677,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -10652,6 +10832,9 @@
 		<bldg:Building gml:id="bldg_dae28ae9-39d4-4970-9f23-39434b2bf3fd">
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106001000</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106001000</gen:value>
@@ -10812,6 +10995,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -10967,6 +11153,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -11178,6 +11367,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -11352,6 +11544,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -11507,6 +11702,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -11681,6 +11879,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
@@ -11964,6 +12165,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -12116,6 +12320,9 @@
 		<bldg:Building gml:id="bldg_270d0793-71d5-4467-8539-3ad1a256e7ca">
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106001000</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106001000</gen:value>
@@ -12329,6 +12536,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
@@ -12549,6 +12759,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -12704,6 +12917,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
@@ -12879,6 +13095,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -13031,6 +13250,9 @@
 		<bldg:Building gml:id="bldg_d0160043-313b-4b84-b420-dae860394ddf">
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106001000</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106001000</gen:value>
@@ -13190,6 +13412,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
@@ -13356,6 +13581,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -13511,6 +13739,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -13731,6 +13962,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -13887,6 +14121,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -14042,6 +14279,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -14235,6 +14475,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -14390,6 +14633,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
@@ -14583,6 +14829,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -14738,6 +14987,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -14895,6 +15147,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -15050,6 +15305,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -15207,6 +15465,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -15362,6 +15623,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
@@ -15519,6 +15783,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -15675,6 +15942,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>3</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007003</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007003</gen:value>
 			</gen:stringAttribute>
@@ -15827,6 +16097,9 @@
 		<bldg:Building gml:id="bldg_d1e42faa-7a0c-4b3e-90c5-fcbf24c83e88">
 			<gen:stringAttribute name="大字・町コード">
 				<gen:value>1</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106001000</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106001000</gen:value>
@@ -16023,6 +16296,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -16197,6 +16473,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -16352,6 +16631,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
@@ -16509,6 +16791,9 @@
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
 			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
+			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
@@ -16664,6 +16949,9 @@
 			</gen:stringAttribute>
 			<gen:stringAttribute name="町・丁目コード">
 				<gen:value>5</gen:value>
+			</gen:stringAttribute>
+			<gen:stringAttribute name="13+区市町村コード+大字・町コード+町・丁目コード">
+				<gen:value>13106007005</gen:value>
 			</gen:stringAttribute>
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106007005</gen:value>
