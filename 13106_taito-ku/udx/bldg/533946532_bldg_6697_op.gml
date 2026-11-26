@@ -262550,7 +262550,7 @@
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f5a2d567-49c3-4ad1-abe5-a4fb5d8fcf3a">
+		<bldg:Building gml:id="bldg_aeed40a6-9d73-4c2f-80bf-f31f7c6e3fe6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>

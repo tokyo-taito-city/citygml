@@ -53969,7 +53969,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ff8d5f5d-efea-4a87-8fba-7c5ceac0fdea">
+		<bldg:Building gml:id="bldg_ec8e40d2-1677-4c6e-87bf-8c238a148aed">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -55748,7 +55748,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f09efb62-fa21-4a50-bab1-84e65c438b36">
+		<bldg:Building gml:id="bldg_423d16b5-cb7d-4a70-9b54-a3f615be87ab">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -55959,7 +55959,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a82c90b1-3d71-4786-9b22-810ce8750e39">
+		<bldg:Building gml:id="bldg_4035c1f3-b53e-4c92-98e8-ab96a3c6d0a4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -56169,7 +56169,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_eb3c0d3d-c569-47e4-9ead-35395b245f45">
+		<bldg:Building gml:id="bldg_7e2f3099-4ab5-4868-b3e4-0a2cdb09dd13">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -56797,7 +56797,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a186b176-998c-48ce-af31-be19fac0fe2b">
+		<bldg:Building gml:id="bldg_7b44e762-b869-45a8-8820-4475c3caaed7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">44.6</bldg:measuredHeight>
@@ -57580,7 +57580,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d036f2b9-52dd-40e3-8c35-6cc4700f7204">
+		<bldg:Building gml:id="bldg_83aafe05-65ea-4d40-bbed-eecc238e8504">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -59089,7 +59089,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_cdc030ca-3d87-444f-ae0b-70833a7a5f86">
+		<bldg:Building gml:id="bldg_fb735d99-668d-4356-ac71-8785f3813df4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -59594,7 +59594,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c89e5fe5-d335-4ff3-a7b8-18352f62c897">
+		<bldg:Building gml:id="bldg_f1ea22e5-f18f-450b-8213-a3668a7ee731">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -59804,7 +59804,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1f4d427d-3c9f-498d-ae3d-202564fbc895">
+		<bldg:Building gml:id="bldg_9ef1ce9c-c069-47bc-b525-67c9de5d6870">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -60544,7 +60544,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ed97c590-4e47-4854-8428-4ffb52b6c5b7">
+		<bldg:Building gml:id="bldg_e91f9ffd-17a2-4854-95b0-321c8296bdf5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">11.8</bldg:measuredHeight>
@@ -60692,7 +60692,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c694d3fc-1454-49f4-9e7d-004e4d9a5510">
+		<bldg:Building gml:id="bldg_306b4b7c-bd53-41c6-89bb-fac3e8f21047">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -63339,7 +63339,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_826b10a0-0d7a-409c-bbb5-2a3ea27f47a9">
+		<bldg:Building gml:id="bldg_39c1990d-779b-42fd-a23f-392a7ec75067">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -63550,7 +63550,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_063c10b0-75ea-4e10-9fbb-76f5bd8a7c52">
+		<bldg:Building gml:id="bldg_080b4195-a671-4697-9641-7b0bbd7a1639">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">14.8</bldg:measuredHeight>
@@ -63698,7 +63698,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fb586bda-7662-438c-bae0-8bc6281319f4">
+		<bldg:Building gml:id="bldg_ac096fca-8a5c-4de1-a00d-91e23cf83e91">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -64938,7 +64938,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_41a43c68-fb31-4770-ac93-db74c993d261">
+		<bldg:Building gml:id="bldg_cee3e453-6a6f-4ee8-95de-926b2fc0ec3a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -65166,7 +65166,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_60cb1ec0-50f4-4e29-9297-a75bcdd00262">
+		<bldg:Building gml:id="bldg_7dc601d2-0396-4dac-97ba-01ecd6c22bdd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">6.9</bldg:measuredHeight>
@@ -65687,7 +65687,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6354d86e-cd2e-48e7-9fd5-2bc2d25eaba5">
+		<bldg:Building gml:id="bldg_6a46110f-72df-47b7-b95c-35d56e9ffb08">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">11.1</bldg:measuredHeight>
@@ -65834,7 +65834,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_047a847b-b69a-442a-b956-c35ad57322b7">
+		<bldg:Building gml:id="bldg_b93f3890-3d15-481e-a780-f67110374dab">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -68898,7 +68898,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a48aeb72-9d57-45a1-a024-36586171e9e2">
+		<bldg:Building gml:id="bldg_65319b2b-c5dd-46bc-9690-e6bdb521a615">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">18.3</bldg:measuredHeight>
@@ -69046,7 +69046,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2850e2d3-9085-4862-bafc-677fba461c7a">
+		<bldg:Building gml:id="bldg_4434e7dc-9f5b-4124-af5e-fd506a890789">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -69685,7 +69685,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4090145d-4b5c-4f50-821a-28b170e1e9cb">
+		<bldg:Building gml:id="bldg_5391d353-2383-4fcc-a424-953b57bab9e8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -69896,7 +69896,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_06b10441-5468-4778-81ba-ed5962b80308">
+		<bldg:Building gml:id="bldg_2164f41d-59b1-4861-8cd8-39afccc06b85">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -70854,7 +70854,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d1ad0780-7afb-475d-871b-da1913c3aecb">
+		<bldg:Building gml:id="bldg_feee7aa6-448a-459a-9b29-f658206af2ac">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -71057,7 +71057,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c2026ded-0054-43fb-85c4-9a451ec40fab">
+		<bldg:Building gml:id="bldg_b911fd66-5147-4bdf-9e33-4d330e9d00f9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -71633,7 +71633,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_47a348e5-3e86-406e-a194-f3765a13b857">
+		<bldg:Building gml:id="bldg_c206012c-2142-42f4-9e1b-76e56fcc4d93">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -71843,7 +71843,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_61b316e6-5c08-4c71-8830-0ae9054f556e">
+		<bldg:Building gml:id="bldg_a1141e63-470b-4fee-b77d-628b460b8682">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -72054,7 +72054,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_655d063c-46ce-4cb5-8c4c-299f98073505">
+		<bldg:Building gml:id="bldg_ebb47959-4abc-4dda-b121-0fb4b194bbc3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -75299,7 +75299,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3f47e006-486b-4c85-bae2-ad4854d87fc2">
+		<bldg:Building gml:id="bldg_b164ab52-04e4-43a1-b39f-9a1fed2c853b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -76302,7 +76302,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d312fc22-f0b6-43ad-a8d6-e14f57640dd7">
+		<bldg:Building gml:id="bldg_3d915b1a-224d-4a7d-a0d4-a911d676e7ae">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -76930,7 +76930,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_278cb24e-7af4-49d9-80bc-f0427923b06c">
+		<bldg:Building gml:id="bldg_b234adb0-fc97-4475-8aa4-ca590bd28c8e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -78015,7 +78015,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6ad02050-8b70-4863-86ac-2dfc0d0105e9">
+		<bldg:Building gml:id="bldg_800a5a20-e2a1-4869-9c62-c8e00d275d91">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">12.7</bldg:measuredHeight>
@@ -78162,7 +78162,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_591c8f03-b530-479b-9ef2-da298ee08991">
+		<bldg:Building gml:id="bldg_d323a4f4-e5d5-4576-bedf-29d12a1d2511">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -79079,7 +79079,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_407da428-9bba-4a5f-8272-a8dc7a84097b">
+		<bldg:Building gml:id="bldg_373c4f84-473d-42d6-ada7-76399fe43b9a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">14.3</bldg:measuredHeight>
@@ -79557,7 +79557,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_457f0f37-65fe-4441-9966-3aafcea78a8d">
+		<bldg:Building gml:id="bldg_cc00e312-0096-4793-9f0c-cbad93e85a60">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -79768,7 +79768,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c00b2ecd-d0a7-4235-8783-9bf3c8411e8f">
+		<bldg:Building gml:id="bldg_7867d679-b243-4596-978c-cbeffb123d66">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7.8</bldg:measuredHeight>
@@ -79915,7 +79915,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_58f6e441-958f-4225-847d-c23bac85f95b">
+		<bldg:Building gml:id="bldg_e82e0783-af01-4b77-baab-a581aa10cdea">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -80126,7 +80126,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3814673c-1f61-4a7a-9f26-d646816e29dc">
+		<bldg:Building gml:id="bldg_738c9fe2-2978-4ff2-b317-306af768843c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">10.1</bldg:measuredHeight>
@@ -81697,7 +81697,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8426a12e-e8e0-4437-ad3b-d28f64f112c1">
+		<bldg:Building gml:id="bldg_96f713b6-bee6-4b7b-8999-de6b02c59671">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">10.6</bldg:measuredHeight>
@@ -82128,7 +82128,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6858199f-375e-47c1-a4af-df90e843c1ae">
+		<bldg:Building gml:id="bldg_28873842-011d-4b7a-9af8-955e23c3d30b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -82774,7 +82774,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_45f7c06b-2a78-4ded-b855-b820bc90b681">
+		<bldg:Building gml:id="bldg_3df7451a-e5cf-4029-91a2-7187b250251e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -85995,7 +85995,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_34715240-f5cd-4f04-84a8-e1241d609cac">
+		<bldg:Building gml:id="bldg_63e5db11-1dff-4887-8cc3-f35b9ad40cc0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">16.9</bldg:measuredHeight>
@@ -86143,7 +86143,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_00607bc0-0850-4c43-a067-241a2c9fafde">
+		<bldg:Building gml:id="bldg_43d62381-7170-4380-b750-8e0a49cb83de">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -86353,7 +86353,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_385b187b-399f-4f4e-a198-01cfe19ec670">
+		<bldg:Building gml:id="bldg_0195236a-a547-4202-a094-c1b42c08f6b7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -89469,7 +89469,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ba24296c-df86-4031-8726-3f3da5bc7bd2">
+		<bldg:Building gml:id="bldg_03b29239-8e67-4ede-9cd7-d7545b49c595">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -91044,7 +91044,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8fd10c25-bb81-4bbc-8ae0-ce9f29156f62">
+		<bldg:Building gml:id="bldg_2d5c51a7-f0ba-496a-8dbd-d31598a9bfce">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -92420,7 +92420,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e9e1363a-8364-4015-b3e7-7efad7c9e613">
+		<bldg:Building gml:id="bldg_cdd1bbca-ec29-4869-9648-348ef8fcd800">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -92648,7 +92648,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d1f70b04-28aa-4474-bbe9-69ea393880a9">
+		<bldg:Building gml:id="bldg_496b2b17-4678-40b0-adfa-84cb81419da6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -93250,7 +93250,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_83fdfe9d-9bb4-4c75-8898-b7c1d3e57fb1">
+		<bldg:Building gml:id="bldg_cc99977b-f5f9-4b36-8887-0899945cf9c8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -93461,7 +93461,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a94d8bc9-2f1c-4c22-b212-9abbb75d08d3">
+		<bldg:Building gml:id="bldg_e5a172d5-5a5f-4605-92f9-4d9f478abbbd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -94670,7 +94670,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fbdaeb7a-e0d2-4508-b855-af438680a917">
+		<bldg:Building gml:id="bldg_9bfa9551-1ef6-405a-9fd2-ff3d480808f3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -94880,7 +94880,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_53b8515d-f484-409d-9d01-78080693e886">
+		<bldg:Building gml:id="bldg_79a5fce9-b158-4988-9805-747f9201f842">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -96272,7 +96272,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7a642274-f42e-4848-af63-17525e0c54f0">
+		<bldg:Building gml:id="bldg_59f2c849-353a-4080-b3ac-eeb374415c48">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -96748,7 +96748,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d6e28d52-f2ab-4561-995c-8ab0875fa007">
+		<bldg:Building gml:id="bldg_a9afe5d5-8363-4093-9c1a-7f7d92efcb82">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -96959,7 +96959,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6b2c29c8-33f9-42bf-829e-c5beef93bc5f">
+		<bldg:Building gml:id="bldg_b7285bb8-521a-4632-a67e-2610bcb6681e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -97670,7 +97670,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_64350799-13e1-4d71-8e46-df18d225b424">
+		<bldg:Building gml:id="bldg_d11abfe9-1b3b-4c75-8351-10fcfec3fe96">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -97881,7 +97881,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_90726d9c-6a0f-43e2-a347-070564ac6f6d">
+		<bldg:Building gml:id="bldg_8fe37ab0-ec6e-4745-bbb6-9d331b4dbb71">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -98101,7 +98101,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7b06e29c-5854-4120-aa7e-8941edb1bacb">
+		<bldg:Building gml:id="bldg_cd49304b-9652-42b5-b82f-a7d1da79d29d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -99232,7 +99232,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a4a58396-605a-4519-9e55-26f0aeceec30">
+		<bldg:Building gml:id="bldg_c73f2595-8467-4a42-8fab-80999b61c74e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -99443,7 +99443,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e3ad9bc1-5866-4ec7-8da9-e1ec0e4f1746">
+		<bldg:Building gml:id="bldg_28cef735-e886-4b03-8523-bc94e052a549">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -99653,7 +99653,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_eeb6691a-639e-4d86-9a4b-d03cdf7326a7">
+		<bldg:Building gml:id="bldg_a265f9c6-1845-4587-8fa2-7158c4ad42e5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -100418,7 +100418,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5b3ece8a-43f8-426d-87cf-d2a260cb16d6">
+		<bldg:Building gml:id="bldg_29dab129-8e93-44e9-83ff-10e4e4862420">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -100629,7 +100629,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fe9d0a91-6180-41fa-8f69-8dabee2c9075">
+		<bldg:Building gml:id="bldg_75313829-6171-4eef-87e3-5aed29534419">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -100839,7 +100839,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0bc6e4bb-c036-4e7c-b900-ab15a415792d">
+		<bldg:Building gml:id="bldg_fdb190ec-3baa-4191-b2e8-9e991d65f462">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -101050,7 +101050,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fb1df3ba-66f7-429f-a4b0-b5f609e5b0da">
+		<bldg:Building gml:id="bldg_4737c200-4bfe-42e1-8110-e531cecdec8e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -101261,7 +101261,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_eab50ac3-9332-43a0-b55a-331188418122">
+		<bldg:Building gml:id="bldg_282bacbb-a4c6-4a52-a9fb-2adcb7472db9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -102673,7 +102673,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3f0d602f-ae88-4071-8988-7ba5aaf89fb9">
+		<bldg:Building gml:id="bldg_73e7b501-f31a-4f76-80c1-fd8c58fedbdd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -103428,7 +103428,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_46dabe98-6b23-4875-bda7-e77bf79100c7">
+		<bldg:Building gml:id="bldg_4e7c986e-d3e4-4637-803b-c4f33847d636">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -103967,7 +103967,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_abacfbb3-e765-46c5-bd0e-a298909076b6">
+		<bldg:Building gml:id="bldg_fb4da5dd-64e5-491c-a695-dec22a0b6b08">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">21.5</bldg:measuredHeight>
@@ -104793,7 +104793,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5f974502-e4a5-4601-a1f6-d6cc268ebeb9">
+		<bldg:Building gml:id="bldg_63448ce2-2216-4d5d-a1ba-0ed2bcc6ff49">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -105732,7 +105732,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7f8bcbcb-ba04-4a59-9221-2552ca6141ef">
+		<bldg:Building gml:id="bldg_4b0da73c-0977-4ca8-b8b1-3f04e247ca4a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -105942,7 +105942,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_611321eb-3f58-4368-9444-366f9ba96de5">
+		<bldg:Building gml:id="bldg_b44e518f-e784-4441-9b60-3f75783b9dff">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -106152,7 +106152,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3bddaca8-041b-4984-b1e2-399d141da4f9">
+		<bldg:Building gml:id="bldg_0ee5fcfc-1b01-4967-a0f5-e30cc6b45295">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -107540,7 +107540,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3e246dea-ae36-4076-a4f7-9734b75683c0">
+		<bldg:Building gml:id="bldg_ea477ba7-e0ba-46d3-8742-506f59f4a09a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -109245,7 +109245,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fd54cf8b-53e1-4dfd-bbba-bc2672628f5e">
+		<bldg:Building gml:id="bldg_47a88cf0-97cd-45a9-a257-569293b4d8c5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">9.5</bldg:measuredHeight>
@@ -110477,7 +110477,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c604ad34-0284-4b89-bfbe-d411dd8d6300">
+		<bldg:Building gml:id="bldg_6ae9a752-9c77-453d-9399-cbde82840a80">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">11.6</bldg:measuredHeight>
@@ -111153,7 +111153,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9da72ceb-222c-4ecd-981f-1f8e482bf599">
+		<bldg:Building gml:id="bldg_d8c8a8cc-cf32-48a2-bac8-e452ddba316b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -111718,7 +111718,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b213fc1b-de09-4116-9d5a-993e480303a4">
+		<bldg:Building gml:id="bldg_e61c8ab4-280b-4dca-992a-51a01dafb8be">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">15.6</bldg:measuredHeight>
@@ -112788,7 +112788,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2f00b378-895d-4a1f-befc-364e8a4d8d02">
+		<bldg:Building gml:id="bldg_29c28110-dfc9-471a-81de-bba3f867e600">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -113326,7 +113326,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7be1fb22-21f5-42ff-a821-e3e02cff06ff">
+		<bldg:Building gml:id="bldg_a69e0c11-4bc1-461f-a2c9-4d85db5ac63c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -113555,7 +113555,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1eaf8880-8ba0-4e1c-8f69-6c294188c310">
+		<bldg:Building gml:id="bldg_a568a303-22fe-4c6d-a5bf-d7e3533bb5eb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -114174,7 +114174,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3b980f29-1483-435b-bb19-f26d7a249f5b">
+		<bldg:Building gml:id="bldg_dee48b0e-0653-49d9-abd9-951ebb0f61c2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -114385,7 +114385,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d235570b-5e2d-4756-b5fc-625e6600dcf4">
+		<bldg:Building gml:id="bldg_70defc9c-9d50-4cf5-8931-4b9da0f96a6a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -115498,7 +115498,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ab97b006-0406-4cea-9a18-1f45ad0f363c">
+		<bldg:Building gml:id="bldg_c1fb3685-60d0-4539-a955-2738992b6b9f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -116145,7 +116145,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4e36f77a-1a00-460b-9ca7-69a5843dc596">
+		<bldg:Building gml:id="bldg_782020b9-8c1d-4da2-90aa-e59c8bec7360">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -117641,7 +117641,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_33d47e96-b39e-4a1f-9a39-d2f21cc08ef3">
+		<bldg:Building gml:id="bldg_097e4edc-8aa0-4662-acfb-cb2eb5f951cc">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -118328,7 +118328,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_bc964b1c-9e0a-4f2c-91f5-8c7997379184">
+		<bldg:Building gml:id="bldg_2c890ed8-4611-4459-a472-06b74fa5e1a0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">15.7</bldg:measuredHeight>
@@ -119154,7 +119154,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b45ddb9e-cb2c-4adc-90d0-1bdc7016a149">
+		<bldg:Building gml:id="bldg_8fd0304b-1678-4296-93b7-0478aae5e340">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7.2</bldg:measuredHeight>
@@ -119319,7 +119319,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a4ec4243-cb5f-4a0b-a352-e9464cae6960">
+		<bldg:Building gml:id="bldg_1acdb04a-f1c7-4fb9-b882-fe1d27bb7b97">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -120774,7 +120774,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_09a412bd-33cc-4470-980c-38bf2a5bd093">
+		<bldg:Building gml:id="bldg_0e48be9e-b602-4f69-8bf8-68d696947a78">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -125606,7 +125606,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2566d1a2-ef26-476e-be62-b6b87e3462f2">
+		<bldg:Building gml:id="bldg_72516950-bcbf-4f52-9142-0520a3e1b764">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -126389,7 +126389,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_acf25316-9f3d-40e4-beb3-3246f2a66dc0">
+		<bldg:Building gml:id="bldg_8bf04681-1190-4db6-b162-d34a3c6b5bc0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -127598,7 +127598,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_580257b6-7459-4d3e-a2b4-52f6bfd65d92">
+		<bldg:Building gml:id="bldg_fa9efebc-7bdf-4843-9481-a1c849605e45">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">10.9</bldg:measuredHeight>
@@ -127781,7 +127781,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e62be024-4e23-45b5-8539-60ecdd9102f8">
+		<bldg:Building gml:id="bldg_ebda2256-9822-4ca6-b6e6-4588dc22de77">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7.3</bldg:measuredHeight>
@@ -129166,7 +129166,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4aad37bc-5a22-4441-9970-9a3c380fa414">
+		<bldg:Building gml:id="bldg_c9c9839e-2c23-4948-b8da-1f3cb913e092">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -130406,7 +130406,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8cc20cc5-2a67-494c-aa6f-d0db6d847db0">
+		<bldg:Building gml:id="bldg_a959a03c-3f04-4143-be75-c6f604e11253">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">25.1</bldg:measuredHeight>
@@ -130554,7 +130554,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f37b40a6-e06a-4a2b-829d-50f7402e04e3">
+		<bldg:Building gml:id="bldg_5bbe8adb-1b44-4ac8-911e-ab4bdf4ca0ab">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7.3</bldg:measuredHeight>
@@ -130701,7 +130701,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_299e996d-57bb-471c-b15e-45eaddcf7c13">
+		<bldg:Building gml:id="bldg_88da913a-4c74-4485-aae4-17d9f02868ec">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -130911,7 +130911,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_293f2fd0-5c0f-45b4-bb14-067817667824">
+		<bldg:Building gml:id="bldg_66670d3e-85a8-4c13-9058-4fb72115e6d6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -131121,7 +131121,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f858804a-3763-4f57-9062-0f87071e7a06">
+		<bldg:Building gml:id="bldg_df8b8ab2-0f3b-4428-b597-212cc3826c92">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -131331,7 +131331,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2c85a432-6f90-4996-9f35-f42953b4757e">
+		<bldg:Building gml:id="bldg_16b9af21-fcf6-4bc2-80fe-ac68f293e488">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -132368,7 +132368,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_bfa1e7f2-5db1-402d-8bfc-cf51bd290fd7">
+		<bldg:Building gml:id="bldg_a9e9642f-c481-49cd-a560-47271ad2c774">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">11</bldg:measuredHeight>
@@ -132525,7 +132525,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7d085936-8407-484c-bd50-be7a2ef37d1b">
+		<bldg:Building gml:id="bldg_b4202aa5-d2f2-43f5-8272-53b7288633ad">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -132736,7 +132736,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_18fd5254-ed87-4ce0-954e-9d1e7221f6df">
+		<bldg:Building gml:id="bldg_4848d487-29b8-4198-b0d6-e248c75b1ec8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -132946,7 +132946,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4cc5076a-3db1-4931-9a6e-30f3b5549f8a">
+		<bldg:Building gml:id="bldg_56691bae-e7ea-4d35-b2ec-699decd38550">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -134057,7 +134057,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1c49812c-2940-4ab7-a245-2e75f0901340">
+		<bldg:Building gml:id="bldg_cfe8affc-7aa1-4c44-a4e4-6686988e88ec">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -134677,7 +134677,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b68b9912-c5cb-47aa-af29-7eaf2bd90f4f">
+		<bldg:Building gml:id="bldg_03d6d3fa-0eee-4f0b-8bc2-158e618f3150">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -134897,7 +134897,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6be8d14b-15fb-4b10-8de2-94465c2e9174">
+		<bldg:Building gml:id="bldg_7805daa2-fdc3-4468-95fe-af3a595db169">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -135472,7 +135472,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8a3e50c1-0e71-4282-8469-b9a01e0c0548">
+		<bldg:Building gml:id="bldg_818b19e0-92cf-445b-8607-09fcbcd3b5df">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">11.5</bldg:measuredHeight>
@@ -135620,7 +135620,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_298e2b0e-b15a-4a46-86a5-26a2a31cae93">
+		<bldg:Building gml:id="bldg_31c4fc97-e52b-4766-8958-ccce5cecb0bd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -135867,7 +135867,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8897a8a0-0463-4254-85e5-af017b10f76a">
+		<bldg:Building gml:id="bldg_a88ebeb8-2fc1-4e7c-bd4b-87e32690e0bd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -136837,7 +136837,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_52604f55-1ac7-4ee4-a2d7-fa039cb49714">
+		<bldg:Building gml:id="bldg_2eb6a6a8-d092-4494-98ca-edf513191c35">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -137448,7 +137448,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_090e4022-1e1d-4b6c-b52a-632149f22cca">
+		<bldg:Building gml:id="bldg_23abdee1-dc31-4942-9c69-e820b5f43801">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">14.2</bldg:measuredHeight>
@@ -137596,7 +137596,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_18d8580d-3fff-48a9-a3c1-1d3362af6efc">
+		<bldg:Building gml:id="bldg_ea8718eb-b6ae-4e46-9052-4b8c964e3aec">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -140230,7 +140230,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_618ad966-9344-4f2e-b049-70677af6c429">
+		<bldg:Building gml:id="bldg_0877d377-1571-4d81-8642-2f923f4ad6d6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -140476,7 +140476,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fab0e2a8-a7d1-43c0-9c0e-2165faebf79f">
+		<bldg:Building gml:id="bldg_da6fa5c2-e827-4dc5-8342-4cfd427ef84f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">16.4</bldg:measuredHeight>
@@ -140641,7 +140641,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_13aa6a98-c191-4d07-b226-bf3a10802d46">
+		<bldg:Building gml:id="bldg_22e3e137-b8da-42bc-afb6-42628fa7cfbb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -142642,7 +142642,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9848e30c-d4c3-41c5-894c-1854ab1d388e">
+		<bldg:Building gml:id="bldg_e792d544-69ff-4942-9b38-909e2842f003">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -142852,7 +142852,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8beab2d9-b401-4739-9a12-4af28f25cb78">
+		<bldg:Building gml:id="bldg_52624e14-483c-4499-bb1d-944b55e0f20d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -143062,7 +143062,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9efdf2f3-e7d5-4da2-ad85-1179b94310f6">
+		<bldg:Building gml:id="bldg_830aeadb-9bdb-4820-9dd9-fbc20bdeabad">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -143863,7 +143863,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1efce03a-46a3-4c50-8de2-9cc93eb74448">
+		<bldg:Building gml:id="bldg_f4108882-c62e-435c-83ef-9358c2e37921">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">17.9</bldg:measuredHeight>
@@ -144010,7 +144010,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_76997e6f-7d37-4ed7-9e90-087967fc423e">
+		<bldg:Building gml:id="bldg_4910f85a-8d58-4955-9f90-009827b4173e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -149118,7 +149118,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_88533e79-6f79-436f-91ec-27910921d5e9">
+		<bldg:Building gml:id="bldg_941698fb-1d6a-4346-8984-b4adcd3d1610">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -150970,7 +150970,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9f1968b7-501a-4fb2-b63d-12db2c62422f">
+		<bldg:Building gml:id="bldg_ce21c775-397e-4a62-8f51-3aef0ae2028b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -152799,7 +152799,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_cf82b7ac-1386-4c46-bc10-547129aa5488">
+		<bldg:Building gml:id="bldg_6eebcd00-bb27-405c-b846-3466b83d6654">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -153009,7 +153009,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9bc9c57e-67f0-42a6-841f-134188233503">
+		<bldg:Building gml:id="bldg_1d427f6d-9458-4109-80b8-61cbfadaa996">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -153229,7 +153229,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ab40e1dd-1499-42bc-a067-819259e72c68">
+		<bldg:Building gml:id="bldg_fddd0560-3714-4696-9294-0115f59a3f19">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -154194,7 +154194,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_91aeed20-06cb-4491-a799-67bc8381cd83">
+		<bldg:Building gml:id="bldg_54353b54-c338-4b23-8284-cda269f27534">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -154976,7 +154976,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fbb76639-9304-44f6-8f30-8df49f10b41b">
+		<bldg:Building gml:id="bldg_9a74bca4-db21-4e01-8c10-523f5a263f7f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -156482,7 +156482,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_58bbac44-c827-4235-848f-bc9319aa2763">
+		<bldg:Building gml:id="bldg_cca18e47-7420-452d-b140-0793c693b95c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -158550,7 +158550,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c196bbb8-7169-4a8a-a033-b416b82cdb76">
+		<bldg:Building gml:id="bldg_fc2dbb4d-4a09-4faf-84e1-53f51eba5bc4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -159042,7 +159042,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_96c9022b-f78f-4416-9deb-fff3e97423f1">
+		<bldg:Building gml:id="bldg_dec3a60f-9b90-4d57-b855-c72fa319bb02">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">13.2</bldg:measuredHeight>
@@ -159189,7 +159189,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6bd8d6e8-aeca-4a53-829e-a849ced5fe23">
+		<bldg:Building gml:id="bldg_3b5b5a8f-2e9d-4e5b-8a82-b58bfd426462">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -160238,7 +160238,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4b3038fb-8041-40c1-a77e-d85a94b5596a">
+		<bldg:Building gml:id="bldg_413aded3-8816-4e37-92e0-44207161ea88">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -160441,7 +160441,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ef8c8117-93d6-405e-943b-c1048f467f30">
+		<bldg:Building gml:id="bldg_3c1aed28-c08c-43c3-931f-fcd28afacedf">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -160652,7 +160652,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_42ec5358-f49e-45af-a760-bf00905c60b2">
+		<bldg:Building gml:id="bldg_7e44ad00-715b-473f-bdb6-604854590e77">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -161245,7 +161245,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_613859dd-6c2e-469c-92d3-a7aee930e638">
+		<bldg:Building gml:id="bldg_109bdad2-1ea8-44d1-96ec-5f3b0c1ca625">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -161783,7 +161783,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6a0c11fd-33bb-40bd-abb3-79743649ae7b">
+		<bldg:Building gml:id="bldg_1e65cff4-5fed-4f74-b437-ec6f03412a7c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -161994,7 +161994,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_838e5c66-5883-4b29-85d9-2d67dfe0169f">
+		<bldg:Building gml:id="bldg_1f359c8d-5ad0-4484-a426-38c3a2465338">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -167269,7 +167269,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7e332c10-16b6-4253-b87f-046a26da6357">
+		<bldg:Building gml:id="bldg_b17e5a0b-9c80-4522-a4eb-6547072d2c99">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -170912,7 +170912,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_26821fc8-5138-4166-812a-3afcbc704742">
+		<bldg:Building gml:id="bldg_799c9a94-76ad-40a9-a058-158c5d24f3d5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.3</bldg:measuredHeight>
@@ -172185,7 +172185,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ee929ac7-3e12-4449-9fc0-5415877a3cd2">
+		<bldg:Building gml:id="bldg_478dfe24-aa27-4d0c-ae51-527d963305bf">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -172405,7 +172405,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fe84f8b0-59ce-4b4a-a2b7-a69a31992024">
+		<bldg:Building gml:id="bldg_e8ad5161-9772-4fe4-b777-57a4da05c12b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -173408,7 +173408,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_530e9cb1-2589-4507-aed7-2ac2f189cad3">
+		<bldg:Building gml:id="bldg_127b0ce1-8046-4ae2-af3c-e450ce3eaa7d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">11.2</bldg:measuredHeight>
@@ -173911,7 +173911,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d791ae91-b644-4384-926f-a2c72c7badb2">
+		<bldg:Building gml:id="bldg_16526754-966c-41ad-adad-6de4a6399951">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">6.8</bldg:measuredHeight>
@@ -176714,7 +176714,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_44fbebfb-c303-4006-81c8-1f795ea9e324">
+		<bldg:Building gml:id="bldg_5eceda8f-7554-4567-bf5c-d5ef563bdf4c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -177698,7 +177698,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_922d1b27-7032-4bae-83dc-5e203e65a8d6">
+		<bldg:Building gml:id="bldg_4d8457ee-1a62-4b61-9131-20bcf8fd3baa">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">16</bldg:measuredHeight>
@@ -180382,7 +180382,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_bd8f5e60-ee9e-48d2-a279-781510751946">
+		<bldg:Building gml:id="bldg_a4e7d93a-7392-451a-a6a8-7e8cead35b1b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -183038,7 +183038,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e237b8b4-486b-45ed-b4b9-ad8a109c36ca">
+		<bldg:Building gml:id="bldg_91bad233-6dba-4429-a047-6cf61cfad924">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">27.3</bldg:measuredHeight>
@@ -183531,7 +183531,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f5ea4b76-e498-46b5-b545-2f45bba8dc33">
+		<bldg:Building gml:id="bldg_03aa2dfe-474c-4687-a5ca-035bc9d5f474">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -183742,7 +183742,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b1888932-84c1-40b8-b2db-e578fd7f20ba">
+		<bldg:Building gml:id="bldg_6ac8ff3c-cca6-49be-9416-dc81f81b76ec">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">10</bldg:measuredHeight>
@@ -183890,7 +183890,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ba99f15e-f55a-4dd1-84b9-8bb80cef5744">
+		<bldg:Building gml:id="bldg_0afe8ac8-c249-4ddf-9026-1cf1a8b87797">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -185562,7 +185562,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fa778ecf-9432-4618-82f9-9dfecfa9425f">
+		<bldg:Building gml:id="bldg_d56d671d-ebc1-4d5b-a717-30884da2daa8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -186781,7 +186781,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4adf5b0e-cfe4-4428-b676-597780f6502c">
+		<bldg:Building gml:id="bldg_d36367d6-823f-4fc0-836c-8ee169a2265b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -187383,7 +187383,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b6337382-8d37-4825-9790-5000aa0fdaae">
+		<bldg:Building gml:id="bldg_5ddff41a-7872-49e5-ab33-992df2d87bf5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -190082,7 +190082,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_41fb3ad9-39c2-4df9-9638-c9ff660a4cbb">
+		<bldg:Building gml:id="bldg_3503e985-54fe-4f85-85d1-92c9177e7cb5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -190292,7 +190292,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b02f1fd8-ef64-45d1-b999-f9c3a6d6cee9">
+		<bldg:Building gml:id="bldg_081573cb-3d9e-4972-9432-bffa97b5006d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -190923,7 +190923,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2fa433de-3951-4450-b8e7-0edc8ef94b40">
+		<bldg:Building gml:id="bldg_a9178b00-8cdd-4011-804b-816ab42caa25">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -191134,7 +191134,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c89bd9c1-7282-45bc-ab92-eb58c4897123">
+		<bldg:Building gml:id="bldg_d57e70ce-a825-4c47-9e77-c9e8dd2976ca">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -191628,7 +191628,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_85f7c7d1-4c1c-4b48-a7f7-5cd0e8430d71">
+		<bldg:Building gml:id="bldg_a2eb73bd-0767-492a-a4d3-4b08bb7b0756">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -192798,7 +192798,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7c1642f0-8159-45ca-8157-02bcd8b40a6b">
+		<bldg:Building gml:id="bldg_4845be0c-988b-47bd-b06c-cf2cab0aa655">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -193736,7 +193736,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2fdfc078-3775-4cd2-a0ad-62bc577c10d3">
+		<bldg:Building gml:id="bldg_b4b70184-b8c4-4d4b-b8d6-e7079ccaec22">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">12.5</bldg:measuredHeight>
@@ -194886,7 +194886,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3cc26049-1370-451e-b646-0a2ba7a07cff">
+		<bldg:Building gml:id="bldg_77c91feb-d9b4-456d-af56-d220ddc41ea4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -195889,7 +195889,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7f0500d7-0f20-41f5-853c-9e4de2e93d62">
+		<bldg:Building gml:id="bldg_e7ca661d-ed9a-467e-a538-04b117c7d1f7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -196519,7 +196519,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_34fed9da-e18b-436b-8a6a-01e317c597da">
+		<bldg:Building gml:id="bldg_a283b253-8511-4577-a09a-b467b47a160c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -196729,7 +196729,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f2d635fa-ba52-4fa5-8b57-0a63c00d2438">
+		<bldg:Building gml:id="bldg_3d3d3a16-c49a-4691-807f-4d90b24302ce">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -196949,7 +196949,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_af822dcb-3911-4b58-85ee-6f23cf3a8312">
+		<bldg:Building gml:id="bldg_f8dc3403-7eb5-4efe-b7a1-82df01fe67fd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -197843,7 +197843,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6066bb5a-ce8d-4f1b-8829-53d750cca3ce">
+		<bldg:Building gml:id="bldg_2b36b1c9-48ce-490d-985c-62162e54388d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -198053,7 +198053,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c44cfb91-cfa1-40e2-9b67-b3f0dad4792e">
+		<bldg:Building gml:id="bldg_05ffcc0b-b586-4cee-98d7-81a3c3100fae">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -198587,7 +198587,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a588e172-b203-4eaa-b628-9ce3eba49381">
+		<bldg:Building gml:id="bldg_76bf8ee4-a3c1-418e-8d8a-de99f61fdd75">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -198797,7 +198797,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_71138669-a376-4921-9de5-4fcd947b0872">
+		<bldg:Building gml:id="bldg_20bbb0a4-00fc-477c-b9a1-452e1664ca4f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -200424,7 +200424,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_be6e20c4-2918-43da-9ac2-d8929affa40f">
+		<bldg:Building gml:id="bldg_cfdaf859-bc89-46a3-a866-945a8bf53459">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -202809,7 +202809,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1b2b1335-47cf-40a3-98af-efa81e3edba8">
+		<bldg:Building gml:id="bldg_a2504d72-36dc-42c2-b069-8c60d8202db8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -206417,7 +206417,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ad19dc7c-bca9-49b9-9d32-83eff9398ba0">
+		<bldg:Building gml:id="bldg_13fe3b87-2435-4bef-bf2e-0d119f8f1ca5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -210283,7 +210283,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b2fd4a0b-1ceb-421f-a402-2b1181eed073">
+		<bldg:Building gml:id="bldg_0a6381fe-cd29-42f8-8e36-af247eae3dcb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -210494,7 +210494,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_014f253c-efe3-42c8-9bd2-4725c305172d">
+		<bldg:Building gml:id="bldg_e0e3a7f3-6128-4626-b98c-2e8e6bf2db60">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -210704,7 +210704,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d2c15784-74eb-4646-9122-6731d9793c4c">
+		<bldg:Building gml:id="bldg_297e8d28-4e83-42ae-9aea-013416c42be9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">7.9</bldg:measuredHeight>
@@ -212025,7 +212025,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_aefbe91b-aac9-40ce-8ac9-390d56b9f844">
+		<bldg:Building gml:id="bldg_d250b82f-eae3-447a-8a9e-3c12874baa3c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -217084,7 +217084,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_cd054347-246f-44dd-9c88-cc6f3e2a8ab6">
+		<bldg:Building gml:id="bldg_513ab378-d761-4a0b-9510-6f9860ff1991">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -217312,7 +217312,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9b2ba0e9-a823-4620-9f6c-9f4e6ca93c16">
+		<bldg:Building gml:id="bldg_04d506ba-0274-4616-afd6-2bd994802aa6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -217958,7 +217958,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_33a89bed-afe3-4b6d-874f-382c7bd803d6">
+		<bldg:Building gml:id="bldg_53de63a5-b01f-467c-b829-a8da4b161f2e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -218771,7 +218771,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b3f97936-628a-45a5-903d-1107bd854158">
+		<bldg:Building gml:id="bldg_247244c2-3b5d-4fdd-8c36-f70318bc3f43">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -221088,7 +221088,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7342cfb4-e4c7-4694-8592-ec8b4e08570d">
+		<bldg:Building gml:id="bldg_166c8967-27b9-46a2-8cdd-6047eca99896">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -222072,7 +222072,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e34b2cec-1ee6-4788-959d-da46ab15a74f">
+		<bldg:Building gml:id="bldg_69fd1bdb-609e-48b5-9407-5c57ce33b221">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -222948,7 +222948,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1f6843d3-e608-49fe-84bc-a044ee1b09e0">
+		<bldg:Building gml:id="bldg_6708f862-f6fe-4660-b27f-0a1ba766c920">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -223525,7 +223525,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8e961f30-b32c-4019-bdda-f66e0e82239b">
+		<bldg:Building gml:id="bldg_0ff9eecf-015e-4ab3-8011-a1d106c08a1a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -226866,7 +226866,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fb1be4f0-824b-4020-a8df-3eb461e328bf">
+		<bldg:Building gml:id="bldg_a8b2d19c-6487-45c5-ac45-e0758f074bb8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7</bldg:measuredHeight>
@@ -227014,7 +227014,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ce01c0b4-a7f2-4c76-ab00-862126e7cb42">
+		<bldg:Building gml:id="bldg_cd55c735-de9e-4573-8438-529c75a859b9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -227224,7 +227224,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7334a845-eb8f-4599-bb98-cfa3889a165f">
+		<bldg:Building gml:id="bldg_e5db1e6d-87e3-460b-8fc3-c4aff3f61bfe">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -227979,7 +227979,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_890a173a-1d01-4877-9ea4-085cb6358a8c">
+		<bldg:Building gml:id="bldg_16c6e364-9da2-483f-b72e-c53dafeb99a1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -228189,7 +228189,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_98ab1287-a0c6-449e-96df-55fb93895007">
+		<bldg:Building gml:id="bldg_a4809dc5-33aa-415d-b903-30c844d3e4cd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -229100,7 +229100,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f8846ad9-c721-4b77-bd11-f313d70904d8">
+		<bldg:Building gml:id="bldg_65cbc0fd-d86e-4197-9d44-093ca256d08c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -229668,7 +229668,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_798b8d9a-769e-4428-9ad6-619525c5680c">
+		<bldg:Building gml:id="bldg_63364c34-d04e-4ccb-89f0-244c1cd05e3c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -230324,7 +230324,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_81f526d7-d1c3-4f6e-af00-f571e4fa47b9">
+		<bldg:Building gml:id="bldg_0a4cc1cb-dc87-45a6-a3c1-2d08b9a2ef43">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">12.5</bldg:measuredHeight>
@@ -231581,7 +231581,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5f93a457-4e0a-4c02-ac08-5a804c868759">
+		<bldg:Building gml:id="bldg_43f0485e-92d5-4c06-82ff-8f84fe5fa90c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -232754,7 +232754,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4ea720ba-e767-43ae-935e-1b319c9da497">
+		<bldg:Building gml:id="bldg_f8238716-c5ab-43ee-8d7e-0a8394721bc3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -234219,7 +234219,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1e403e7a-6f59-4543-8588-6918b84173b0">
+		<bldg:Building gml:id="bldg_e2737924-fd97-4170-b778-da503603b219">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -235463,7 +235463,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_61918a62-f3d2-4bcd-afd9-7fac33509897">
+		<bldg:Building gml:id="bldg_5f9b2b86-316a-4591-8b4b-f2c7eb9ceb77">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -238265,7 +238265,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e2b16cef-cf86-4ec2-aac7-f1fcbacf7d17">
+		<bldg:Building gml:id="bldg_f3555cb2-fb09-4cca-a02c-e103cc83e5d8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -239188,7 +239188,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ffd0a70b-169d-43e2-b200-6e93da455208">
+		<bldg:Building gml:id="bldg_a5153c8f-42e0-4f8c-ab07-6880b3724381">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -239781,7 +239781,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3821c2ba-fb02-4388-a152-b0a27ac2dc99">
+		<bldg:Building gml:id="bldg_47fc1b2f-9180-41e4-a8e8-49bb214fe5ab">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -239992,7 +239992,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8bd51950-dfcf-43c4-b016-780fa2ab9848">
+		<bldg:Building gml:id="bldg_3aa3ab00-ef82-4ff8-bada-f47a6d0dda68">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">9.7</bldg:measuredHeight>
@@ -241790,7 +241790,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_78da0d7b-77d5-4b90-815f-f529c9ef6b43">
+		<bldg:Building gml:id="bldg_75fb1d74-f65c-4d81-b685-2625ee0d519c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -242001,7 +242001,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d519308e-5c93-452e-8248-452dd6d43b88">
+		<bldg:Building gml:id="bldg_16f58a48-5ee5-4103-88c9-43919231a9a2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -242229,7 +242229,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1536dd5b-a914-423d-999f-eb86b2392264">
+		<bldg:Building gml:id="bldg_5c463074-b66e-48c0-a853-7a2d6333e9be">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -242440,7 +242440,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c382757a-cde6-48af-920f-c4bd3e60be6c">
+		<bldg:Building gml:id="bldg_b89c8d1f-39c3-47c0-a7e9-2e0ce729e710">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -242650,7 +242650,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5cd16cfd-0e0a-4efd-a191-5ea5d60cca80">
+		<bldg:Building gml:id="bldg_fd5a91f5-214d-418d-8c29-b734c6926a09">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -242861,7 +242861,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_dac0aa59-f185-4868-813a-952c591b8c58">
+		<bldg:Building gml:id="bldg_9fc953df-dc66-4ca6-8edc-cfa4cb3356ab">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">9.4</bldg:measuredHeight>
@@ -243931,7 +243931,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f764a5f4-8d39-4415-bc32-df65470b494e">
+		<bldg:Building gml:id="bldg_54bd4af4-0371-4d7d-8509-b507daedaf56">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">10</bldg:measuredHeight>
@@ -244915,7 +244915,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_803a3d40-d3cf-46bd-bf8e-e8c368d98d31">
+		<bldg:Building gml:id="bldg_e90083a0-2b3a-44a5-90db-2716835ab076">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -245859,7 +245859,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1bed2dba-3004-4a38-bb95-640c04fa7ce7">
+		<bldg:Building gml:id="bldg_b33aeca5-df13-410d-936c-458f925930ab">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">33.3</bldg:measuredHeight>
@@ -246007,7 +246007,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ddbf7740-8ba9-4cfa-80ca-a86b55ea96a4">
+		<bldg:Building gml:id="bldg_4ef664bc-bcc4-44eb-8147-e8a5b0811370">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -247368,7 +247368,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d75cc60d-5303-4404-aa0e-3036fbb86132">
+		<bldg:Building gml:id="bldg_7dd50a79-0db8-4cda-99cc-6eeb4096d73a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -247844,7 +247844,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_922f0b86-c31b-474f-820d-fbefcbd326f9">
+		<bldg:Building gml:id="bldg_319efd78-d87a-4659-a56f-f8202f1fa2f3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -248478,7 +248478,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_19a3c502-5792-4fa4-8df3-8cd0c66d401d">
+		<bldg:Building gml:id="bldg_a2c2db4b-a55c-4743-b7e4-2debbc25eb19">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -249803,7 +249803,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f16ef2e1-584c-4caa-ac95-a0b087e2522c">
+		<bldg:Building gml:id="bldg_788bf5a0-c88a-4e46-8a95-f8ec0d9851b7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -250297,7 +250297,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d087141a-2f80-4d61-9e81-78e2951f925a">
+		<bldg:Building gml:id="bldg_b824ad06-73f3-4007-8745-a6bda630a7f6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -250507,7 +250507,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b0a6ca7b-baa0-4411-a85a-8f341152ee3f">
+		<bldg:Building gml:id="bldg_cb495149-7196-4c96-bb08-0e63d6c8ddc0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -250718,7 +250718,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1fcd08a6-66fd-4017-90e8-b62b094281b6">
+		<bldg:Building gml:id="bldg_f1f379b3-60b1-4177-9ff6-acc58e5f8588">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">9.1</bldg:measuredHeight>
@@ -253360,7 +253360,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9e2d878b-e94b-47fa-84db-40b4a909aae1">
+		<bldg:Building gml:id="bldg_b263bf40-28b2-4cf4-9afb-5d6258307f19">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -253570,7 +253570,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4f9b28d6-9f74-43a6-854c-4c6d801253bb">
+		<bldg:Building gml:id="bldg_7ec30b4e-dcc7-4a4b-bbc1-6f1050859353">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -253790,7 +253790,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a8b2eb41-693b-4e13-9f9b-972d98210e5b">
+		<bldg:Building gml:id="bldg_671b49b6-d948-48b9-839b-05b1f5f35a64">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -254001,7 +254001,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5b42082b-b6ab-4dca-ad8d-fb4eadd77822">
+		<bldg:Building gml:id="bldg_0b186b9d-af75-4aba-b571-a140c31a1b62">
 			<gml:name>台東三筋郵便局</gml:name>
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
@@ -254213,7 +254213,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b9461f18-5ec4-47e3-8c08-7de100d1cd01">
+		<bldg:Building gml:id="bldg_999b057e-9f80-448b-8582-b6d9e7d726f1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -254424,7 +254424,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_57a1d71b-f0e3-4a66-b567-bacf6bb2aa1a">
+		<bldg:Building gml:id="bldg_bddf1b3b-62ce-4f66-a1d7-6fa855efe15c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -256174,7 +256174,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6261d514-8a5b-434f-b889-cc56d7366398">
+		<bldg:Building gml:id="bldg_5d961373-6de3-4b8b-a2a8-68cdabd6adda">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">13.6</bldg:measuredHeight>
@@ -257477,7 +257477,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_59845f7b-6dce-4eec-924e-e7a53ca25ec6">
+		<bldg:Building gml:id="bldg_6b59ea8d-9628-4bca-acc0-7ac1be1f7d1c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -258888,7 +258888,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_863a1665-52f6-4cb0-9870-e017cdf01032">
+		<bldg:Building gml:id="bldg_d73c5ced-b952-4da7-be70-1596c724934d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">9.3</bldg:measuredHeight>
@@ -260425,7 +260425,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3d931fc9-aade-425f-91e2-fe4ee5fe66c6">
+		<bldg:Building gml:id="bldg_e3bc7ba8-f073-44db-b5d5-d2f37d5a3266">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -260635,7 +260635,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ed98229f-ddc6-40f9-9c4c-18b9d6fbed0d">
+		<bldg:Building gml:id="bldg_5a3af5df-1c71-4ca0-94fb-34fbda32dfab">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -261781,7 +261781,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7b5e9e65-0c56-40e1-a604-63643afad8a0">
+		<bldg:Building gml:id="bldg_3afe7aeb-6672-4ca5-8cab-aa3e05c4a772">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -263029,7 +263029,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_98fa4296-1300-4a36-b43d-a79b4379cb87">
+		<bldg:Building gml:id="bldg_ff10e02f-45e0-4d8b-8a3b-57b479423eec">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -264111,7 +264111,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_cc11a1cc-afef-4e28-89f4-13218f37e627">
+		<bldg:Building gml:id="bldg_d3922d80-6402-4729-a593-db58dea2c63a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">11.6</bldg:measuredHeight>
@@ -264258,7 +264258,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ab74cfa7-5a95-41ee-9829-e010c2f4d132">
+		<bldg:Building gml:id="bldg_323191b8-ef82-4be7-a5d2-bd0787b24547">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -266006,7 +266006,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_85ddc5f1-0859-49a4-95b3-01e7c20ddf7a">
+		<bldg:Building gml:id="bldg_24c63634-e29c-48ef-b675-c3d0bceed787">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -266636,7 +266636,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c4290286-4ac7-4c41-8091-1ce6c65f5fdd">
+		<bldg:Building gml:id="bldg_fd523ffd-71df-4f8c-a1d6-14196f5e7031">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -266847,7 +266847,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3c1f3483-5856-4857-a791-d1a0c50f2677">
+		<bldg:Building gml:id="bldg_d7767e1b-1fd1-4cca-ab55-01627904b493">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -269579,7 +269579,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5c1ffe8f-0c4f-4331-b2cb-92088d8e36ff">
+		<bldg:Building gml:id="bldg_be59aeb0-d5f2-4d7e-9044-3c5371bc2560">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">27.4</bldg:measuredHeight>
@@ -270146,7 +270146,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b04b2e6d-cade-425c-92bc-30d8ffc059b6">
+		<bldg:Building gml:id="bldg_8f181e15-4a80-4d48-a1f5-b8d2b2da365c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">11.9</bldg:measuredHeight>
@@ -271572,7 +271572,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9c315230-abee-441b-84f1-6a8b4bb34382">
+		<bldg:Building gml:id="bldg_cb9636f6-908b-4fcd-b2df-1d6c2837c836">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -272785,7 +272785,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_740414ad-e56a-426c-a57f-55a5f6ac2024">
+		<bldg:Building gml:id="bldg_03058492-76d3-4a15-a1b3-94e2b1657045">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -274686,7 +274686,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_28deb78d-7b21-41ed-a209-56ff3272cdc1">
+		<bldg:Building gml:id="bldg_c6216679-e5de-4aca-9739-6bac938a526b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -275360,7 +275360,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0a6027b7-3d23-4f1b-8d0a-0a7edb57efe8">
+		<bldg:Building gml:id="bldg_e8aa88ea-1544-443f-a527-d9fffef780a8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -275571,7 +275571,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4ec2a161-8bdf-4476-90c2-c730a3f156cb">
+		<bldg:Building gml:id="bldg_ddb3a03f-76e3-48eb-a5ed-b2ad05c08296">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -276083,7 +276083,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_bf5446b0-b0b7-4edf-9b6c-9f89e34d6498">
+		<bldg:Building gml:id="bldg_2f15bfd3-501b-4a47-8fdc-2ec9e62b1b0a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -276294,7 +276294,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2da902ea-b63e-4c18-a0ac-17978c99019d">
+		<bldg:Building gml:id="bldg_c2e9e4e9-c9b1-4195-af1e-9c924d10c14b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -277134,7 +277134,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4d6aa530-f9aa-4189-9876-dd79c09ac91b">
+		<bldg:Building gml:id="bldg_bd422f97-1940-46ac-a1af-30bd473cb314">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -282803,7 +282803,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0d2ff51c-6501-4c98-ac56-eb2bb10084a8">
+		<bldg:Building gml:id="bldg_02703542-23d5-4d41-b9c4-23998a811caa">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -283013,7 +283013,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_67a3f5aa-3d17-4ede-a9a7-bd592fc2afd5">
+		<bldg:Building gml:id="bldg_556c1c70-36b4-4c6a-b584-07fe36c0952d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -284289,7 +284289,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ce203cb6-67d9-4d37-bfa0-fba1969a1b0c">
+		<bldg:Building gml:id="bldg_44ca2510-423e-46bb-a3d3-cfcaf7e8b240">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -286217,7 +286217,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c899498d-09f4-444e-8ba5-23f396c627d4">
+		<bldg:Building gml:id="bldg_0a2c82a6-90ff-437f-9f7b-8ef2302784f1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7.9</bldg:measuredHeight>
@@ -286364,7 +286364,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_eeeef6cc-1804-4645-b499-31f82d333293">
+		<bldg:Building gml:id="bldg_76bfe56b-edb2-418e-931d-21a8f0adccea">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -287155,7 +287155,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_aff19edf-597d-4d47-aee2-a55f69a0ceb5">
+		<bldg:Building gml:id="bldg_52f3d841-e0c6-402b-92e2-34c855ff260a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -287965,7 +287965,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_26a7abff-52d4-426b-81af-11acc3d571d9">
+		<bldg:Building gml:id="bldg_57a3656b-34b8-4b06-964c-41c57e895113">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">17.1</bldg:measuredHeight>
@@ -288693,7 +288693,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_df235bb1-f8c3-41ee-87a7-822dc7b16bb8">
+		<bldg:Building gml:id="bldg_66171660-3043-458c-b6ac-2e64dbe91eb1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">20.1</bldg:measuredHeight>
@@ -290405,7 +290405,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_cc3b8701-415b-478b-8480-d04908262b24">
+		<bldg:Building gml:id="bldg_d95a6b0e-384f-439e-8717-72e2530b17b2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -292383,7 +292383,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_98ee9f30-5ed3-44b3-a37d-3a42b53c1ba5">
+		<bldg:Building gml:id="bldg_ceab8bd2-11a8-46ba-8457-f0e8c06dd970">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -292630,7 +292630,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b2de20a1-d286-46d1-ac2d-4f85969f875f">
+		<bldg:Building gml:id="bldg_104bfe1a-70a4-4caf-9b4e-00d0f8fc5820">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -292841,7 +292841,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_56681d6c-14b0-4431-980f-38c8e56ddfd1">
+		<bldg:Building gml:id="bldg_30427968-f720-4e17-a3ae-742f02937934">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -293317,7 +293317,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3cbb10da-d6c5-46db-a2bc-2ebe44d44f3d">
+		<bldg:Building gml:id="bldg_6da85ca3-7b5d-4916-8068-adcbd72c257b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -294873,7 +294873,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d8ae8aa2-fcaf-4827-b216-f77328d0fc34">
+		<bldg:Building gml:id="bldg_8b5d2045-9e1b-4415-83c1-191980ea235b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -295083,7 +295083,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_337dc69d-e8f5-40a9-8e46-b2295e1aa35e">
+		<bldg:Building gml:id="bldg_b3b22bbe-e4f2-40e6-b862-aedc91bb26d2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -295294,7 +295294,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0dcaf9e8-9293-470d-9900-e271cfdf7390">
+		<bldg:Building gml:id="bldg_b3e5fcf0-08fb-4eb8-8305-f9b6aa5d862d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -295540,7 +295540,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c73b821a-e0b9-4bb2-b5e3-86f770b2ab53">
+		<bldg:Building gml:id="bldg_eee4fba5-eb39-42de-9202-d06d02d1588e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -296016,7 +296016,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0be08a44-1c21-4feb-a4b2-e3ae7122c397">
+		<bldg:Building gml:id="bldg_447e8519-2f26-463d-91cf-a13d40345799">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">11.3</bldg:measuredHeight>
@@ -296173,7 +296173,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d930282c-1adf-402d-825a-77091f52fc67">
+		<bldg:Building gml:id="bldg_d8968aff-2ae3-4c4c-bde6-35d023b64330">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -296384,7 +296384,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_052ffa5a-915d-45d0-9554-d932baae5313">
+		<bldg:Building gml:id="bldg_0ccc985c-0771-4e88-924d-192655fbaa93">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -296594,7 +296594,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_340ac913-7bc6-4565-baf9-66546090f85f">
+		<bldg:Building gml:id="bldg_a90ad3fa-d4ef-4274-9086-dac7e8206b0e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -298158,7 +298158,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f8d1105a-9feb-4005-a086-5104668f4534">
+		<bldg:Building gml:id="bldg_144148ae-5bae-4855-aafd-ec6e20febbbd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -300100,7 +300100,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4e820b54-2ad9-4aa2-828f-3af366e78a43">
+		<bldg:Building gml:id="bldg_235e670a-92bd-4138-8f11-e2baf2e9c6b8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -300939,7 +300939,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5ff0fc07-a1c2-4548-ae22-598fe66c19b7">
+		<bldg:Building gml:id="bldg_6d3fbe38-f342-4094-9b13-a7443216f773">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -301149,7 +301149,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2a430b20-7dac-46ec-9aef-d8ee960eee4d">
+		<bldg:Building gml:id="bldg_c2fe198b-91c0-4399-a508-57fa1a5b3e95">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">5.8</bldg:measuredHeight>
@@ -301296,7 +301296,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0445021b-c8a8-41a9-bd74-13c9f296c21b">
+		<bldg:Building gml:id="bldg_c745f587-228f-4d45-886f-7c9226334479">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">11.4</bldg:measuredHeight>
@@ -301728,7 +301728,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b425e90c-41b0-4533-ac7c-26323ca957ae">
+		<bldg:Building gml:id="bldg_7965e15f-18b9-42a1-b2a2-d312d856caba">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -302356,7 +302356,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2a9a0667-fa44-4e7d-ad9e-779bdc9c1574">
+		<bldg:Building gml:id="bldg_50219d2f-d796-49b6-b05d-6199b7b3b689">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -302567,7 +302567,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c5c1d08c-de18-40c1-90d2-0e9bcc1078de">
+		<bldg:Building gml:id="bldg_7a81614c-083a-4dfb-8dad-eea2445c2067">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -302777,7 +302777,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_84f77a72-4b2e-446d-ac10-0404e04bc90d">
+		<bldg:Building gml:id="bldg_4b33111c-53b1-478b-85dc-b8bbd821f361">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">9.9</bldg:measuredHeight>
@@ -302924,7 +302924,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1f07a5d1-21e9-4585-976a-88c0302adf51">
+		<bldg:Building gml:id="bldg_874441c7-980f-4f2e-ae6f-6447940fd20c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -303153,7 +303153,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1f2e3e1b-33a4-4ec1-bf2d-a52d7e23a62a">
+		<bldg:Building gml:id="bldg_161185f4-ef29-43ec-85e1-d72670d531fc">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.2</bldg:measuredHeight>
@@ -304065,7 +304065,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5ec00a9b-1691-4b23-91e3-95b293fe4e9d">
+		<bldg:Building gml:id="bldg_4a2ba3b8-06ce-42b2-bbbd-4c97e5fe3db2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -304275,7 +304275,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_eda432ba-594d-4a72-91f6-1b77641451e8">
+		<bldg:Building gml:id="bldg_b7c433e5-5cf0-4801-9792-2794aa4cd759">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -305565,7 +305565,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d45d55fc-7d17-4a38-9d0a-b6e9895e656d">
+		<bldg:Building gml:id="bldg_403a277f-3c12-4123-948b-916eae32e054">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -306629,7 +306629,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0c57d6bb-b683-411b-aa36-6ce33905f583">
+		<bldg:Building gml:id="bldg_33932343-183f-4192-b7b6-2a92c0dd5b34">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -306839,7 +306839,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e06c887a-485c-43c4-8e23-d8aed54612e2">
+		<bldg:Building gml:id="bldg_db863c28-b626-497b-9189-4ebaca44bf49">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -307049,7 +307049,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_19580287-c317-4e25-aa49-c6fc3cea6701">
+		<bldg:Building gml:id="bldg_e853a3d2-2e45-4810-9971-2ec3ec6d9e32">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -309672,7 +309672,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_192c4942-a42b-4255-bea6-9617ec43596c">
+		<bldg:Building gml:id="bldg_ade9fe6f-8ec3-4c64-9791-50ae133cf90b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -311029,7 +311029,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_cf21bdd7-0419-4759-9a25-0ac20eb2a8fb">
+		<bldg:Building gml:id="bldg_8f87888b-ddd0-4e93-b59d-d6a767b86dd8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -311239,7 +311239,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_223c7009-1f8d-4df9-9688-5eafdfeb256b">
+		<bldg:Building gml:id="bldg_376bd1ba-efd8-4229-8501-e80e344585df">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -311503,7 +311503,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3b99c86c-f60c-421f-b948-fbcd84d84c84">
+		<bldg:Building gml:id="bldg_99fa7363-ed85-4b2f-ad6e-e132b26656c9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -312114,7 +312114,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4f6b9f93-696f-43fe-956f-325507cefd47">
+		<bldg:Building gml:id="bldg_6ccd0b38-707a-42cc-be8b-04ee3d0c132d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -314276,7 +314276,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e0a6900b-66f0-458a-8de4-99fd2ee1d26d">
+		<bldg:Building gml:id="bldg_c5b8298f-45ad-44c8-9acf-db3427840e12">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -314487,7 +314487,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b15b67dc-a873-4fa4-92f9-ca411dc34d40">
+		<bldg:Building gml:id="bldg_aa5e3546-6787-4953-8059-1602d29333a6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -316033,7 +316033,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1e2d448c-6bcd-47b2-9e8a-a457f0e54910">
+		<bldg:Building gml:id="bldg_814c3df8-1ae5-49c1-831a-2bbd0c18edf9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -316896,7 +316896,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_015116be-adcf-4e3f-8604-f98bc941396b">
+		<bldg:Building gml:id="bldg_e0cb21dd-f3b7-4b2a-aa69-bbb4aafeb379">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -317107,7 +317107,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_222ab67c-c09d-48ed-9fb9-6c7164810948">
+		<bldg:Building gml:id="bldg_3bac0d15-bff1-402d-b644-f52c04deee65">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">9.7</bldg:measuredHeight>
@@ -317555,7 +317555,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_00f3f55b-700e-4c48-b43a-19e0e62eec44">
+		<bldg:Building gml:id="bldg_fb65226d-a9ba-4aca-a406-e7e2e40045f0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -317765,7 +317765,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c740a059-f2e7-4f68-85a5-1ccafe80d3c3">
+		<bldg:Building gml:id="bldg_ef8e5013-2e42-43aa-b3e2-2282200c6bcd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -317975,7 +317975,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d7b60269-03f9-4eb8-92a3-7aef839ca589">
+		<bldg:Building gml:id="bldg_f459a8dc-012c-4562-baf7-9e31ab5386b5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -318185,7 +318185,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d90257dd-f40d-4800-8204-6f8cd9435abf">
+		<bldg:Building gml:id="bldg_288f41b9-7125-4cac-8952-938248c9b544">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -319277,7 +319277,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8804e55c-83e4-4bd5-9d9c-8fce3dc76520">
+		<bldg:Building gml:id="bldg_15caf5f9-b083-4c61-8fe5-c8f5242ceb1a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -323220,7 +323220,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7f4b517c-b152-47e4-a4b3-489509e54232">
+		<bldg:Building gml:id="bldg_1c105d77-ee7e-4f66-a768-c874dccf56e4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">15.2</bldg:measuredHeight>
@@ -323367,7 +323367,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_944be93a-f2a7-4d8f-9b2b-0e119a30e047">
+		<bldg:Building gml:id="bldg_e5de4951-4916-4c4a-b40e-060813bc1e5f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">10.1</bldg:measuredHeight>
@@ -323915,7 +323915,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0ecdbd3f-a418-45e7-9098-d98a9250f669">
+		<bldg:Building gml:id="bldg_efa245fc-a567-498b-8ec4-b8fdeda32044">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">13</bldg:measuredHeight>
@@ -324062,7 +324062,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0e88105c-e85f-479b-9fe8-7351cd538459">
+		<bldg:Building gml:id="bldg_c5b9f97d-a837-4ff2-874e-adb668f0225b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -327056,7 +327056,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f6aba4f4-ab6a-4d03-a766-d68a12b9b356">
+		<bldg:Building gml:id="bldg_ba811014-5b84-48a8-a9ce-a11a4145e080">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -327266,7 +327266,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_59e385a1-78d5-41ff-8e00-5712576ac1d5">
+		<bldg:Building gml:id="bldg_9bc9de1e-09a3-4a82-af4b-7b3c1755ae4d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.7</bldg:measuredHeight>
@@ -327913,7 +327913,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b22c93dd-b630-431a-9a89-d6050cd63a10">
+		<bldg:Building gml:id="bldg_f3c0f9e5-a59e-4c93-9b29-4c4754e694ab">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -328141,7 +328141,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e0323c75-c48a-404b-9043-c25d36cd6feb">
+		<bldg:Building gml:id="bldg_c9b95dbc-3a93-4e72-b937-4259be62f453">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -329179,7 +329179,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_da53e42b-ff06-45c2-8806-e47fcf39d119">
+		<bldg:Building gml:id="bldg_1cfe12cf-5908-493e-8cfb-94fd3f64b0a1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -329407,7 +329407,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ce9d875c-6559-4399-bca5-98a270bda677">
+		<bldg:Building gml:id="bldg_a21d6bd7-abed-40b5-8e2d-166d527682fb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -331604,7 +331604,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_096beace-ce6b-4b91-a9d8-43391afe9edc">
+		<bldg:Building gml:id="bldg_88fe8e2d-0f0f-4318-96d9-8f5b24bc3163">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -332534,7 +332534,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8e7ede9c-505b-4806-a96b-ac5149d5b799">
+		<bldg:Building gml:id="bldg_c65e1a29-7676-4217-a788-4cee28f30b81">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -337974,7 +337974,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4c08da17-85f7-43a9-9f95-3e9ef860dac6">
+		<bldg:Building gml:id="bldg_10019048-4ec2-4047-9d04-f298052f0aca">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -339431,7 +339431,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_843806bf-0641-4d9b-8318-15a2e0a49967">
+		<bldg:Building gml:id="bldg_6d3977f9-b077-4a37-9ff2-e3411a20c4d6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -342357,7 +342357,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5a5ee660-7078-4df0-92bc-fb078c1b1622">
+		<bldg:Building gml:id="bldg_fe3317cc-5dd2-4f4b-b3dc-e676e842f69e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -343111,7 +343111,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_843ddce1-0656-43b5-9184-17a6a8fd4ce2">
+		<bldg:Building gml:id="bldg_4f322d3d-f86a-45e9-94ec-e99126108b5e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">6.7</bldg:measuredHeight>
@@ -343622,7 +343622,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a2ceac2d-7474-4476-bb06-874dcac200e1">
+		<bldg:Building gml:id="bldg_537fe297-331b-4cd4-8343-ff9d950ef75e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -344462,7 +344462,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1d1434e7-df39-4db6-9f3f-a47b8895ed1e">
+		<bldg:Building gml:id="bldg_644ef296-128a-46d9-af97-cd1f37a4f081">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -344673,7 +344673,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_61081cd4-8535-43a5-a05b-a24d8ccb1293">
+		<bldg:Building gml:id="bldg_17abf32b-22ef-4be7-b941-df3de01868bb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -345504,7 +345504,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f82f7d7a-2f6d-4586-9310-8a6314b4450d">
+		<bldg:Building gml:id="bldg_2f33b40f-1b5b-4ab6-9a7a-98924bfd301d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">9.9</bldg:measuredHeight>
@@ -345652,7 +345652,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6c74e0d8-c1d2-4479-a445-430093877c0b">
+		<bldg:Building gml:id="bldg_83928dd8-2d42-4c59-bf36-6a7b55a634c5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -345863,7 +345863,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_90531430-8fcd-47a7-bcae-5f27f825c34e">
+		<bldg:Building gml:id="bldg_114ca349-38ef-478f-95f6-e845e9afda47">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -346091,7 +346091,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2d0ed187-d705-4daa-801d-bda1ed341da4">
+		<bldg:Building gml:id="bldg_0e5bec11-4e5c-4aad-8814-0366a2d01fe7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -347028,7 +347028,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_810e4775-6b4c-4f0c-ae95-0f5c8c4949ca">
+		<bldg:Building gml:id="bldg_ad32efaa-2fa4-449b-9a2c-6da578dcbcae">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -348348,7 +348348,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_202c4596-511f-495c-b125-a3b5bdfd0282">
+		<bldg:Building gml:id="bldg_3556f4e2-dc4e-4486-ba45-1c33956b8cbc">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">23.2</bldg:measuredHeight>
@@ -348832,7 +348832,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ecf5ff18-5431-42cf-a3e5-9361c4e1b4f3">
+		<bldg:Building gml:id="bldg_dd6e44e1-2fe2-4f15-bb43-854c248308bd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -349043,7 +349043,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fe34e5a9-c768-4134-929e-4925e60083c9">
+		<bldg:Building gml:id="bldg_f6891b5b-ea95-4b83-9710-b200d9b49ae3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -350144,7 +350144,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b44b1d11-9cd2-4a5a-88a5-fd7b29330f90">
+		<bldg:Building gml:id="bldg_da2ac4c2-1a8b-498a-bbdd-162031e3be7c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -353394,7 +353394,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6c927000-52c4-4f0a-8d79-a1fe559d7074">
+		<bldg:Building gml:id="bldg_acfdf6b9-68d5-4f27-abaf-ba53b285e36a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">18.1</bldg:measuredHeight>
@@ -353823,7 +353823,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_030ec550-24c0-463f-8611-c4a718ad55db">
+		<bldg:Building gml:id="bldg_80a18a3b-fa69-4b28-a03d-f0a8adc72daf">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -354034,7 +354034,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5889a786-b5a2-4405-b137-19cefa078439">
+		<bldg:Building gml:id="bldg_07ea682d-3963-4d70-acb6-1bcc23824971">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -354707,7 +354707,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6bacb853-f9fa-45e4-9bb2-29f77219f6df">
+		<bldg:Building gml:id="bldg_87dba086-5430-4a30-a83b-9051314674b7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">21.7</bldg:measuredHeight>
@@ -354908,7 +354908,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_895745dc-9b24-4a2e-85ec-10384990ff8f">
+		<bldg:Building gml:id="bldg_f56568c7-7812-496c-b54d-164586531d87">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -356788,7 +356788,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_511e7c50-9fee-4d35-bf59-19621e228d06">
+		<bldg:Building gml:id="bldg_f0c7ed4a-aa65-4ad0-b055-58590ecdc3d6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -357320,7 +357320,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e34ac64f-6fa3-41df-b296-7e9c01ba5351">
+		<bldg:Building gml:id="bldg_38a42c87-87d0-404e-b775-823dcf3683b1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -357858,7 +357858,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_227ee8ec-f072-49db-8ff9-23445f2aaa8c">
+		<bldg:Building gml:id="bldg_667e689f-4db2-486f-a750-412a6e919769">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -359040,7 +359040,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_58395b23-f00a-4344-88c8-3be7523e13eb">
+		<bldg:Building gml:id="bldg_172c4463-9dcc-40d6-9c99-03929334e9d6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -361705,7 +361705,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a359c507-738a-43aa-b747-071f56e72411">
+		<bldg:Building gml:id="bldg_fd16cd73-7a8d-4a9d-a45e-5c15eed711ff">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.4</bldg:measuredHeight>
@@ -361852,7 +361852,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f06c163a-ea4d-4887-8827-a07b89ef2b0f">
+		<bldg:Building gml:id="bldg_9e51a7f0-c4d5-4720-99d7-76ccb3dbee83">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -362328,7 +362328,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6aed98de-ace2-4f4c-b98c-2f8545fa8ff9">
+		<bldg:Building gml:id="bldg_4b98a0e1-3f88-4de6-9fd6-226b69b85191">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -362539,7 +362539,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_bfdadd52-0de3-4ce4-aaeb-f3debccd23e9">
+		<bldg:Building gml:id="bldg_f1eb0f04-1729-41f6-bf92-d53ab4ab3505">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -363411,7 +363411,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_dce3c654-dd71-4280-a37e-d8c792b84935">
+		<bldg:Building gml:id="bldg_cabb5889-6dac-40c4-ae6e-cb5dd60ba246">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">32.3</bldg:measuredHeight>
@@ -364367,7 +364367,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_60eab1a2-91ab-4dde-8e2a-63872375e7db">
+		<bldg:Building gml:id="bldg_5bc1b101-55a2-4b7f-b27d-25f096fc37c9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -364578,7 +364578,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e7eb4efb-3720-40ec-97a4-e41fc237f714">
+		<bldg:Building gml:id="bldg_b592c3d4-49ed-4b77-86a8-a2a275715ab9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -366653,7 +366653,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_66ece547-a7a2-4acd-ba53-cce41b786396">
+		<bldg:Building gml:id="bldg_0f5e47b2-c1d3-4a96-ab6b-6c1a282262f6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -367628,7 +367628,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_dcc03ea1-2a93-41aa-a264-630786a5c5d6">
+		<bldg:Building gml:id="bldg_32f94b43-1b84-4236-a7a9-5faf34bae7b5">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -367839,7 +367839,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_968fd9ac-7650-4e34-ad29-7bfdb88e3b52">
+		<bldg:Building gml:id="bldg_ced30d66-e7e6-437b-ac18-08a79be770a7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -369933,7 +369933,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8fb5c843-855d-474d-8770-05d116bf9d43">
+		<bldg:Building gml:id="bldg_5e69755a-bd10-4294-8be2-e21cee0db776">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -370143,7 +370143,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_58faf65c-f4ff-419e-a831-81e108f30e9f">
+		<bldg:Building gml:id="bldg_8a716d1c-aa29-47d0-89cc-7f832417764e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -370353,7 +370353,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0cfc5095-4eae-40e6-bcf4-18a93fcc75bc">
+		<bldg:Building gml:id="bldg_68c3faf4-b7cf-4064-a40c-1e49027bb512">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -370563,7 +370563,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_96b4ab84-a290-40b7-ad95-ddd6143ac500">
+		<bldg:Building gml:id="bldg_5e4dbd67-9f0e-4568-9d0c-128ec6578383">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">11.5</bldg:measuredHeight>
@@ -370710,7 +370710,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_507f7db6-edb6-4ae4-a32c-70665c5a0635">
+		<bldg:Building gml:id="bldg_378ce4fa-5c9e-4f1a-8999-5bc98e4920ed">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -370938,7 +370938,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fbde510c-8725-4aef-94d9-8a231daf1506">
+		<bldg:Building gml:id="bldg_4e403226-a448-47f2-a187-e98df054e2a3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -371720,7 +371720,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b7163fac-bf0b-4519-bf9f-9a22a1157ee7">
+		<bldg:Building gml:id="bldg_b1c02ba0-c674-45c7-a02b-fd4104d13a87">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -372525,7 +372525,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_eebce037-1776-447a-9d3d-c8bc27bed47f">
+		<bldg:Building gml:id="bldg_853c6ffe-527a-4a0a-9fb3-074a3d2818a2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -373734,7 +373734,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3289eab7-00b1-4515-b401-7517f6da3fc3">
+		<bldg:Building gml:id="bldg_9a16e15b-7a3b-4457-a3ab-00e141f969aa">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -375473,7 +375473,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7e73cc07-42b1-41ab-bf12-f480cc33e6df">
+		<bldg:Building gml:id="bldg_553ed229-5e38-40a9-b39e-2cb34f19e8c8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -376547,7 +376547,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_545d72a1-2e59-4845-b38d-69188b522e70">
+		<bldg:Building gml:id="bldg_c0626b45-3ba2-4350-8f3d-75b6abad4ae0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -377352,7 +377352,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d2966c2e-7afd-4a41-9ba3-a3d97ba7a3f4">
+		<bldg:Building gml:id="bldg_a9f7fe7f-b2ad-45a1-b46c-6318f362d851">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -377562,7 +377562,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_86e99fa3-3014-4628-a5c2-79917a772190">
+		<bldg:Building gml:id="bldg_02245a96-3a4f-4ca0-9576-e2b0778d93ff">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -379504,7 +379504,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6b9a10a8-0143-454f-8ad1-af615494357b">
+		<bldg:Building gml:id="bldg_c1ef13f8-8c9b-4dd9-bea4-1900a2589350">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -380016,7 +380016,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9bc8f7dd-5379-4a78-adf2-debc1d4038f3">
+		<bldg:Building gml:id="bldg_962cfa60-0f2a-4952-bd5c-1c4bb8789078">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -380227,7 +380227,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e31a40cc-b2f4-4db1-88d4-f536199b659b">
+		<bldg:Building gml:id="bldg_fa26b48b-7baf-4310-949e-6602bbcdbf22">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">9.3</bldg:measuredHeight>
@@ -380429,7 +380429,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4a9cd62a-1611-4778-921f-3ba0bb68d63a">
+		<bldg:Building gml:id="bldg_da04e227-1ff5-440b-a805-9d173e21430f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -384519,7 +384519,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b7d35a1e-4ad6-4a48-ac42-366189ff4443">
+		<bldg:Building gml:id="bldg_d1f105ec-b74a-4bd7-987a-7e975d8c4a85">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -384729,7 +384729,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e570b20f-e1d4-4730-ae0c-c8b06135a246">
+		<bldg:Building gml:id="bldg_38f8f768-a295-4cf4-89e6-c127616be36b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -385840,7 +385840,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a832b32c-6692-431d-b90c-599d6858fc79">
+		<bldg:Building gml:id="bldg_e6e6a17e-3cc3-4741-bdad-007886cc402b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -386959,7 +386959,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_38cd0dce-25f5-4df4-becf-fb9859704066">
+		<bldg:Building gml:id="bldg_61a89a2d-b7a5-4e6f-b253-738815323e48">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -387170,7 +387170,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e7ea1e37-d1ee-4afb-bca0-67ab082c7299">
+		<bldg:Building gml:id="bldg_d5a6e513-335a-40f7-b1b2-334447d54762">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -389064,7 +389064,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6d46d670-8c00-4503-bc33-93ec75681245">
+		<bldg:Building gml:id="bldg_6dc34dac-ca2e-45f6-87b3-a5ddac6837c8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -389630,7 +389630,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e3e66acb-cd4a-48e2-b990-0e7b7713086a">
+		<bldg:Building gml:id="bldg_83cff964-2f3f-4e22-80e0-c1271291f850">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -390196,7 +390196,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5a8c9da5-9cf0-4499-a141-af8d6fd28720">
+		<bldg:Building gml:id="bldg_848b4fdd-9692-4c24-91ae-ac7b41eecbaa">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -390406,7 +390406,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_69fed728-6977-4031-b9a7-d1a7dc174a10">
+		<bldg:Building gml:id="bldg_52a81c0a-a43a-44db-9d2d-1b5407328e63">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -391111,7 +391111,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c483f88b-9ea0-4093-9f0b-4e0aa101f6a0">
+		<bldg:Building gml:id="bldg_c9bbeebe-31b0-41c8-b3b5-89e58c02df2b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -391357,7 +391357,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_278e8cd1-5d5c-4100-8da9-cb7a96bab7a0">
+		<bldg:Building gml:id="bldg_8764d13f-db36-44ac-bd1d-5419e61ba649">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">6.9</bldg:measuredHeight>
@@ -391505,7 +391505,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fb15c2d8-ac9f-4238-9455-f12c209f2b63">
+		<bldg:Building gml:id="bldg_c4e8dbd5-6abb-4da0-8dd5-7efebb984f2f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">28.1</bldg:measuredHeight>
@@ -391688,7 +391688,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_aca50881-a1db-4a3f-ba2b-c63794b5a2b5">
+		<bldg:Building gml:id="bldg_3fb0a388-ed87-4244-8e1b-b7c32a756ca7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -391898,7 +391898,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a40efb2f-c0b5-4431-96a8-d361a9a5e350">
+		<bldg:Building gml:id="bldg_134ff9f2-69bb-476f-ba65-5945af47b6c8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -393273,7 +393273,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_78e6a8c4-5de1-45ea-8670-d395244699d9">
+		<bldg:Building gml:id="bldg_5c291c1b-7772-4848-928c-c1292e98272c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -394265,7 +394265,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_52f74c57-b105-47c7-9ea8-37a247b79fe2">
+		<bldg:Building gml:id="bldg_04f26a71-d3d9-448b-bbf0-4327c16783ea">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -394475,7 +394475,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ce66e9e2-dfc0-48cb-b3f6-a6b0016f3325">
+		<bldg:Building gml:id="bldg_c3c1109a-012e-4b39-b31c-fc2916ca24d0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -395441,7 +395441,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9ac34ccb-608b-4154-b16a-735fa1ab5d35">
+		<bldg:Building gml:id="bldg_c2d30d7c-3c8b-4ebe-8ec7-df89c66d749f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -395670,7 +395670,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f26246e0-ba67-4a0b-be80-fd45092462ec">
+		<bldg:Building gml:id="bldg_8134dbb0-2de9-4935-a038-7bb46e457fe6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -397949,7 +397949,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4506597e-72ff-4af2-b2a3-32d5ba7e39ef">
+		<bldg:Building gml:id="bldg_4de2c247-b8aa-4cf8-a71f-113eb2f55ba0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -398874,7 +398874,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_51981e7c-de72-4418-84ad-ceda4ba51632">
+		<bldg:Building gml:id="bldg_8b7814be-0410-4771-a461-1ba1b4b8697a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -399466,7 +399466,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4eabcd45-321f-4e40-a493-52699ec13669">
+		<bldg:Building gml:id="bldg_2f968d32-b9c4-42fa-816d-f131216083f6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -399694,7 +399694,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_515b675c-c9f1-4d2f-9233-d04b1962c13e">
+		<bldg:Building gml:id="bldg_0b9be5db-b137-411a-b7b1-30f3bb21dbca">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -401490,7 +401490,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3c5f4e93-d130-4ba1-bc35-e915670b7bac">
+		<bldg:Building gml:id="bldg_e07fa350-1229-4d5d-88a3-d9ffd807936b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -402960,7 +402960,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_20c27b3c-9b63-48fa-bd8d-07d9bb864fc2">
+		<bldg:Building gml:id="bldg_ea794506-da27-483c-81ae-3a0169640e2a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">9</bldg:measuredHeight>
@@ -404828,7 +404828,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2796a2c0-64b1-4ac6-af75-3e29d5d4b9ab">
+		<bldg:Building gml:id="bldg_4b4151b8-f006-4bfb-9aa3-80be04baa65f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
 			<bldg:measuredHeight uom="m">19.2</bldg:measuredHeight>
@@ -405277,7 +405277,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_05470c57-d2a4-4cb1-a040-13e859cbcb4f">
+		<bldg:Building gml:id="bldg_f8d7b4cd-0812-4823-a8d2-d1df3af58f28">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -405488,7 +405488,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c9cb178e-4628-4fcc-a5b2-c2b1734860ce">
+		<bldg:Building gml:id="bldg_dcb1f289-0f1d-49be-9640-6fa590897987">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">6.6</bldg:measuredHeight>
@@ -406643,7 +406643,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5a652ef5-dc24-4da4-9952-abb14189475a">
+		<bldg:Building gml:id="bldg_32b00cac-da74-45ba-bab9-997dd43c7587">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -407156,7 +407156,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_44f24b1b-3f76-48c5-8d6f-dac9659b7d5b">
+		<bldg:Building gml:id="bldg_cd83dedf-d486-4308-a48e-d7080b8d2a2d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -407367,7 +407367,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4a6edf18-6e60-442e-88f9-f296549c52fb">
+		<bldg:Building gml:id="bldg_4aebcc85-a05b-4156-ba49-c325f9590c34">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -407595,7 +407595,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ada93861-3106-429b-98dc-9c504d585af1">
+		<bldg:Building gml:id="bldg_383f7472-2eed-4398-a2e0-c5f002c02fe2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -408800,7 +408800,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c0c7a217-f59e-40e0-b95d-600eb3e3656c">
+		<bldg:Building gml:id="bldg_d28eeb39-d77d-47a0-8957-d93d0a8d869f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -409419,7 +409419,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7a862937-9038-4cdf-946f-1de66bba5dfa">
+		<bldg:Building gml:id="bldg_a5272356-40d6-4864-ba16-106633ad1ffc">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">14.2</bldg:measuredHeight>
@@ -409567,7 +409567,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_14e5987d-b085-4131-9ce0-3ae66e139869">
+		<bldg:Building gml:id="bldg_886067e1-ed96-4a57-a2a4-aa4935693fde">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -409778,7 +409778,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a813b521-78f6-41ae-903e-e1905ac7a3f6">
+		<bldg:Building gml:id="bldg_1f071659-560b-41cf-9f77-2989b057075b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -410316,7 +410316,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_47f0f2eb-41fb-4036-b0d3-154643084799">
+		<bldg:Building gml:id="bldg_06f1ce50-6d3b-4b4d-9421-c90cd02e22ae">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -410855,7 +410855,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b3f875f8-5034-432f-aea4-20c492cf3bbc">
+		<bldg:Building gml:id="bldg_4200d4df-2f52-444b-9fca-db0c726b9ac3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -411065,7 +411065,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_4811802c-a87c-4eca-8fcb-71447ef328a6">
+		<bldg:Building gml:id="bldg_6beba710-714a-4181-85d3-c65f70e62195">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">11</bldg:measuredHeight>
@@ -411212,7 +411212,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e8fad58b-7fdf-4d6e-a3b4-f28114f298d6">
+		<bldg:Building gml:id="bldg_43c93094-7f4b-455e-977d-3e1b96fe24ba">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -411422,7 +411422,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7db12d37-326d-4f85-8f8e-199995cd66e3">
+		<bldg:Building gml:id="bldg_70993dd9-ebce-4822-9dfc-5fc9755f1417">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -412666,7 +412666,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1d694c81-e419-45ca-9414-653e51ee37ed">
+		<bldg:Building gml:id="bldg_84366727-0ffb-4880-b523-e755e51bd6dc">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -414149,7 +414149,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_82c22602-4a84-4315-afc7-e4e207f6b8e5">
+		<bldg:Building gml:id="bldg_42b260e6-e748-4600-80a4-d0b9cd59be81">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -414805,7 +414805,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b6f5c0dd-5394-4998-809b-dfe9991f8698">
+		<bldg:Building gml:id="bldg_e5e3a604-bf2f-4a09-b2a7-8946e4a82f92">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -416042,7 +416042,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d05decae-c07d-4276-ba2f-56a8c6d52f10">
+		<bldg:Building gml:id="bldg_c870f463-2b8e-49f2-8c32-82b4b21e94da">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -416315,7 +416315,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e3c3e48f-9de9-47ec-bfe1-f5ddd7f8f28f">
+		<bldg:Building gml:id="bldg_c0a00dd5-e79e-43c5-8e9c-e2d8e33001eb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -416899,7 +416899,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7359e4b4-1527-4546-ad17-0895184ee591">
+		<bldg:Building gml:id="bldg_3332d934-4f9a-4fd0-9ea5-8c6c9b4c206d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -422207,7 +422207,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2ebc4f88-994d-44a5-9adb-38bf3852ca46">
+		<bldg:Building gml:id="bldg_8db7a8d1-4f0f-4f19-843d-0691861498da">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -423199,7 +423199,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_208d5492-9ad4-4927-b33a-b9a3409e7a26">
+		<bldg:Building gml:id="bldg_61f75c10-1605-4ec9-9bcf-02ad33b0f6d4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -423410,7 +423410,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9fd91eac-8fd4-477b-aee2-2caa6b6a2e9a">
+		<bldg:Building gml:id="bldg_d534acfe-0ab2-44af-a1df-94468dfe041e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -424942,7 +424942,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6bfa8b7a-85c5-4d1b-b3b1-340c682e6e43">
+		<bldg:Building gml:id="bldg_d09c1a67-6013-4270-88a5-a3b622f9009e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -425171,7 +425171,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3740a7e5-7aed-4328-b9a6-89696d6f2def">
+		<bldg:Building gml:id="bldg_7298138c-4820-459b-82f8-e9df93f27b34">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.6</bldg:measuredHeight>
@@ -425337,7 +425337,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ad45a714-a88d-4cf3-8e85-acdafcec1d49">
+		<bldg:Building gml:id="bldg_cd49ed99-7864-4c71-9ac0-555cc04f7436">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">18.1</bldg:measuredHeight>
@@ -425485,7 +425485,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_affcbec7-45dd-40b0-b7c2-c5fe1591cba8">
+		<bldg:Building gml:id="bldg_85ed3e04-811b-4962-9e87-b398d598a62a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -429906,7 +429906,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ee9757cc-119b-475b-bc96-17e24e66fe10">
+		<bldg:Building gml:id="bldg_b2a7ff2d-c20d-43f0-ad4c-5ca2bc798d96">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -430116,7 +430116,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d425d930-58b4-40b7-86de-956dc6c569be">
+		<bldg:Building gml:id="bldg_8b03f0f7-74c9-4c29-bbb9-f587d73bfae7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -430327,7 +430327,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_426bddc7-afbd-402c-9417-49753b32cdeb">
+		<bldg:Building gml:id="bldg_9d779a40-ffc2-49cf-bfb5-9d2fb815c1b2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -432380,7 +432380,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f47f8c1b-a2ab-43b7-baaf-3aba14e98a1f">
+		<bldg:Building gml:id="bldg_84d50c1e-c697-4ff7-bdf8-ee74cc97276d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -433390,7 +433390,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c46370e0-3382-42e7-8300-ca6e46bdc654">
+		<bldg:Building gml:id="bldg_839fabe9-5a66-4cbe-bc57-cea00893c32d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -433600,7 +433600,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b08a9bbc-1d7d-4f14-9913-4e39efe17cc8">
+		<bldg:Building gml:id="bldg_5dae931f-784c-40d2-b499-cb878e91e359">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -434723,7 +434723,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a6ef286d-47fc-4e87-9172-467b57744292">
+		<bldg:Building gml:id="bldg_440dd42f-05d9-44aa-8fb1-9b49553bc9ce">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -435994,7 +435994,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fe4260aa-d6f8-4471-b6e9-b5919db5e858">
+		<bldg:Building gml:id="bldg_74715a91-c0a4-4a6b-a072-2a7e899148ac">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -436204,7 +436204,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_30c022a5-9527-4349-970c-1cd59920096e">
+		<bldg:Building gml:id="bldg_8c4ad4e4-4aa5-4da1-8689-f2c1e149c341">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -436414,7 +436414,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_87522719-4b09-401d-b142-6d9fa81ab4c6">
+		<bldg:Building gml:id="bldg_50fa5344-d35f-46af-8840-110e22ac6085">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -438378,7 +438378,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_419f7b11-8fef-4a33-806e-8daec6d75ea2">
+		<bldg:Building gml:id="bldg_5904bbb8-0c49-4457-8920-60d4805b0908">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -439742,7 +439742,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_01f3c49c-d24b-4bb2-a786-d20157e466e5">
+		<bldg:Building gml:id="bldg_708a5955-37a5-494d-bd02-0cceade4a09c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -439953,7 +439953,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_29dae111-c7b3-45de-aa0b-87a4ede59af5">
+		<bldg:Building gml:id="bldg_d2ddbe28-6823-41b2-a983-4c8c37cbc338">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -440163,7 +440163,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d4bcb20e-83dd-457b-a596-b3c3358e26f0">
+		<bldg:Building gml:id="bldg_d4902104-0d55-4cc1-880f-55a0de528782">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -440373,7 +440373,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f2dec9ac-9d12-4d88-996e-3ea2b69e8af3">
+		<bldg:Building gml:id="bldg_8c92044b-ed87-4283-8615-7a1df4543a30">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -442073,7 +442073,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b9301e14-9d4d-4bbb-8265-f7b16a68a577">
+		<bldg:Building gml:id="bldg_3456a282-230a-48e6-a160-f0729044311a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">6.1</bldg:measuredHeight>
@@ -442221,7 +442221,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fb86777f-7f1b-4cf5-b484-fc0f92a2de9a">
+		<bldg:Building gml:id="bldg_3607c79c-b51d-4726-a7dc-fe4efa98286c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -442431,7 +442431,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e1c5b8cb-082a-4bfa-8f14-1e4b5213ca44">
+		<bldg:Building gml:id="bldg_ed6d1450-dd57-4b7d-9d82-67cb84f58363">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">15.3</bldg:measuredHeight>
@@ -442942,7 +442942,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_99fd2400-3696-408f-9f4b-5fdd4ad39679">
+		<bldg:Building gml:id="bldg_2c20b515-16b4-482d-97c7-23fb09634429">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -443170,7 +443170,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_375dd7c9-f6cc-480e-9e90-1b24940e513b">
+		<bldg:Building gml:id="bldg_30d1ed85-5626-4b3f-8706-86f4fa453d24">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -443916,7 +443916,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_856f5410-0dc4-4dc1-8058-ef83db0db70f">
+		<bldg:Building gml:id="bldg_004cffae-320e-417f-b85a-3549fe9972cd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -444144,7 +444144,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b6df1530-c936-4611-8686-562e377ef6e7">
+		<bldg:Building gml:id="bldg_aa1036b1-31a1-4d0c-854b-ddf5b8a80a03">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -445154,7 +445154,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ed60f2ca-4966-4f26-bcf0-7d378c53d0d7">
+		<bldg:Building gml:id="bldg_c4111ae4-9c1d-4197-9feb-53b3291e5ef4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -445382,7 +445382,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b08ae102-495c-4d8e-a54c-2091ecbc4a4a">
+		<bldg:Building gml:id="bldg_c6140a1c-5a60-48ef-993b-19f3e7f52000">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -447810,7 +447810,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8eaa2979-ad35-4a9c-82e5-e5f8469b266a">
+		<bldg:Building gml:id="bldg_dddc1956-a099-4025-9115-8f440c847532">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -448351,7 +448351,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_de30bb26-e4e4-493c-aa9c-48ac64139225">
+		<bldg:Building gml:id="bldg_a99835cf-4612-4b1b-bada-b1406026902e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">30.9</bldg:measuredHeight>
@@ -448499,7 +448499,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8fe42a82-e37d-4678-b8d6-6fd26efe3fa8">
+		<bldg:Building gml:id="bldg_e4c12cd0-7c98-4613-9e33-39f09945c9d0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -450868,7 +450868,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_815bdb30-3f96-40de-b57c-cba8500a0f24">
+		<bldg:Building gml:id="bldg_51fbb5f0-ccab-4c00-ab88-49130c32158d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -451479,7 +451479,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8e3c8926-386a-4e22-bad1-57d7bd4fe417">
+		<bldg:Building gml:id="bldg_7281351d-b431-4a8e-bf61-2360ab5fb85f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7.3</bldg:measuredHeight>
@@ -452756,7 +452756,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1bc570d9-9380-4243-9c76-4f5b9e9b20ee">
+		<bldg:Building gml:id="bldg_61aa174d-fab2-4658-9496-577b842e83f2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -452967,7 +452967,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9a1c8997-9d6c-4c44-affc-d60527c8059b">
+		<bldg:Building gml:id="bldg_b5d51c37-c468-4314-af50-4a1c92f12851">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -453178,7 +453178,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_2afefd74-9c5d-4c0c-a60b-5d901b24e342">
+		<bldg:Building gml:id="bldg_a0c87352-0039-4188-b399-1c987afee05f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.6</bldg:measuredHeight>
@@ -453344,7 +453344,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b4921c3f-101f-4f2f-b0b8-26311ca53f1b">
+		<bldg:Building gml:id="bldg_d42f6da6-5aea-4076-af63-49a6d31dc5b4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">12.1</bldg:measuredHeight>
@@ -454018,7 +454018,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ac1db490-7784-4017-88e2-e36682be2c8f">
+		<bldg:Building gml:id="bldg_5b4feb56-3473-466f-a4d3-9749f1fbf30c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -454620,7 +454620,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_56999f2a-44c5-4aa7-a4ff-70d1d1c74acb">
+		<bldg:Building gml:id="bldg_a10b4934-b682-454c-9bbb-e7c7850ff913">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -454830,7 +454830,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_58d86bcc-1dc5-40e7-9d87-452b7fbf71dd">
+		<bldg:Building gml:id="bldg_036a875d-10fb-4860-8aea-276065aff2d7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -457068,7 +457068,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7ad9a677-76a9-4a1b-82af-19c15c93a18f">
+		<bldg:Building gml:id="bldg_a73d0527-09b0-4147-ac59-7ace7f0e5bb4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">10.6</bldg:measuredHeight>
@@ -457216,7 +457216,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_59b7641b-4d1b-45f1-9f9b-b7a863c26e70">
+		<bldg:Building gml:id="bldg_c0a23845-48da-40f0-b684-bb6d80f5a294">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -459577,7 +459577,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8bce27c4-c45e-4c2b-8ad4-7ef60bd4b552">
+		<bldg:Building gml:id="bldg_015da5f1-6dab-4477-82ce-a49ef859a6f8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -460052,7 +460052,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a39acd84-b94d-42e5-a857-5ba59a055d7d">
+		<bldg:Building gml:id="bldg_5c6decdd-43de-4ca9-a685-b1f0ec979200">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -460555,7 +460555,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_800d50e5-2189-4eac-b56c-7f4c95384a5e">
+		<bldg:Building gml:id="bldg_90941807-8dc6-4393-a84f-f471a121c9f7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -460766,7 +460766,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5bc2ca30-6aa0-4719-97df-dc48922d8ee9">
+		<bldg:Building gml:id="bldg_dd05f108-a467-4368-add1-845e57f56cef">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -462448,7 +462448,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b2deb339-8ecb-4a1f-8ed9-6c09fa965e13">
+		<bldg:Building gml:id="bldg_3b1f97cf-d719-4e08-8bbc-52afa1757b41">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -462659,7 +462659,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1d2930d6-73dd-4e20-876c-d97b62d7479c">
+		<bldg:Building gml:id="bldg_4213d920-e564-43ca-b761-b468b82a1fce">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">7.4</bldg:measuredHeight>
@@ -462806,7 +462806,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_edae4d9a-fc33-412f-bd09-987732ce4c1a">
+		<bldg:Building gml:id="bldg_b5dfca45-b06e-4f53-817f-8be71c0695aa">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -463017,7 +463017,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ccae24ab-b903-4346-98d6-f59aab777aeb">
+		<bldg:Building gml:id="bldg_9ad229d4-a20c-4978-9401-3e0ef24ac582">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -463228,7 +463228,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_50cdbaf2-c099-41b2-b483-c52c4dec8e77">
+		<bldg:Building gml:id="bldg_6700fd30-7ac9-47e1-bed6-b231c85236a1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -463439,7 +463439,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d9dcef4e-333b-4f88-acf3-fd4e5d3d1503">
+		<bldg:Building gml:id="bldg_d287c932-1509-4873-9561-459f8ee4e6b4">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -464014,7 +464014,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8deccd95-35e0-4bab-8f48-c11fea3f86b0">
+		<bldg:Building gml:id="bldg_96971898-6283-44b4-8699-7ee86369ac7f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -464507,7 +464507,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_29d7d9c0-d462-4aa3-a13d-b8911d5dcbb6">
+		<bldg:Building gml:id="bldg_d4cc0e93-3d6f-4377-861a-16ab10acc5a1">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -465136,7 +465136,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c87c37e7-67ef-4e34-b19d-a8b4c32700cb">
+		<bldg:Building gml:id="bldg_d66c1756-b68a-4db1-9fd6-057b8c4a138e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">28.2</bldg:measuredHeight>
@@ -465702,7 +465702,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_abca3e43-0bbf-4d11-9bc7-e37f1b086d1d">
+		<bldg:Building gml:id="bldg_4f4abf3e-ca79-4d6c-bba6-a217199b0801">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">8.7</bldg:measuredHeight>
@@ -468777,7 +468777,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_aced68df-f3ec-4035-b562-5cf5a440edac">
+		<bldg:Building gml:id="bldg_62ece467-141c-49c3-a091-466168f166d0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -470414,7 +470414,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b6388934-8917-443c-9a81-85840844943e">
+		<bldg:Building gml:id="bldg_3c04ad09-55f0-4ab2-8441-f1123b473f34">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3003</bldg:class>
 			<bldg:measuredHeight uom="m">15.4</bldg:measuredHeight>
@@ -470826,7 +470826,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ebfc6529-2315-4a57-b35b-02902bfe82d7">
+		<bldg:Building gml:id="bldg_529ddab0-a8c2-44d5-aa7b-3a28a92cd010">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -472212,7 +472212,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b9882dee-6ae7-4059-a68b-b84d7e534a0c">
+		<bldg:Building gml:id="bldg_bc356ca4-d9d2-4a80-90d8-127cda64d441">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -472423,7 +472423,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_35fa00a3-3e47-481d-91a9-0315249c7d9c">
+		<bldg:Building gml:id="bldg_3bb30cb9-dbdb-485c-9257-982578659a19">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -474234,7 +474234,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_001e4c1c-b427-4019-9186-573563c00362">
+		<bldg:Building gml:id="bldg_dcdcf7db-22cc-49e5-9519-818713f27334">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -474463,7 +474463,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_189e81f6-4ef0-41b8-99ac-f09bf121d4a7">
+		<bldg:Building gml:id="bldg_9b102d2c-e3c9-44a7-b49c-cae8492d79c8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -474692,7 +474692,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b544f5ed-1479-42f4-aca6-77945ebffe63">
+		<bldg:Building gml:id="bldg_feee9981-23ab-4f4a-aa89-cb2ace7fe627">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -474903,7 +474903,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_aebba042-535e-44d6-a909-7e7b4319bff1">
+		<bldg:Building gml:id="bldg_9a782d8d-b59e-4a3e-8479-4ab78e6e9d2c">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -475910,7 +475910,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7e85cd4e-8a07-48a6-878e-3936e44c28af">
+		<bldg:Building gml:id="bldg_166de464-9970-407a-b315-bc7226bf20ea">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -478190,7 +478190,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d9317008-a2c2-4d0f-bd47-7c8af5bc23ce">
+		<bldg:Building gml:id="bldg_119c2116-f884-41b7-8425-edbf2a1181fa">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -478409,7 +478409,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ee8aa9ae-e159-4644-b124-da7c5bc59dbc">
+		<bldg:Building gml:id="bldg_0681097d-99bd-42b7-8411-49179223dc27">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -481101,7 +481101,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_ff2e47cc-84c2-46b0-b9a3-ce03ce71dd4d">
+		<bldg:Building gml:id="bldg_6c23ba3b-4657-491f-952e-f52ace810e34">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -481576,7 +481576,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_cf2620cb-fd11-4549-bdf2-54481574b52a">
+		<bldg:Building gml:id="bldg_9db0eee5-3b47-4746-8fba-ed0ac3e79f46">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -481787,7 +481787,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_629385cb-b624-4c01-88b4-e3cb988b495c">
+		<bldg:Building gml:id="bldg_954e0b8a-290c-4816-9f90-6c1c8cab47d0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -481998,7 +481998,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a59b20c2-e265-4032-9cd6-2a8ef211796d">
+		<bldg:Building gml:id="bldg_ff9e78ec-0f33-4a49-bc83-4603b10a2341">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -482591,7 +482591,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3347c978-9204-41e1-a349-f457fa75c0cb">
+		<bldg:Building gml:id="bldg_a934fed2-49f5-4dcc-ad25-b6c31e04f4c0">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -483558,7 +483558,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e6d20d0f-cf92-4a23-998a-cd485cb65d18">
+		<bldg:Building gml:id="bldg_d3f55643-620e-4c81-bee6-8cc2b3218980">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -483768,7 +483768,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7c505c60-c083-48ff-a59d-c762ebfc57d4">
+		<bldg:Building gml:id="bldg_6402823f-f10d-496e-afbc-8e8f4ca10529">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">6.4</bldg:measuredHeight>
@@ -483916,7 +483916,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_89e95cd8-8d65-44dc-91d8-aa791793d200">
+		<bldg:Building gml:id="bldg_7b5626ec-8e8e-4e98-acc5-86cf1a2ea760">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -485071,7 +485071,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d59c0e07-ba1d-4960-bd9d-3c535fcbd3bb">
+		<bldg:Building gml:id="bldg_f29da9d9-6333-48bd-b9d4-b2fd60c52f8d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -485619,7 +485619,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_bfdd9d44-00c2-48e0-bb86-1c0682eb0afe">
+		<bldg:Building gml:id="bldg_3a6847b3-3cc8-4274-9e8c-b13d71d109dc">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">16.5</bldg:measuredHeight>
@@ -486203,7 +486203,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_65688d38-941d-47ea-be17-00c67fff876b">
+		<bldg:Building gml:id="bldg_bcd44dc1-d0ac-470b-8933-da1f255197f7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">10.5</bldg:measuredHeight>
@@ -486351,7 +486351,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_442eb0ff-d993-4704-87c1-4fdfffa9f35b">
+		<bldg:Building gml:id="bldg_7af814d3-1993-4569-b180-28c4358b4edd">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -486562,7 +486562,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_5c7f17b0-7f1b-4504-864b-9c1a9b681f17">
+		<bldg:Building gml:id="bldg_24c92f46-69b8-408d-b2cc-b95b9728196b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -487955,7 +487955,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7f92a5ed-eb24-4ad3-a674-2557371a1364">
+		<bldg:Building gml:id="bldg_56a8d37d-a50d-4126-b6bb-2a337e3678f6">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -488166,7 +488166,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9801e7eb-077e-41e0-836d-08100f4c4d5e">
+		<bldg:Building gml:id="bldg_c78f496a-ec06-4551-ad8c-6de8d793efc7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -488867,7 +488867,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_39d1430d-acac-4cb5-8d8b-0ccf7fae6d41">
+		<bldg:Building gml:id="bldg_366227b0-a4fc-4bc6-862e-a0fd47ed3333">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -490125,7 +490125,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d8fef996-86d8-41f8-b495-9c0836e233f0">
+		<bldg:Building gml:id="bldg_e2b7e21a-3176-4a99-a79a-b8bc43930984">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -490700,7 +490700,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_dcaa10a4-cf41-4f8c-9d39-d235ad220687">
+		<bldg:Building gml:id="bldg_d2ac82b7-fce3-4b2e-ae18-82c8f5c9881f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -491976,7 +491976,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_dd520485-c70c-45ca-aa80-a47f9d81659c">
+		<bldg:Building gml:id="bldg_6da23255-a0bf-4472-9d23-e400e3b213eb">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -492721,7 +492721,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e7e9ae9d-16ec-43ad-8d3c-ee6b081f29ee">
+		<bldg:Building gml:id="bldg_e40446db-7d99-4d1c-8abb-fb7842f92ced">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -492949,7 +492949,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_61c33766-e52f-43aa-8bb0-8f7ecac8e97e">
+		<bldg:Building gml:id="bldg_10c686e9-e406-4a4a-90e5-17faee6e02d8">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -494185,7 +494185,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_7a37a3a5-7e9a-47c3-b948-e342e727d85b">
+		<bldg:Building gml:id="bldg_965bfaa8-d7a4-4b54-9737-2b35c62a0f2b">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -496500,7 +496500,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_22539c7a-771d-4474-9f60-c19658c793e1">
+		<bldg:Building gml:id="bldg_3f1958d7-e9dc-4be9-b863-85f307008107">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -496712,7 +496712,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_b1c4ff45-69af-4b10-b1cf-f8a4b96aac1e">
+		<bldg:Building gml:id="bldg_676379f6-001b-4d90-ae9d-bea6f7ffeb83">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -496922,7 +496922,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_0f99339f-fd70-4afd-8f05-2c3312adaf0f">
+		<bldg:Building gml:id="bldg_e00f1696-334a-4c84-a9df-ca7647b1c32a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -497132,7 +497132,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_06226b1d-4f9a-4383-b55c-03b4dda9f41d">
+		<bldg:Building gml:id="bldg_27f9ff28-81bd-4aaf-be5a-40453ea9eb31">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -498323,7 +498323,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_658555ab-b89f-4996-8039-c8bc96f27460">
+		<bldg:Building gml:id="bldg_bdcc2694-d4fa-4d24-b27b-1ca7f4aa3086">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -498915,7 +498915,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_96a73d42-c01e-4a61-a460-0af3c86c1e71">
+		<bldg:Building gml:id="bldg_ac3d576f-d9d1-4b75-8637-6a4355960762">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -500299,7 +500299,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_d5891e4c-515e-467c-ab87-7af2e695eeed">
+		<bldg:Building gml:id="bldg_e721e682-c9c2-4620-a5b3-0c04aa2e42d9">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -500510,7 +500510,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_61010c7f-121e-4295-99e4-0c5339ca9980">
+		<bldg:Building gml:id="bldg_fe168d23-fc13-47ea-a3be-822fe31e8c56">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -501682,7 +501682,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_6ad1fb1a-429d-4beb-b923-82419968fb94">
+		<bldg:Building gml:id="bldg_841e43f0-a59c-4e1d-9292-1b5b23260a87">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -501892,7 +501892,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e6220650-3d5d-4516-8883-6d3d34c1de2f">
+		<bldg:Building gml:id="bldg_e66a6d73-7fa0-465f-998c-1551c25168ed">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -502102,7 +502102,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_f66753c9-4fdb-41b8-ad9c-64c4df890edc">
+		<bldg:Building gml:id="bldg_71bfa26e-2582-4ce1-a241-2578ed358e17">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -502312,7 +502312,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_3e976f9c-5c20-4af3-93ac-21ca682bd07a">
+		<bldg:Building gml:id="bldg_65182da1-7470-4a5d-a1ab-ab3b30fef730">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">21</bldg:measuredHeight>
@@ -502531,7 +502531,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_86e42f26-788a-43a1-9cf9-516c4b0e64e3">
+		<bldg:Building gml:id="bldg_85bb5967-336e-4b40-94d9-6e534010724a">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -503026,7 +503026,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_8b92ccbf-6f8d-4e2a-abcb-cb2f6050cdff">
+		<bldg:Building gml:id="bldg_44a25f6c-230c-43ef-8580-84644f2661c7">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -504963,7 +504963,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_92bf617d-33c0-4f95-8fc3-bb110c7944fb">
+		<bldg:Building gml:id="bldg_8b9efe1c-8e6e-4703-b298-f8246f9fd1d2">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -505921,7 +505921,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_a6b779db-1a20-43cb-b555-7b177acc16e1">
+		<bldg:Building gml:id="bldg_42bf6aad-ae51-4949-827c-41bb8729c051">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>
@@ -507755,7 +507755,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_09def337-14f0-462b-8d61-15821a0f5cee">
+		<bldg:Building gml:id="bldg_6655b8c2-d43b-4a27-8068-48ef84683f40">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.85</gen:value>
@@ -507965,7 +507965,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_e4e04542-5c2e-4111-877d-31a717d27394">
+		<bldg:Building gml:id="bldg_da82d9c2-3241-47d5-84bd-c08567430a8e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -509705,7 +509705,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_689792c7-ba04-47b7-8099-e40a8f65e812">
+		<bldg:Building gml:id="bldg_d8534f0c-1a06-449f-b7e4-6d37083e0922">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
@@ -510824,7 +510824,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_1884310f-b713-4e57-a621-3c2d2ce22d03">
+		<bldg:Building gml:id="bldg_b1af8f11-33e6-43e2-b41f-3fcac010c70e">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -512703,7 +512703,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_fc77fe02-0554-4f4b-b124-d29eaa0d5422">
+		<bldg:Building gml:id="bldg_b83af70f-db87-4844-bcd5-ad625d438664">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -512913,7 +512913,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_9a1629e9-3cbc-49fa-bf61-b5160aa0c4bf">
+		<bldg:Building gml:id="bldg_be9090af-0c7c-46fb-a946-e5f01c017157">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -514013,7 +514013,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_753ce52b-32c9-4556-9574-55a9641320bf">
+		<bldg:Building gml:id="bldg_4fcc6649-d5f9-4a99-ada4-a4d61b0f6192">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.8</gen:value>
@@ -514659,7 +514659,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_727fd21d-0986-491d-b8c1-06f041660069">
+		<bldg:Building gml:id="bldg_b6176aac-86f7-47d8-8ace-9def698b198d">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3001</bldg:class>
 			<bldg:measuredHeight uom="m">9.9</bldg:measuredHeight>
@@ -514825,7 +514825,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_97a4f6f2-010d-4c17-8dcf-ca46d1b30cfc">
+		<bldg:Building gml:id="bldg_d1c00d62-6c49-4e40-9583-837b59ecf3f3">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:measuredHeight uom="m">14.2</bldg:measuredHeight>
@@ -514973,7 +514973,7 @@ http://www.opengis.net/citygml/appearance/2.0 http://schemas.opengis.net/citygml
 		</bldg:Building>
 	</core:cityObjectMember>
 	<core:cityObjectMember>
-		<bldg:Building gml:id="bldg_c9c93d93-dcbc-420d-97cb-b6ad482abb12">
+		<bldg:Building gml:id="bldg_7931a011-d020-48da-bfc3-68127749197f">
 			<core:creationDate>2024-03-15</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
