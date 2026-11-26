@@ -20168,9 +20168,9 @@
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgDisasterRiskAttribute>
 				<uro:HighTideRiskAttribute>
-					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">1</uro:description>
-					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">1</uro:rank>
-					<uro:depth uom="m">0.08</uro:depth>
+					<uro:description codeSpace="../../codelists/HighTideRiskAttribute_description.xml">2</uro:description>
+					<uro:rank codeSpace="../../codelists/HighTideRiskAttribute_rank.xml">2</uro:rank>
+					<uro:depth uom="m">1.13</uro:depth>
 				</uro:HighTideRiskAttribute>
 			</uro:bldgDisasterRiskAttribute>
 			<uro:bldgKeyValuePairAttribute>
