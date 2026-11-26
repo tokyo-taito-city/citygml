@@ -160,15 +160,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">123.05461</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -435,15 +433,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">140.80136</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -593,15 +589,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">14.24520</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -751,15 +745,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">77.60204</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -907,15 +899,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">64.83425</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -1054,15 +1044,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">46.90200</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -1221,15 +1209,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">39.83803</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -1379,15 +1365,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">86.68047</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -1526,15 +1510,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">155.08364</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -1684,15 +1666,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">158.05411</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -1842,15 +1822,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">42.81708</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -2090,15 +2068,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">98.83173</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -2282,15 +2258,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">156.84911</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -2429,15 +2403,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">312.04381</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -2605,15 +2577,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">70.83860</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -2738,15 +2708,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">44.73209</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -2876,14 +2844,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -3022,15 +2988,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.78780</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -3169,15 +3133,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">53.58516</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -3334,15 +3296,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">347.83488</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -3492,15 +3452,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">47.88380</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -3650,15 +3608,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">276.62655</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -3808,15 +3764,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">52.50420</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -3966,15 +3920,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">49.06890</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -4124,15 +4076,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">88.98706</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -4282,15 +4232,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">38.63717</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -4476,15 +4424,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">128.17981</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -4643,15 +4589,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">17.81578</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -4801,15 +4745,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">53.81560</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -4948,15 +4890,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">26.39689</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -5095,15 +5035,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">57.54218</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -5253,15 +5191,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">27.71645</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -5456,15 +5392,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">79.07534</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -5614,15 +5548,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.09476</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -5790,15 +5722,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">111.56192</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -6002,15 +5932,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">4364.83555</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -6185,15 +6113,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">460.79395</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -6332,15 +6258,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">95.26971</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -6481,14 +6405,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -6638,15 +6560,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">52.18026</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -6796,15 +6716,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">58.98472</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -6934,14 +6852,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -7091,15 +7007,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.56678</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -7285,15 +7199,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">205.07076</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -7443,15 +7355,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">73.80100</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -7590,15 +7500,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">114.38994</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -7737,15 +7645,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">42.54970</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -7904,15 +7810,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">37.07232</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -8080,15 +7984,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">65.86361</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -8245,15 +8147,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">55.70855</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -8419,15 +8319,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.03637</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -8577,15 +8475,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">50.16492</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -8724,15 +8620,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">54.10180</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -8882,15 +8776,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">129.26470</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -9029,15 +8921,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">68.33702</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -9196,15 +9086,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">86.48488</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -9379,15 +9267,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">129.71201</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -9526,15 +9412,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">65.73630</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -9675,14 +9559,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -9850,15 +9732,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">81.77506</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -10008,15 +9888,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">29.28425</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -10166,15 +10044,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.05830</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -10324,15 +10200,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">60.42585</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -10471,15 +10345,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">32.79407</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -10618,15 +10490,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">58.99625</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -10819,15 +10689,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">181.85851</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -11038,15 +10906,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">79.47469</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -11196,15 +11062,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">36.83680</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -11426,15 +11290,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">180.07921</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -11573,15 +11435,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">40.52430</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -11720,15 +11580,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">30.86670</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -11950,15 +11808,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">79.00383</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -12108,15 +11964,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">37.21540</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -12302,15 +12156,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">95.55004</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -12449,15 +12301,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.03244</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -12605,15 +12455,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">36.24400</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -12826,15 +12674,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">220.52865</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -12973,15 +12819,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">34.65800</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -13129,15 +12973,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">85.20344</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -13285,15 +13127,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">38.63035</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -13443,15 +13283,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">54.65011</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -13608,15 +13446,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">110.95774</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -13784,15 +13620,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">40.69474</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -13942,15 +13776,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">80.58749</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -14100,15 +13932,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">42.86329</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -14247,15 +14077,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">38.75290</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -14405,15 +14233,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">40.01112</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -14552,15 +14378,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">158.43029</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -14728,15 +14552,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">26.04720</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -14886,15 +14708,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">51.29650</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -15033,15 +14853,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">514.72004</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -15191,15 +15009,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">93.65878</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -15338,15 +15154,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">45.24748</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -15496,15 +15310,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">149.67750</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -15679,15 +15491,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">44.74989</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -15826,15 +15636,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">74.14735</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -15984,15 +15792,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">77.13765</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -16212,15 +16018,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">61.38482</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -16359,15 +16163,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">49.56875</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -16553,15 +16355,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.14446</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -16711,15 +16511,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">58.73126</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -16858,15 +16656,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">32.36822</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -17034,15 +16830,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">97.06698</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -17192,15 +16986,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">39.90475</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -17404,15 +17196,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">259.70829</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -17625,15 +17415,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">218.68572</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -17783,15 +17571,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">24.27228</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -17930,15 +17716,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">77.19562</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -18151,15 +17935,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">234.45451</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -18298,15 +18080,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">20.53511</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -18447,14 +18227,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -18640,15 +18418,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">117.59152</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -18798,15 +18574,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">45.32076</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -19017,15 +18791,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">313.24552</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -19164,15 +18936,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">66.60854</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -19358,15 +19128,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">157.13047</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -19516,15 +19284,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">25.07117</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -19663,15 +19429,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">45.40251</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -19810,15 +19574,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">82.13351</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -19968,15 +19730,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">23.48719</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -20333,15 +20093,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">229.75199</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -20590,15 +20348,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">185.16134</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -20748,15 +20504,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">111.71318</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -20906,15 +20660,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">36.73869</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -21109,15 +20861,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">33.93190</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -21256,15 +21006,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">54.45160</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -21450,15 +21198,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">302.45661</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -21608,15 +21354,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.80391</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -21766,15 +21510,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">135.79457</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -21960,15 +21702,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">70.93260</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -22118,15 +21858,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">38.12274</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -22337,15 +22075,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">56.81140</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -22495,15 +22231,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">213.82032</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -22678,15 +22412,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">104.53646</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -22825,15 +22557,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">34.54355</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -22983,15 +22713,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">29.06380</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -23141,15 +22869,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">51.29231</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -23299,15 +23025,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">39.43712</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -23475,15 +23199,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">191.25302</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -23622,15 +23344,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">38.08336</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -23816,15 +23536,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">145.44349</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -23963,15 +23681,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">66.91803</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -24110,15 +23826,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">75.32695</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -24261,15 +23975,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">114.91025</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -24419,15 +24131,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">52.01110</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -24586,15 +24296,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">26.72238</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -24744,15 +24452,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">20.80391</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -24891,15 +24597,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">61.13120</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -25094,15 +24798,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">157.64439</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -25252,15 +24954,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">10.56482</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -25410,15 +25110,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">61.32195</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -25568,15 +25266,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">55.99984</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -25780,15 +25476,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">36.81016</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -25938,15 +25632,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">73.78000</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -26096,15 +25788,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">96.23925</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -26243,15 +25933,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">88.24737</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -26390,15 +26078,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">45.45655</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -26537,15 +26223,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">78.25693</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -26713,15 +26397,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">99.71771</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -26950,15 +26632,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">418.89559</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -27097,15 +26777,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">22.81770</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -27264,15 +26942,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">46.89821</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -27503,15 +27179,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">322.10294</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -27742,15 +27416,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">98.81522</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -27918,15 +27590,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">56.07520</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -28065,15 +27735,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">44.99538</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -28223,15 +27891,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">63.69174</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -28388,15 +28054,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">96.45215</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -28546,15 +28210,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">20.86263</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -28704,15 +28366,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">70.29428</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -28916,15 +28576,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">76.64422</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -29063,15 +28721,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">27.37610</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -29246,15 +28902,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">232.97327</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -29405,15 +29059,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">24.15590</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -29590,14 +29242,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -29783,15 +29433,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">131.40694</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -29941,15 +29589,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">36.01580</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -30171,15 +29817,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">917.02416</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -30318,15 +29962,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">221.66553</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -30476,15 +30118,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.87015</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -30688,15 +30328,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">50.74537</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -30837,14 +30475,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -30983,15 +30619,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">12.59717</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -31141,15 +30775,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">112.28095</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -31387,14 +31019,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -31562,15 +31192,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">72.17383</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -31745,15 +31373,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">41.92833</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -31903,15 +31529,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">63.39173</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -32062,15 +31686,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">46.02840</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -32220,15 +31842,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">69.10266</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -32403,15 +32023,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">417.47230</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -32561,15 +32179,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">27.80771</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -32735,14 +32351,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -32892,15 +32506,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">14.15307</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -33050,15 +32662,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.30676</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -33233,15 +32843,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">59.69760</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -33380,15 +32988,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">28.13627</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -33619,15 +33225,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">189.91273</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -33802,15 +33406,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">82.26869</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -33949,15 +33551,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">112.10133</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -34107,15 +33707,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">17.80059</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -34310,15 +33908,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">108.44776</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -34484,14 +34080,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -34666,15 +34260,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">143.81266</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -34950,15 +34542,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">193.22010</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -35108,15 +34698,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">49.85922</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -35241,15 +34829,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">57.26208</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -35397,15 +34983,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">100.82742</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -35555,15 +35139,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">45.13640</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -35731,15 +35313,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">27.64420</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -35878,15 +35458,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">29.97221</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -36081,15 +35659,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">72.85583</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -36228,15 +35804,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">75.59756</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -36375,15 +35949,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">29.88904</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -36533,15 +36105,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">123.63248</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -36700,15 +36270,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.51499</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -36867,15 +36435,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">44.32960</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -37025,15 +36591,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">10.53276</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -37183,15 +36747,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">19.95208</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -37402,15 +36964,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">334.13030</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -37560,15 +37120,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">98.42020</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -37736,15 +37294,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">351.52904</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -37894,15 +37450,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">123.25696</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -38158,15 +37712,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">249.14838</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -38307,14 +37859,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -38453,15 +38003,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">53.42799</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -38611,15 +38159,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">25.74635</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -38769,15 +38315,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">30.75760</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -38927,15 +38471,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">64.01640</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -39085,15 +38627,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">64.42163</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -39243,15 +38783,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">41.47351</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -39401,15 +38939,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">60.71859</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -39559,15 +39095,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">18.27722</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -39771,15 +39305,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">122.72137</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -39929,15 +39461,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">39.36173</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -40076,15 +39606,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">427.62750</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -40243,15 +39771,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">12.79250</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -40410,14 +39936,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -40567,15 +40091,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.15762</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -40714,15 +40236,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">60.67850</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -40861,15 +40381,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">42.22085</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -41107,15 +40625,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">81.93093</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -41254,15 +40770,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">37.78830</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -41412,15 +40926,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.25500</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -41570,15 +41082,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">91.11675</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -41728,15 +41238,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">53.88355</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -41893,15 +41401,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">72.38657</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -42049,15 +41555,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">119.21394</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -42207,15 +41711,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">22.93525</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -42354,15 +41856,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">203.58628</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -42620,15 +42120,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">176.06718</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -42778,15 +42276,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">12.90330</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -42936,15 +42432,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">263.56245</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -43085,14 +42579,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -43242,15 +42734,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">28.63495</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -43375,15 +42865,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">40.90366</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -43508,15 +42996,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">42.69440</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -43702,15 +43188,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">85.36760</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -43849,15 +43333,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">88.15471</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -44007,15 +43489,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.21740</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -44183,15 +43663,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">22.70510</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -44341,15 +43819,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">16.95242</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -44499,15 +43975,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">148.02805</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -44738,15 +44212,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">55.58996</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -44932,15 +44404,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">166.17742</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -45178,15 +44648,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">271.27875</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -45390,15 +44858,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">73.01779</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -45548,15 +45014,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">86.68043</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -45706,15 +45170,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">39.23635</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -45864,15 +45326,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">40.24129</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -46022,15 +45482,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">39.27590</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -46198,15 +45656,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">29.57573</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -46345,15 +45801,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">29.08720</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -46492,15 +45946,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">95.19840</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -46650,15 +46102,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">112.61750</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -46808,15 +46258,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">20.37020</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -47004,15 +46452,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">105.54026</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -47162,15 +46608,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">80.68300</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -47329,15 +46773,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">26.57229</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -47478,14 +46920,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -47675,15 +47115,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">426.30097</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -47840,15 +47278,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">110.30259</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -47998,15 +47434,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">77.08115</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -48163,15 +47597,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">50.60319</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -48321,15 +47753,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">77.03367</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -48479,15 +47909,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">79.43889</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -48635,15 +48063,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">66.92002</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -48793,15 +48219,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.26780</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -48931,14 +48355,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -49077,15 +48499,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">70.34174</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -49235,15 +48655,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">24.18188</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -49411,15 +48829,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">130.45518</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -49569,15 +48985,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">30.50690</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -49716,15 +49130,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">14.28169</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -49874,15 +49286,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">88.01780</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -50032,15 +49442,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">23.65263</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -50244,15 +49652,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">104.82129</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -50438,15 +49844,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">68.53821</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -50585,15 +49989,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.74257</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -50743,15 +50145,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.82150</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -50890,15 +50290,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">26.97150</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -51075,15 +50473,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">82.15359</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -51269,15 +50665,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">95.58151</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -51427,15 +50821,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">25.49750</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -51594,15 +50986,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">519.42350</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -51752,15 +51142,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">60.20339</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -51899,15 +51287,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">28.60391</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -52046,15 +51432,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">99.86214</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -52193,15 +51577,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">127.73170</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -52351,15 +51733,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">18.93310</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -52509,15 +51889,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">24.01123</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -52667,15 +52045,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">20.39287</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -52814,15 +52190,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">34.56527</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -53033,15 +52407,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">221.39115</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -53180,15 +52552,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">24.61350</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -53390,15 +52760,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">133.35215</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -53548,15 +52916,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">73.34621</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -53706,15 +53072,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">49.34180</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -53853,15 +53217,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">74.80379</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -54000,15 +53362,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">37.35430</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -54183,15 +53543,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">53.36404</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -54330,15 +53688,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">38.74414</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -54477,15 +53833,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">218.55297</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -54966,15 +54320,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">582.84810</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -55169,15 +54521,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">65.79996</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -55415,15 +54765,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">337.00597</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -55573,15 +54921,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">22.98800</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -55731,15 +55077,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">40.46798</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -55889,15 +55233,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">57.92908</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -56038,14 +55380,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -56249,15 +55589,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">275.12156</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -56434,15 +55772,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">172.05218</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -56592,15 +55928,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">32.72189</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -56786,15 +56120,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">82.98284</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -56980,15 +56312,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">116.05411</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -57291,15 +56621,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">441.15449</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -57503,15 +56831,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">175.84950</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -57650,15 +56976,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">98.37219</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -57808,15 +57132,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">34.43733</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -58089,15 +57411,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">447.20379</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -58247,15 +57567,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">70.15688</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -58459,15 +57777,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">46.31879</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -58606,15 +57922,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.49488</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -58800,15 +58114,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">140.95196</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -59001,15 +58313,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.11257</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -59231,15 +58541,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">61.48575</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -59389,15 +58697,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">62.73461</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -59547,15 +58853,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">40.28675</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -59732,15 +59036,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">331.60895</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -59890,15 +59192,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">41.96472</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -60048,15 +59348,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">181.21276</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -60195,15 +59493,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">72.69600</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -60342,15 +59638,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">23.07946</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -60500,15 +59794,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">53.59370</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -60633,15 +59925,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">15.33815</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -60827,15 +60117,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">329.87748</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -60960,14 +60248,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -61117,15 +60403,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">65.57189</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -61275,15 +60559,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">34.80725</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -61422,15 +60704,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">33.69015</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -61580,15 +60860,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">38.32033</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -61713,15 +60991,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">70.15702</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -61871,15 +61147,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">20.15415</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -62029,15 +61303,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">37.65711</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -62176,15 +61448,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">33.37000</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -62334,15 +61604,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">50.84136</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -62492,15 +61760,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">73.30984</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -62650,15 +61916,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">95.18091</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -62853,15 +62117,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">99.54477</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -63000,15 +62262,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">36.71632</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -63158,15 +62418,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">29.05625</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -63334,15 +62592,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">309.29403</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -63481,15 +62737,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">78.16308</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -63691,15 +62945,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">51.58416</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -63847,15 +63099,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">66.32979</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -64005,15 +63255,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">86.40296</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -64163,15 +63411,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">20.26440</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -64348,15 +63594,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">109.69777</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -64506,15 +63750,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">39.21200</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -64664,15 +63906,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">22.88451</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -64822,15 +64062,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">39.19908</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -64980,15 +64218,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">33.70360</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -65138,15 +64374,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">29.56232</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -65303,15 +64537,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.66206</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -65486,15 +64718,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">36.02870</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -65698,15 +64928,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">130.08395</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -65937,15 +65165,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">139.23397</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -66176,15 +65402,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">147.36855</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -66323,15 +65547,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">69.65207</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -66481,15 +65703,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">15.96415</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -66664,15 +65884,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">127.69140</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -66822,15 +66040,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">39.03021</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -67014,15 +66230,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">258.46132</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -67190,15 +66404,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">89.58269</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -67355,15 +66567,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">161.47764</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -67540,14 +66750,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -67697,15 +66905,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">45.58025</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -67855,15 +67061,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">50.32669</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -68013,15 +67217,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">81.97775</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -68160,15 +67362,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">80.04563</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -68352,15 +67552,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">79.55434</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -68521,15 +67719,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">50.73942</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -68668,15 +67864,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">36.54825</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -68860,15 +68054,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">130.99668</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -69009,14 +68201,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -69166,15 +68356,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">30.03341</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -69324,15 +68512,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">27.14300</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -69462,14 +68648,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -69608,15 +68792,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">40.67157</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -69766,15 +68948,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.09225</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -69913,15 +69093,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">75.05470</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -70107,15 +69285,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">52.59775</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -70301,15 +69477,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">186.53413</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -70484,15 +69658,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">97.69185</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -70631,15 +69803,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">87.51787</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -70789,15 +69959,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">21.15553</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -71064,15 +70232,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">100.31922</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -71222,15 +70388,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">24.32076</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -71360,14 +70524,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -71506,15 +70668,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">89.74630</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -71691,15 +70851,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">176.49862</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -71840,14 +70998,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -72015,15 +71171,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">66.01457</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -72173,15 +71327,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">27.16995</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -72331,15 +71483,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">13.54550</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -72489,15 +71639,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">92.21128</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -72674,15 +71822,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">110.89755</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -72868,15 +72014,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">47.73715</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -73019,15 +72163,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">367.09425</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -73177,15 +72319,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">22.95163</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -73345,15 +72485,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">287.66802</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -73503,15 +72641,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">64.85848</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -73668,15 +72804,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">169.54839</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -73844,15 +72978,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">74.92973</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -73991,15 +73123,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">21.10721</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -74140,14 +73270,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -74297,15 +73425,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">17.35417</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -74455,15 +73581,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.71235</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -74613,15 +73737,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">46.81060</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -74789,15 +73911,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">155.87957</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -74965,15 +74085,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">26.36955</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -75123,15 +74241,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">58.63248</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -75281,15 +74397,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">71.72350</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -75448,15 +74562,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">78.31257</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -75595,15 +74707,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">56.63960</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -75753,15 +74863,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">112.73587</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -75911,15 +75019,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">13.34814</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -76069,15 +75175,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">25.87440</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -76227,15 +75331,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">11.29905</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -76385,15 +75487,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">215.55166</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -76543,15 +75643,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">41.13590</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -76701,15 +75799,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">45.58931</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -76877,15 +75973,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">102.89627</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -77035,15 +76129,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">20.77993</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -77193,15 +76285,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">124.41665</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -77351,15 +76441,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">215.54983</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -77509,15 +76597,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.59443</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -77667,15 +76753,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.66923</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -77825,15 +76909,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">36.33717</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -77972,15 +77054,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">93.33490</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -78105,15 +77185,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">27.20967</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -78263,15 +77341,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">45.06240</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -78410,15 +77486,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">45.67002</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -78586,15 +77660,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">70.23809</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -78744,15 +77816,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.49891</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -78891,15 +77961,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">55.76884</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -79076,15 +78144,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">283.24097</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -79234,15 +78300,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">23.42649</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -79401,15 +78465,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">23.45778</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -79588,15 +78650,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">122.89938</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -79735,15 +78795,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">96.20334</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -79893,15 +78951,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">84.97173</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -80094,15 +79150,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">51.61886</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -80252,15 +79306,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">82.32315</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -80437,14 +79489,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -80585,14 +79635,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -80731,15 +79779,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">25.83470</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -80878,15 +79924,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.37100</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -81063,14 +80107,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -81200,14 +80242,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -81357,15 +80397,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">46.96166</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -81560,15 +80598,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">75.37814</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -81707,15 +80743,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.46018</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -81926,15 +80960,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">167.07310</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -82084,15 +81116,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">81.31611</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -82249,15 +81279,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.28582</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -82407,15 +81435,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">54.50167</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -82565,15 +81591,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">194.60595</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -82723,15 +81747,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">78.70464</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -82935,15 +81957,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">83.12220</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -83093,15 +82113,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">39.08660</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -83251,15 +82269,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">49.75524</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -83398,15 +82414,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">29.29127</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -83619,15 +82633,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">53.05177</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -83777,15 +82789,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">67.04443</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -83924,15 +82934,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">15.24590</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -84080,15 +83088,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">74.27736</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -84229,14 +83235,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -84386,15 +83390,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">68.02084</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -84569,15 +83571,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">147.76685</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -84799,15 +83799,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">68.56291</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -85002,15 +84000,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">262.49319</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -85214,15 +84210,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">125.73956</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">5</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
@@ -85378,15 +84372,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">30.29001</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -85561,15 +84553,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">213.68157</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -85708,15 +84698,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">49.39777</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -85929,15 +84917,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">96.72254</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -86130,15 +85116,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">123.91769</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -86306,15 +85290,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">28.12549</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -86464,15 +85446,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">94.44134</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -86611,15 +85591,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.25304</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -86895,15 +85873,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">80.43667</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -87042,15 +86018,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">39.15398</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -87180,14 +86154,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -87337,15 +86309,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">18.90289</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -87495,15 +86465,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">34.43287</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -87660,15 +86628,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">31.87980</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -87845,15 +86811,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">60.32020</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -87992,15 +86956,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">51.83360</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -88177,15 +87139,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">230.24525</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -88342,15 +87302,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">82.68275</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -88489,15 +87447,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">33.23006</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -88647,15 +87603,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">90.48249</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -88830,15 +87784,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">232.46065</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -88977,15 +87929,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.76701</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -89135,15 +88085,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">22.23799</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -89293,15 +88241,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">149.80217</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -89440,15 +88386,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">37.59242</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -89607,15 +88551,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">69.09745</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -89740,15 +88682,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">63.52578</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -89941,15 +88881,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">57.99105</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -90126,15 +89064,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">49.84271</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -90284,15 +89220,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">129.69485</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -90442,15 +89376,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">33.37820</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -90589,15 +89521,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">46.99772</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -90747,15 +89677,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">96.40273</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -90894,15 +89822,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">79.11291</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -91052,15 +89978,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">74.59134</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -91246,15 +90170,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">196.45480</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -91422,15 +90344,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">21.67475</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -91580,15 +90500,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">28.02642</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -91756,15 +90674,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.45781</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -91903,15 +90819,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">207.51058</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -92050,15 +90964,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">63.05737</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -92251,15 +91163,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">32.95122</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -92409,15 +91319,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">47.20788</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -92567,15 +91475,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">66.71035</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -92725,15 +91631,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">116.63813</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -92874,14 +91778,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -93031,15 +91933,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">28.92000</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -93178,15 +92078,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">58.82865</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -93336,15 +92234,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.43700</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -93501,15 +92397,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">225.98376</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -93648,15 +92542,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.41660</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -93795,15 +92687,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">21.61670</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -93953,15 +92843,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.16326</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -94111,15 +92999,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">22.48865</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -94276,15 +93162,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">55.52794</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -94427,15 +93311,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">326.36178</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -94675,15 +93557,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">60.80539</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -94822,15 +93702,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">142.31878</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -94969,15 +93847,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">78.55989</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -95127,15 +94003,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">27.24465</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -95285,15 +94159,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">21.63750</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -95432,15 +94304,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">46.30894</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -95590,15 +94460,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">54.11459</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -95757,15 +94625,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">108.42559</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -95904,15 +94770,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">66.94608</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -96037,15 +94901,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">33.44750</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -96213,15 +95075,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">65.25134</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -96407,15 +95267,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">78.61451</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -96583,15 +95441,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">59.69665</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -96716,15 +95572,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">31.24146</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -96910,15 +95764,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">84.57267</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -97043,15 +95895,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">60.25109</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -97201,15 +96051,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">41.42309</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -97359,15 +96207,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">115.99076</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -97553,15 +96399,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">121.67851</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -97711,15 +96555,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">24.34184</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -97869,15 +96711,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">65.38365</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -98198,15 +97038,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">179.47397</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -98392,15 +97230,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">101.34614</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -98550,15 +97386,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">13.53308</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -98697,15 +97531,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">46.73809</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -98900,15 +97732,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">178.29870</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -99058,15 +97888,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">7.42227</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -99270,15 +98098,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">193.43463</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -99428,15 +98254,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">23.83115</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -99622,15 +98446,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">271.16175</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -99769,15 +98591,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">61.03440</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -99927,15 +98747,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">65.18245</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -100110,15 +98928,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">45.01030</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -100322,15 +99138,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">120.12120</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -100487,15 +99301,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">51.57252</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -100697,15 +99509,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">50.37257</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -100830,15 +99640,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">41.86732</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -101006,15 +99814,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">114.12729</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -101164,15 +99970,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">82.35920</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -101322,15 +100126,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">46.23348</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -101478,15 +100280,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">29.08496</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -101679,15 +100479,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">66.42439</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -101826,15 +100624,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">52.86230</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -102036,15 +100832,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">291.62399</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -102174,14 +100968,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -102331,15 +101123,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">44.09258</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -102489,15 +101279,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">49.49035</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -102665,15 +101453,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">81.05942</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -102812,15 +101598,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">73.72824</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -102988,15 +101772,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">47.87158</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -103200,15 +101982,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">125.13718</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -103365,15 +102145,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">143.12855</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -103568,15 +102346,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">46.54789</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -103715,15 +102491,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">40.13985</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -103873,15 +102647,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">112.61434</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -104049,15 +102821,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">112.96835</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -104252,15 +103022,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">129.74969</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -104410,15 +103178,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">71.24519</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -104568,15 +103334,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">22.84183</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -104726,15 +103490,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">34.33014</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -104873,15 +103635,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">30.01358</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -105020,15 +103780,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">81.22184</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -105196,15 +103954,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">266.68187</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -105354,15 +104110,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">58.57500</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -105501,15 +104255,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">59.30630</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -105659,15 +104411,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">16.59985</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -105853,15 +104603,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">224.23601</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -106029,15 +104777,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">84.08685</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -106187,15 +104933,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">33.09215</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -106453,15 +105197,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">84.30036</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -106611,15 +105353,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">20.13463</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -106776,15 +105516,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">81.52945</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -106923,15 +105661,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">37.13058</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -107090,14 +105826,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -107265,15 +105999,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">152.96094</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -107423,15 +106155,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">120.37916</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -107581,15 +106311,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">31.98590</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -107739,15 +106467,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">29.82353</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -107908,15 +106634,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">68.53713</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -108091,15 +106815,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">431.86353</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -108249,15 +106971,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">67.28564</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -108459,15 +107179,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">329.30952</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -108626,15 +107344,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">46.70493</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -108784,15 +107500,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.49846</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -108960,15 +107674,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">272.21765</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -109118,15 +107830,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">73.81335</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -109346,15 +108056,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">443.79251</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -109504,15 +108212,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">119.25671</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -109662,15 +108368,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">107.22590</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -109820,15 +108524,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">106.99200</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -109978,15 +108680,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">75.02571</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -110143,15 +108843,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">58.82381</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -110290,15 +108988,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">22.16894</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -110448,15 +109144,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">45.58132</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -110604,15 +109298,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">126.26948</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -110762,15 +109454,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">146.43157</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -110947,15 +109637,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">119.35142</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -111094,15 +109782,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">51.73317</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -111252,15 +109938,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">86.48015</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -111399,15 +110083,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">52.94833</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -111546,15 +110228,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">70.04490</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -111704,15 +110384,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">23.84199</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -111898,15 +110576,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">129.94443</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -112074,15 +110750,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">76.12463</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -112241,14 +110915,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -112398,15 +111070,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">15.28870</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -112610,15 +111280,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">66.61021</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -112768,15 +111436,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.77828</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -112944,15 +111610,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">213.94697</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -113102,15 +111766,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">44.84954</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -113249,15 +111911,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">37.24562</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -113407,15 +112067,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">55.63854</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -113554,15 +112212,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.96100</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -113701,15 +112357,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">65.91635</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -113859,15 +112513,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">123.70540</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -114017,15 +112669,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">59.18829</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -114200,15 +112850,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">532.49915</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -114358,15 +113006,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">44.68886</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -114543,15 +113189,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">229.49875</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">5</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">105</uro:key>
@@ -114734,15 +113378,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">60.67956</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -114899,15 +113541,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">88.00672</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -115129,15 +113769,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">114.60236</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -115339,15 +113977,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">32.43361</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -115605,15 +114241,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">78.15102</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -115783,15 +114417,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">39.36026</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -115941,15 +114573,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">22.42030</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -116088,15 +114718,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">36.44040</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -116255,14 +114883,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -116421,14 +115047,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -116578,15 +115202,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">21.79764</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -116725,15 +115347,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">40.47166</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -116883,15 +115503,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">240.77429</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -117095,15 +115713,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">69.83174</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -117433,15 +116049,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">338.08993</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -117591,15 +116205,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">52.56202</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -117785,15 +116397,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">93.38870</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -117943,15 +116553,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">139.22820</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -118173,15 +116781,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">63.36029</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -118385,15 +116991,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">71.36307</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -118597,15 +117201,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">75.61692</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -118755,15 +117357,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">188.76906</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -118888,15 +117488,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">78.35438</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -119046,15 +117644,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">119.46460</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -119222,15 +117818,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">57.54088</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -119380,15 +117974,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">208.13739</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -119592,15 +118184,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">93.87201</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -119750,15 +118340,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">26.28040</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -119915,15 +118503,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">59.63698</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -120073,15 +118659,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">120.22774</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -120240,15 +118824,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">40.81555</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -120387,15 +118969,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">61.73439</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -120545,15 +119125,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">73.29690</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -120703,15 +119281,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">45.17500</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -120861,15 +119437,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">112.09238</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -121073,15 +119647,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">54.28483</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -121274,15 +119846,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">284.19267</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -121432,15 +120002,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">61.77924</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -121599,15 +120167,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">38.22683</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -121863,15 +120429,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">99.23640</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -122010,15 +120574,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">134.11919</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -122186,15 +120748,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">97.22755</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -122333,15 +120893,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">20.18474</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -122480,15 +121038,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">36.98608</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -122638,15 +121194,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">73.41957</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -122794,15 +121348,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.05956</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -122995,15 +121547,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">105.51198</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -123189,15 +121739,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">114.26354</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -123347,15 +121895,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">28.77680</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -123523,15 +122069,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">111.56725</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -123681,15 +122225,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">93.31640</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -123947,15 +122489,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">321.42290</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -124105,15 +122645,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">37.49663</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -124263,15 +122801,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">36.72923</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -124437,14 +122973,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -124594,15 +123128,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">55.54267</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -124741,15 +123273,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.63910</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -124888,15 +123418,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.45100</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -125046,15 +123574,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">84.58671</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -125240,15 +123766,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">37.68955</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -125398,15 +123922,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">26.59153</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -125547,14 +124069,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -125704,15 +124224,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">64.60686</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -125871,15 +124389,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">62.10326</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -126038,15 +124554,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">37.95432</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -126196,15 +124710,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">40.26180</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -126354,15 +124866,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">37.12970</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -126519,15 +125029,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.21424</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -126677,15 +125185,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">110.96110</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -126835,15 +125341,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">20.61271</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -126982,15 +125486,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">27.17853</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -127140,15 +125642,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">83.52485</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -127370,15 +125870,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">69.29873</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -127528,15 +126026,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">30.25315</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -127704,15 +126200,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">129.28798</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -127862,15 +126356,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.55045</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -128038,15 +126530,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">37.70032</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -128239,15 +126729,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">55.82173</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -128404,15 +126892,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">82.66881</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -128560,14 +127046,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -128726,15 +127210,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">43.64635</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -128947,15 +127429,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.15871</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -129105,15 +127585,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">44.80607</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -129263,15 +127741,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">123.74213</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -129448,15 +127924,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">105.66300</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -129606,15 +128080,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">18.76868</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -129764,15 +128236,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">30.02655</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -129922,15 +128392,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">22.20621</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -130080,15 +128548,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">292.40977</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -130238,15 +128704,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">29.13358</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -130403,15 +128867,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">63.29802</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -130597,15 +129059,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">118.49461</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -130836,15 +129296,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">363.40926</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -130994,15 +129452,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">59.57813</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -131141,15 +129597,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">189.07530</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -131299,15 +129753,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">55.99475</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -131457,15 +129909,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">42.43767</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -131606,14 +130056,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -131810,15 +130258,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">168.65025</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -131977,15 +130423,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">265.83405</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -132135,15 +130579,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">48.10746</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -132293,15 +130735,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">28.41970</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -132426,15 +130866,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">381.54342</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -132620,15 +131058,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">53.44737</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -132767,15 +131203,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">60.77888</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -132950,15 +131384,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">120.41366</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -133108,15 +131540,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">51.22564</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -133327,15 +131757,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">189.62333</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -133485,15 +131913,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">16.17655</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -133643,15 +132069,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">20.08935</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -133808,15 +132232,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">129.05131</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -133966,15 +132388,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">23.38651</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -134113,15 +132533,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">21.77802</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -134332,15 +132750,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">28.06620</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -134490,15 +132906,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">65.37500</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -134637,15 +133051,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">33.93431</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -134804,14 +133216,12 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -134979,15 +133389,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">129.06105</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -135137,15 +133545,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">49.74328</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -135448,15 +133854,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">169.49145</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -135651,15 +134055,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">23.86734</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -135881,15 +134283,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">60.75836</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -136057,15 +134457,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">68.15123</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -136251,15 +134649,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">36.36692</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -136418,15 +134814,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">18.81250</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -136612,15 +135006,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">979.92320</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -136759,15 +135151,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">42.81185</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -136953,15 +135343,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">94.42220</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -137138,15 +135526,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">56.57823</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -137314,15 +135700,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">57.00172</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -137479,15 +135863,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">66.46578</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -137644,15 +136026,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">38.09956</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -137791,15 +136171,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">35.11249</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -137938,15 +136316,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">42.66784</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
@@ -138096,15 +136472,13 @@
 					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 				</uro:BuildingIDAttribute>
 			</uro:buildingIDAttribute>
-			<uro:buildingDetails>
-				<uro:BuildingDetails>
+			<uro:buildingDetailAttribute>
+				<uro:BuildingDetailAttribute>
 					<uro:buildingRoofEdgeArea uom="m2">15.76905</uro:buildingRoofEdgeArea>
 					<uro:districtsAndZonesType codeSpace="../../codelists/Common_districtsAndZonesType.xml">10</uro:districtsAndZonesType>
-					<uro:prefecture codeSpace="../../codelists/Common_prefecture.xml">13</uro:prefecture>
-					<uro:city codeSpace="../../codelists/Common_localPublicAuthorities.xml">13106</uro:city>
 					<uro:surveyYear>2016</uro:surveyYear>
-				</uro:BuildingDetails>
-			</uro:buildingDetails>
+				</uro:BuildingDetailAttribute>
+			</uro:buildingDetailAttribute>
 			<uro:keyValuePairAttribute>
 				<uro:KeyValuePairAttribute>
 					<uro:key codeSpace="../../codelists/KeyValuePairAttribute_key.xml">106</uro:key>
