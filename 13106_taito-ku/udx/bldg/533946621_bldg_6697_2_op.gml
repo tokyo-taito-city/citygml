@@ -2980,17 +2980,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.262</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">2.6</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -4570,17 +4559,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.073</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">8.9</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -7592,17 +7570,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.122</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">7.2</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -9798,17 +9765,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.061</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">21.0</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -11427,17 +11383,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.294</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">22.3</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -12479,17 +12424,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.440</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">12.2</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -13282,17 +13216,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>2</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.883</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">12.3</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -13595,17 +13518,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.206</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">3.1</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -15149,17 +15061,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.304</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">7.8</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -17589,17 +17490,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.309</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">11.4</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -18453,17 +18343,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.034</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">9.6</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -23655,17 +23534,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.164</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">8.3</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -27060,17 +26928,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.028</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">12.9</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -31573,17 +31430,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.056</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">9.2</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -32005,17 +31851,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.197</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">3.7</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -32150,17 +31985,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106009001</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.180</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">7.4</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -32594,17 +32418,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.080</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">4.0</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -33035,17 +32848,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.111</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">4.2</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -33355,17 +33157,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.111</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">3.3</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -33628,17 +33419,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>2</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.884</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">12.9</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
@@ -34610,17 +34390,6 @@
 			<gen:stringAttribute name="13_区市町村コード_大字・町コード_町・丁目コード">
 				<gen:value>13106008000</gen:value>
 			</gen:stringAttribute>
-			<gen:genericAttributeSet name="神田川流域浸水予想区域（想定最大規模）">
-				<gen:stringAttribute name="規模">
-					<gen:value>L2</gen:value>
-				</gen:stringAttribute>
-				<gen:stringAttribute name="浸水ランク">
-					<gen:value>1</gen:value>
-				</gen:stringAttribute>
-				<gen:measureAttribute name="浸水深">
-					<gen:value uom="m">0.092</gen:value>
-				</gen:measureAttribute>
-			</gen:genericAttributeSet>
 			<bldg:measuredHeight uom="m">11.5</bldg:measuredHeight>
 			<bldg:lod0RoofEdge>
 				<gml:MultiSurface>
