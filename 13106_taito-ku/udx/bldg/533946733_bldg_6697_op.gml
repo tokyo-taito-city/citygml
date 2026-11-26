@@ -79217,6 +79217,7 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_b54ea41d-e6f4-4338-a75d-e36bd1a67dfc">
+			<gml:name>特別養護老人ホーム「三ノ輪」</gml:name>
 			<core:creationDate>2025-03-31</core:creationDate>
 			<bldg:class codeSpace="../../codelists/Building_class.xml">3002</bldg:class>
 			<bldg:usage codeSpace="../../codelists/Building_usage.xml">422</bldg:usage>

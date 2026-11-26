@@ -258168,6 +258168,7 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_30f9333a-5375-476d-8f1c-6083fe90e054">
+			<gml:name>東京都恩賜上野動物園</gml:name>
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>0.9</gen:value>

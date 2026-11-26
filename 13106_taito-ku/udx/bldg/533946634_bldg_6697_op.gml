@@ -165534,6 +165534,7 @@
 	</core:cityObjectMember>
 	<core:cityObjectMember>
 		<bldg:Building gml:id="bldg_17c0d46c-b0fd-4c7b-af3a-606e1e75cdcd">
+			<gml:name>特別養護老人ホーム「フレスコ浅草」</gml:name>
 			<core:creationDate>2025-03-31</core:creationDate>
 			<gen:stringAttribute name="延べ面積換算係数">
 				<gen:value>1</gen:value>
