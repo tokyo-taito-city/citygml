@@ -1,0 +1,5 @@
+# 変更の確認を maintainers チームに求めます。ブランチの規則は、この確認を必須とはしません（Code Owners の確認は無効、必要な承認は 0）。
+# 規則が必須とするのは検査 `analyze` 及び `ci-report` です。提案の受付（OK）は、提案の Issue で行います（4dcitygml.json の proposal_reviewers）。
+# 担当者の交代はチームの構成員の変更で行い、このファイルは書き換えません。
+
+*   @tokyo-taito-city/maintainers

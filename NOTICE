@@ -1,0 +1,58 @@
+台東区 建物3D都市モデル（PLATEAU CityGML）
+運営：台東区 都市づくり部 都市計画課
+
+設定・CI のワークフロー・文書は Apache License 2.0（LICENSE の Section A。4dcitygml の city-template に由来します）。
+データは、公開されているデータと同じ利用条件（LICENSE の Section B、CC BY 4.0 と互換）で提供します。
+
+データの出典
+------------
+- 公開：Project PLATEAU の3D都市モデルとして、G空間情報センターで公開
+- 著作権：各地方公共団体に帰属（PLATEAU Site Policy「3. コンテンツの利用」）
+- 利用条件：公共データ利用規約（第1.0版）に準拠（CC BY 4.0 と互換）
+- 座標参照系：EPSG:6697（元のデータのまま）
+- 建物の ID：uro:buildingID（元のデータのまま。v2020.0.0 だけは汎用属性「建物ID」）
+- 版ごとの出典（公式配布物の zip そのものは、このリポジトリに含みません）：
+- v2020.0.0：13100_tokyo23-ku_2020_citygml_3_2_op（G空間情報センター「CityGML」、登録 2022-04-01）
+  https://www.geospatial.jp/ckan/dataset/plateau-tokyo23ku
+  配布物の zip の SHA-256：812da30073e9989fdfe52600105861b5cd6a5d007666b663b0988b326a4f996c
+- v2020.1.0：13100_tokyo23-ku_2020_citygml_4_2_op（G空間情報センター「CityGML（v2）」、登録 2023-04-10）
+  https://www.geospatial.jp/ckan/dataset/plateau-tokyo23ku
+  配布物の zip の SHA-256：6a3f4b852435f3f773a484cea82248e4e937d6233914be8d0a909f3323c1e5c9
+- v2022.0.0：13100_tokyo23-ku_2022_citygml_1_2_op（G空間情報センター「CityGML（v2）」、登録 2023-03-29）
+  https://www.geospatial.jp/ckan/dataset/plateau-tokyo23ku-2022
+  配布物の zip の SHA-256：4594ff4b0dacb374ad3b3d2b960e4c880dda253456a415ed02082a99c083bfd5
+- v2023.0.0：13106_taito-ku_pref_2023_citygml_1_op（G空間情報センター「CityGML（v3）」、登録 2024-03-20）
+  https://www.geospatial.jp/ckan/dataset/plateau-13106-taito-ku-2023
+  配布物の zip の SHA-256：2bad772e03ab516ccb7d13d50a7ad2a829ce52825234e6a548644248fcc0959e
+- v2024.0.0：13106_taito-ku_city_2024_citygml_1_op（G空間情報センター「CityGML（v4）」、登録 2025-03-17）
+  https://www.geospatial.jp/ckan/dataset/plateau-13106-taito-ku-2024
+  配布物の zip の SHA-256：213adc601e7ea3d7b001d8abf2fba1d09aba2f1996a725f29cd13e8edbc3659c
+- v2025.0.0：13106_taito-ku_city_2025_citygml_1_op（G空間情報センター「CityGML（v5）」、登録 2026-03-25）
+  https://www.geospatial.jp/ckan/dataset/plateau-13106-taito-ku-2025
+  配布物の zip の SHA-256：04991f050f84c99b67daef46f069b25294816929494d1c3eb3dd8b7dc51d471a
+
+元の配布物からの加工
+--------------------
+1. 範囲：建物（udx/bldg/）と、コードリスト・メタデータ・スキーマ・仕様書だけを収録しています。
+   main には台東区の建物（buildingID が 13106-）だけを置いています。
+2. ファイルの分割：公式配布物の3次メッシュの建物ファイルを、4次メッシュのファイルに分けています。
+   建物とテクスチャの定義の記述は、公式配布物のバイト列のままです。
+3. 年度間の段階：年度と年度の間の変化を、属性と差の種類ごとの段階に分けて積んでいます。
+   段階の途中の状態は、どの年度の公式配布物とも一致しません。各年度の最後の段階で、その年度の公式配布物の内容に置き換えています。
+4. リリース：各年度のリリース（タグ）には、公式配布物の3次メッシュのファイルに含まれる隣接区の建物と、
+   3次メッシュのファイルを組み立てるための台帳（provenance/release/ledger/）を加えています。
+   リリースに添付した zip の udx/bldg/ は、公式配布物の該当ファイルとファイル単位でバイト一致します。
+5. 共同保守による修正：v2025.0.0 より後は、提案（Issue）を区が確認し、プルリクエストとして取り込むことにより建物を更新します。変更はすべて、
+   このリポジトリの git の履歴に記録されます（建物ごとのコミット。Building: の行で建物を示します）。
+   データの中に出典を記録する方法は docs/provenance-rules.md に定めています。
+
+東京都・隣接区のデータ
+----------------------
+2023年度のデータ（ファイル名に pref を含む公式配布物）は東京都が整備したものです。リリースに含まれる隣接区の建物は、
+公式配布物のファイルに含まれていたものです。これらは上記の利用条件に従い、公式配布物のとおりに再配布しています
+（データの内容は台東区が作成・修正したものではありません）。
+
+テクスチャ画像
+--------------
+13106_taito-ku/udx/bldg/<3次メッシュ>_bldg_6697_appearance/ の画像は、公式配布物に含まれていたものです（同じ利用条件）。
+新しく提供される画像は docs/data-contribution-policy.md に従います（権利、人物・車のナンバーが判読できないこと、削除の申し出の方法）。
