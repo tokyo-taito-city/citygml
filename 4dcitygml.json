@@ -1,0 +1,17 @@
+{
+  "id": "13106-taito",
+  "name": { "en": "Taito City", "ja": "台東区", "de": "Taito" },
+  "repo": "tokyo-taito-city/citygml",
+  "country": "JP",
+  "lang": "ja",
+  "dialect": "plateau",
+  "crs": "EPSG:6697",
+  "building_id": { "type": "uro:buildingID", "invalid_values": [] },
+  "data_dirs": ["13106_taito-ku"],
+  "map": { "tiles": "gsi", "center": [35.7126, 139.7802], "zoom": 15 },
+  "attribution": "3D都市モデル（Project PLATEAU）台東区／国土交通省 — CC BY 4.0",
+  "license": "CC-BY-4.0",
+  "tools": "fdbda6192330d5fcaf2303097877f3b82cc6897a",
+  "min_hub": "hub-v3.1.0",
+  "proposal_reviewers": 1
+}

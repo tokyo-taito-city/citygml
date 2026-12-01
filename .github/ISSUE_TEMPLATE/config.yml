@@ -1,0 +1,8 @@
+# Copyright (c) 2026 4dcitygml
+# SPDX-License-Identifier: Apache-2.0
+# 4dcitygml/city-template v3.1.0（dd97ff9）の .github/ISSUE_TEMPLATE/config.yml を、台東区のリポジトリ向けに改めたものです。
+# Issue を開く画面に出る案内です。白紙の Issue は、ここでは無効にしていません。
+contact_links:
+  - name: 個人情報、データの削除など、公開の Issue に書けないご依頼
+    url: https://github.com/tokyo-taito-city/citygml#readme
+    about: 公開の Issue に書くことが適当でないご依頼は、README の「7 問い合わせ先」の台東区の担当課にお寄せください。
