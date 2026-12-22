@@ -1,3 +1,5 @@
 # 公式配布物とのバイト一致を保つため、データは改行コードを変換しない（Windows の core.autocrlf でも変えない）
 13106_taito-ku/** -text
 provenance/** -text
+# GitHub の言語の表示で、CityGML（.gml）を Game Maker Language と取り違えないようにする（ファイルの中身は変えない）
+*.gml linguist-language=XML
